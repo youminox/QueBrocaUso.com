@@ -1,0 +1,231 @@
+{
+  "id": 288,
+  "slug": "brocas-izquierda-para-que-sirven-extraccion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Brocas de Corte a Izquierdas: Para Qué Sirven y Cómo Usarlas",
+  "metaDescription": "Guía técnica sobre brocas de corte a izquierdas: cómo extraen tornillos rotos y pernos partidos, RPM recomendadas, refrigeración y errores a evitar.",
+  "primaryKeyword": "brocas corte a izquierdas para que sirven",
+  "secondaryKeywords": [
+    "neiko left-hand cobalt",
+    "alden grabit pro",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso brocas corte a izquierdas para que sirven con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Neiko Left-Hand Cobalt",
+    "Alden Grabit Pro"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Tornillos partidos, pernos gripados en acero, hierro y aluminio",
+    "recommendedBit": "Broca HSS-Co (Cobalto 5% M35) de hélice inversa (izquierdas)",
+    "rpmAndMode": "200 – 500 RPM en giro inverso (CCW), SIN percusión",
+    "chuckOrShank": "Portabrocas automático/llave o Hex 1/4\"",
+    "plugMatch": "No aplica (extracción mecánica de roscas)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "10 min de lectura",
+  "wordCount": 1910,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las brocas de corte a izquierdas sirven para taladrar en sentido antihorario (reversa) y extraer tornillos rotos o pernos descabezados sin apretarlos más contra la rosca. Al girar hacia la izquierda mientras muerden el metal, el propio par de torsión de la broca suele aflojar y sacar el espárrago partido antes incluso de necesitar un extractor cónico.",
+  "comparisonTable": {
+    "caption": "Parámetros de trabajo según diámetro del tornillo roto (acero al carbono e inoxidable)",
+    "headers": [
+      "Métrica del tornillo roto",
+      "Broca a izquierdas recomendada",
+      "Velocidad (RPM)",
+      "Lubricación y técnica"
+    ],
+    "rows": [
+      [
+        "M4 – M5 (4–5 mm)",
+        "2,5 mm – 3,0 mm HSS-Co M35",
+        "450 – 600 RPM (reversa)",
+        "Aceite de corte ligero; presión constante sin forzar"
+      ],
+      [
+        "M6 – M8 (6–8 mm)",
+        "3,5 mm – 5,0 mm HSS-Co M35",
+        "300 – 450 RPM (reversa)",
+        "Graneteado previo obligatorio; aceite de corte o WD-40"
+      ],
+      [
+        "M10 – M12 (10–12 mm)",
+        "6,0 mm – 8,0 mm HSS-Co M35",
+        "200 – 320 RPM (reversa)",
+        "Taladro guía de 3,5 mm primero y ampliación progresiva"
+      ],
+      [
+        "Cabeza redondeada (Phillips/Torx)",
+        "Extractor doble punta (Alden Grabit Pro)",
+        "150 – 300 RPM (reversa)",
+        "Tallar asiento con lado bruñidor y voltear a punta extractora"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Neiko 01925A Left-Hand Cobalt Drill Bit Set",
+      "badge": "Referencia en Cobalto M35",
+      "bestFor": "Extraer espárragos partidos en bloques de motor, colectores y acero inoxidable",
+      "shankOrMount": "Cilíndrico estándar (1/16\" a 1/2\" o juego métrico equivalente)",
+      "materialScope": "Acero endurecido, fundición, acero inoxidable y latón",
+      "powerOrSpec": "Acero rápido HSS M35 con 5% de cobalto, punta autocentrante 135°",
+      "priceRange": "22 € – 34 € / $20 – $32",
+      "keySpecs": [
+        "Aleación M35 con 5% de cobalto resistente al calor por fricción",
+        "Ángulo de punta Split Point a 135° para evitar que patine sobre la fractura",
+        "Hélice invertida diseñada exclusivamente para giro antihorario",
+        "Incluye extractores cónicos de acero al cromo-vanadio en el estuche"
+      ],
+      "pros": [
+        "La punta de 135° muerde el metal irregular sin deslizarse hacia la rosca hembra",
+        "Aguanta temperaturas altas en acero inoxidable sin destemplarse",
+        "Relación coste-durabilidad muy superior a las brocas HSS negras convencionales"
+      ],
+      "cons": [
+        "El vástago cilíndrico requiere apretar muy bien el portabrocas en taladros sin llave",
+        "Las medidas en pulgadas obligan a calcular equivalencias si trabajas tornillería métrica"
+      ],
+      "analysis": "El juego Neiko Left-Hand Cobalt es el estándar de taller cuando toca enfrentarse a un tornillo partido al ras del bloque o dentro de un chasis metálico. Su gran ventaja frente a las brocas HSS-R económicas es la aleación M35 con un 5% de cobalto y el afilado Split Point a 135°. En una fractura metálica irregular, una broca normal de 118° tiende a bailar y comerse las roscas de aluminio o hierro de la pieza base. Aquí el centrado es mucho más limpio tras dar un golpe de granete. Además, al trabajar en reversa a bajas revoluciones, el rozamiento genera torsión de desenrosque desde el primer milímetro de corte, expulsando el resto del perno en más de la mitad de los casos sin llegar a clavar el extractor cónico.",
+      "queryES": "Neiko brocas izquierda cobalto extractor tornillos",
+      "queryUS": "Neiko 01925A left hand cobalt drill bit set"
+    },
+    {
+      "name": "Alden 4507P Micro Grabit Pro Broken Bolt Extractor",
+      "badge": "Mejor para Cabezas Pasadas",
+      "bestFor": "Tornillos con cabeza redondeada, Allen barridos o tirafondos partidos",
+      "shankOrMount": "Hexagonal rápido 1/4\" (apto para atornilladores y portapuntas)",
+      "materialScope": "Tornillos de acero, latón y acero inoxidable hasta grado 8 / clase 10.9",
+      "powerOrSpec": "Acero rápido M2 templado, doble extremo (bruñidor + extractor)",
+      "priceRange": "24 € – 38 € / $18 – $30",
+      "keySpecs": [
+        "Sistema 2 en 1: un extremo fresa el cono y el opuesto extrae en reversa",
+        "Vástago hexagonal de 1/4\" compatible con atornilladores de impacto a baja velocidad",
+        "Cubre tornillos pequeños desde #4 hasta #14 (M3 a M8 aproximadamente)",
+        "Fabricado en acero M2 tratado térmicamente"
+      ],
+      "pros": [
+        "No requiere cambiar entre broca y extractor independiente",
+        "Ideal para espacios reducidos donde solo cabe un portapuntas corto",
+        "Muy rápido en tirafondos de carpintería metálica y tornillería de electrodomésticos"
+      ],
+      "cons": [
+        "No sirve para pernos muy profundos dentro de un alojamiento estrecho",
+        "Si se aplica demasiada velocidad, las estrías del extremo extractor se redondean"
+      ],
+      "analysis": "El Alden Grabit Pro resuelve el problema más habitual en bricolaje y mantenimiento: el tornillo cuya huella Phillips, Torx o Allen se ha redondeado por completo. A diferencia de una broca helicoidal larga a izquierdas, el Grabit Pro integra una punta cónica fresadora en un lado y una rosca extractora invertida en el otro, ambas pensadas para girar exclusivamente en sentido antihorario. Su vástago hexagonal de 1/4\" permite usarlo directamente en un taladro atornillador sin andar ajustando mordazas. Funciona especialmente bien en tornillería de muebles metálicos, bisagras, carcasas de máquinas y tornillos de freno gripados ligeramente, siempre que respetes la regla de oro de mantener el taladro por debajo de 300 RPM y con firme presión axial.",
+      "queryES": "Alden Grabit Pro extractor tornillos",
+      "queryUS": "Alden 4507P Micro Grabit Pro broken bolt extractor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-hace-falta-una-broca-a-izquierdas",
+      "heading": "Por qué una broca normal empeora un tornillo partido",
+      "level": 2,
+      "paragraphs": [
+        "Cuando intentas perforar un tornillo roto con una broca convencional de giro a derechas (sentido horario), estás aplicando fuerza exactamente en la misma dirección en la que el tornillo se aprieta. La vibración del corte y el par de arrastre empujan el resto del espárrago más adentro de la rosca hembra, clavándolo contra el fondo del agujero o gripando aún más los filetes oxidados.",
+        "Las brocas de corte a izquierdas invierten el ángulo de la hélice y los labios de corte para trabajar únicamente con el selector del taladro en posición de reversa (giro antihorario). Cada mordida de la cuchilla ejerce una fuerza de desenrosque sobre el metal. Si el perno no está soldado por corrosión extrema, el calor localizado del taladrado dilata ligeramente el alojamiento y el propio giro a izquierdas termina sacando el trozo de tornillo adherido a la broca."
+      ],
+      "bullets": [
+        "Evita que el espárrago siga avanzando hacia el fondo de roscas ciegas.",
+        "Reduce drásticamente el riesgo de partir un extractor cónico duro dentro del tornillo.",
+        "Ahorra tiempo al resolver muchas extracciones en un solo paso sin cambiar de útil."
+      ],
+      "callout": {
+        "label": "Dato Clave de Taller",
+        "text": "Nunca uses una broca a izquierdas en modo de giro normal (derechas): los labios de corte rozarán de espaldas, quemarás el filo en cinco segundos y no arrancarás ni una viruta."
+      }
+    },
+    {
+      "id": "paso-a-paso-extraccion-tornillo-roto",
+      "heading": "Cómo usar brocas a izquierdas paso a paso sin dañar la rosca",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de la extracción depende más de la preparación que de la fuerza del taladro. Si la fractura del tornillo quedó inclinada o dentada, la broca resbalará hacia la pared de la pieza base (que suele ser aluminio o hierro más blando) y destrozarás la rosca original.",
+        "Empieza limpiando la zona con cepillo de alambre y aplicando aceite penetrante al menos 15 minutos antes. Si el corte del tornillo es muy irregular, rebaja el pico con una fresa rotativa o lima pequeña hasta dejar una cara plana. Marca el centro exacto con un granete automático o un botador y martillo."
+      ],
+      "bullets": [
+        "1. Centra el punto: da un golpe firme de granete justo en el eje del tornillo partido.",
+        "2. Selecciona modo y RPM: coloca el taladro en giro a izquierdas (CCW), velocidad 1 (baja) y SIN percusión.",
+        "3. Lubrica y taladra: añade una gota de aceite de corte y perfora entre 250 y 450 RPM aplicando presión axial firme pero controlada.",
+        "4. Usa un diámetro menor al núcleo: para un M8 (paso 1,25 mm), el núcleo mide unos 6,7 mm; usa como máximo una broca de 4,5 mm o 5,0 mm para no tocar la rosca hembra.",
+        "5. Remata si no salió solo: si tras perforar 8–10 mm el tornillo sigue fijo, inserta el extractor cónico en el orificio y gíralo manualmente con un giramachos en T."
+      ],
+      "callout": null
+    },
+    {
+      "id": "diferencias-hss-cobalto-vs-extractores",
+      "heading": "HSS-Co (Cobalto) frente a extractores de doble punta",
+      "level": 2,
+      "paragraphs": [
+        "No todas las brocas invertidas rinden igual frente a tornillería automotriz o acero inoxidable. Un acero rápido HSS-R básico pierde el temple rápido si trabajas sobre tornillos clase 8.8 o 10.9. Por eso conviene invertir en brocas HSS-Co con un 5% de cobalto (M35) y punta Split Point a 135°, que disipan mejor la temperatura y atacan metales tenaces sin recalentarse.",
+        "Por su parte, los extractores de doble punta tipo Alden Grabit Pro resultan imbatibles cuando el tornillo conserva la cabeza pero tiene la huella hexagonal o Phillips pasada. No están pensados para taladrar en profundidad un espárrago partido a varios centímetros bajo rasante, sino para morder rápido en la superficie y traccionar en reversa."
+      ],
+      "bullets": [
+        "Broca cobalto a izquierdas: obligatoria para pernos partidos al ras, espárragos de culata y acero inoxidable.",
+        "Extractor doble punta Hex 1/4\": la solución más rápida para tornillos de muebles, carcasas, tapas y tirafondos descabezados en madera o chapa."
+      ],
+      "callout": null
+    },
+    {
+      "id": "errores-frecuentes-que-parten-la-broca",
+      "heading": "Errores críticos que debes evitar al extraer pernos",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno es acelerar demasiado el gatillo del taladro. Las altas revoluciones en metal duro generan calor extremo, endurecen por trabajo el acero inoxidable del tornillo y funden las aristas de corte de la broca. Si ves viruta azulada o humo blanco sin aceite, estás girando demasiado rápido.",
+        "El segundo fallo habitual es usar un taladro de impacto o activar la percusión pensando que ayudará a soltar el óxido. Las brocas de cobalto M35 son duras pero relativamente frágiles ante golpes laterales o axiales bruscos: la percusión astillará la punta al instante y dejará un trozo de cobalto imposible de taladrar dentro del agujero."
+      ],
+      "bullets": [
+        "Nunca uses percusión ni martillo perforador con brocas de cobalto.",
+        "Evita presionar de lado; mantén el taladro perfectamente perpendicular al plano del tornillo.",
+        "No uses extractores cónicos demasiado finos en tornillos grandes: si partes el extractor de acero templado dentro, solo podrás sacarlo con electroerosión o fresa de carburo."
+      ],
+      "callout": {
+        "label": "Truco de Mecánico",
+        "text": "Si el tornillo lleva fijador de roscas (como Loctite rojo o azul), aplica calor con una pistola de aire caliente o soplete suave hasta unos 150–200 °C antes de meter la broca a izquierdas: ablandarás la resina y saldrá con la mitad de esfuerzo."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar un juego de brocas a izquierdas",
+    "paragraphs": [
+      "Asegúrate de que el estuche especifique claramente que la hélice es de corte a izquierdas (Left-Hand / LH) y no te confundan con un simple juego de extractores cónicos sin brocas. Muchos kits baratos incluyen cinco extractores de acero al carbono blando y ninguna broca invertida, lo que te obliga a taladrar primero con brocas normales a derechas.",
+      "Prioriza juegos fabricados en acero HSS M35 (5% cobalto) o M2 de buena marca, con punta a 135° autocentrante y diámetros escalonados entre 2 mm y 8 mm (o 1/8\" a 5/16\"). Si trabajas habitualmente con tornillería de electrónica, motos o carpintería, complementar el juego de cobalto con un kit de puntas dobles hexagonales te cubrirá prácticamente el 100% de las emergencias de taller."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar una broca de corte a izquierdas para hacer agujeros normales en metal?",
+      "answer": "Sí, perfora exactamente igual que una broca convencional siempre que pongas el taladro en modo reversa (giro antihorario). No obstante, su precio es más alto que el de una broca HSS estándar a derechas, por lo que en taller conviene reservarlas específicamente para tareas de extracción y evitar gastar su filo en taladrados rutinarios."
+    },
+    {
+      "question": "¿Qué diámetro de broca a izquierdas elijo según el tornillo roto?",
+      "answer": "Debes elegir siempre un diámetro inferior al núcleo interior de la rosca (aproximadamente el 50% al 60% del diámetro nominal del tornillo). Por ejemplo, para un tornillo M6 usa una broca de 3 mm o 3,5 mm; para un M8 usa 4,5 mm o 5 mm; y para un M10 empieza con 3,5 mm como guía y sube a 6 mm."
+    },
+    {
+      "question": "¿Funcionan las brocas a izquierdas con atornillador de impacto?",
+      "answer": "Solo se recomienda con extractores de vástago hexagonal 1/4\" diseñados para ello y regulando el gatillo muy despacio antes de que entre el golpe. Con brocas cilíndricas de cobalto M35 está totalmente desaconsejado: los golpes rotativos del impacto astillan los labios de corte y pueden partir la broca dentro del tornillo."
+    },
+    {
+      "question": "¿Qué hago si la broca patina y no muerde la cabeza rota del tornillo?",
+      "answer": "Detén el taladro de inmediato para no pulir la superficie. Usa un granete de acero templado y da un golpe seco justo en el centro del tornillo para crear una muesca guía. Verifica que el taladro está girando a izquierdas (antihorario), añade una gota de aceite de corte y reinicia a muy bajas revoluciones (200–300 RPM)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

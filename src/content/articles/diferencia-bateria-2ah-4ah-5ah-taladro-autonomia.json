@@ -1,0 +1,200 @@
+{
+  "id": 152,
+  "slug": "diferencia-bateria-2ah-4ah-5ah-taladro-autonomia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "taladros-percutores",
+  "title": "Batería de 2 Ah vs 4 Ah vs 5 Ah en Taladros: Peso y Autonomía",
+  "metaDescription": "Diferencias reales entre baterías de 2 Ah, 4 Ah y 5 Ah en taladros de 18V: autonomía por agujero, entrega de potencia en Nm, peso en muñeca y cuál elegir.",
+  "primaryKeyword": "bateria 2ah vs 4ah vs 5ah taladro",
+  "secondaryKeywords": [
+    "dewalt dcd796",
+    "makita dhp484",
+    "taladro bateria 18v",
+    "par apriete nm"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso bateria 2ah vs 4ah vs 5ah taladro con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "DeWalt DCD796",
+    "Makita DHP484"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón ligero, ladrillo, madera estructural y chapa de acero",
+    "recommendedBit": "Brocas multiuso / SDS-Quick o brocas madera/metal hasta 13 mm",
+    "rpmAndMode": "0–550 RPM (par alto) / 0–2,000 RPM (perforación rápida y percusión)",
+    "chuckOrShank": "Portabrocas metálico automático 13 mm (1/2\") en taladros 18V",
+    "plugMatch": "Compatible con tacos de 6, 8 y 10 mm según par disponible"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1471,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre una batería de 2 Ah, 4 Ah y 5 Ah en un taladro de 18V no cambia el voltaje nominal, pero sí la autonomía total, el peso y la entrega de corriente bajo carga pesada. Una batería de 2 Ah (1 fila de celdas) pesa unos 380 g y es ideal para atornillar en altura; las de 4 Ah y 5 Ah (2 filas de celdas) pesan unos 620 g y duplican o multiplican por 2.5 el trabajo continuo sin caídas de par.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de baterías 18V/20V Max (celdas 18650 estándar)",
+    "headers": [
+      "Capacidad",
+      "Energía total (Wh)",
+      "Peso aprox. / Arquitectura",
+      "Uso óptimo en taladro percutor"
+    ],
+    "rows": [
+      [
+        "2.0 Ah (18V)",
+        "36 Wh",
+        "~360–400 g (5 celdas, 1 fila)",
+        "Montaje de muebles, pladur y taladros puntuales de 6 mm en altura"
+      ],
+      [
+        "4.0 Ah (18V)",
+        "72 Wh",
+        "~600–640 g (10 celdas, 2 filas)",
+        "Uso mixto diario: ladrillo, brocas de pala y tirafondos largos"
+      ],
+      [
+        "5.0 Ah (18V)",
+        "90 Wh",
+        "~620–650 g (10 celdas, 2 filas)",
+        "Coronas bimetálicas, mezcla puntual, percusión continua en obra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt DCD796",
+      "badge": "Referencia Brushless Compacta",
+      "bestFor": "Trabajo mixto en ladrillo, madera y metal donde el equilibrio entre peso y 70 Nm de par es clave",
+      "shankOrMount": "Portabrocas metálico 13 mm (plataforma XR 18V)",
+      "materialScope": "Ladrillo, bloque de hormigón, acero hasta 13 mm y madera hasta 40 mm",
+      "powerOrSpec": "70 Nm de par máximo / 34,000 IPM / Motor sin escobillas",
+      "priceRange": "155 € – 245 € / $169 – $259 (según kit de baterías)",
+      "keySpecs": [
+        "Longitud de cabezal muy contenida (190 mm) para entrar en huecos estrechos",
+        "2 velocidades mecánicas (0–550 / 0–2,000 RPM) con embrague de 15 posiciones",
+        "Luz LED inferior de 3 intensidades con temporizador de 20 minutos",
+        "Compatible con baterías XR de 2.0 Ah, 4.0 Ah, 5.0 Ah y PowerStack"
+      ],
+      "pros": [
+        "Con batería de 2 Ah resulta sumamente ligero y manejable sobre escaleras",
+        "Con batería de 5 Ah mantiene intactas las 2,000 RPM usando coronas o brocas largas"
+      ],
+      "cons": [
+        "Sin empuñadura lateral auxiliar, por lo que exige sujetar bien en par alto con brocas grandes",
+        "Los kits con dos baterías de 5 Ah elevan bastante el precio inicial frente al cuerpo solo"
+      ],
+      "analysis": "El DeWalt DCD796 ejemplifica a la perfección cómo cambia el comportamiento de un taladro percutor brushless según la batería montada. Con un paquete compacto de 2.0 Ah (5 celdas), el conjunto apenas supera los 1.5 kg, convirtiéndose en una máquina ágil para instalar estanterías o atornillar en techo. Al acoplarle una batería XR de 5.0 Ah (10 celdas en paralelo), no solo ganas el 150 % más de autonomía, sino que reduces la resistencia interna del pack: cuando clavas un tirafondo de 8x120 mm en viga de madera o taladras con corona de 50 mm, el taladro no corta por protección electrónica.",
+      "queryES": "DeWalt DCD796 taladro percutor 18V",
+      "queryUS": "DeWalt DCD796 hammer drill"
+    },
+    {
+      "name": "Makita DHP484",
+      "badge": "Chasis Metálico de Alta Durabilidad",
+      "bestFor": "Instaladores y carpinteros que exigen resistencia térmica y alta velocidad de percusión en obra",
+      "shankOrMount": "Portabrocas automático 13 mm (plataforma LXT 18V)",
+      "materialScope": "Mampostería, ladrillo hueco/macizo, perfiles metálicos y tableros",
+      "powerOrSpec": "54 Nm de par duro / 30,000 IPM / Caja de engranajes de aluminio",
+      "priceRange": "165 € – 260 € / $179 – $275 (según kit)",
+      "keySpecs": [
+        "Carcasa de engranajes en fundición de aluminio que disipa mejor el calor",
+        "Motor BL sin escobillas optimizado para reducir el consumo de amperios",
+        "Protección XPT contra polvo fino de obra y salpicaduras ligeras",
+        "Compatible con toda la gama Makita LXT de 1.5 Ah hasta 6.0 Ah"
+      ],
+      "pros": [
+        "Excelente gestión energética con baterías de 4 Ah y 5 Ah (BL1850B)",
+        "Ergonomía de empuñadura muy fina y equilibrada con packs de doble fila"
+      ],
+      "cons": [
+        "Par máximo ligeramente inferior al DCD796 para trabajos extremos de carpintería pesada",
+        "El indicador de carga integrado va en la propia batería, no en la base del taladro"
+      ],
+      "analysis": "En el Makita DHP484, la elección entre 2 Ah y 5 Ah se nota especialmente al trabajar en mampostería con brocas de 8 o 10 mm. Las baterías Makita LXT de 4.0 Ah y 5.0 Ah comparten exactamente el mismo volumen y prácticamente el mismo peso (~630 g), por lo que en el catálogo actual de 18V apenas tiene sentido comprar paquetes de 4 Ah si el de 5 Ah cuesta casi lo mismo y te regala un 25 % extra de perforaciones por carga.",
+      "queryES": "Makita DHP484 taladro percutor LXT",
+      "queryUS": "Makita XPH12Z 18V LXT hammer drill"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-ah-y-por-que-importa",
+      "heading": "Qué significan los Amperios-hora (Ah) y por qué no aumentan el voltaje",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual pensar que una batería de 5 Ah hace que el taladro gire más rápido o tenga más fuerza bruta que una de 2 Ah, pero ambos paquetes entregan los mismos 18 voltios nominales (20V Max en medición en vacío en América). Los amperios-hora miden la capacidad del depósito de energía, es decir, cuánta corriente puede entregar la batería durante una hora antes de agotarse.",
+        "Sin embargo, hay un matiz eléctrico importante: mientras que una batería de 2 Ah suele llevar 5 celdas de litio conectadas en serie (1 fila), una de 4 Ah o 5 Ah lleva 10 celdas en configuración 5S2P (dos filas en paralelo). Al haber dos caminos paralelos para la corriente, el paquete de 4 o 5 Ah sufre menos caída de tensión cuando el motor pide muchos amperios de golpe, evitando que el taladro se pare por sobrecorriente en agujeros exigentes."
+      ],
+      "bullets": [
+        "2.0 Ah = 36 Wh de energía útil: suficiente para unos 180–220 tornillos de 4x40 mm en pino o 25–30 taladros de 6 mm en ladrillo.",
+        "5.0 Ah = 90 Wh de energía útil: suficiente para unos 450–550 tornillos o más de 70 taladros en mampostería por cada carga."
+      ],
+      "callout": {
+        "label": "Dato Eléctrico",
+        "text": "Una batería de 4.0 Ah y una de 5.0 Ah de la misma generación pesan prácticamente lo mismo (unos 620–650 gramos) porque ambas usan 10 celdas cilíndricas 18650; solo cambia la densidad química interna de la celda."
+      }
+    },
+    {
+      "id": "peso-ergonomia-y-fatiga-muneca",
+      "heading": "Peso, centro de gravedad y fatiga en la muñeca",
+      "level": 2,
+      "paragraphs": [
+        "Añadir 250 gramos extra en la base de la empuñadura puede parecer poco sobre el papel, pero cambia por completo la ergonomía cuando pasas dos horas instalando perfiles de pladur en el techo o montando bisagras de cocina con el brazo extendido.",
+        "Con una batería de 2 Ah, el centro de gravedad queda justo en tu mano, haciendo que el taladro se sienta ágil y preciso. Con una de 5 Ah, la base pesa más, pero ofrece una ventaja práctica inesperada: el taladro se mantiene de pie sobre la mesa o el suelo con total estabilidad sin volcarse hacia delante."
+      ],
+      "bullets": [
+        "Elige 2 Ah si trabajas en escaleras, techos o montajes ligeros de mobiliario.",
+        "Elige 4 Ah o 5 Ah si apoyas el taladro en la vertical del suelo, usas coronas o trabajas lejos de un enchufe."
+      ],
+      "callout": null
+    },
+    {
+      "id": "tiempos-de-carga-y-combinacion-ideal",
+      "heading": "Tiempos de carga y la combinación ganadora para el taller",
+      "level": 2,
+      "paragraphs": [
+        "Con un cargador rápido estándar de 4A a 6A, una batería de 2 Ah se recupera por completo en unos 30 a 35 minutos, mientras que una de 5 Ah necesita entre 45 y 75 minutos dependiendo del fabricante y de si la batería está caliente tras un uso intenso.",
+        "Si estás comprando tu primer kit de taladro 18V sin escobillas, la combinación más inteligente no es tener dos baterías iguales, sino contar con una ligera de 2 Ah para atornillado rápido y otra de 5 Ah para perforación pesada en pared, madera gruesa o metal."
+      ],
+      "bullets": [
+        "No guardes las baterías de litio totalmente descargadas ni al 100 % durante meses; déjalas en torno al 40–60 % de carga en un lugar fresco.",
+        "Si vas a comprar un paquete suelto de ampliación, prioriza 5 Ah frente a 4 Ah salvo que encuentres el de 4 Ah en oferta clara."
+      ],
+      "callout": {
+        "label": "Consejo de Compra",
+        "text": "Si tu presupuesto solo alcanza para una batería grande, recuerda que en herramientas de alto consumo como amoladoras o rotomartillos SDS 18V las baterías de 2 Ah se agotan en minutos y sufren estrés térmico; ahí es obligatorio partir de 4 Ah o 5 Ah."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la capacidad correcta según tu perfil",
+    "paragraphs": [
+      "Para bricolaje doméstico ocasional (colgar cuadros, montar muebles en kit, instalar una barra de cortina o ajustar puertas), un kit con dos baterías de 2.0 Ah es más que suficiente: mientras usas una, la otra carga en media hora y tus muñecas agradecerán el menor peso.",
+      "Para reformas integrales, carpintería exterior con tirafondos largos o si planeas ampliar tu sistema con una sierra circular, caladora o rotomartillo de la misma marca, apuesta directamente por baterías de 5.0 Ah. Tendrás la misma ligereza de plataforma 18V pero sin limitaciones de entrega de corriente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una batería de 5 Ah en un taladro que venía con baterías de 2 Ah?",
+      "answer": "Sí, siempre que pertenezcan a la misma plataforma de voltaje y marca (por ejemplo, Makita LXT 18V, DeWalt XR 18V/20V o Bosch Professional 18V). El taladro solo consumirá la corriente que necesite, pero ganará autonomía y estabilidad en trabajos exigentes."
+    },
+    {
+      "question": "¿Dura más años una batería de 5 Ah que una de 2 Ah?",
+      "answer": "En la práctica sí. Al tener mayor capacidad, realizas menos ciclos completos de carga y descarga al año y las celdas trabajan menos estresadas en picos de par alto, lo que reduce el calentamiento interno y alarga la vida útil química del litio."
+    },
+    {
+      "question": "¿Merece la pena comprar una batería de 4 Ah hoy en día?",
+      "answer": "Solo si viene incluida en un pack con descuento importante. En tamaño y peso es prácticamente idéntica a una de 5 Ah, pero ofrece un 20 % menos de autonomía por carga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-taladros-percutores-bateria-18v",
+    "bosch-professional-gsb-18v-55",
+    "dewalt-dcd796-taladro-percutor-xr",
+    "dewalt-dcd796-vs-makita-dhp484"
+  ]
+}

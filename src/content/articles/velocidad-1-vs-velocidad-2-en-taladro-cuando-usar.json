@@ -1,0 +1,221 @@
+{
+  "id": 184,
+  "slug": "velocidad-1-vs-velocidad-2-en-taladro-cuando-usar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "taladros-percutores",
+  "title": "Velocidad 1 vs Velocidad 2 en el Taladro: Cuándo Usar Cada Marcha",
+  "metaDescription": "Aprende cuándo usar la velocidad 1 o la velocidad 2 en tu taladro: relación entre RPM y par de apriete (Nm), tabla por material, brocas grandes, metal y atornillado.",
+  "primaryKeyword": "velocidad 1 vs velocidad 2 taladro",
+  "secondaryKeywords": [
+    "dewalt dcd796",
+    "makita dhp487",
+    "taladro bateria 18v",
+    "par apriete nm"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso velocidad 1 vs velocidad 2 taladro con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "DeWalt DCD796",
+    "Makita DHP487"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Madera, metal, mampostería, porcelanato y atornillado estructural",
+    "recommendedBit": "Según material (HSS/Co, Madera, SDS/Widia, Coronas, Puntas Torx/PH)",
+    "rpmAndMode": "Velocidad 1 (0–550 RPM, par máximo) · Velocidad 2 (0–2.000 RPM, alta velocidad)",
+    "chuckOrShank": "Portabrocas automático 13 mm (taladros 18V)",
+    "plugMatch": "Tacos 5–12 mm o tornillería directa según diámetro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1593,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La velocidad 1 (0–550 RPM) ofrece el máximo par de fuerza (Nm) y sirve para atornillar, usar coronas grandes, brocas de pala, mezclar o perforar acero y porcelanato con carburo. La velocidad 2 (0–2.000 RPM) prioriza las revoluciones con menos par y se usa para brocas pequeñas y medianas en madera, plásticos y taladrar ladrillo o pared con percusión.",
+  "comparisonTable": {
+    "caption": "Guía rápida: qué marcha seleccionar según la tarea, diámetro y material",
+    "headers": [
+      "Tarea / Material",
+      "Marcha recomendada",
+      "Rango aproximado (RPM)",
+      "Por qué elegir esa marcha"
+    ],
+    "rows": [
+      [
+        "Atornillar (tirafondos, muebles)",
+        "Velocidad 1",
+        "0 – 550 RPM",
+        "Control total y par máximo sin pasar la cabeza"
+      ],
+      [
+        "Brocas metal HSS/Co (2–6 mm)",
+        "Velocidad 2 (a medio gatillo)",
+        "900 – 1.400 RPM",
+        "Diámetro fino necesita velocidad lineal"
+      ],
+      [
+        "Brocas metal HSS/Co (8–13 mm)",
+        "Velocidad 1",
+        "350 – 550 RPM",
+        "Evita quemar el filo exterior de la broca"
+      ],
+      [
+        "Coronas y brocas pala (> 25 mm)",
+        "Velocidad 1",
+        "300 – 550 RPM",
+        "Alto par para vencer resistencia sin contragolpe"
+      ],
+      [
+        "Ladrillo / pared con percusión",
+        "Velocidad 2",
+        "1.500 – 2.000 RPM",
+        "Multiplica los impactos por minuto (IPM)"
+      ],
+      [
+        "Porcelanato con broca carburo",
+        "Velocidad 1",
+        "400 – 550 RPM",
+        "Evita sobrecalentar y quemar la punta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt DCD796 Taladro Percutor XR 18V",
+      "badge": "Referencia por Par y Transmisión Metálica",
+      "bestFor": "Trabajos exigentes en velocidad 1 (coronas, tirafondos largos, metal) y percusión rápida en velocidad 2",
+      "shankOrMount": "Portabrocas metálico 13 mm",
+      "materialScope": "Madera dura, acero, mampostería, ladrillo y hormigón ligero",
+      "powerOrSpec": "Motor Brushless 18V · 70 Nm · 0–550 / 0–2.000 RPM",
+      "priceRange": "125 € – 185 € (solo cuerpo o kit) / $139 – $199",
+      "keySpecs": [
+        "Caja de cambios totalmente metálica de 2 velocidades",
+        "Par máximo de 70 Nm en velocidad 1",
+        "Hasta 34.000 impactos por minuto (IPM) en velocidad 2",
+        "Embrague mecánico de 15 posiciones para atornillado"
+      ],
+      "pros": [
+        "Transmisión muy robusta que aguanta sin sufrir el uso continuo en velocidad 1",
+        "Excelente tacto del gatillo para dosificar RPM bajas dentro de cada marcha",
+        "Compacto y equilibrado con baterías de 2.0 Ah o 5.0 Ah"
+      ],
+      "cons": [
+        "No tiene control electrónico anti-kickback como modelos superiores",
+        "Con batería de 5.0 Ah resulta algo pesado para atornillar en altura"
+      ],
+      "analysis": "El DeWalt DCD796 ilustra a la perfección cómo trabaja una caja de cambios mecánica de dos marchas en un taladro percutor brushless de 18V. En velocidad 1 entrega hasta 70 Nm de par limitado a 550 RPM, fuerza suficiente para meter tirafondos de 8x120 mm en vigas de madera o mover una corona de 68 mm en tableros sin que el motor se ahogue. Al pasar la palanca superior al número 2, las revoluciones suben a 2.000 RPM y los impactos en modo percutor alcanzan 34.000 IPM, agilizando enormemente el taladrado con brocas de 6 a 10 mm en ladrillo y bloque.",
+      "queryES": "DeWalt DCD796 taladro percutor",
+      "queryUS": "DeWalt DCD796 hammer drill"
+    },
+    {
+      "name": "Makita DHP487 Taladro Percutor LXT 18V",
+      "badge": "Más Compacto y Ligero",
+      "bestFor": "Instaladores, carpintería fina y trabajo en altura alternando velocidad 1 y 2 todo el día",
+      "shankOrMount": "Portabrocas automático 13 mm",
+      "materialScope": "Madera, chapa metálica, pladur, ladrillo y cerámica",
+      "powerOrSpec": "Motor Brushless 18V · 40 Nm · 0–500 / 0–1.700 RPM",
+      "priceRange": "110 € – 160 € / $129 – $179",
+      "keySpecs": [
+        "Solo 164 mm de longitud total y 1,4 kg con batería ligera",
+        "Velocidad 1: 0–500 RPM · Velocidad 2: 0–1.700 RPM",
+        "Par máximo de 40 Nm con embrague de 20 posiciones",
+        "Protección XPT contra polvo y salpicaduras"
+      ],
+      "pros": [
+        "Muy manejable en espacios reducidos (interior de armarios o entre vigas)",
+        "El escalonado 500 / 1.700 RPM es muy progresivo y fácil de controlar",
+        "Menor fatiga en muñeca durante jornadas largas"
+      ],
+      "cons": [
+        "40 Nm se quedan justos para coronas grandes (> 54 mm) en madera maciza",
+        "No está pensado para perforar hormigón armado frecuente"
+      ],
+      "analysis": "El Makita DHP487 demuestra que no siempre hace falta un taladro masivo para aprovechar bien las dos velocidades. Con 40 Nm de par y un cuerpo ultracorto de 164 mm, su velocidad 1 (0–500 RPM) ofrece un control quirúrgico para atornillar bisagras, montar muebles o pasar brocas de metal de hasta 10 mm sin romper puntas, mientras que su velocidad 2 (0–1.700 RPM) resulta ideal para brocas rápidas en madera y fijaciones ligeras en pared de ladrillo.",
+      "queryES": "Makita DHP487 taladro percutor",
+      "queryUS": "Makita XPH15ZB hammer drill"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-engranajes-rpm-vs-par",
+      "heading": "La mecánica detrás de los números 1 y 2: relación entre RPM y par (Nm)",
+      "level": 2,
+      "paragraphs": [
+        "El selector 1–2 en la parte superior del taladro no es un regulador electrónico de corriente, sino una caja de cambios mecánica planetaria idéntica en concepto a las marchas de un coche o una bicicleta. El motor eléctrico siempre gira rápido en su interior, pero al seleccionar el número 1 interpones una desmultiplicación mayor: reduces la velocidad del portabrocas (normalmente a 400–550 RPM) y multiplicas la fuerza de giro o par (Nm).",
+        "Cuando cambias al número 2, la relación es más directa: el portabrocas gira entre 1.500 y 2.200 RPM, pero la fuerza disponible en el eje baja drásticamente. Si intentas clavar un tornillo grueso o mover una corona grande en velocidad 2, el motor se bloqueará, se calentará el bobinado y la batería se descargará mucho antes."
+      ],
+      "bullets": [
+        "Velocidad 1 = marcha corta: baja velocidad, máxima fuerza de empuje rotativo (par).",
+        "Velocidad 2 = marcha larga: alta velocidad, menor fuerza de torsión.",
+        "Nunca cambies la palanca de 1 a 2 mientras el portabrocas está girando; espera a que se detenga por completo para no dañar los dientes del engranaje."
+      ]
+    },
+    {
+      "id": "cuando-usar-velocidad-1",
+      "heading": "Cuándo usar la velocidad 1 (y por qué protege tu taladro y tus brocas)",
+      "level": 2,
+      "paragraphs": [
+        "La velocidad 1 es obligatoria siempre que necesites fuerza o control. Al atornillar, girar por debajo de 550 RPM te da margen de reacción para soltar el gatillo antes de pasar de rosca el tornillo o partir la cabeza en madera dura. Combinada con el anillo del embrague (los números 1 al 20), convierte el taladro en un atornillador preciso.",
+        "En perforación, la regla física depende del diámetro de la broca: cuanto mayor es el diámetro, mayor es la velocidad lineal del borde exterior. Por eso las brocas para metal de 8 a 13 mm, las brocas de pala, las Forstner, las coronas bimetálicas y las brocas de carburo para porcelanato exigen velocidad 1. Si las pones en velocidad 2, el filo exterior supera su límite térmico y se quema en segundos."
+      ],
+      "callout": {
+        "label": "Regla Práctica de Diámetro",
+        "text": "Como norma general en metal y madera dura: para brocas hasta 6 mm usa velocidad 2 (modulando el gatillo); de 8 mm en adelante o con cualquier corona, baja siempre a velocidad 1."
+      }
+    },
+    {
+      "id": "cuando-usar-velocidad-2",
+      "heading": "Cuándo usar la velocidad 2 para trabajar más rápido y limpio",
+      "level": 2,
+      "paragraphs": [
+        "La velocidad 2 brilla con brocas pequeñas y medianas en materiales que agradecen un corte rápido. En madera blanda, contrachapado, aglomerado o plástico, una broca helicoidal de 3 a 8 mm a 1.500–2.000 RPM evacua la viruta al instante y deja bordes mucho más limpios que a bajas vueltas.",
+        "También es la marcha correcta al perforar pared de ladrillo, mortero o bloque en modo percutor. En un taladro percutor convencional, los impactos por minuto (IPM) son directamente proporcionales a las RPM del eje. En velocidad 1 apenas consigues 7.000–8.000 impactos por minuto, mientras que en velocidad 2 superas los 25.000–34.000 IPM, reduciendo a la mitad el tiempo necesario para abrir el hueco de un taco."
+      ]
+    },
+    {
+      "id": "errores-comunes-con-el-selector",
+      "heading": "Errores comunes con las marchas y el gatillo progresivo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios dejan el taladro fijo en velocidad 2 'para todo' e intentan compensar apretando el gatillo solo un poco al atornillar o taladrar acero. El problema de hacer eso es que, al apretar el gatillo a la mitad en marcha larga, el motor recibe menos energía y trabaja en su zona de menor par y peor refrigeración interna (el ventilador gira lento mientras el bobinado consume picos altos de corriente).",
+        "Por el contrario, si seleccionas la velocidad 1, el motor interno gira alegre a buenas revoluciones mientras el engranaje entrega toda la fuerza al portabrocas sin sobrecalentarse. También conviene evitar cambiar el selector a mitad de camino si notas que la palanca ofrece resistencia: gira un cuarto de vuelta el portabrocas con la mano para que los piñones encajen sin forzar el plástico del selector."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué fijarte en las especificaciones de velocidad al comprar un taladro",
+    "paragraphs": [
+      "Al comparar dos taladros de 18V o 20V, no mires solo el par máximo en Nm: revisa el rango real de ambas marchas. Un buen equilibrio en taladros modernos es 0–500/550 RPM en primera y 0–1.700/2.000 RPM en segunda, acompañado de un gatillo electrónico sensible que permita arrancar a menos de 100 RPM sin tirones.",
+      "Si vas a usar coronas grandes o brocas gruesas con frecuencia en velocidad 1, prioriza modelos con caja de engranajes metálica y motor brushless como el DeWalt DCD796; si buscas ligereza para montaje e instalaciones diarias, un compacto como el Makita DHP487 te dará una relación velocidad/peso excelente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿En qué velocidad se atornilla, en el 1 o en el 2?",
+      "answer": "Casi siempre en velocidad 1 (0–550 RPM). Ofrece el par máximo para clavar tornillos largos sin forzar el motor y te da control total para no pasar la rosca ni dañar la punta. La velocidad 2 solo se usa para tornillos muy finos y cortos en pladur o madera blanda si tienes mucha práctica."
+    },
+    {
+      "question": "¿Qué pasa si taladro una pared con percusión en velocidad 1?",
+      "answer": "No se rompe el taladro, pero tardarás el triple en abrir el agujero porque los impactos por minuto caen a un tercio de su capacidad. Para brocas de pared estándar de 5 a 10 mm en ladrillo o bloque, pon siempre el modo percutor en velocidad 2."
+    },
+    {
+      "question": "¿Puedo cambiar de velocidad 1 a 2 con el taladro en marcha?",
+      "answer": "Nunca. El cambio de marcha es mecánico mediante piñones dentados; si mueves la palanca mientras el eje gira, los dientes chocan y pueden partirse o desgastarse prematuramente. Detén el portabrocas por completo antes de deslizar el selector."
+    },
+    {
+      "question": "¿Por qué a veces la palanca de velocidad 1–2 se queda atascada y no entra?",
+      "answer": "Ocurre cuando los dientes de los engranajes planetarios coinciden punta contra punta en reposo. No fuerces la palanca: gira ligeramente el portabrocas con la mano o da un toque brevísimo al gatillo y vuelve a intentarlo; entrará suave al instante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-taladros-percutores-bateria-18v",
+    "bosch-professional-gsb-18v-55",
+    "dewalt-dcd796-taladro-percutor-xr",
+    "dewalt-dcd796-vs-makita-dhp484"
+  ]
+}

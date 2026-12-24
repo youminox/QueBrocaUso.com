@@ -1,0 +1,224 @@
+{
+  "id": 270,
+  "slug": "como-identificar-broca-pared-metal-madera-punta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-hormigon-pared",
+  "title": "Cómo Diferenciar Brocas de Pared, Metal y Madera por la Punta",
+  "metaDescription": "Guía práctica para diferenciar brocas de pared, metal y madera por su punta, ángulo y espiral. Datos de RPM, percusión y errores comunes al taladrar.",
+  "primaryKeyword": "como diferenciar brocas madera metal pared",
+  "secondaryKeywords": [
+    "bosch x-line titanium",
+    "makita b-49373",
+    "broca concreto",
+    "taladrar pared"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como diferenciar brocas madera metal pared con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch X-Line Titanium",
+    "Makita B-49373"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón / Concreto, Acero, Madera",
+    "recommendedBit": "Widía (pared), HSS (metal), Brad Point (madera)",
+    "rpmAndMode": "600–2,500 RPM según material y modo",
+    "chuckOrShank": "Cilíndrico, Hex 1/4\" o SDS-Plus",
+    "plugMatch": "Taco de nylon 6–10 mm en mampostería"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1601,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La forma más rápida de diferenciar una broca es observar su punta: las de pared o concreto tienen una plaquita soldada en forma de pala (carburo de tungsteno o widía); las de madera presentan un pincho central muy afilado con dos espolones laterales; y las de metal (HSS) tienen una punta cónica lisa de 118° o 135° sin insertos añadidos.",
+  "comparisonTable": {
+    "caption": "Diferencias visuales y operativas entre brocas de pared, metal y madera",
+    "headers": [
+      "Tipo de broca",
+      "Geometría de punta",
+      "Modo del taladro",
+      "Velocidad recomendada"
+    ],
+    "rows": [
+      [
+        "Pared / Hormigón (Widía)",
+        "Plaquita soldada en T / pala roma (130°)",
+        "Con percusión (martillo)",
+        "800 – 1,500 RPM"
+      ],
+      [
+        "Metal / Acero (HSS / Cobalto)",
+        "Cónica continua (118° o 135°)",
+        "Solo rotación (sin percusión)",
+        "500 – 1,800 RPM (con aceite)"
+      ],
+      [
+        "Madera (Brad Point / Helicoidal)",
+        "Pincho central + dos gavilanes",
+        "Solo rotación (sin percusión)",
+        "1,500 – 3,000 RPM"
+      ],
+      [
+        "Multimaterial (Carburo afilado)",
+        "Plaquita con filo de diamante",
+        "Rotación (percusión suave opcional)",
+        "1,000 – 2,000 RPM"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch X-Line Titanium (Maletín mixto 30-103 piezas)",
+      "badge": "Referencia Organizada",
+      "bestFor": "Identificación rápida por compartimentos para bricolaje doméstico",
+      "shankOrMount": "Cilíndrico y Hex 1/4\"",
+      "materialScope": "Mampostería, metal con recubrimiento TiN, madera y plástico",
+      "powerOrSpec": "Brocas HSS-TiN, HM pared y Brad Point",
+      "priceRange": "22 € – 38 € / $25 – $42",
+      "keySpecs": [
+        "Compartimentos rotulados con iconos por material",
+        "Brocas de metal HSS con recubrimiento de nitruro de titanio",
+        "Brocas de madera de 3 puntas (3 a 10 mm)",
+        "Brocas de mampostería con placa de carburo"
+      ],
+      "pros": [
+        "Separa visualmente cada familia de brocas para evitar confusiones",
+        "Cubre diámetros habituales de 3 a 10 mm",
+        "Buena relación durabilidad-precio en uso doméstico"
+      ],
+      "cons": [
+        "Las brocas de pared no sirven para hormigón armado denso",
+        "El recubrimiento dorado TiN se desgasta tras varios usos en acero duro"
+      ],
+      "analysis": "Cuando tienes las brocas sueltas en una caja de herramientas es fácil equivocarse, pero un maletín organizado como el Bosch X-Line Titanium resuelve el problema desde el primer día. Incluye las tres familias básicas en compartimentos separados: brocas doradas HSS-TiN para chapa y perfiles metálicos, brocas negras con pincho central para tableros y listones de madera, y brocas plateadas con plaquita soldada en la cabeza para ladrillo y mortero. Es una opción muy práctica para quienes hacen instalaciones variadas en casa y quieren aprender a distinguir cada geometría al tacto y a la vista sin gastar dinero en estuches profesionales independientes.",
+      "queryES": "bosch x-line titanium maletin brocas",
+      "queryUS": "bosch x-line titanium drill bit set"
+    },
+    {
+      "name": "Makita B-49373 (Juego de brocas y puntas 75 piezas)",
+      "badge": "Alternativa Robusta",
+      "bestFor": "Usuarios que alternan carpintería, herrería ligera y mampostería",
+      "shankOrMount": "Cilíndrico y Hex 1/4\"",
+      "materialScope": "Madera, acero al carbono, aluminio, ladrillo",
+      "powerOrSpec": "Acero rápido HSS-R y carburo de tungsteno",
+      "priceRange": "28 € – 42 € / $30 – $45",
+      "keySpecs": [
+        "75 accesorios con brocas para tres materiales",
+        "Brocas HSS laminadas de alta tenacidad",
+        "Estuche rígido con sujeción por presión",
+        "Incluye avellanador cónico para madera"
+      ],
+      "pros": [
+        "Plástico del estuche más resistente que la media económica",
+        "Marcado claro de milímetros en la base de cada alojamiento",
+        "Brocas de madera con buen centrado inicial"
+      ],
+      "cons": [
+        "Las brocas HSS-R son básicas para acero inoxidable",
+        "Algunas piezas pequeñas cuesta sacarlas del soporte"
+      ],
+      "analysis": "El maletín Makita B-49373 destaca por ofrecer una selección equilibrada de brocas para pared, metal y madera con tolerancias algo más ajustadas en las puntas de carpintería. Las brocas de mampostería llevan la clásica cabeza ensanchada de carburo, mientras que las de metal presentan el acabado negro óxido de las HSS-R, muy fácil de distinguir de las plateadas de pared. Resulta ideal como juego de batalla en furgoneta o taller doméstico cuando necesitas tener a mano diámetros métricos estándar sin mezclar vástagos ni confundir el afilado de cada material.",
+      "queryES": "makita b-49373 maletin brocas",
+      "queryUS": "makita b-49373 drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "punta-de-pared-hormigon-widia",
+      "heading": "1. Cómo reconocer una broca de pared, ladrillo u hormigón",
+      "level": 2,
+      "paragraphs": [
+        "La broca de mampostería (pared, ladrillo, bloque o concreto) es la más sencilla de identificar si miras la cabeza de perfil. En el extremo verás una pequeña pieza metálica incrustada y soldada en una ranura, ligeramente más ancha que el cuerpo espiral de la broca. Esa plaquita es carburo de tungsteno (conocido popularmente como widía) y tiene forma de pala o tejado romo con un ángulo cercano a 130°.",
+        "A diferencia de las brocas de metal o madera, sus bordes no cortan como una cuchilla afilada; si pasas el dedo por la punta notarás un canto duro y casi chato. Su función no es rebanar el material, sino triturarlo y pulverizarlo mediante los golpes del percutor del taladro o rotomartillo. La espiral suele ser ancha y de paso profundo para evacuar rápidamente el polvo mineral."
+      ],
+      "bullets": [
+        "Plaquita soldada en forma de 'T' o martillo en la punta.",
+        "Cabeza ligeramente más ancha que el vástago para evitar que el polvo la atasque.",
+        "Si tiene ranuras en el vástago (encastre SDS-Plus), es exclusivamente para pared/hormigón con rotomartillo."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Nunca actives el modo percutor si estás usando una broca de metal o madera por error: partirás la punta en menos de dos segundos."
+      }
+    },
+    {
+      "id": "punta-de-metal-hss-cobalto",
+      "heading": "2. Cómo identificar una broca de metal (HSS y Cobalto)",
+      "level": 2,
+      "paragraphs": [
+        "Las brocas para hierro, acero, aluminio o cobre están fabricadas en una sola pieza de acero rápido (HSS), sin insertos soldados en la punta. Su extremo termina en un cono continuo con dos filos helicoidales simétricos que se unen en el centro formando un ángulo estándar de 118° (acero dulce y aluminio) o de 135° con punta autocentrante 'split point' (acero duro e inoxidable).",
+        "El color también ayuda a clasificarlas, aunque no es infalible: las negras (HSS-R laminadas) son para uso general en chapa y hierro; las plateadas brillantes (HSS-G rectificadas) ofrecen mayor precisión; las doradas llevan un baño de nitruro de titanio (TiN) para reducir fricción; y las de tono bronce o champán suelen ser HSS-Co con 5% u 8% de cobalto para acero inoxidable."
+      ],
+      "bullets": [
+        "Punta cónica de una sola pieza, muy afilada al tacto en los dos labios de corte.",
+        "Espiral continua y pulida con ángulo de hélice medio para sacar viruta metálica en tiras.",
+        "Se usan siempre SIN percusión y a revoluciones bajas o medias, aplicando aceite de corte en acero grueso."
+      ]
+    },
+    {
+      "id": "punta-de-madera-brad-point",
+      "heading": "3. Cómo distinguir una broca de madera a primera vista",
+      "level": 2,
+      "paragraphs": [
+        "La broca helicoidal clásica para madera (llamada 'de tres puntas' o Brad Point) es inconfundible: justo en el eje central sobresale un pincho muy agudo que actúa como guía para que la broca no resbale sobre la veta al empezar el taladro. A ambos lados de ese pincho verás dos espolones o gavilanes afilados que trazan la circunferencia externa antes de que los filos internos arranquen la viruta.",
+        "Si necesitas diámetros grandes en carpintería (de 12 mm a 38 mm), encontrarás también brocas de pala (planas con punta central) y brocas Forstner (cabeza cilíndrica tipo vaso para bisagras ocultas). Todas ellas comparten la regla de oro: girar rápido (1,500 a 3,000 RPM) y trabajar siempre en modo rotación pura."
+      ],
+      "bullets": [
+        "Pincho central fino y punzante acompañado de dos cortadores laterales en el perímetro.",
+        "Espiral profunda con acabado habitualmente negro o bicolor (negro y acero pulido).",
+        "Nunca deben tocar cemento, azulejo ni clavos ocultos o perderán el filo de los espolones al instante."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-y-excepciones",
+      "heading": "4. Excepciones modernas: brocas multimaterial y de porcelánico",
+      "level": 2,
+      "paragraphs": [
+        "Existe una familia que suele confundir a quienes miran solo la plaquita de la punta: las brocas multimaterial (como las Bosch CYL-9 MultiConstruction). Llevan una plaquita de carburo soldada igual que las de pared, pero sus bordes están afilados con diamante como una cuchilla. Gracias a eso pueden perforar ladrillo, madera, chapa fina y plástico en rotación pura sin cambiar de accesorio.",
+        "Por otro lado, si ves una broca con punta en forma de flecha o lanza triangular, se trata de una broca para vidrio, azulejo o cerámica blanda. Y si la punta es un tubo hueco recubierto de granos metálicos brillantes, es una corona de diamante para gres porcelánico. Ante la duda, comprueba el código grabado en el vástago: 'HSS' indica metal, 'HM' o 'CT' indica carburo para pared, y 'CRV' suele aparecer en brocas económicas de madera."
+      ],
+      "bullets": [
+        "Código grabado HSS / HSS-G / HSS-Co: metal.",
+        "Código HM (Hartmetall) / Widía / SDS: mampostería y concreto.",
+        "Punta de lanza afilada sin espiral profunda: cerámica y cristal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Regla rápida antes de apretar el gatillo",
+    "paragraphs": [
+      "Antes de montar la broca en el portabrocas, haz una inspección de tres segundos: ¿tiene plaquita ancha y roma? Es pared y pide percusión (salvo ladrillo hueco frágil o azulejo). ¿Tiene pincho central con dos garras laterales? Es madera y pide velocidad alta sin golpeo. ¿Es un cono liso de una pieza? Es metal y pide rotación moderada con presión constante.",
+      "Para colgar muebles o estanterías en pared sólida con taco de nylon de 6 mm u 8 mm, recuerda elegir la broca de widía del diámetro exacto del taco y ajustar la profundidad con el tope del taladro para no pasarte de largo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una broca de metal para taladrar madera?",
+      "answer": "Sí, en una emergencia una broca HSS de metal puede perforar madera blanda o tableros finos, aunque el agujero tendrá más astillas en la entrada y la salida porque carece de los espolones laterales de la broca Brad Point. Además, el inicio será menos preciso al no tener pincho central."
+    },
+    {
+      "question": "¿Qué pasa si intento perforar ladrillo o concreto con una broca de metal?",
+      "answer": "La punta de acero rápido se desafilará y se quemará en pocos segundos debido a la abrasión del sílice del cemento. El agujero apenas avanzará unos milímetros y el vástago puede calentarse hasta perder su temple."
+    },
+    {
+      "question": "¿Cómo sé si una broca de pared sirve para hormigón armado?",
+      "answer": "Las brocas cilíndricas de widía estándar sirven para ladrillo, bloque y mortero, pero sufren mucho en hormigón duro. Para hormigón armado necesitas brocas con encastre SDS-Plus (cuatro filos de corte en cruz en la punta) montadas en un martillo perforador."
+    },
+    {
+      "question": "¿Por qué algunas brocas de metal son doradas y otras negras?",
+      "answer": "El color responde al tratamiento superficial y no al uso en otro material. Las negras suelen ser HSS-R laminadas económicas; las plateadas son HSS-G rectificadas más precisas; las doradas llevan baño de nitruro de titanio (TiN) para reducir calor; y las bronceadas incorporan cobalto para acero inoxidable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-hormigon-armado-sds-plus",
+    "bosch-expert-cyl-9-multiconstruction",
+    "mejores-brocas-multimaterial-pared-madera-metal",
+    "bosch-expert-sds-plus-7x"
+  ]
+}

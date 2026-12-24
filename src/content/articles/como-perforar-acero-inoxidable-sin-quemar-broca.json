@@ -1,0 +1,211 @@
+{
+  "id": 43,
+  "slug": "como-perforar-acero-inoxidable-sin-quemar-broca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Cómo Perforar Acero Inoxidable sin Quemar ni Destemplar la Broca",
+  "metaDescription": "Guía técnica para perforar acero inoxidable sin quemar la broca ni endurecer el metal: brocas HSS-Co 5% cobalto, RPM exactas, aceite de corte y presión continua.",
+  "primaryKeyword": "como perforar acero inoxidable",
+  "secondaryKeywords": [
+    "bosch pro hss-co 5%",
+    "wd-40 specialist aceite de corte",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como perforar acero inoxidable con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch Pro HSS-Co 5%",
+    "WD-40 Specialist Aceite de Corte"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Acero inoxidable austenítico (AISI 304 / 316), fregaderos, pletinas y pasamanos",
+    "recommendedBit": "Broca HSS-Co con 5 % o 8 % de cobalto (punta Split Point 135°)",
+    "rpmAndMode": "300–600 RPM (según diámetro) en rotación pura + aceite de corte",
+    "chuckOrShank": "Portabrocas de acero / ajuste firme sin deslizamiento",
+    "plugMatch": "Tornillería inoxidable A2/A4 o remache ciego de acero inox"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1424,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para perforar acero inoxidable sin quemar la broca, usa una broca HSS-Co con 5 % de cobalto (punta 135°), reduce las revoluciones a 300-600 RPM, lubrica de forma constante con aceite de corte y aplica presión firme y continua. Si giras demasiado rápido o dejas de apretar mientras la broca roza, el acero inoxidable se endurece por acritud y destempla la punta.",
+  "comparisonTable": {
+    "caption": "Tabla de RPM recomendadas y lubricación en acero inoxidable (HSS-Co 5%)",
+    "headers": [
+      "Diámetro de broca",
+      "RPM óptimas en inox",
+      "Pre-taladro guía",
+      "Lubricación"
+    ],
+    "rows": [
+      [
+        "3 mm – 4 mm",
+        "600 – 800 RPM",
+        "No necesario (granete previo)",
+        "Aceite de corte cada 5 seg"
+      ],
+      [
+        "5 mm – 6 mm",
+        "450 – 550 RPM",
+        "Guía de 3 mm si espesor >3 mm",
+        "Aceite de corte abundante"
+      ],
+      [
+        "8 mm – 10 mm",
+        "300 – 400 RPM",
+        "Guía previa de 4 mm",
+        "Aceite de corte continuo"
+      ],
+      [
+        "12 mm o superior",
+        "200 – 300 RPM (o escalonada)",
+        "Guía de 4-5 mm obligatoria",
+        "Taladro de columna + aceite"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Pro HSS-Co 5% (Cobalto)",
+      "badge": "Estándar Profesional para Inox",
+      "bestFor": "Perforar acero inoxidable 304/316, chapas de fregadero y perfiles gruesos",
+      "shankOrMount": "Cilíndrico DIN 338",
+      "materialScope": "Acero inoxidable, acero aleado, fundición y hierro de alta resistencia",
+      "powerOrSpec": "Aleación HSS-Co M35 con 5 % de cobalto y punta Split Point 135°",
+      "priceRange": "18 € – 35 € / $20 – $38 (estuche 6 a 13 piezas)",
+      "keySpecs": [
+        "5 % de cobalto integrado en toda la matriz del acero (no es solo un baño)",
+        "Punta autocentrante Split Point a 135° sin necesidad de punzón en diámetros medios",
+        "Resistencia térmica superior frente a brocas HSS-R o HSS-G negras",
+        "Doble hélice rectificada para extraer viruta larga continua"
+      ],
+      "pros": [
+        "Mantiene el filo a temperaturas donde el HSS normal se vuelve azul y pierde dureza",
+        "Arranque preciso sin desplazarse sobre tubos curvos de pasamanos",
+        "Se puede volver a afilar sin perder propiedades porque el cobalto está en toda la masa"
+      ],
+      "cons": [
+        "Más frágil ante flexiones laterales que una broca HSS negra blanda",
+        "Exige respetar RPM bajas y usar fluido de corte para rendir al máximo"
+      ],
+      "analysis": "Intentar perforar acero inoxidable con una broca HSS negra estándar o de titanio (HSS-TiN) económica termina casi siempre igual: el recubrimiento dorado se desgasta al instante y la punta se redondea chillando. La Bosch Pro HSS-Co 5% incorpora cobalto M35 en toda la aleación y un ángulo de punta de 135° más plano que reparte mejor el esfuerzo de corte. Con velocidades bajas y aceite de corte, saca viruta continua plateada en lugar de polvo quemado.",
+      "queryES": "Bosch Pro HSS-Co 5 cobalto juego brocas",
+      "queryUS": "Bosch Cobalt M42 M35 drill bit set"
+    },
+    {
+      "name": "WD-40 Specialist Aceite de Corte",
+      "badge": "Refrigerante Imprescindible en Metal",
+      "bestFor": "Reducir fricción y evitar el endurecimiento térmico al taladrar inox",
+      "shankOrMount": "Aerosol con cánula de precisión (400 ml)",
+      "materialScope": "Acero inoxidable, hierro, aluminio, cobre y latón",
+      "powerOrSpec": "Fórmula extrema presión con aditivos antidesgaste",
+      "priceRange": "9 € – 14 € / $10 – $15",
+      "keySpecs": [
+        "Soporta presiones de corte elevadas reduciendo el calor en la arista",
+        "Aumenta la vida útil de brocas de cobalto y coronas bimetálicas",
+        "Cánula abatible para aplicar justo en el punto de taladro vertical u horizontal",
+        "No sustituye al aflojatodo multiusos: es específico para mecanizado"
+      ],
+      "pros": [
+        "Evita el chirrido agudo que indica falta de corte en acero inoxidable",
+        "Mejora el acabado del orificio reduciendo rebabas",
+        "Un bote dura decenas de trabajos de taller"
+      ],
+      "cons": [
+        "Genera humo ligero si dejas que la broca se caliente en exceso",
+        "Requiere limpiar la pieza con desengrasante si luego vas a soldar o pintar"
+      ],
+      "analysis": "Muchos usuarios cometen el error de usar el WD-40 multiusos clásico o trabajar en seco sobre inoxidable. El aceite lubricante fino se evapora al instante bajo la presión de la punta. El WD-40 Specialist Aceite de Corte contiene aditivos de extrema presión que forman una película resistente entre el labio de la broca y el acero inox, bajando drásticamente la temperatura y evitando que el metal se endurezca bajo la herramienta.",
+      "queryES": "WD-40 Specialist aceite de corte",
+      "queryUS": "WD-40 Specialist cutting oil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fenomeno-endurecimiento-por-acritud",
+      "heading": "Por qué se quema la broca en inoxidable: el endurecimiento por acritud",
+      "level": 2,
+      "paragraphs": [
+        "El acero inoxidable austenítico (como el clásico 304 de fregaderos, barandillas y cocinas) posee dos características que destruyen las brocas si se trabaja como en hierro dulce: disipa muy mal el calor y sufre endurecimiento por deformación (acritud). Cuando la broca gira demasiado rápido sin cortar viruta, solo frota la superficie.",
+        "Ese roce instantáneo dispara la temperatura en el fondo del agujero, endurece la capa superficial de acero inoxidable hasta volverla casi impenetrable y destempla los labios de la broca. Si escuchas un chirrido agudo y ves humo sin que salga viruta espiral, detente al instante."
+      ],
+      "bullets": [
+        "Giro rápido + poca presión = roce sin corte = acero endurecido y broca quemada.",
+        "Giro lento + presión constante = viruta continua = agujero limpio en segundos.",
+        "Nunca uses el taladro en modo percutor sobre metal."
+      ],
+      "callout": {
+        "label": "Señal Visual de Éxito",
+        "text": "Cuando estás taladrando acero inoxidable a la velocidad y presión correctas, debes ver salir dos rizos continuos de viruta metálica brillante. Si solo sale polvo fino o chispas, estás girando demasiado rápido."
+      }
+    },
+    {
+      "id": "paso-a-paso-perforar-acero-inoxidable",
+      "heading": "Técnica paso a paso para perforar inoxidable sin fallos",
+      "level": 2,
+      "paragraphs": [
+        "Empieza marcando el centro con un granete o punzón automático; un golpe seco crea un pequeño hoyuelo donde la punta a 135° queda anclada desde la primera vuelta, algo vital si taladras tubos redondos de pasamanos. Aplica una gota generosa de aceite de corte sobre el punto marcado.",
+        "Ajusta el taladro en velocidad 1 (marcha lenta) y presiona el gatillo de forma progresiva hasta mantener unas 350-500 RPM según el diámetro. Ejerce una presión firme y constante hacia adelante para que los filos muerdan continuamente por debajo de la capa superficial. Si el espesor supera los 3 mm o necesitas un diámetro de 8 mm o más, realiza primero un taladro guía de 3,5 o 4 mm."
+      ],
+      "bullets": [
+        "Paso 1: Marca con granete y fija la pieza firmemente con sargentos o tornillo de banco.",
+        "Paso 2: Aplica aceite de corte en el punto y selecciona marcha lenta (300-600 RPM).",
+        "Paso 3: Mantén empuje continuo y firme; no 'bombees' el gatillo en vacío.",
+        "Paso 4: Alivia el empuje justo al notar que la punta asoma por detrás para no enganchar la chapa."
+      ]
+    },
+    {
+      "id": "taladrar-fregaderos-y-chapas-finas",
+      "heading": "Cuidado especial al perforar fregaderos o chapas finas de inox",
+      "level": 2,
+      "paragraphs": [
+        "En chapas delgadas de 0,8 a 1,5 mm (como la bancada de un fregadero de cocina para añadir un grifo de ósmosis), el peligro llega en el instante en que la broca termina de cruzar la chapa. Los filos helicoidales tienden a 'morder' el borde y arrastrar la broca de golpe, doblando la chapa o partiendo la punta de cobalto.",
+        "Para diámetros grandes de 12 a 35 mm en chapa fina de inoxidable, evita las brocas helicoidales gruesas y usa una broca escalonada de cobalto (o HSS-TiAlN) o una corona bimetálica/carburo TCT específica para inox, siempre a bajas RPM y lubricando."
+      ]
+    },
+    {
+      "id": "que-hacer-si-el-agujero-ya-se-endurecio",
+      "heading": "Cómo salvar un taladro en inox que ya se ha endurecido",
+      "level": 2,
+      "paragraphs": [
+        "Si una broca vieja patinó y dejó el fondo brillante y cristalizado, ni siquiera una broca de cobalto nueva morderá fácilmente si la pones a girar rápido. Deja enfriar la pieza por completo, limpia las virutas quemadas y aplica abundante aceite de corte.",
+        "Utiliza una broca HSS-Co 8% (M42) de buena calidad o una broca maciza de carburo si dispones de taladro de columna rígido, gira al mínimo absoluto de RPM (200-300 RPM) y aplica una presión inicial fuerte hasta romper esa microcapa endurecida y recuperar la viruta continua."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué brocas comprar para trabajar acero inoxidable sin frustraciones",
+    "paragraphs": [
+      "Descarta los maletines genéricos de 100 piezas donde las brocas metálicas vienen sin especificar la norma DIN ni el porcentaje de cobalto: están hechas de acero al carbono o HSS-R laminado, pensadas solo para aluminio, plástico o hierro muy blando.",
+      "Invierte en un estuche compacto de brocas rectificadas HSS-Co 5% (norma DIN 338, por ejemplo de 2 a 8 mm o 1 a 10 mm) junto a un bote de aceite de corte. Con buena técnica y refrigeración, una sola broca de cobalto de calidad realiza decenas de perforaciones en inoxidable 304."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven las brocas doradas de titanio (HSS-TiN) para acero inoxidable?",
+      "answer": "Funcionan en un par de agujeros en chapa muy fina si vas muy despacio y con aceite, pero en cuanto el fino baño dorado de nitruro de titanio se desgasta, debajo hay acero HSS estándar que se quema rápido. Para inoxidable real, el cobalto HSS-Co 5% u 8% es muy superior."
+    },
+    {
+      "question": "¿Puedo usar agua jabonosa o aceite de motor si no tengo aceite de corte?",
+      "answer": "En una emergencia doméstica puntual, una mezcla densa de agua con jabón o taladrina refrigerante ayuda a bajar la temperatura, y el aceite mineral denso reduce la fricción. Sin embargo, el aceite de corte formulado para mecanizado ofrece un rendimiento muy superior y evita el desgaste prematuro del filo."
+    },
+    {
+      "question": "¿Por qué se me rompen las brocas finas de 3 mm al taladrar inoxidable?",
+      "answer": "Las brocas de cobalto son más duras pero también más rígidas y quebradizas que las de hierro dulce. Si sujetas el taladro a pulso y ladeas ligeramente la muñeca mientras empujas fuerte, la broca fina flecta y parte. Usa granete previo, sujeta el taladro alineado y evita presiones laterales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "id": 72,
+  "slug": "que-son-los-julios-energia-impacto-rotomartillo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rotomartillos-impacto",
+  "title": "Qué Son los Julios (J) en un Rotomartillo y Cuántos Necesitas",
+  "metaDescription": "Aprende qué son los julios (J) en un rotomartillo, cuántos necesitas para hormigón según el diámetro de broca y diferencias entre SDS-Plus y SDS-Max.",
+  "primaryKeyword": "que son los julios en un rotomartillo",
+  "secondaryKeywords": [
+    "bosch gbh 2-28 f",
+    "makita hr2470",
+    "martillo perforador sds",
+    "julios impacto"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso que son los julios en un rotomartillo con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch GBH 2-28 F",
+    "Makita HR2470"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón armado, piedra natural, ladrillo macizo",
+    "recommendedBit": "Brocas SDS-Plus de 2 o 4 filos de carburo (5 a 28 mm)",
+    "rpmAndMode": "800 – 1,300 RPM • 4,000 – 5,100 IPM • Rotopercusión electroneumática",
+    "chuckOrShank": "Inserción rápida SDS-Plus (hasta 4 J) o SDS-Max (> 5 J)",
+    "plugMatch": "Tacos de expansión metálicos, pernos de anclaje y taco químico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1649,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los julios (J) miden la energía de cada golpe individual que el pistón electroneumático de un rotomartillo transmite a la broca. A mayor número de julios, más rápido pulveriza el hormigón y mayor diámetro de broca admite. Para tacos domésticos de 6 a 12 mm bastan 1.7 a 2.4 J; para anclajes estructurales de 16 a 28 mm o cincelado habitual necesitas entre 2.8 y 3.5 J en SDS-Plus.",
+  "comparisonTable": {
+    "caption": "Guía de julios (J) necesarios según diámetro en hormigón y tipo de anclaje",
+    "headers": [
+      "Rango de energía (EPTA)",
+      "Anclaje / Broca máx. recomendada",
+      "Tipo de martillo",
+      "Aplicación principal"
+    ],
+    "rows": [
+      [
+        "1.2 – 2.0 Julios",
+        "Brocas SDS-Plus 5 – 14 mm",
+        "Rotomartillo compacto 18V / 12V",
+        "Tacos de 6, 8 y 10 mm en techos y paredes"
+      ],
+      [
+        "2.4 – 2.8 Julios",
+        "Brocas SDS-Plus 6 – 24 mm",
+        "Martillo ligero 2 kg (ej. Makita HR2470)",
+        "Reformas, electricidad, fontanería, rozas suaves"
+      ],
+      [
+        "3.0 – 3.5 Julios",
+        "Brocas SDS-Plus 8 – 28 mm / Coronas 68 mm",
+        "Martillo 3 kg (ej. Bosch GBH 2-28 F)",
+        "Anclajes pesados, pasamuros y cincelado medio"
+      ],
+      [
+        "5.0 – 19.0 Julios",
+        "Brocas SDS-Max 18 – 45 mm",
+        "Martillo combinado pesado (5 a 11 kg)",
+        "Demolición, hormigón armado grueso y coronas > 80 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GBH 2-28 F (3.2 Julios)",
+      "badge": "Referencia en 3.2 J con Portabrocas Intercambiable",
+      "bestFor": "Instaladores y reformas que perforan hormigón armado hasta 28 mm y cincelan",
+      "shankOrMount": "SDS-Plus + Portabrocas rápido cilíndrico incluido",
+      "materialScope": "Hormigón hasta 28 mm, mampostería con corona hasta 68 mm, metal y madera",
+      "powerOrSpec": "880 W • 3.2 Julios (EPTA) • 0-900 RPM • 4,000 IPM",
+      "priceRange": "185 € – 230 € / $210 – $260",
+      "keySpecs": [
+        "3.2 J reales bajo estándar EPTA con amortiguación activa de vibraciones",
+        "KickBack Control integrado para frenar el giro si la broca topa con ferralla",
+        "Portabrocas intercambiable sin herramientas (SDS-Plus y mordaza 13 mm)",
+        "Peso de 3.1 kg equilibrado para trabajo horizontal y vertical"
+      ],
+      "pros": [
+        "Potencia de impacto sobresaliente en la categoría de martillos SDS-Plus de 2-3 kg",
+        "Cincelado solvente para abrir rozas y levantar azulejos",
+        "Muy fiable y con gran disponibilidad de repuestos"
+      ],
+      "cons": [
+        "Más pesado para perforar techos durante horas que un modelo de 2.0 J",
+        "El cable limita la movilidad en obra sin suministro eléctrico"
+      ],
+      "analysis": "El Bosch GBH 2-28 F ejemplifica por qué 3.2 julios marcan el techo práctico de los martillos SDS-Plus manejables con dos manos. Esa energía de impacto adicional frente a los modelos básicos de 2.0 J reduce a la mitad el tiempo de perforación cuando utilizas brocas de 14 a 24 mm en hormigón curado de alta resistencia. Además, su sistema KickBack Control protege la muñeca cuando la broca se engancha en una varilla de acero, un riesgo muy real al trabajar con más de 3 julios de fuerza.",
+      "queryES": "Bosch GBH 2-28 F",
+      "queryUS": "Bosch GBH 2-28"
+    },
+    {
+      "name": "Makita HR2470 Martillo Ligero (2.4 Julios)",
+      "badge": "Estándar de Durabilidad en 2.4 J",
+      "bestFor": "Uso diario de brocas de 6 a 16 mm, tacos de expansión y picado ligero",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Hormigón hasta 24 mm, acero 13 mm, madera 32 mm",
+      "powerOrSpec": "780 W • 2.4 Julios (EPTA) • 0-1,100 RPM • 4,500 IPM",
+      "priceRange": "135 € – 170 € / $155 – $195",
+      "keySpecs": [
+        "2.4 J de energía de impacto equilibrada para no reventar ladrillo hueco",
+        "3 modos de trabajo: rotación, rotopercusión y cincelado con 40 ángulos",
+        "Embrague limitador de par para proteger al usuario y a los engranajes",
+        "Peso contenido de 2.9 kg y diseño compacto de 370 mm"
+      ],
+      "pros": [
+        "Máquina legendaria por su resistencia mecánica en obra",
+        "Ideal para tacos habituales de 6 a 12 mm sin sobredimensionar el peso",
+        "Precio muy competitivo para nivel profesional"
+      ],
+      "cons": [
+        "No incluye amortiguación de vibración avanzada ni KickBack electrónico",
+        "En brocas de 20-24 mm en hormigón duro avanza más lento que un 3.2 J"
+      ],
+      "analysis": "El Makita HR2470 es la prueba de que no siempre necesitas perseguir la cifra más alta de julios. Con 2.4 J reales bajo norma EPTA, ofrece la fuerza exacta para introducir brocas de 6, 8, 10 y 12 mm en hormigón vibrado en pocos segundos, manteniendo un peso contenido y un golpe lo bastante controlado como para no destrozar tabiques de ladrillo o mortero pobre. Es el punto de equilibrio clásico para fontaneros, electricistas y aficionados exigentes.",
+      "queryES": "Makita HR2470",
+      "queryUS": "Makita HR2470"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-julios-watios-y-nm",
+      "heading": "Por qué los julios importan más que los vatios o los Nm en hormigón",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al comprar un martillo perforador es fijarse solo en los vatios (W) del motor o compararlo con los Newton-metro (Nm) de un taladro atornillador. Los vatios indican el consumo eléctrico del motor, pero no cuánta fuerza llega realmente a la punta de la broca. Dos martillos de 800 W pueden tener diseños neumáticos distintos y entregar uno 2.0 J y otro 3.0 J.",
+        "Tampoco hay que confundir los julios con el par de apriete en Nm. Un taladro percutor convencional usa dos ruedas dentadas que rozan entre sí para generar una vibración rápida de muy poca amplitud; sirve para ladrillo, pero rebota en hormigón armado. El rotomartillo, en cambio, mueve un pistón dentro de un cilindro que comprime aire y lanza un martillo volante contra el culote de la broca SDS. Cada uno de esos golpes se mide en julios (J) y es lo que fractura la grava del hormigón."
+      ],
+      "bullets": [
+        "Energía de impacto (J): determina el diámetro máximo de broca que el martillo puede mover sin atascarse.",
+        "Impactos por minuto (IPM): frecuencia del martilleo (habitualmente 4,000 a 5,100 IPM en SDS-Plus).",
+        "RPM en rotomartillo: son más bajas que en un taladro normal (800-1,300 RPM) para dejar que la broca golpee y evacúe el polvo."
+      ]
+    },
+    {
+      "id": "norma-epta-05-cuidado-cifras-infladas",
+      "heading": "El estándar EPTA: cómo evitar cifras de julios infladas",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar fichas técnicas en Amazon, verás martillos económicos sin marca que prometen 6 J o 7 J en un cuerpo pequeño de 3 kg por menos de 70 euros. En la mayoría de los casos, esa cifra corresponde a mediciones teóricas internas o al golpe máximo antes de pérdidas mecánicas, no a la energía real en la punta de la broca.",
+        "Los fabricantes serios (Bosch, Makita, DeWalt, Hilti, Metabo, Hikoki) miden sus máquinas según el procedimiento estandarizado EPTA 05/2009. Esta norma mide la energía real transmitida a la barra de ensayo en condiciones de trabajo. Un martillo de 2.4 J EPTA perfora más rápido y con menos vibraciones que uno genérico que anuncia '4.5 J' sin certificación."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Busca siempre las siglas 'EPTA' junto al valor en julios en la ficha técnica. Si no aparece ninguna referencia a EPTA, desconfía de cifras superiores a 3.5 J en martillos SDS-Plus ligeros."
+      }
+    },
+    {
+      "id": "cuantos-julios-necesitas-segun-trabajo",
+      "heading": "Cuántos julios necesitas según tu tipo de proyecto",
+      "level": 2,
+      "paragraphs": [
+        "Elegir demasiados pocos julios te obligará a empujar la máquina con todo tu peso, recalentando la broca de carburo hasta destemplarla. Pero pasarte de julios tampoco es gratis: un martillo de 5 J pesa más de 5 kg, cansa los brazos en segundos si taladras en pared o techo y revienta la cara trasera de los tabiques de ladrillo hueco.",
+        "Si vas a colgar muebles, instalar estores, montar toldos o fijar soportes de TV con tacos de 6 a 12 mm, un rotomartillo de 1.7 a 2.6 J (cable o batería 18V) es el rango ideal. Si trabajas en obra con anclajes químicos de 16 a 24 mm, pasamuros de fontanería o cincelado frecuente para rozas, sube a la franja de 2.8 a 3.5 J. Por encima de 5 J entramos en el territorio SDS-Max para demolición y perforación pesada."
+      ],
+      "bullets": [
+        "1.2 – 2.0 J: ideal para instaladores en altura y brocas de 5 a 12 mm.",
+        "2.2 – 2.8 J: el punto dulce universal para hogar exigente y reforma general.",
+        "3.0 – 3.5 J: máximo rendimiento en SDS-Plus para brocas gruesas y picado serio.",
+        "5.0+ J (SDS-Max): demolición de soleras, apertura de huecos y anclajes industriales."
+      ]
+    },
+    {
+      "id": "como-afecta-la-broca-al-impacto",
+      "heading": "La broca también cuenta: 2 filos frente a 4 filos de carburo",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve tener 3.2 julios en el martillo si montas una broca desgastada o de baja calidad. Las brocas SDS-Plus de 2 filos concentran toda la energía de impacto en una sola línea de corte, avanzando muy rápido en hormigón limpio, pero tienden a trabarse si tocan una varilla de acero (ferralla).",
+        "Cuando trabajes con martillos de 2.5 J o más en hormigón armado, las brocas con cabezal macizo de 4 filos de carburo reparten mejor el golpe, mantienen el orificio perfectamente redondo para tacos metálicos y superan la ferralla con menor riesgo de bloqueo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al elegir tu rotomartillo por energía de impacto",
+    "paragraphs": [
+      "Antes de decidirte por un modelo, anota el diámetro de broca más grande que vas a utilizar con regularidad. Si el 90 % de tus taladros son de 6, 8 y 10 mm para tacos de nylon o pernos ligeros, prioriza el peso bajo (entre 2.0 y 2.8 kg) con 2.0 a 2.4 J en lugar de cargar con una máquina pesada.",
+      "Valora también si necesitas la función de parada de rotación (modo cincel) para levantar azulejos o abrir pequeñas rozas. Por último, en martillos de más de 2.6 J conviene priorizar modelos que incorporen embrague de seguridad mecánico o desconexión electrónica ante bloqueos para proteger tus muñecas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un rotomartillo de 3 julios en ladrillo hueco?",
+      "answer": "Sí, pero con precaución: no presiones con fuerza y utiliza brocas nuevas afiladas para que la entrada sea limpia. Si aprietas demasiado en ladrillo hueco con 3 J, el impacto desportillará la cara de salida del tabique al atravesarlo."
+    },
+    {
+      "question": "¿Cuántos julios tiene un taladro percutor normal de batería?",
+      "answer": "Ninguno medible bajo norma EPTA de impacto neumático. Los taladros percutores convencionales (con portabrocas de mordaza) no tienen pistón ni masa volante; generan vibración mecánica de alta frecuencia, equivalente a menos de 0.3–0.5 J reales."
+    },
+    {
+      "question": "¿Es mejor un rotomartillo de 2.4 J con cable o uno de 2.0 J a batería 18V?",
+      "answer": "Si vas a hacer pocos taladros en distintos puntos o en escalera, el de 18V de 2.0 J te dará mucha más agilidad sin cables. Si vas a picar rozas, hacer decenas de perforaciones seguidas de 12-16 mm o usar coronas, el de cable de 2.4 a 3.2 J mantiene la potencia constante sin agotar baterías."
+    },
+    {
+      "question": "¿Qué diferencia hay entre SDS-Plus y SDS-Max respecto a los julios?",
+      "answer": "El sistema SDS-Plus (vástago de 10 mm) se utiliza en martillos ligeros de entre 1.2 y 3.6 J para brocas de 4 a 28 mm. El sistema SDS-Max (vástago de 18 mm) está diseñado para soportar la energía de martillos de 5 a 20 J en demolición y brocas de gran diámetro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rotomartillos-sds-plus",
+    "mejores-atornilladores-impacto",
+    "bosch-professional-gbh-2-26-f",
+    "makita-hr2470-martillo-ligero"
+  ]
+}

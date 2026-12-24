@@ -1,0 +1,247 @@
+{
+  "id": 208,
+  "slug": "como-hacer-roscas-en-metal-broca-macho-roscar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Tabla de Broca Previa para Machos de Roscar Métricos (M3 a M12)",
+  "metaDescription": "Tabla exacta de broca previa para machos de roscar métricos (M3 a M12), paso normal, fórmula de cálculo, RPM en acero y pasos para no partir el macho.",
+  "primaryKeyword": "tabla broca para macho de roscar",
+  "secondaryKeywords": [
+    "ruko hss-co5",
+    "bosch pro hss-co",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso tabla broca para macho de roscar con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Ruko HSS-Co5",
+    "Bosch Pro HSS-Co"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Acero dulce, acero inoxidable, aluminio, latón y hierro fundido",
+    "recommendedBit": "Broca HSS-G o HSS-Co5 (Cobalto) rectificada con salto de 0,1 mm",
+    "rpmAndMode": "500–1,400 RPM según diámetro (sin percusión) + aceite de corte",
+    "chuckOrShank": "Portabrocas de precisión (taladro de columna ideal) + giramachos",
+    "plugMatch": "Rosca métrica directa ISO (M3 a M12) sin taco ni tuerca trasera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1670,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer una rosca métrica en metal, el diámetro de la broca previa se calcula restando el paso de la rosca al diámetro nominal del tornillo. Así, para un macho M4 (paso 0,7 mm) necesitas broca de 3,3 mm; para M5 (0,8 mm) broca de 4,2 mm; para M6 (1,0 mm) broca de 5,0 mm; para M8 (1,25 mm) broca de 6,8 mm; y para M10 (1,5 mm) broca de 8,5 mm.",
+  "comparisonTable": {
+    "caption": "Tabla completa de broca previa para rosca métrica ISO estándar (M3 a M12)",
+    "headers": [
+      "Rosca Métrica",
+      "Paso estándar (mm)",
+      "Broca previa exacta (mm)",
+      "RPM orientativas en acero"
+    ],
+    "rows": [
+      [
+        "M3",
+        "0,50 mm",
+        "2,5 mm",
+        "1,400 – 1,800 RPM"
+      ],
+      [
+        "M4",
+        "0,70 mm",
+        "3,3 mm",
+        "1,100 – 1,400 RPM"
+      ],
+      [
+        "M5",
+        "0,80 mm",
+        "4,2 mm",
+        "900 – 1,200 RPM"
+      ],
+      [
+        "M6",
+        "1,00 mm",
+        "5,0 mm",
+        "750 – 1,000 RPM"
+      ],
+      [
+        "M8",
+        "1,25 mm",
+        "6,8 mm (o 6,75 mm)",
+        "550 – 750 RPM"
+      ],
+      [
+        "M10",
+        "1,50 mm",
+        "8,5 mm",
+        "450 – 600 RPM"
+      ],
+      [
+        "M12",
+        "1,75 mm",
+        "10,2 mm",
+        "350 – 500 RPM"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ruko HSS-Co5 DIN 338 (Juego de brocas de cobalto con medidas intermedias)",
+      "badge": "Precisión Alemana para Roscado",
+      "bestFor": "Perforar agujeros previos exactos (3,3 / 4,2 / 6,8 / 8,5 mm) en acero aleado e inoxidable",
+      "shankOrMount": "Cilíndrico DIN 338",
+      "materialScope": "Acero inoxidable, acero al carbono, fundición, aluminio y bronce",
+      "powerOrSpec": "Aleación HSS-Co5 (5 % cobalto) rectificada con ángulo de 130°",
+      "priceRange": "32 € – 48 € / $35 – $52",
+      "keySpecs": [
+        "Disponibilidad de medidas decimales clave (2,5 - 3,3 - 4,2 - 6,8 - 8,5 - 10,2 mm)",
+        "Alta resistencia térmica frente a aceros duros",
+        "Rectificado de precisión para evitar agujeros sobredimensionados",
+        "Punta afilada en cruz para arranque sin desplazamiento"
+      ],
+      "pros": [
+        "Garantiza que el filete de la rosca tenga la profundidad normativa sin holguras",
+        "No se destempla en pletinas gruesas de acero o inoxidable",
+        "Larga vida útil con posibilidad de reafilado"
+      ],
+      "cons": [
+        "Más frágil ante flexión lateral que una broca HSS-R blanda; requiere buen pulso o columna",
+        "Los estuches con saltos de 0,1 mm son más caros que los de 0,5 mm"
+      ],
+      "analysis": "Cuando vas a roscar metal, usar una broca de 3,5 mm en lugar de 3,3 mm para un M4 debilita los filetes y hace que el tornillo se pase de rosca al apretar. La gama Ruko HSS-Co5 permite conseguir exactamente esos diámetros decimales (3,3 mm, 4,2 mm, 6,8 mm, 8,5 mm, 10,2 mm) con tolerancias industriales de fabricación alemana. Gracias a su 5 % de cobalto en masa, puedes taladrar pletinas de acero estructural o inox sin que el agujero se endurezca por calor, algo vital porque si el borde del taladro queda cristalizado, partirás el macho de roscar al primer giro.",
+      "queryES": "Ruko brocas cobalto HSS Co5",
+      "queryUS": "Ruko HSS-Co5 cobalt drill bit"
+    },
+    {
+      "name": "Bosch Pro HSS-Co (Cobalto M35)",
+      "badge": "Fácil de Encontrar en Set",
+      "bestFor": "Talleres y bricolaje exigente que buscan brocas de cobalto duraderas para M5, M6 y M10",
+      "shankOrMount": "Cilíndrico estándar",
+      "materialScope": "Acero inoxidable, hierro, chapas gruesas y aleaciones no ferrosas",
+      "powerOrSpec": "HSS-Co5 (5 % Cobalto) DIN 338 con punta Split Point 135°",
+      "priceRange": "26 € – 40 € / $28 – $42",
+      "keySpecs": [
+        "Juego de 1 a 10 mm en saltos de 0,5 mm (cubre directo M3, M6 y M10)",
+        "Excelente evacuación de viruta en taladros pasantes o ciegos",
+        "Punta autocentrante de 135° que evita marcar excesivamente con granete",
+        "Estuche resistente ToughBox"
+      ],
+      "pros": [
+        "Cubre directamente M3 (2,5 mm), M6 (5,0 mm) y M10 (8,5 mm) sin comprar piezas sueltas",
+        "Gran rendimiento en aceros duros con aceite de corte",
+        "Precio competitivo para una aleación real de cobalto M35"
+      ],
+      "cons": [
+        "Al ir en saltos de 0,5 mm, no incluye 3,3 mm (M4), 4,2 mm (M5) ni 6,8 mm (M8)",
+        "No usar con percusión bajo ningún concepto"
+      ],
+      "analysis": "El estuche Bosch Pro HSS-Co de 19 piezas resuelve de golpe los tres tamaños más populares de taller —M3, M6 y M10— porque 2,5 mm, 5,0 mm y 8,5 mm vienen incluidos dentro del escalonado estándar de medio milímetro. Para M4, M5 y M8 basta con adquirir esas tres brocas sueltas y completarás todo el rango hasta M10 con la máxima fiabilidad en acero duro.",
+      "queryES": "Bosch Pro HSS Co cobalto juego 19",
+      "queryUS": "Bosch cobalt M35 drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-calcular-broca-macho",
+      "heading": "La fórmula rápida para calcular la broca de cualquier macho métrico",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez estás en el taller sin la tabla delante, no necesitas memorizarla: la regla empírica universal para roscas métricas ISO consiste en restar el paso de la rosca al diámetro exterior del tornillo (Diámetro de broca = Diámetro nominal − Paso).",
+        "Por ejemplo, un tornillo M6 tiene 6 mm de diámetro exterior y un paso estándar de 1,0 mm: 6 − 1 = 5,0 mm. Un tornillo M10 de paso estándar (1,5 mm) requiere 10 − 1,5 = 8,5 mm. Esta fórmula mantiene aproximadamente un 75 % de altura de filete, el equilibrio perfecto entre resistencia mecánica de la rosca y facilidad para girar el macho sin partirlo."
+      ],
+      "bullets": [
+        "En materiales muy blandos como aluminio o latón puedes respetar la medida exacta o bajar 0,05 mm si buscas apriete extra.",
+        "En acero inoxidable o aceros aleados muy duros, es recomendable subir 0,1 mm (ej. usar 5,1 mm para M6 o 6,9 mm para M8) para reducir la torsión sobre el macho."
+      ],
+      "callout": {
+        "label": "Fórmula de Taller",
+        "text": "Broca previa (mm) = Métrica del macho − Paso de rosca. Si vas a usar rosca fina (por ejemplo M10x1,0 en lugar de M10x1,5), aplica la misma resta: 10 − 1,0 = broca de 9,0 mm."
+      }
+    },
+    {
+      "id": "paso-a-paso-como-roscar-metal",
+      "heading": "Cómo taladrar y roscar metal paso a paso sin romper el macho",
+      "level": 2,
+      "paragraphs": [
+        "La rotura de un macho de roscar dentro de un agujero es una de las averías más frustrantes del bricolaje porque el acero del macho es más duro que cualquier broca normal y cuesta muchísimo extraerlo. El secreto para evitarlo está en la alineación y en el ritmo de giro.",
+        "Primero, marca el punto con un granete y taladra a las RPM recomendadas en la tabla usando aceite de corte. Si la pieza lo permite, utiliza un avellanador a 90° para hacer un pequeño chaflán en la boca del agujero: esto guía la entrada del macho recto y evita que se levante rebaba en el primer hilo."
+      ],
+      "bullets": [
+        "1. Sujeta el primer macho (el cónico, marcado con 1 anillo o el de entrada progresiva) en un giramachos de barra.",
+        "2. Apoya el macho totalmente perpendicular (90°) a la superficie; puedes guiarte con una escuadra de taller.",
+        "3. Aplica aceite de corte (o WD-40 en aluminio) y gira media vuelta en sentido horario mientras presionas suavemente hacia abajo.",
+        "4. Retrocede un cuarto de vuelta en sentido antihorario cada media o una vuelta de avance: notarás un 'clic' que rompe la viruta acumulada.",
+        "5. En agujeros ciegos (sin salida por detrás), saca el macho cada pocas vueltas y sopla las virutas del fondo para que no haga tope."
+      ],
+      "callout": null
+    },
+    {
+      "id": "machos-mano-vs-maquina",
+      "heading": "Diferencia entre juego de 3 machos manuales y macho de máquina",
+      "level": 2,
+      "paragraphs": [
+        "Los estuches clásicos de ferretería traen tres machos por cada medida: el número 1 (entrada cónica pronunciada, 1 raya), el número 2 (desbaste intermedio, 2 rayas) y el número 3 (acabado cilíndrico, sin rayas). Pasar los tres en orden reparte el esfuerzo de corte y es la forma más segura de roscar a mano aceros duros.",
+        "Por el contrario, los machos de máquina (de estría recta o helicoidal para taladro/CNC) hacen toda la rosca en una sola pasada. Aunque también se pueden usar a mano en aluminio o pletinas finas con un solo pase, exigen mucha más fuerza de giro y se parten con mayor facilidad si tuerces la muñeca."
+      ],
+      "bullets": [
+        "Estría helicoidal (espiral): empuja la viruta hacia arriba, ideal para agujeros ciegos.",
+        "Estría recta con entrada corregida (gun tap): empuja la viruta hacia abajo, ideal para agujeros pasantes."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si usas un juego de 3 machos en chapa fina (menos de 4 mm), normalmente basta con pasar el macho nº 1 y el nº 3, ya que toda la zona cónica atraviesa la chapa."
+      }
+    },
+    {
+      "id": "errores-comunes-al-roscar",
+      "heading": "Errores críticos que debes evitar al hacer roscas",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno es intentar roscar en seco. Sin lubricante, la fricción suelda microscópicamente la viruta al flanco del macho y multiplica el par necesario hasta partirlo. El aceite de corte específico o taladrina es insustituible en acero e inoxidable.",
+        "El segundo error frecuente es usar un atornillador eléctrico a pulso para meter machos pequeños (M3 a M5) sin embrague bien regulado ni guía rígida. A mano con un giramachos sientes inmediatamente cuándo la viruta se traba y puedes retroceder antes de que el metal ceda."
+      ],
+      "bullets": [
+        "Nunca uses brocas desgastadas que chillen al taladrar: endurecen las paredes del agujero.",
+        "En agujeros ciegos, taladra siempre entre 3 y 5 mm más profundo que la longitud útil que necesitas roscar."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué herramientas mínimas necesitas para roscar con garantías",
+    "paragraphs": [
+      "Para empezar sin frustraciones, hazte con un juego de brocas rectificadas que incluya las medidas decimales exactas (o compra sueltas las de 3,3 mm, 4,2 mm y 6,8 mm en cobalto HSS-Co5), un juego de machos de acero rápido HSS-G (evita los machos baratos de acero al carbono WS para acero duro) y un giramachos con carraca o barra en T.",
+      "Añade un bote de aceite de corte y un avellanador cónico de 90°. Con ese equipo básico podrás reparar roscas pasadas en soportes de coche, fabricar estructuras metálicas atornilladas y montar accesorios sin depender de tuercas traseras."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar broca de 4 mm en lugar de 4,2 mm para un macho M5?",
+      "answer": "No es recomendable en acero. Al usar una broca de 4,0 mm estás dejando un 0,2 mm extra de material que el macho tendrá que arrancar a la fuerza; en metales duros es casi seguro que partirás el macho M5. En plásticos o aluminio blando podría pasar, pero en hierro usa 4,2 mm."
+    },
+    {
+      "question": "¿Qué broca necesito para roscar un tornillo de M8?",
+      "answer": "Para un macho métrico estándar M8 (paso 1,25 mm), la broca previa correcta es de 6,8 mm (o 6,75 mm en catálogo industrial). Si vas a roscar acero inoxidable muy duro, puedes subir a 6,9 mm para facilitar el corte sin riesgo de rotura."
+    },
+    {
+      "question": "¿Qué lubricante usar para roscar aluminio?",
+      "answer": "En aluminio puro y aleaciones blandas funciona muy bien el alcohol de quemar, el alcohol isopropílico o un lubricante multiusos ligero (como WD-40). Evita los aceites muy espesos porque empastan la viruta fina del aluminio."
+    },
+    {
+      "question": "¿Cómo sacar un macho de roscar partido dentro del agujero?",
+      "answer": "Si asoma un trozo, intenta sujetarlo con alicates de presión y gíralo suavemente atrás y adelante tras aplicar aflojatodo. Si quedó a ras, necesitarás un extractor de machos de 3 o 4 garras que entra por las estrías, o romperlo con un punzón si es un macho muy fino."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

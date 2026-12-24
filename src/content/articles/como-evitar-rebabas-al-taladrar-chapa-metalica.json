@@ -1,0 +1,210 @@
+{
+  "id": 272,
+  "slug": "como-evitar-rebabas-al-taladrar-chapa-metalica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Cómo Eliminar Rebabas y Hacer Avellanados Limpios en Metal",
+  "metaDescription": "Guía paso a paso para evitar y eliminar rebabas al taladrar chapa metálica y hacer avellanados limpios a 90° sin vibraciones. RPM, brocas y trucos.",
+  "primaryKeyword": "eliminar rebabas avellanar metal",
+  "secondaryKeywords": [
+    "bosch avellanador 90°",
+    "bosch hss step drill",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso eliminar rebabas avellanar metal con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch Avellanador 90°",
+    "Bosch HSS Step Drill"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Chapa metálica, acero dulce, aluminio e inoxidable",
+    "recommendedBit": "Broca escalonada HSS + Avellanador cónico 90°",
+    "rpmAndMode": "300–900 RPM (Solo rotación, lubricado)",
+    "chuckOrShank": "Vástago Hex 1/4\" o cilíndrico de 3 caras",
+    "plugMatch": "Tornillo cabeza avellanada M4–M8 o remache"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1356,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar rebabas en chapa metálica, taladra a bajas revoluciones (400–800 RPM) usando una broca escalonada HSS o apoya un mártir de madera detrás de la chapa para contener la salida. Después, elimina el borde cortante y prepara el asiento del tornillo con un avellanador cónico de 90° girando muy lento (200–400 RPM) con una gota de aceite de corte.",
+  "comparisonTable": {
+    "caption": "Herramienta y velocidad según el tipo de chapa y acabado buscado",
+    "headers": [
+      "Espesor y material",
+      "Broca recomendada",
+      "RPM taladrado",
+      "Avellanado / Desbarbado"
+    ],
+    "rows": [
+      [
+        "Chapa fina (0.5 – 2 mm) acero",
+        "Broca escalonada HSS-TiN",
+        "500 – 900 RPM",
+        "Avellanador 90° a 250 RPM (suave)"
+      ],
+      [
+        "Perfil acero (3 – 8 mm)",
+        "HSS-G 135° o HSS-Co 5%",
+        "400 – 700 RPM",
+        "Avellanador 90° 3 filos con aceite"
+      ],
+      [
+        "Acero inoxidable (AISI 304)",
+        "HSS-Co 5% / 8% Cobalto",
+        "250 – 450 RPM",
+        "Avellanador HSS-Co a 150–250 RPM"
+      ],
+      [
+        "Aluminio o cobre (1 – 5 mm)",
+        "HSS-G pulida + alcohol/WD-40",
+        "800 – 1,400 RPM",
+        "Desbarbador manual de cuchilla"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Juego de Avellanadores Cónicos 90° HSS (1 o 3 piezas)",
+      "badge": "Acabado de Taller",
+      "bestFor": "Quitar rebabas en bordes de taladro y embutir cabezas de tornillos",
+      "shankOrMount": "Cilíndrico o Hex 1/4\"",
+      "materialScope": "Acero, hierro fundido, aluminio, latón y plásticos rígidos",
+      "powerOrSpec": "Ángulo de 90° / 3 aristas de corte rectificadas",
+      "priceRange": "12 € – 24 € / $14 – $26",
+      "keySpecs": [
+        "Ángulo estándar de 90° compatible con tornillería métrica DIN 7991 / 965",
+        "Diseño de 3 filos axiales que reduce el repiqueteo (chattering)",
+        "Acero rápido HSS rectificado de larga duración",
+        "Válido para taladro de columna y taladro de mano a bajas vueltas"
+      ],
+      "pros": [
+        "Deja el borde completamente liso y sin filos cortantes en dos segundos",
+        "Los 3 filos evacúan bien la viruta sin atascarse",
+        "Excelente relación calidad-precio frente a avellanadores sin marca"
+      ],
+      "cons": [
+        "Si lo giras por encima de 500 RPM en taladro de mano puede vibrar y dejar marcas poligonales",
+        "No está pensado para acero inoxidable templado sin lubricación"
+      ],
+      "analysis": "Un avellanador cónico de 90° de Bosch marca la diferencia entre una chapuza doméstica con bordes que cortan los dedos y un montaje metálico limpio. Gracias a sus tres aristas rectificadas en HSS, permite eliminar la rebaba perimetral con una presión mínima o profundizar un par de milímetros para que la cabeza del tornillo quede a ras de la pletina. Su mayor ventaja frente a usar una broca más gruesa para matar el filo es que no muerde la chapa ni ovala el agujero al salir.",
+      "queryES": "bosch avellanador 90 grados metal",
+      "queryUS": "bosch 90 degree countersink drill bit"
+    },
+    {
+      "name": "Bosch HSS Step Drill (Broca Escalonada 4–20 mm)",
+      "badge": "Cero Rebabas en Chapa Fina",
+      "bestFor": "Perforar chapa fina, cajas eléctricas y perfiles sin deformar el metal",
+      "shankOrMount": "Cilíndrico de 3 caras o Hex 1/4\"",
+      "materialScope": "Chapa de acero hasta 4 mm, aluminio, cobre y PVC",
+      "powerOrSpec": "HSS con ranura espiral / saltos de 2 mm",
+      "priceRange": "20 € – 36 € / $22 – $39",
+      "keySpecs": [
+        "Punta autocentrante que no patina sobre chapa lisa",
+        "Cada escalón bisela automáticamente el borde del escalón anterior",
+        "Grabado láser de diámetros visible durante el giro",
+        "Vástago antideslizante para portabrocas estándar"
+      ],
+      "pros": [
+        "Evita que la chapa se enganche y gire violentamente al atravesarla",
+        "Produce agujeros perfectamente redondos en chapa fina, no triangulares",
+        "Desbarba ligeramente la cara de entrada al pasar al siguiente escalón"
+      ],
+      "cons": [
+        "Limitada a espesores finos (máximo 4 mm)",
+        "Más cara que una broca helicoidal suelta"
+      ],
+      "analysis": "Cuando intentas taladrar chapa de menos de 2 mm con una broca helicoidal normal, los labios tienden a engancharse justo al atravesar la cara trasera, levantando una rebaba peligrosa y deformando el agujero. La broca escalonada Bosch HSS Step Drill elimina ese problema de raíz: su geometría cónica progresiva va abriendo el diámetro de forma gradual y cada escalón limpia el borde anterior, dejando un orificio redondo y sin enganchones.",
+      "queryES": "bosch broca escalonada hss metal",
+      "queryUS": "bosch hss step drill bit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-salen-rebabas-chapa",
+      "heading": "1. Por qué aparecen las rebabas al taladrar metal",
+      "level": 2,
+      "paragraphs": [
+        "La rebaba no es un defecto del metal, sino el resultado de empujar el material en lugar de cortarlo limpiamente. Justo cuando la punta de una broca helicoidal estándar atraviesa la cara inferior de la chapa, queda una lámina finísima sin soporte debajo. En ese instante, los filos de la broca tiran del metal hacia arriba o lo doblan hacia fuera, creando ese anillo irregular y afilado.",
+        "El problema se agrava si usas demasiadas revoluciones (que sobrecalientan y destemplan el filo), si la broca está gastada o si presionas con exceso en el último milímetro de perforación."
+      ],
+      "bullets": [
+        "Exceso de presión al final del recorrido: empuja el metal en vez de rebanarlo.",
+        "Broca de 118° sin apoyo trasero en chapa fina: tiende a morder y levantar pestañas.",
+        "Falta de lubricación: el calor suelda pequeñas virutas al borde del orificio."
+      ]
+    },
+    {
+      "id": "tecnicas-para-evitar-rebabas-al-taladrar",
+      "heading": "2. Tres métodos para prevenir la rebaba desde el inicio",
+      "level": 2,
+      "paragraphs": [
+        "La primera regla en chapa fina (menos de 3 mm) es cambiar la broca helicoidal por una broca escalonada HSS. Al tener un ángulo de corte progresivo, nunca atraviesa de golpe y deja paredes cilíndricas limpias. Si tienes que usar brocas helicoidales normales, coloca un taco de madera dura (un 'mártir') firmemente prensado detrás de la chapa con un sargento.",
+        "Ese respaldo impide que la cara trasera se deforme cuando la punta sale. Por último, aligera la presión de la mano en cuanto notes que la punta empieza a asomar por el otro lado y mantén el taladro entre 400 y 800 RPM con una gota de aceite de corte o multiusos."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si trabajas sobre acero inoxidable, no uses nunca velocidad alta ni dejes que la broca patine sin cortar: endurecerás el acero por fricción y crearás rebabas imposibles."
+      }
+    },
+    {
+      "id": "como-avellanar-a-90-grados-sin-vibraciones",
+      "heading": "3. Cómo hacer un avellanado limpio a 90° sin marcas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos aficionados intentan matar la rebaba o hacer el asiento del tornillo usando una broca de metal más grande (por ejemplo, una de 10 mm sobre un taladro de 5 mm). Es un error frecuente: la broca estándar tiene un ángulo de 118° o 135°, no los 90° de los tornillos avellanados, y sus dos labios tienden a vibrar dejando un cráter poligonal.",
+        "Usa siempre un avellanador cónico de 90° de 3 filos (o de agujero transversal). Pon el taladro en la primera marcha mecánica (velocidad lenta, 200 a 400 RPM), aplica una gota de lubricante y haz una presión firme pero breve durante 1 o 2 segundos. Si buscas solo quitar el filo cortante (desbarbar), basta con media vuelta manual o un toque mínimo."
+      ],
+      "bullets": [
+        "Velocidad muy baja: entre 200 y 400 RPM para evitar el repiqueteo triangular.",
+        "Sujeta la pieza con mordaza o tornillo de banco; nunca con la mano desnuda.",
+        "Para alumino o chapas muy finas donde no cabe el taladro, un desbarbador manual de cuchilla giratoria es más rápido y seguro."
+      ]
+    },
+    {
+      "id": "medida-avellanado-y-tornillo",
+      "heading": "4. Cómo medir el avellanado para tornillos a ras",
+      "level": 2,
+      "paragraphs": [
+        "Si el objetivo es que la cabeza de un tornillo métrico quede completamente enrasada, prueba el asiento cada dos segundos presentando el tornillo real sobre el cono recién abierto. Es mucho más seguro hacer dos pasadas cortas que pasarse de profundidad y debilitar la chapa.",
+        "Recuerda que en chapas de menos de 2 mm de espesor no debes hacer avellanados profundos porque eliminarías todo el material que sujeta el tornillo; en esos casos, solo da un toque ligero para eliminar la rebaba y utiliza tornillería de cabeza alomada o remaches."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Kit mínimo para trabajar chapa sin cortes ni chapuzas",
+    "paragraphs": [
+      "Con una broca escalonada HSS de 4 a 20 mm, un avellanador cónico de 90° con vástago Hex 1/4\" y un bote pequeño de aceite de corte, cubres el 95% de los trabajos en chapas, perfiles tubulares y carpintería metálica doméstica.",
+      "Si perforas acero inoxidable con frecuencia, invierte en brocas de cobalto HSS-Co al 5% y reduce las revoluciones a la mitad respecto al hierro común."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un avellanador de madera para quitar rebabas en chapa de hierro?",
+      "answer": "No. Los avellanadores para madera suelen tener 5 o 6 filos con ángulos más agudos y aceros menos duros; si los aplicas sobre chapa de acero se mellarán al instante y producirán mucha vibración. Necesitas un avellanador HSS de 90° para metal."
+    },
+    {
+      "question": "¿Por qué el avellanador me deja un agujero con forma de triángulo o estrella?",
+      "answer": "Ese fenómeno se llama repiqueteo o 'chattering' y ocurre cuando giras el avellanador a demasiadas RPM o ejerces muy poca presión en un taladro sujetado a pulso. Baja la velocidad a menos de 350 RPM y aplica presión firme con aceite de corte."
+    },
+    {
+      "question": "¿Cómo quito las rebabas de la cara trasera si la chapa ya está instalada?",
+      "answer": "Si no puedes acceder con el taladro por detrás, utiliza un desbarbador manual de cuchilla giratoria (tipo Noga o similar). Su hoja curva entra por el orificio y raspa el borde trasero en una sola pasada circular."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

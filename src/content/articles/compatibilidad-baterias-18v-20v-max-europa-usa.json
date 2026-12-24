@@ -1,0 +1,197 @@
+{
+  "id": 232,
+  "slug": "compatibilidad-baterias-18v-20v-max-europa-usa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "taladros-percutores",
+  "title": "18V en Europa vs 20V MAX en América: ¿Son Exactamente lo Mismo?",
+  "metaDescription": "Descubre si las baterías 18V XR de Europa y 20V MAX de América son compatibles y tienen la misma potencia real. Voltaje nominal vs máximo, cargadores y modelos.",
+  "primaryKeyword": "diferencia 18v vs 20v max taladros",
+  "secondaryKeywords": [
+    "dewalt dcd796",
+    "dewalt dcd805",
+    "taladro bateria 18v",
+    "par apriete nm"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso diferencia 18v vs 20v max taladros con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "DeWalt DCD796",
+    "DeWalt DCD805"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Madera, acero, ladrillo y hormigón ligero (con percusión)",
+    "recommendedBit": "Brocas HSS-G, madera 3 puntas y widia cilíndricas",
+    "rpmAndMode": "0–550 RPM (par alto) / 0–2.000 RPM (perforación rápida)",
+    "chuckOrShank": "Portabrocas metálico sin llave 1,5 – 13 mm",
+    "plugMatch": "Tacos de 6 a 12 mm según base (ladrillo / hormigón)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1338,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, los sistemas 18V (Europa) y 20V MAX (América) son exactamente lo mismo a nivel eléctrico y mecánico. Ambos utilizan cinco celdas de ion-litio en serie (5S): cada celda da 3,6 V nominales bajo carga (5 × 3,6 V = 18 V) y alcanza 4,0 V en reposo recién cargada (5 × 4,0 V = 20 V MAX). Las baterías y herramientas encajan sin problemas.",
+  "comparisonTable": {
+    "caption": "Equivalencia real entre plataformas de 18V europeas y 20V MAX americanas",
+    "headers": [
+      "Parámetro Eléctrico",
+      "Etiqueta Europa (18V XR)",
+      "Etiqueta América (20V MAX)",
+      "Compatibilidad Real"
+    ],
+    "rows": [
+      [
+        "Celdas en serie (Li-Ion)",
+        "5 celdas (3,6V c/u)",
+        "5 celdas (3,6V c/u)",
+        "Idéntica arquitectura 5S"
+      ],
+      [
+        "Voltaje nominal en trabajo",
+        "18,0 V",
+        "18,0 V (20 V sin carga)",
+        "Misma potencia en Nm y RPM"
+      ],
+      [
+        "Raíl de anclaje DeWalt",
+        "XR 18V / Powerstack",
+        "20V MAX / Powerstack",
+        "100 % intercambiables"
+      ],
+      [
+        "Cargador de pared",
+        "220–240 V / 50 Hz",
+        "110–120 V / 60 Hz",
+        "NO compatible sin transformador"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt DCD796 (18V XR / 20V MAX Compacto)",
+      "badge": "Estándar Probado",
+      "bestFor": "Instaladores y bricolaje exigente que buscan un percutor compacto fiable",
+      "shankOrMount": "Portabrocas metálico 13 mm · Plataforma 18V XR / 20V MAX",
+      "materialScope": "Madera hasta 40 mm, acero 13 mm y mampostería 13 mm",
+      "powerOrSpec": "70 Nm par máx · 0–550 / 2.000 RPM · 34.000 IPM",
+      "priceRange": "135 € – 175 € (solo cuerpo) / $129 – $169",
+      "keySpecs": [
+        "Motor sin escobillas (Brushless) de alta eficiencia",
+        "Dos velocidades mecánicas y 15 posiciones de par",
+        "Longitud compacta de 190 mm para trabajar entre vigas",
+        "Compatible con cualquier batería DeWalt 18V XR o 20V MAX"
+      ],
+      "pros": [
+        "Excelente equilibrio de peso con baterías de 2.0 Ah o 5.0 Ah",
+        "Portabrocas metálico robusto que no afloja las brocas en percusión",
+        "Repuestos y baterías disponibles en todo el mundo"
+      ],
+      "cons": [
+        "Superado en potencia bruta por la nueva generación DCD805",
+        "El cabezal no tiene sistema antirrotación electrónico (kickback)"
+      ],
+      "analysis": "El DeWalt DCD796 es el ejemplo más claro de la equivalencia entre Europa y América: el cuerpo que se vende en España con pegatina 18V XR es idéntico por dentro y por fuera al que se vende en Estados Unidos o México como DCD796 20V MAX. Con sus 70 Nm de par y 34.000 impactos por minuto, resuelve sin sudar perforaciones de 8 y 10 mm en ladrillo, atornillado estructural en madera y brocas de pala. Si encuentras una buena oferta por el cuerpo suelto en cualquiera de las dos regiones, puedes acoplarle tus baterías actuales sin perder ni un vatio de rendimiento.",
+      "queryES": "DeWalt DCD796 18V XR",
+      "queryUS": "DeWalt DCD796 20V MAX"
+    },
+    {
+      "name": "DeWalt DCD805 (18V XR / 20V MAX Nueva Generación)",
+      "badge": "Máxima Potencia Compacta",
+      "bestFor": "Sierras de corona grandes, brocas salomónicas y trabajo diario en obra",
+      "shankOrMount": "Portabrocas metálico 13 mm · Plataforma 18V XR / 20V MAX",
+      "materialScope": "Madera hasta 55 mm, acero 13 mm y hormigón ligero 13 mm",
+      "powerOrSpec": "90 Nm par máx · 0–650 / 2.000 RPM · Luz LED pivotante",
+      "priceRange": "165 € – 210 € (solo cuerpo) / $169 – $199",
+      "keySpecs": [
+        "90 Nm de par máximo en un cuerpo de solo 177 mm de largo",
+        "Luz LED inferior orientable en 3 posiciones (hasta 70 lúmenes)",
+        "Acepta baterías estándar 18650 y nuevas Powerstack de celdas planas",
+        "Gatillo de velocidad variable muy progresivo para arrancar en cerámica"
+      ],
+      "pros": [
+        "Más corto y un 25 % más potente que el DCD796",
+        "Mueve coronas bimetálicas de gran diámetro sin bloquearse",
+        "Iluminación de la zona de trabajo muy superior a los modelos anteriores"
+      ],
+      "cons": [
+        "Requiere sujetar con firmeza en 1ª velocidad al usar brocas gruesas en metal",
+        "Precio ligeramente superior al DCD796 en packs básicos"
+      ],
+      "analysis": "El DeWalt DCD805 demuestra hasta dónde llega la plataforma de 18V/20V MAX cuando se optimiza el motor brushless y se alimenta con baterías de alta descarga. Alcanza 90 Nm siendo incluso más corto que el DCD796, lo que permite meterlo dentro de muebles de cocina estrechos. Funciona exactamente igual con baterías etiquetadas como 18V XR (Europa) que con baterías 20V MAX (EE. UU. y Latinoamérica). Donde sí notarás un salto real de fuerza no es por la pegatina de 20V frente a 18V, sino al montarle una batería de 5.0 Ah o Powerstack de 5.0 Ah frente a una compacta de 1.5 Ah.",
+      "queryES": "DeWalt DCD805 18V XR",
+      "queryUS": "DeWalt DCD805 20V MAX"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-de-las-celdas-5s",
+      "heading": "La física detrás del 18V y 20V MAX: 5 celdas en serie",
+      "level": 2,
+      "paragraphs": [
+        "Todas las baterías de esta categoría, ya sean DeWalt, Milwaukee, Makita o Bosch, se construyen uniendo 5 celdas cilíndricas de ion-litio (formato 18650 o 21700) en serie. Una celda de litio tiene un voltaje nominal de 3,6 V mientras entrega energía, pero recién salida del cargador, en reposo y sin carga conectada, marca entre 4,0 V y 4,2 V.",
+        "En Europa y Reino Unido, las normativas de consumo y la costumbre industrial obligan a etiquetar el voltaje nominal de trabajo: 5 × 3,6 V = 18 V. En Estados Unidos y buena parte de América, marcas como DeWalt o Black+Decker optaron por el marketing del voltaje máximo inicial en vacío: 5 × 4,0 V = 20V MAX. En cuanto aprietas el gatillo del taladro y la broca muerde la madera, esa batería de '20V MAX' cae instantáneamente a 18 V reales."
+      ],
+      "bullets": [
+        "Un paquete de 18V 5.0 Ah tiene exactamente 90 Wh de energía (18 V × 5 Ah).",
+        "Un paquete de 20V MAX 5.0 Ah tiene los mismos 90 Wh, aunque ponga 20V en la carcasa.",
+        "Milwaukee (M18), Makita (18V LXT) y Bosch (18V) mantuvieron la etiqueta 18V en todo el mundo."
+      ],
+      "callout": {
+        "label": "Nota Técnica",
+        "text": "Lo mismo ocurre con las gamas compactas de 10.8V en Europa y 12V MAX en América (3 celdas en serie: 3 × 3,6V = 10,8V nominales / 12V en pico) y con las de 54V FlexVolt frente a 60V MAX (15 celdas en serie)."
+      }
+    },
+    {
+      "id": "compatibilidad-fisica-y-cargadores",
+      "heading": "Compatibilidad física de baterías y el peligro real con los cargadores",
+      "level": 2,
+      "paragraphs": [
+        "Si compras un taladro DeWalt 20V MAX durante un viaje a Estados Unidos o por importación, puedes encajarle sin problema una batería DeWalt 18V XR comprada en España, México o Argentina (siempre que sea de la misma gama deslizante moderna). Los raíles plásticos, los pines metálicos de comunicación térmica y la electrónica de corte coinciden al milímetro.",
+        "Donde NO hay compatibilidad directa es en el cargador de pared. Un cargador americano está diseñado para corriente alterna de 110–120 V a 60 Hz; si lo enchufas directamente a una toma europea de 230 V con un simple adaptador de clavija, quemarás la fuente de alimentación del cargador al instante. La solución limpia es comprar el cuerpo de la herramienta donde mejor precio tenga y usar siempre cargadores locales de 230 V para cargar cualquier batería, sea 18V o 20V MAX."
+      ]
+    },
+    {
+      "id": "que-determina-la-potencia-real",
+      "heading": "Si no son los voltios, ¿qué marca la diferencia real de potencia?",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios notan que un taladro tira más fuerte con una batería que con otra y lo atribuyen al voltaje. En realidad, lo que entrega más par y evita que la máquina se corte al forzar una broca gruesa es la capacidad en amperios-hora (Ah) y el tipo de celda interna.",
+        "Una batería fina de 2.0 Ah lleva una sola fila de 5 celdas; una batería de 4.0 Ah o 5.0 Ah lleva dos filas en paralelo (10 celdas), lo que duplica la corriente máxima instantánea que puede entregar al motor sin caídas de tensión. Si además pasas a celdas 21700 (como las XR 8.0 Ah) o celdas planas tipo Powerstack, el taladro mantiene más RPM bajo carga pesada."
+      ]
+    },
+    {
+      "id": "garantias-regionales-y-aduanas",
+      "heading": "Garantía y servicio técnico al mezclar herramientas de distintas regiones",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las piezas internas sean intercambiables, los servicios técnicos oficiales de Europa no suelen cubrir en garantía máquinas facturadas en Estados Unidos (y viceversa) debido a códigos de referencia regionales y homologaciones locales. Tenlo en cuenta antes de importar un kit completo por ahorrar unos euros, especialmente en herramientas de uso profesional diario."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se estropea un taladro de 18V europeo si le pongo una batería 20V MAX americana?",
+      "answer": "No, en absoluto. El taladro recibirá exactamente la misma tensión y comunicación electrónica que con una batería europea de 18V, porque internamente ambos paquetes llevan cinco celdas de ion-litio conectadas en serie."
+    },
+    {
+      "question": "¿Una batería de 20V MAX tiene más fuerza (Nm) que una de 18V?",
+      "answer": "No. Un DeWalt DCD796 o DCD805 entrega exactamente los mismos Newton-metro tanto en la versión 18V XR como en la 20V MAX. Para ganar potencia real necesitas pasar a baterías con doble fila de celdas (4.0 Ah, 5.0 Ah o Powerstack)."
+    },
+    {
+      "question": "¿Puedo cargar una batería 20V MAX americana en un cargador europeo de 18V?",
+      "answer": "Sí, esa es la forma más segura de hacerlo. El cargador europeo de 230 V se conecta perfectamente a la red eléctrica local y gestiona la carga de las 5 celdas de la batería 20V MAX sin riesgo de avería ni necesidad de transformador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-taladros-percutores-bateria-18v",
+    "bosch-professional-gsb-18v-55",
+    "dewalt-dcd796-taladro-percutor-xr",
+    "dewalt-dcd796-vs-makita-dhp484"
+  ]
+}

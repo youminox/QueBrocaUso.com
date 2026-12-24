@@ -1,0 +1,214 @@
+{
+  "id": 138,
+  "slug": "atornillador-impacto-vs-llave-impacto-diferencia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rotomartillos-impacto",
+  "title": "Atornillador de Impacto (1/4\") vs Llave de Impacto (1/2\"): Diferencias",
+  "metaDescription": "Diferencias reales entre atornillador de impacto (1/4\") y llave de impacto (1/2\"): par en Nm, anclaje, RPM, brocas y cuándo usar cada uno en madera o mecánica.",
+  "primaryKeyword": "atornillador de impacto vs llave de impacto",
+  "secondaryKeywords": [
+    "bosch gdx 18v-200 freak",
+    "dewalt dcf850",
+    "martillo perforador sds",
+    "julios impacto"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso atornillador de impacto vs llave de impacto con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch GDX 18V-200 Freak",
+    "DeWalt DCF850"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Carpintería estructural (1/4\") vs tuercas automotrices y anclajes mecánicos (1/2\")",
+    "recommendedBit": "Puntas Torsion Hex 1/4\" y brocas Hex vs vasos de impacto Cr-Mo de 1/2\"",
+    "rpmAndMode": "2,800–3,400 RPM (atornillador) vs 1,800–2,400 RPM con golpes de alto par (llave)",
+    "chuckOrShank": "Inserción rápida Hexagonal 1/4\" vs Cuadradillo macho 1/2\" (o 3/8\" / 3/4\")",
+    "plugMatch": "Tirafondos de madera Ø 5–10 mm vs tornillos de hormigón/pernos M10–M20"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1351,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal entre un atornillador de impacto y una llave de impacto está en su porta-herramientas y en la energía de cada golpe: el atornillador usa inserción hexagonal rápida de 1/4\" para puntas y tirafondos de madera/chapa (150–210 Nm), mientras que la llave de impacto usa cuadradillo macho de 1/2\" para vasos de acero Cr-Mo, tuercas y pernos pesados (300–1,400+ Nm).",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Atornillador de impacto vs Llave de impacto vs Híbrido",
+    "headers": [
+      "Característica",
+      "Atornillador de Impacto (1/4\")",
+      "Llave de Impacto (1/2\")",
+      "Híbrido (Ej. Bosch GDX)"
+    ],
+    "rows": [
+      [
+        "Anclaje / Portaherramientas",
+        "Hexagonal hembra 1/4\" (6,35 mm)",
+        "Cuadradillo macho 1/2\" (anillo o pasador)",
+        "Doble: Hex 1/4\" interior + 1/2\" exterior"
+      ],
+      [
+        "Par típico (18V)",
+        "150 – 215 Nm",
+        "300 – 1,400+ Nm",
+        "200 Nm (equilibrado)"
+      ],
+      [
+        "Velocidad (RPM)",
+        "2,800 – 3,400 RPM",
+        "1,500 – 2,400 RPM",
+        "Hasta 3,400 RPM"
+      ],
+      [
+        "Consumible adecuado",
+        "Puntas Torsion, brocas Hex",
+        "Vasos negros de impacto Cr-Mo",
+        "Puntas 1/4\" y vasos 1/2\" ligeros"
+      ],
+      [
+        "Uso principal",
+        "Tirafondos, pérgolas, chapa, pladur",
+        "Ruedas coche, estructuras metálicas, pernos",
+        "Mantenimiento mixto y montaje"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch GDX 18V-200 Freak",
+      "badge": "El Híbrido 2 en 1 (1/4\" + 1/2\")",
+      "bestFor": "Técnicos de mantenimiento, fontaneros y montadores que alternan tornillos de madera con tuercas métricas",
+      "shankOrMount": "Portaherramientas doble: Hexagonal 1/4\" + Cuadradillo 1/2\"",
+      "materialScope": "Madera, chapa metálica, tornillería métrica ligera y pernos de anclaje hasta M14",
+      "powerOrSpec": "200 Nm de par | 0–3,400 RPM | 4,200 IPM | Motor Brushless",
+      "priceRange": "135 € – 175 € (solo cuerpo) / $139 – $169",
+      "keySpecs": [
+        "Cabeza combinada patentada: acepta puntas de 1/4\" y vasos de 1/2\" sin adaptador",
+        "200 Nm de apriete y hasta 200 Nm de par de desapriete en formato compacto",
+        "Longitud de cabeza de solo 147 mm para acceder a zonas estrechas",
+        "Motor sin escobillas con gatillo de velocidad variable progresivo"
+      ],
+      "pros": [
+        "Elimina el riesgo de partir adaptadores de 1/4\" a 1/2\" al usar vasos",
+        "Ahorra llevar dos máquinas distintas en la caja de herramientas diaria",
+        "Muy rápido en tirafondos y tornillos autotaladrantes para chapa"
+      ],
+      "cons": [
+        "No tiene fuerza suficiente para tuercas muy oxidadas de automoción (límite real ~M14)",
+        "Algo más largo de cabeza que un atornillador puro de 1/4\" como el DCF850"
+      ],
+      "analysis": "El Bosch GDX 18V-200 Professional (conocido como Freak en Norteamérica) resuelve el dilema entre ambos mundos con una solución mecánica inteligente: un yunque combinado que aloja puntas hexagonales de 1/4\" en el centro y vasos de cuadradillo de 1/2\" por fuera. Con 200 Nm reales no pretende sustituir a una llave de impacto automotriz de 800 Nm para suspensiones, pero cubre sin esfuerzo el montaje de estructuras metálicas ligeras, bridas, tacos de golpe/tornillos de hormigón y carpintería pesada sin partir adaptadores.",
+      "queryES": "Bosch GDX 18V-200 Professional",
+      "queryUS": "Bosch GDX18V-1800 Freak 18V"
+    },
+    {
+      "name": "DeWalt DCF850",
+      "badge": "Atornillador Ultracompacto 1/4\"",
+      "bestFor": "Carpinteros, instaladores de cocinas y montadores que trabajan en huecos reducidos todo el día",
+      "shankOrMount": "Inserción rápida hexagonal 1/4\"",
+      "materialScope": "Madera, tablero, perfil metálico de pladur y tirafondos hasta 8x120 mm",
+      "powerOrSpec": "205 Nm | 3 velocidades (0–3,250 RPM) | 3,800 IPM | 100 mm de largo",
+      "priceRange": "125 € – 165 € (solo cuerpo) / $129 – $159",
+      "keySpecs": [
+        "Cabeza ultracorta de solo 100 mm (la más compacta de su clase)",
+        "Selector de 3 modos incluyendo modo Precision Drive para no pasar tornillos",
+        "Anillo de 3 luces LED alrededor del portapuntas sin sombras",
+        "205 Nm de par con un peso de apenas 0,95 kg sin batería"
+      ],
+      "pros": [
+        "Cabe dentro de cajones estrechos y entre rastreles donde otros no entran",
+        "El modo 1 evita dañar bisagras y tornillería pequeña",
+        "Muy ligero para trabajar por encima de la cabeza en techos"
+      ],
+      "cons": [
+        "Solo acepta accesorios hexagonales de 1/4\" (puntas y brocas con zona de torsión)",
+        "Con vasos de rueda mediante adaptador, puede partir el adaptador de 1/4\""
+      ],
+      "analysis": "El DeWalt DCF850 Atomic representa la esencia del atornillador de impacto puro de 1/4\": velocidad altísima, peso pluma y una cabeza de apenas 10 cm capaz de entrar entre vigas o dentro de un mueble bajo fregadero. Sus 205 Nm sorprenden para su tamaño, aunque al aplicar esa fuerza sobre un vástago fino de 1/4\", su territorio natural son los tirafondos de madera y tornillos autoperforantes, no las tuercas de rueda de un vehículo.",
+      "queryES": "DeWalt DCF850 atornillador impacto 18V",
+      "queryUS": "DeWalt DCF850 Atomic 20V MAX"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-impacto-rotativo",
+      "heading": "Cómo Funciona el Impacto Rotativo (y Por Qué No Es un Rotomartillo)",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el atornillador de impacto como la llave de impacto comparten el mismo principio mecánico: un martillo interno giratorio golpea un yunque en el sentido de rotación (golpe tangencial) cuando la resistencia del tornillo supera cierto umbral.",
+        "Esto los diferencia por completo de un martillo perforador SDS-Plus, cuyos golpes en Julios (J) van hacia delante (golpe axial) para romper hormigón. En los impactos rotativos no tienes que empujar con fuerza ni sujetar el retroceso con la muñeca: la propia masa interna entrega decenas de microgolpes por segundo sin retorcerte el brazo."
+      ],
+      "bullets": [
+        "Atornillador y llave de impacto: golpe tangencial (rotativo) para girar tornillos y tuercas.",
+        "Rotomartillo SDS-Plus: golpe axial (frontal) medido en Julios (J) para perforar hormigón."
+      ]
+    },
+    {
+      "id": "diferencia-anclaje-y-par-real",
+      "heading": "Inserción de 1/4\" vs Cuadradillo de 1/2\": El Límite Físico",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente piensa que basta comprar un adaptador barato de 1/4\" a 1/2\" para convertir un atornillador de impacto en una llave de ruedas. En la práctica, el cuello hexagonal de 6,35 mm de un adaptador tiene una sección de acero muy fina y sufre fatiga inmediata ante golpes repetidos.",
+        "Cuando intentas aflojar una tuerca de rueda apretada a 120–140 Nm que además lleva óxido o suciedad (requiriendo 250–300 Nm de arranque), el adaptador de 1/4\" suele degollarse al tercer segundo. Las llaves de impacto de 1/2\" tienen un yunque macizo de 12,7 mm diseñado precisamente para soportar masas de martillo mucho más pesadas y pares reales de 400 a 1,400 Nm."
+      ],
+      "callout": {
+        "label": "Seguridad con Vasos",
+        "text": "En una llave de impacto de 1/2\" usa siempre vasos negros de impacto fabricados en acero al Cromo-Molibdeno (Cr-Mo). Los vasos plateados brillantes de Cromo-Vanadio (Cr-V) de carraca manual son más frágiles y pueden estallar bajo los golpes."
+      }
+    },
+    {
+      "id": "puedo-taladrar-con-atornillador-de-impacto",
+      "heading": "¿Se Puede Taladrar con un Atornillador o Llave de Impacto?",
+      "level": 2,
+      "paragraphs": [
+        "Con una llave de impacto de 1/2\" nunca debes taladrar: no está diseñada para brocas y su alta masa de golpeo partiría cualquier filo al instante. Con un atornillador de impacto de 1/4\" sí puedes perforar de forma puntual en madera o chapa fina usando brocas con vástago hexagonal de 1/4\" específicas para impacto.",
+        "Aun así, el taladro convencional sigue siendo muy superior para perforar con precisión: tiene portabrocas de tres mordazas sin holgura, menor oscilación lateral y permite controlar bajas RPM constantes sin que entre el martilleo cuando la broca muerde metal."
+      ],
+      "bullets": [
+        "Sí en madera con brocas de pala o helicoidales Hex 1/4\" en obra rápida.",
+        "Nunca uses brocas de porcelánico, vidrio o metal duro fino en un atornillador de impacto."
+      ]
+    },
+    {
+      "id": "cuando-elegir-cada-herramienta",
+      "heading": "Cuándo Elegir Cada Uno en Obra, Carpintería o Garaje",
+      "level": 2,
+      "paragraphs": [
+        "Elige el atornillador de impacto de 1/4\" si haces montaje de pérgolas, terrazas de madera, estructuras de pladur, cubiertas de chapa con tornillo autotaladrante o instalación de mobiliario. Sus 3,000+ RPM clavan un tirafondo de 6x100 mm en la mitad de tiempo que un taladro convencional.",
+        "Elige la llave de impacto de 1/2\" si cambias ruedas de coche, reparas maquinaria agrícola, montas estanterías industriales o fijas anclajes mecánicos de rosca directa al hormigón (tornillos de anclaje M10–M16 tras perforar previamente con rotomartillo SDS-Plus)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen Rápido de Decisión Según Tu Batería Actual",
+    "paragraphs": [
+      "Si estás empezando tu kit de 18V para reformas y bricolaje en casa, prioriza un buen taladro percutor y un atornillador de impacto de 1/4\" (o un híbrido como el Bosch GDX si tocas fontanería y tuercas). Cubrirás el 90 % de las fijaciones sin cansar la muñeca.",
+      "Reserva la llave de impacto de 1/2\" para cuando necesites mover vasos de 17, 19, 21 o 24 mm con par real de desapriete en automoción, estructuras metálicas o atornillado pesado de anclajes en hormigón."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo aflojar las tuercas del coche con un atornillador de impacto de 200 Nm?",
+      "answer": "Aunque las tuercas de un turismo se aprietan a 110–130 Nm, con el tiempo y la corrosión requieren bastante más de 200 Nm para soltarse. Además, el adaptador de 1/4\" a 1/2\" absorbe energía y suele partirse. Para ruedas necesitas una llave de impacto de 1/2\" de al menos 350–450 Nm."
+    },
+    {
+      "question": "¿Qué diferencia hay entre puntas normales y puntas de impacto (Torsion)?",
+      "answer": "Las puntas estándar de cromo-vanadio son muy duras y rígidas, por lo que se parten en seco con el martilleo de un atornillador de impacto. Las puntas de impacto llevan una zona estrecha de torsión que flexa ligeramente en cada golpe, multiplicando su duración."
+    },
+    {
+      "question": "¿Cuántos Julios tiene un atornillador de impacto?",
+      "answer": "Ninguno: la fuerza de un atornillador o llave de impacto se mide en Newton-metro (Nm) y en impactos por minuto (IPM), nunca en Julios. Los Julios (J) miden la energía de golpe frontal de los martillos perforadores y demoledores SDS."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rotomartillos-sds-plus",
+    "mejores-atornilladores-impacto",
+    "bosch-professional-gbh-2-26-f",
+    "makita-hr2470-martillo-ligero"
+  ]
+}

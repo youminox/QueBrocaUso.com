@@ -1,0 +1,215 @@
+{
+  "id": 218,
+  "slug": "cuando-compensan-rotomartillos-bateria-frente-cable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rotomartillos-impacto",
+  "title": "Rotomartillo a Batería vs Con Cable: Autonomía Real en Perforaciones",
+  "metaDescription": "Comparativa técnica rotomartillo a batería vs con cable: julios de impacto, autonomía real por carga en hormigón, peso, RPM y cuándo compensa cada uno.",
+  "primaryKeyword": "rotomartillo bateria vs cable",
+  "secondaryKeywords": [
+    "dewalt dch273",
+    "bosch gbh 2-26 f",
+    "martillo perforador sds",
+    "julios impacto"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso rotomartillo bateria vs cable con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "DeWalt DCH273",
+    "Bosch GBH 2-26 F"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón armado, piedra y ladrillo macizo (SDS-Plus 6–26 mm)",
+    "recommendedBit": "Broca SDS-Plus de 4 aristas (6, 8, 10 y 12 mm)",
+    "rpmAndMode": "0 – 1.100 RPM | 2,1 – 2,7 Julios en modo martillo perforador",
+    "chuckOrShank": "Portabrocas SDS-Plus neumático",
+    "plugMatch": "Tacos nylon 6–10 mm y anclajes metálicos M8–M12"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1495,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un rotomartillo a batería de 18V/20V (2,1–2,6 J) compensa cuando trabajas en altura, haces montajes rápidos o perforas hasta 14 mm sin tomas eléctricas cercanas, logrando entre 45 y 70 agujeros de 8x50 mm por batería de 5.0 Ah. El modelo con cable sigue siendo superior en coste, cincelado continuo y brocas de 16–26 mm.",
+  "comparisonTable": {
+    "caption": "Autonomía y rendimiento real: rotomartillo batería 18V (5.0 Ah) vs cable 800 W",
+    "headers": [
+      "Criterio técnico",
+      "Rotomartillo Batería 18V/20V",
+      "Rotomartillo Cable 800 W",
+      "Ventaja práctica"
+    ],
+    "rows": [
+      [
+        "Energía de impacto típica",
+        "2,0 – 2,6 Julios",
+        "2,6 – 3,2 Julios",
+        "Cable en brocas >16 mm y cincelado"
+      ],
+      [
+        "Autonomía real (broca 8x50 mm hormigón)",
+        "55 – 75 agujeros / pack 5.0 Ah",
+        "Ilimitada",
+        "Batería sobra para jornada estándar"
+      ],
+      [
+        "Autonomía real (broca 12x80 mm hormigón)",
+        "20 – 28 agujeros / pack 5.0 Ah",
+        "Ilimitada",
+        "Cable si instalas decenas de anclajes"
+      ],
+      [
+        "Peso en orden de trabajo",
+        "3,1 – 3,6 kg (con 5.0 Ah)",
+        "2,7 – 3,0 kg",
+        "Cable es más ligero en techos largos"
+      ],
+      [
+        "Precio (herramienta + energía)",
+        "320 € – 450 € (con 2 bat + cargador)",
+        "140 € – 200 € (listo para enchufar)",
+        "Cable cuesta menos de la mitad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt DCH273 (18V / 20V XR Brushless)",
+      "badge": "Referencia a Batería en Obra",
+      "bestFor": "Electricistas, instaladores de aire acondicionado y montadores en altura",
+      "shankOrMount": "SDS-Plus | Plataforma DeWalt 18V XR",
+      "materialScope": "Hormigón hasta 24 mm (óptimo 6–14 mm), ladrillo y cincelado ligero",
+      "powerOrSpec": "2,1 Julios | 0–1.100 RPM | 4.600 IPM | 3,1 kg con batería",
+      "priceRange": "210 € – 260 € (solo cuerpo) / $215 – $265",
+      "keySpecs": [
+        "Energía de impacto de 2,1 J con mecanismo electroneumático sin escobillas",
+        "Vibración reducida Perform & Protect de solo 6,6 m/s²",
+        "Embrague electrónico antirrotación para evitar tirones en ferralla",
+        "Hasta 90 agujeros de 10x80 mm declarados con batería 5.0 Ah en hormigón estándar"
+      ],
+      "pros": [
+        "Muy compacto y equilibrado para trabajar sobre escalera con una mano libre",
+        "Baja vibración que reduce la fatiga tras decenas de fijaciones",
+        "Autonomía real sobresaliente si ya tienes baterías XR de 5.0 Ah"
+      ],
+      "cons": [
+        "Con brocas de 18–20 mm o picado prolongado agota rápido las baterías de 5.0 Ah",
+        "El kit completo con dos baterías y cargador duplica el precio frente a uno de cable"
+      ],
+      "analysis": "El DeWalt DCH273 demuestra hasta dónde han llegado los rotomartillos SDS-Plus a batería. Sus 2,1 julios reales, combinados con un motor Brushless eficiente, igualan la velocidad de perforación de muchos martillos de cable de 650–720 W en el rango más habitual de instalación: brocas de 6, 8 y 10 mm para tacos de nylon y anclajes metálicos. En pruebas reales sobre hormigón armado con batería de 5.0 Ah, permite completar entre 55 y 70 taladros de 8 mm sin despeinarse. Donde marca su límite es en demolición ligera o coronas de 68 mm en pared maciza: ahí la caída térmica y el consumo obligan a rotar baterías cada 15–20 minutos.",
+      "queryES": "DeWalt DCH273 rotomartillo bateria",
+      "queryUS": "DeWalt DCH273 cordless rotary hammer"
+    },
+    {
+      "name": "Bosch Professional GBH 2-26 F",
+      "badge": "Rey Indiscutible con Cable",
+      "bestFor": "Reformas integrales, brocas de 12–26 mm, coronas y cincelado en obra",
+      "shankOrMount": "SDS-Plus + Portabrocas rápido intercambiable para broca cilíndrica",
+      "materialScope": "Hormigón hasta 26 mm, mampostería hasta 68 mm con corona, metal y madera",
+      "powerOrSpec": "830 W | 2,7 Julios | 0–900 RPM | 4.000 IPM | 2,9 kg",
+      "priceRange": "155 € – 195 € / $175 – $220",
+      "keySpecs": [
+        "Motor de 830 W con 2,7 J de impacto neumático constante",
+        "Portabrocas intercambiable SDS-Plus / cilíndrico 13 mm incluido",
+        "Embrague de seguridad mecánico y placa de escobillas giratoria",
+        "Cable de 4 metros con rótula anti-rotura"
+      ],
+      "pros": [
+        "Potencia sostenida sin caídas ni esperas de carga por muchas horas que trabajes",
+        "Cuesta menos de la mitad que un kit equivalente a batería",
+        "Permite picar rozas y azulejos sin miedo a recalentar packs de litio"
+      ],
+      "cons": [
+        "Dependes de alargador si no hay corriente en la obra",
+        "El cable molesta en trabajos sobre andamio o falsos techos estrechos"
+      ],
+      "analysis": "El Bosch GBH 2-26 F es la prueba de por qué el cable sigue vivo en las furgonetas de reformas. Por menos de 190 euros obtienes 2,7 julios de impacto reales y un peso de 2,9 kg, incluso más ligero que muchos martillos de 18V cuando les pones una batería de 5.0 Ah. Su gran ventaja frente al DCH273 aparece en cuanto montas una broca de 16 mm para varilla roscada, una corona de 68 mm en ladrillo o un cincel plano para levantar rodapiés durante una hora seguida. No hay gestión de baterías, ni celdas envejeciendo si pasas seis meses sin usarlo.",
+      "queryES": "Bosch GBH 2-26 F rotomartillo",
+      "queryUS": "Bosch GBH 2-26 rotary hammer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "autonomia-real-bateria-segun-diametro",
+      "heading": "Autonomía real por batería: cuántos agujeros haces de verdad según la broca",
+      "level": 2,
+      "paragraphs": [
+        "Las fichas técnicas suelen anunciar cifras optimistas obtenidas en bloques de hormigón blando con brocas nuevas de 6 mm. En obra real, donde aparecen áridos duros y varillas de ferralla, el consumo crece de forma exponencial al aumentar el diámetro de la broca.",
+        "Con una batería estándar de 18V 5.0 Ah (90 Wh), un rotomartillo Brushless moderno de 2,1 a 2,4 J rinde alrededor de 60 perforaciones de 8x50 mm, baja a unos 25 agujeros con broca de 12x80 mm y se queda en 10 o 12 pasantes con broca de 16x150 mm. Si usas baterías de 2.0 Ah, divide esas cifras por más de dos y notarás pérdida de fuerza."
+      ],
+      "bullets": [
+        "Broca 6 mm (taco nylon 6x30 mm): 90–110 agujeros por carga de 5.0 Ah.",
+        "Broca 8 mm (taco 8x40/50 mm): 55–75 agujeros por carga de 5.0 Ah.",
+        "Broca 10 mm (anclaje pesado): 35–45 agujeros por carga de 5.0 Ah."
+      ]
+    },
+    {
+      "id": "cuando-compensa-rotomartillo-bateria",
+      "heading": "Cuándo compensa pagar más por un rotomartillo a batería",
+      "level": 2,
+      "paragraphs": [
+        "La inversión en un martillo perforador a batería se amortiza por tiempo ahorrado en desplazamientos y montaje, no por potencia bruta. Si instalas bandejas portacables, soportes de climatización, canaletas o barandillas donde haces 4 agujeros en una pared, subes a una escalera y caminas 30 metros hasta el siguiente punto, no tirar de alargadores ahorra fácilmente 45 minutos al día.",
+        "También compensa claramente si ya posees baterías de 4.0 Ah o 5.0 Ah de la misma marca (DeWalt XR, Makita LXT, Bosch 18V, Milwaukee M18). Al comprar solo el cuerpo suelto por 180–230 euros, eliminas la barrera del precio y aprovechas al máximo tu plataforma."
+      ]
+    },
+    {
+      "id": "cuando-sigue-ganando-el-cable",
+      "heading": "Escenarios donde el rotomartillo con cable sigue siendo imbatible",
+      "level": 2,
+      "paragraphs": [
+        "En reformas domésticas de fin de semana o trabajos esporádicos en casa, el cable gana por goleada en rentabilidad y durabilidad a largo plazo. Un martillo con cable guardado dos años en un trastero funcionará exactamente igual el día que lo enchufes, mientras que una batería descuidada puede haberse degradado.",
+        "En obra, el cable también es obligatorio si vas a cincelar rozas eléctricas, picar soleras, levantar azulejos o taladrar pasantes continuos de 16 a 26 mm. El cincelado mantiene el pistón trabajando al 100% sin pausas, algo que vacía e inutiliza por temperatura las baterías de litio en cuestión de minutos."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "En perforación continua en hormigón armado, combina siempre el rotomartillo con brocas SDS-Plus de 4 aristas de corte: avanzan un 25% más rápido que las de 2 aristas y ahorran hasta un 20% de batería al no atascarse en la ferralla."
+      }
+    },
+    {
+      "id": "rpm-tacos-y-configuracion-correcta",
+      "heading": "RPM, modo de trabajo y elección de taco en cada escenario",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en batería como en cable, el rotomartillo SDS-Plus trabaja a bajas revoluciones (0–1.000 RPM) porque quien rompe el hormigón es el golpe axial del pistón neumático, no el giro rápido de la broca. No presiones con fuerza excesiva: un empuje moderado de 8–10 kg deja que la cámara neumática rebote y golpee con máxima energía.",
+        "Recuerda desactivar la percusión (modo solo giro) si perforas ladrillo hueco fino o tabique de pladur/cartón yeso para no reventar la cara posterior, y limpia siempre el polvo del orificio con soplador antes de introducir tacos de nylon de 6–10 mm o pernos expansivos metálicos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de decisión rápida: ¿batería o cable?",
+    "paragraphs": [
+      "Elige rotomartillo a batería 18V/20V si trabajas en exteriores sin luz, sobre escaleras o andamios, realizas fijaciones rápidas de 6 a 12 mm y ya cuentas con baterías de 4.0 Ah o 5.0 Ah de la marca.",
+      "Elige rotomartillo con cable (750–850 W y 2,6–3,0 J) si es para uso puntual en casa, si tu presupuesto ronda los 150 euros o si necesitas cincelar y abrir diámetros grandes de forma continuada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Tiene menos fuerza un rotomartillo a batería que uno de cable?",
+      "answer": "En la gama de 2 kg (2,0 a 2,6 julios), un buen modelo Brushless a batería con pack de 5.0 Ah rinde prácticamente igual que un martillo de cable de 700 W en brocas de hasta 12 mm. La diferencia a favor del cable aparece a partir de 16 mm y en trabajos largos de cincelado."
+    },
+    {
+      "question": "¿Sirve una batería de 2.0 Ah para un rotomartillo SDS-Plus?",
+      "answer": "Puede sacarte de un apuro para hacer 8 o 10 agujeros de 6 mm en ladrillo, pero no es recomendable para hormigón. Las baterías pequeñas de una sola fila sufren mucha caída de voltaje bajo carga neumática, se calientan rápido y reducen la pegada del martillo."
+    },
+    {
+      "question": "¿Cuántos julios necesito para taladrar hormigón armado sin sufrir?",
+      "answer": "Para uso doméstico y fijaciones con tacos de 6 a 10 mm basta con 2,0 a 2,4 julios. Si vas a perforar habitualmente con brocas de 12 a 20 mm o picar azulejos, busca un mínimo de 2,6 a 3,0 julios reales."
+    },
+    {
+      "question": "¿Puedo usar un taladro percutor normal en lugar de un rotomartillo SDS?",
+      "answer": "En ladrillo y mortero sí, pero en hormigón armado o piedra dura un taladro percutor mecánico sufre muchísimo, quema las brocas y tarda cuatro veces más. El mecanismo neumático del rotomartillo SDS-Plus es la diferencia entre hacer un agujero en 8 segundos o en 2 minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rotomartillos-sds-plus",
+    "mejores-atornilladores-impacto",
+    "bosch-professional-gbh-2-26-f",
+    "makita-hr2470-martillo-ligero"
+  ]
+}

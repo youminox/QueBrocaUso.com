@@ -1,0 +1,210 @@
+{
+  "id": 94,
+  "slug": "diferencia-broca-widia-2-filos-vs-4-filos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-hormigon-pared",
+  "title": "Broca de 2 Filos vs 4 Filos en Hormigón: Diferencias Reales",
+  "metaDescription": "Descubre las diferencias reales entre brocas de 2 filos y 4 filos en hormigón: comportamiento ante ferralla, redondez del taladro, velocidad y modelos.",
+  "primaryKeyword": "diferencia broca 2 filos vs 4 filos",
+  "secondaryKeywords": [
+    "bosch sds-plus-7x",
+    "milwaukee mx4",
+    "broca concreto",
+    "taladrar pared"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso diferencia broca 2 filos vs 4 filos con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch SDS-Plus-7X",
+    "Milwaukee MX4"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón armado con ferralla, hormigón vibrado, piedra y ladrillo",
+    "recommendedBit": "SDS-Plus 4 filos macizos (Ø 6 – 18 mm) para hormigón armado",
+    "rpmAndMode": "650 – 950 RPM | Modo martillo perforador (1.7 J a 3.2 J)",
+    "chuckOrShank": "SDS-Plus (también disponible en vástago cilíndrico para taladros)",
+    "plugMatch": "Tacos de expansión metálicos y anclajes químicos Ø 6 – 16 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1345,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal es que una broca de 2 filos tiene una sola placa de carburo (widia) ideal para ladrillo y hormigón sin hierro, mientras que una broca de 4 filos monta una cabeza maciza en cruz de 90° que evita atascos al chocar con ferralla, logra agujeros más redondos para tacos químicos o metálicos y dura hasta el triple en hormigón armado.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Broca SDS-Plus de 2 filos vs 4 filos",
+    "headers": [
+      "Criterio técnico",
+      "Broca de 2 filos (estándar)",
+      "Broca de 4 filos (cabezal macizo)",
+      "Impacto en el trabajo"
+    ],
+    "rows": [
+      [
+        "Geometría de la punta",
+        "1 placa plana soldada (2 aristas de corte)",
+        "Cabeza entera de carburo en cruz (4 aristas a 90°)",
+        "La cruz centra mejor el golpe y no se desvía"
+      ],
+      [
+        "Comportamiento ante ferralla",
+        "Se engancha, bloquea el martillo o parte la plaquita",
+        "Traspasa o resbala sin trabarse violentamente",
+        "Evita lesiones de muñeca y rotura de brocas"
+      ],
+      [
+        "Precisión del agujero",
+        "Tendencia a ovalarse si vibra o toca árido grueso",
+        "Orificio cilíndrico y calibrado",
+        "Mejor agarre en tacos metálicos y resina química"
+      ],
+      [
+        "Velocidad en ladrillo / mortero",
+        "Muy rápida y con menor resistencia de avance",
+        "Rápida, ligeramente más progresiva",
+        "En pared blanda de ladrillo basta una de 2 filos"
+      ],
+      [
+        "Vida útil en hormigón duro",
+        "Media-baja (15 a 30 agujeros intensivos)",
+        "Muy alta (hasta 3x más agujeros)",
+        "Menor coste por agujero en obra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch EXPERT SDS-Plus-7X (Set 5/6/8/10/12 mm)",
+      "badge": "Referencia 4 Filos Macizos",
+      "bestFor": "Perforación frecuente en hormigón armado, pilares y vigas con hierro",
+      "shankOrMount": "SDS-Plus (compatible con todos los rotomartillos SDS-Plus)",
+      "materialScope": "Hormigón armado, hormigón vibrado, piedra natural y ladrillo macizo",
+      "powerOrSpec": "Cabeza maciza Full Carbide de 4 aristas soldada por difusión",
+      "priceRange": "24 € – 36 € / $26 – $40",
+      "keySpecs": [
+        "Cabezal 100% carburo de tungsteno soldado en una sola pieza al cuerpo",
+        "Espiral de 4 canales que evacua el polvo sin atascar la punta",
+        "Punta de centrado aguda para iniciar el taladro sin que baile",
+        "Resiste impactos directos contra varillas de acero corrugado"
+      ],
+      "pros": [
+        "No se despega la placa de widia al golpear hierro",
+        "Agujeros perfectamente redondos para anclajes de expansión",
+        "Durabilidad muy superior a las brocas SDS básicas"
+      ],
+      "cons": [
+        "Cuesta aproximadamente el doble que un juego básico de 2 filos",
+        "En ladrillo hueco muy blando no aporta ventaja frente a una broca barata"
+      ],
+      "analysis": "La Bosch EXPERT SDS-Plus-7X representa la evolución de las brocas de 4 filos modernas: en lugar de insertar dos plaquitas cruzadas en una ranura de acero, toda la cabeza es un bloque macizo de carburo soldado por difusión al vástago helicoidal. En obra real, eso significa que si encuentras una varilla de ferralla de 10 mm dentro de un pilar, la broca no se parte ni pega el tirón seco típico de las brocas de 2 filos.",
+      "queryES": "Bosch Expert SDS-Plus-7X set",
+      "queryUS": "Bosch Expert SDS-Plus-7X drill bit set"
+    },
+    {
+      "name": "Milwaukee MX4 SDS-Plus (4 Filos)",
+      "badge": "Alternativa Profesional de Alto Rendimiento",
+      "bestFor": "Instaladores que buscan máxima velocidad de evacuación de polvo en hormigón",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Hormigón armado, piedra dura y mampostería estructural",
+      "powerOrSpec": "Punta simétrica de 4x90° de carburo sólido + espiral de volumen variable",
+      "priceRange": "22 € – 35 € / $25 – $38",
+      "keySpecs": [
+        "Geometría simétrica de 4 filos que reduce la vibración en el martillo",
+        "Espiral más gruesa en la base para transmitir más energía de golpeo",
+        "Homologación PGM para garantizar diámetro exacto del taco",
+        "Punta rompe-áridos que agiliza el avance en hormigón con grava"
+      ],
+      "pros": [
+        "Avance muy rápido y baja vibración en martillos ligeros de 18V",
+        "Excelente resistencia en diámetros de 6 mm y 8 mm",
+        "Orificios calibrados para tacos homologados"
+      ],
+      "cons": [
+        "Precio similar al de Bosch Expert (gama alta)",
+        "Algunos sets básicos no incluyen diámetros de 12 mm"
+      ],
+      "analysis": "Las Milwaukee MX4 compiten directamente con las Bosch 7X en el segmento de 4 filos macizos. Destacan por su espiral de doble volumen, más estrecha cerca de la punta para sacar el polvo rápido y más ancha hacia el vástago para evitar roturas por torsión. En rotomartillos a batería de 1.7 J a 2.2 J ayudan a aprovechar mejor cada carga.",
+      "queryES": "Milwaukee MX4 SDS-Plus set",
+      "queryUS": "Milwaukee MX4 SDS-Plus drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-estructural-2-vs-4-filos",
+      "heading": "Diferencia real en la punta: plaquita soldada vs cabeza en cruz",
+      "level": 2,
+      "paragraphs": [
+        "Una broca de widia convencional de 2 filos lleva una única lámina plana de carburo de tungsteno encajada en una ranura en la punta del acero. Cuando el martillo gira y golpea, esa sola arista es la encargada de triturar el hormigón y abrir paso. Es un diseño económico y muy eficaz en ladrillo, yeso o mortero.",
+        "La broca de 4 filos sustituye esa lámina plana por una cabeza en cruz con cuatro aristas dispuestas a 90 grados (en las gamas altas, como Bosch SDS-Plus-7X o Milwaukee MX4, toda la cabeza es una pieza maciza de carburo). Al repartir el impacto entre cuatro puntos simétricos, la broca se autocentra en cada golpe y trabaja con mucha menos vibración lateral."
+      ]
+    },
+    {
+      "id": "que-pasa-al-tocar-ferralla-hormigon-armado",
+      "heading": "El factor decisivo: qué ocurre cuando tocas ferralla (hierro)",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia más crítica entre 2 y 4 filos aparece en pilares, vigas y techos de hormigón armado cuando la broca se topa con una varilla de acero corrugado. Con una broca de 2 filos, al haber un hueco de 180° entre las aristas, la placa plana suele engancharse en el borde redondo de la varilla: el resultado es un bloqueo violento del taladro o el desprendimiento de la punta de widia.",
+        "Con una broca de 4 filos en cruz, siempre hay una arista en contacto con el acero en ángulos de 90°. Eso impide que la broca se clave lateralmente, reduce el riesgo de tirón en la muñeca y permite atravesar o sortear la ferralla sin destrozar el filo."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si notas un sonido metálico agudo y la broca deja de avanzar de golpe en hormigón, estás tocando ferralla. No aumentes la presión brutalmente: baja ligeramente las RPM o cambia a una broca de 4 filos macizos para evitar partir la punta."
+      }
+    },
+    {
+      "id": "redondez-del-agujero-y-agarre-del-taco",
+      "heading": "Calibrado del agujero y agarre de tacos metálicos o químicos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando perforas hormigón con grava gruesa usando una broca de 2 filos, la punta tiende a desviarse ligeramente al golpear un canto rodado duro, dejando un orificio ligeramente ovalado o triangular. Para colgar un cuadro ligero con taco de nylon no suele importar, pero en anclajes metálicos de expansión o pernos de carga pesada, un agujero ovalado reduce el contacto del casquillo.",
+        "Las brocas de 4 filos de calidad (especialmente las certificadas con sello PGM) garantizan un orificio cilíndrico y calibrado al milímetro, optimizando la sujeción de tacos metálicos y reduciendo el gasto de resina en tacos químicos."
+      ]
+    },
+    {
+      "id": "cuando-usar-2-filos-y-cuando-4-filos",
+      "heading": "¿Cuándo conviene comprar 2 filos y cuándo merece la pena 4 filos?",
+      "level": 2,
+      "paragraphs": [
+        "No siempre necesitas pagar el sobrecoste de una broca de 4 filos. La elección correcta depende del material de tu pared y de la exigencia del anclaje:"
+      ],
+      "bullets": [
+        "Elige 2 filos si vas a taladrar ladrillo hueco, ladrillo caravista, bloque de hormigón poroso o mortero blando para tacos domésticos de 6 a 8 mm.",
+        "Elige 4 filos si trabajas en hormigón armado estructural (techos, pilares, zapatas), piedra natural dura o si instalas anclajes de seguridad para cargas pesadas.",
+        "Para diámetros a partir de 12 mm en hormigón, las brocas de 4 filos evacuan el escombro mejor y evitan que el martillo pierda rendimiento."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo identificar una buena broca de 4 filos antes de comprar",
+    "paragraphs": [
+      "No todas las brocas anunciadas como «4 filos» son iguales. Las más económicas suelen llevar una placa principal de 2 filos y dos pequeños insertos secundarios soldados aparte que pueden soltarse con el calor.",
+      "Para un rendimiento fiable en hormigón armado, busca modelos con «cabeza maciza de carburo» (Full Carbide) como las Bosch SDS-Plus-7X o Milwaukee MX4, y comprueba que el vástago lleve la marca de calidad PGM grabada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una broca de 4 filos taladra más rápido que una de 2 filos?",
+      "answer": "En ladrillo o bloque blando la de 2 filos puede avanzar algo más rápido porque tiene menos superficie de contacto. Sin embargo, en hormigón duro o con árido grueso, la de 4 filos mantiene un ritmo constante sin desviarse ni atascarse, terminando antes en conjunto."
+    },
+    {
+      "question": "¿Puedo usar brocas SDS-Plus de 4 filos en un taladro percutor normal?",
+      "answer": "No, las brocas SDS-Plus tienen ranuras específicas para martillos perforadores SDS y no deben usarse en portabrocas normales de tres mordazas. Si usas un taladro convencional, existen brocas multimaterial o de widia con vástago cilíndrico o hexagonal."
+    },
+    {
+      "question": "¿Las brocas de 4 filos sirven para atravesar hierro puro o chapa?",
+      "answer": "No. Aunque resisten el contacto accidental con ferralla dentro del hormigón gracias a su geometría en cruz, no están diseñadas para perforar perfiles de acero ni chapa. Para metal debes usar brocas HSS-G o cobalto M35 en modo sin percusión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-hormigon-armado-sds-plus",
+    "bosch-expert-cyl-9-multiconstruction",
+    "mejores-brocas-multimaterial-pared-madera-metal",
+    "bosch-expert-sds-plus-7x"
+  ]
+}

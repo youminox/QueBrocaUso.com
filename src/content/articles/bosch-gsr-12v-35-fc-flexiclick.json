@@ -1,0 +1,248 @@
+{
+  "id": 75,
+  "slug": "bosch-gsr-12v-35-fc-flexiclick",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "taladros-percutores",
+  "title": "Bosch GSR 12V-35 FC FlexiClick: Análisis con 4 Cabezales",
+  "metaDescription": "Análisis técnico de Bosch GSR 12V-35 FC: especificaciones, rendimiento en obra, pros, contras y comparativa frente a Bosch GSR 12V-15 en Amazon.",
+  "primaryKeyword": "bosch gsr 12v 35 fc flexiclick",
+  "secondaryKeywords": [
+    "bosch gsr 12v-35 fc",
+    "bosch gsr 12v-15",
+    "taladro bateria 18v",
+    "par apriete nm"
+  ],
+  "searchIntentSummary": "Intención comercial específica de modelo: evaluar bosch gsr 12v 35 fc flexiclick con ficha técnica, pros/contras y alternativas en Amazon.",
+  "amazonBrandsModels": [
+    "Bosch GSR 12V-35 FC",
+    "Bosch GSR 12V-15",
+    "Milwaukee M12 Installation Driver"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Madera, melamina, aluminio, acero dulce y pladur o tablaroca (sin percusión)",
+    "recommendedBit": "HSS / Madera Ø 1–10 mm (cilíndrica en GFA 12-B) o brocas/puntas Hex 1/4\"",
+    "rpmAndMode": "0–460 RPM (1.ª marcha) / 0–1.750 RPM (2.ª marcha), solo rotación con 20+1 pares",
+    "chuckOrShank": "Interfaz FlexiClick + 4 cabezales: portabrocas 10 mm, hex 1/4\", angular y excéntrico",
+    "plugMatch": "Tornillería de montaje, herrajes, bisagras y tacos Ø 5–6 mm en pared blanda"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "11 min de lectura",
+  "wordCount": 2105,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Bosch GSR 12V-35 FC FlexiClick es un atornillador y taladro sin escobillas de 12V con 35 Nm de par y cuatro cabezales intercambiables (portabrocas de 10 mm, hex 1/4\", angular de 90° y excéntrico). Destaca en montaje de muebles, carpintería y espacios reducidos donde un taladro de 18V no cabe, aunque carece de percusión para hormigón.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Bosch GSR 12V-35 FC frente a sus rivales directos de 12V",
+    "headers": [
+      "Modelo",
+      "Motor y Par Máx.",
+      "Velocidad (RPM)",
+      "Sistema de Cabezales",
+      "Peso sin batería"
+    ],
+    "rows": [
+      [
+        "Bosch GSR 12V-35 FC",
+        "Brushless / 35 Nm (duro) - 20 Nm (blando)",
+        "0–460 / 0–1.750 RPM",
+        "4 cabezales FlexiClick (10 mm, Hex, Angular, Excéntrico)",
+        "0,59 kg (cuerpo)"
+      ],
+      [
+        "Bosch GSR 12V-15",
+        "Con escobillas / 30 Nm (duro) - 15 Nm (blando)",
+        "0–400 / 0–1.300 RPM",
+        "Portabrocas fijo de 10 mm",
+        "0,80 kg (con mandril)"
+      ],
+      [
+        "Milwaukee M12 FDDX",
+        "Brushless / 34 Nm",
+        "0–400 / 0–1.600 RPM",
+        "4 cabezales (10 mm, Hex, Angular, Excéntrico)",
+        "0,90 kg (cuerpo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GSR 12V-35 FC (Sistema FlexiClick con 4 cabezales)",
+      "badge": "Protagonista Modular",
+      "bestFor": "Carpinteros, instaladores de cocinas, electricistas y montaje en rincones estrechos",
+      "shankOrMount": "FlexiClick 1/4\" Hex interno + 4 adaptadores bloqueables",
+      "materialScope": "Madera hasta 32 mm, acero hasta 10 mm, melamina, aluminio y pladur",
+      "powerOrSpec": "12V Brushless / 35 Nm / 1.750 RPM / 132 mm largo",
+      "priceRange": "195 € – 260 € / $210 – $275 (kit completo)",
+      "keySpecs": [
+        "Motor sin escobillas (Brushless) con 35 Nm en junta dura y 20 Nm en blanda",
+        "Cabezal excéntrico GFA 12-E que permite atornillar a solo 12 mm de una pared",
+        "Cabezal angular GFA 12-W regulable en 16 posiciones de 360° sin soltar el portabrocas",
+        "Portabrocas metálico Auto-Lock GFA 12-B de 10 mm y portapuntas GFA 12-X"
+      ],
+      "pros": [
+        "Versatilidad real con 4 adaptadores que sustituyen al atornillador angular y al estándar",
+        "Cuerpo ultracorto (132 mm sin cabezal) que entra dentro de cajones y módulos de cocina",
+        "Sistema One-Click rápido y sin holguras apreciables al perforar o atornillar"
+      ],
+      "cons": [
+        "Sin función percutora: no sirve para ladrillo macizo ni hormigón",
+        "El kit completo con los 4 cabezales y dos baterías cuesta casi igual que un 18V básico"
+      ],
+      "analysis": "El Bosch GSR 12V-35 FC representa el estándar de referencia en atornilladores modulares compactos de 12V. A diferencia de los taladros convencionales, su cuerpo mide apenas 132 mm de longitud y pesa 590 gramos sin batería, incorporando directamente un alojamiento magnético hexagonal de 1/4\" en el eje principal. Cuando el trabajo exige precisión en muebles o tableros, acoplar el cabezal excéntrico GFA 12-E permite meter tornillos paralelos a un costado a apenas 12 mm del borde sin raspar la melamina con el mandril. Por su parte, el cabezal angular GFA 12-W gira en 16 posiciones y admite acoplar encima el propio portabrocas de 10 mm, multiplicando las combinaciones para fontanería o cuadros eléctricos. El motor brushless eleva el régimen hasta las 1.750 RPM en segunda velocidad —un salto notable frente a las 1.300 RPM del GSR 12V-15—, haciendo que las brocas de madera de 6 a 8 mm y las brocas HSS en chapa metálica corten con fluidez sin quemar el filo. Su límite físico aparece al intentar perforar mampostería dura o meter tirafondos estructurales de 8x120 mm, tareas reservadas a un taladro percutor de 18V.",
+      "queryES": "Bosch Professional GSR 12V-35 FC FlexiClick",
+      "queryUS": "Bosch GSR12V-300FCB22 FlexiClick 12V"
+    },
+    {
+      "name": "Bosch Professional GSR 12V-15 (Versión estándar 12V)",
+      "badge": "Alternativa Económica",
+      "bestFor": "Bricolaje frecuente, montaje de muebles en casa y uso ligero sin accesorios especiales",
+      "shankOrMount": "Portabrocas fijo de sujeción rápida 10 mm",
+      "materialScope": "Madera hasta 19 mm, acero hasta 10 mm, tablaroca y plásticos",
+      "powerOrSpec": "12V Escobillas / 30 Nm / 1.300 RPM",
+      "priceRange": "105 € – 135 € / $99 – $129 (con 2 baterías)",
+      "keySpecs": [
+        "Motor con escobillas de 30 Nm (duro) y 15 Nm (blando)",
+        "Longitud total de 169 mm con portabrocas fijo de 10 mm",
+        "Indicador LED de nivel de carga con 3 luces en el lateral",
+        "Compatible con todas las baterías Bosch Professional 12V"
+      ],
+      "pros": [
+        "Precio muy inferior manteniendo excelente fiabilidad y ergonomía",
+        "Suficiente para el 90 % de montajes domésticos y carpintería ligera"
+      ],
+      "cons": [
+        "Sin motor brushless y con 450 RPM menos en velocidad alta",
+        "No admite cabezal angular ni excéntrico"
+      ],
+      "analysis": "El Bosch GSR 12V-15 es el hermano veterano con escobillas de la misma plataforma de 12V. Aunque comparte batería y cargador con el GSR 12V-35 FC, renuncia al sistema modular FlexiClick y monta un portabrocas fijo de 10 mm. Con 30 Nm de par máximo y 1.300 RPM, responde con solvencia montando armarios, estanterías o perforando madera y chapa fina, pero se queda atrás en velocidad de corte y autonomía por batería frente al motor brushless del FC. Es la compra lógica si buscas gastar la mitad y no necesitas trabajar pegado a esquinas ni dentro de huecos estrechos.",
+      "queryES": "Bosch Professional GSR 12V-15",
+      "queryUS": "Bosch PS31-2A 12V Max"
+    },
+    {
+      "name": "Milwaukee M12 FDDX (M12 FUEL Installation Driver)",
+      "badge": "Rival Directo 4-en-1",
+      "bestFor": "Instaladores que prefieren empuñadura con protección frontal y portapuntas magnético en el cuerpo",
+      "shankOrMount": "4 cabezales magnéticos intercambiables (10 mm, Hex, Angular, Excéntrico)",
+      "materialScope": "Madera, acero hasta 10 mm, carpintería metálica y tableros",
+      "powerOrSpec": "12V Brushless / 34 Nm / 1.600 RPM",
+      "priceRange": "225 € – 285 € / $199 – $249",
+      "keySpecs": [
+        "Motor sin escobillas POWERSTATE con 34 Nm de par",
+        "Empuñadura tipo D con banda magnética delantera para sujetar tornillos",
+        "Selector electrónico de sentido de giro en la parte superior",
+        "4 cabezales rotatorios en 16 posiciones sin herramientas"
+      ],
+      "pros": [
+        "Banda magnética frontal muy práctica para tener puntas y tornillos a mano",
+        "Excelente equilibrio al sujetarlo alto detrás del eje"
+      ],
+      "cons": [
+        "El selector de giro superior obliga a cambiar de hábito frente al gatillo clásico",
+        "Cabezal algo más voluminoso en altura que el Bosch FlexiClick"
+      ],
+      "analysis": "El Milwaukee M12 FDDX es el competidor más directo del Bosch GSR 12V-35 FC dentro del ecosistema de 12V. Ofrece exactamente la misma filosofía de cuatro cabezales intercambiables y un par casi idéntico (34 Nm frente a 35 Nm). Su rasgo distintivo es la empuñadura cerrada con protector frontal imantado, pensada para apoyar el dedo índice detrás de la línea de perforación y evitar rozar superficies delicadas. No obstante, su selector electrónico superior para invertir el giro resulta menos intuitivo con una sola mano que el conmutador mecánico tradicional de Bosch.",
+      "queryES": "Milwaukee M12 FDDX 4 en 1",
+      "queryUS": "Milwaukee M12 FUEL Installation Driver 2505-22"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-modular-flexiclick",
+      "heading": "Diseño, ergonomía y funcionamiento del sistema FlexiClick",
+      "level": 2,
+      "paragraphs": [
+        "La base del Bosch GSR 12V-35 FC es un cuerpo compacto con batería integrada en la empuñadura, lo que reduce el pie inferior y mejora el equilibrio al trabajar por encima de la cabeza. Sin adaptador acoplado, la herramienta admite directamente puntas hexagonales de 1/4\" en su eje magnético, logrando una longitud total de apenas 132 mm. Esto resulta decisivo cuando atornillas dentro de un cajón de 20 cm o entre dos montantes metálicos de tablaroca.",
+        "Cada uno de los cuatro cabezales se fija mediante un anillo metálico con giro de un cuarto de vuelta (sistema One-Click). A diferencia de los adaptadores universales baratos que bailan en el portabrocas, aquí el acople queda bloqueado mecánicamente al cuerpo del taladro. Además, puedes combinar el cabezal angular GFA 12-W con el portabrocas de 10 mm o con el portapuntas GFA 12-X, convirtiendo el conjunto en un taladro angular real para brocas cilíndricas."
+      ],
+      "bullets": [
+        "GFA 12-B: portabrocas metálico Auto-Lock de 1 a 10 mm para brocas cilíndricas de madera, metal o cerámica.",
+        "GFA 12-X: portapuntas hexagonal de 1/4\" con anillo de retención rápida para puntas de atornillar y brocas con vástago hex.",
+        "GFA 12-E: cabezal excéntrico desplazado que acerca el eje de atornillado a 12 mm de cualquier esquina o lateral.",
+        "GFA 12-W: cabezal angular de 90° orientable en 16 posiciones diferentes sin desmontar la broca."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si trabajas con brocas de madera de pala plana o avellanadores en espacios justos, monta primero el cabezal angular GFA 12-W y acopla encima el portapuntas GFA 12-X: ahorrarás casi 3 cm de altura frente a usar el portabrocas de 10 mm."
+      }
+    },
+    {
+      "id": "rendimiento-real-en-obra",
+      "heading": "Rendimiento real: par de apriete, RPM y límites en obra",
+      "level": 2,
+      "paragraphs": [
+        "Con 35 Nm en junta dura y 20 Nm en junta blanda, este 12V supera a muchos taladros domésticos antiguos de 14,4V o 18V con escobillas. El motor sin escobillas gestiona el par con suavidad en la primera velocidad (0–460 RPM), donde el embrague mecánico de 20 posiciones evita pasar de rosca tornillos pequeños en bisagras de cazoleta o tableros de aglomerado.",
+        "En segunda marcha alcanza 1.750 RPM, una cifra alta que beneficia directamente a las brocas helicoidales HSS de entre 2 y 6 mm en chapa de acero o perfiles de aluminio. En madera blanda admite brocas de hasta 32 mm, aunque para usar brocas de pala o coronas grandes de forma continuada conviene alimentar el taladro con una batería de 3.0 Ah o 6.0 Ah en lugar de la clásica de 2.0 Ah, evitando caídas de tensión por demanda de corriente."
+      ],
+      "bullets": [
+        "Tornillería de 4x40 mm y 5x60 mm en pino o melamina: rendimiento fluido y sin esfuerzo.",
+        "Perforación en acero dulce con brocas HSS-G o cobalto hasta Ø 8 mm: corte limpio en 2.ª velocidad con aceite de corte.",
+        "Límite físico: al no tener percutor, no está pensado para perforar hormigón armado ni ladrillo macizo con broca de widia."
+      ]
+    },
+    {
+      "id": "pros-y-contras-honestos",
+      "heading": "Pros y contras tras uso intensivo",
+      "level": 2,
+      "paragraphs": [
+        "Su mayor fortaleza no es la fuerza bruta, sino el ahorro de tiempo en tareas de montaje fino. Tener en el mismo maletín L-BOXX el cabezal excéntrico y el angular evita tener que parar la faena para buscar un destornillador manual o un adaptador flexible impreciso. La ausencia de vibración en el acople One-Click transmite sensación de herramienta sólida incluso tras cientos de cambios de cabezal.",
+        "En el apartado negativo, el precio del kit completo con los cuatro cabezales supera los 200 €, situándose en la misma franja que un taladro percutor de 18V con 55–60 Nm. Asimismo, el selector de par mecánico resulta algo firme al principio cuando llevas guantes de trabajo, y el portapuntas GFA 12-X añade longitud extra si lo comparas con insertar la punta directamente en el cuerpo."
+      ]
+    },
+    {
+      "id": "para-quien-vale-la-pena",
+      "heading": "¿Para quién vale la pena el Bosch GSR 12V-35 FC?",
+      "level": 2,
+      "paragraphs": [
+        "Es una compra redonda para montadores de cocinas, carpinteros de interior, instaladores de armarios, técnicos de climatización y electricistas que pasan el día atornillando dentro de muebles, cuadros o falsos techos. También encaja muy bien como segundo taladro de precisión en un taller que ya cuenta con un rotomartillo SDS-Plus o un 18V para obra gruesa.",
+        "Por el contrario, si buscas un único taladro multiusos para colgar cuadros en pared de ladrillo, hacer agujeros de 10 mm en hormigón o instalar pérgolas de madera exterior con tirafondos largos, un 12V sin percusión se quedará corto. En ese escenario conviene mirar un taladro percutor de 18V."
+      ]
+    },
+    {
+      "id": "alternativas-y-versiones",
+      "heading": "Versiones disponibles y alternativas frente a 18V",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon conviene revisar con atención la referencia exacta antes de añadir al carrito. Bosch comercializa el GSR 12V-35 FC en versión Solo (cuerpo sin cabezales ni baterías), en caja de cartón con el cabezal portabrocas únicamente, o en maletín L-BOXX 102 con los cuatro cabezales FlexiClick, dos baterías GBA 12V (2.0 Ah o 3.0 Ah) y cargador rápido GAL 12V-40.",
+        "Si el presupuesto manda y no necesitas cabezales intercambiables, el Bosch GSR 12V-15 cubre el montaje básico por casi la mitad de dinero. Si ya usas baterías rojas de Milwaukee M12, el M12 FDDX ofrece prestaciones paralelas. Y si necesitas percusión puntual en pared sin subir a 18V, Bosch ofrece el GSB 12V-35 con mandril fijo de 10 mm, aunque pierde el sistema FlexiClick."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué revisar antes de elegir el kit FlexiClick",
+    "paragraphs": [
+      "Lo primero es confirmar si la oferta incluye los cuatro adaptadores (GFA 12-B, GFA 12-X, GFA 12-E y GFA 12-W). Comprar los cabezales por separado después suele costar entre 45 € y 65 € cada uno, por lo que el paquete completo en maletín L-BOXX resulta mucho más rentable desde el primer día.",
+      "En segundo lugar, evalúa la capacidad de las baterías. Para montaje ligero de herrajes y bisagras, las baterías compactas de 2.0 Ah mantienen el peso por debajo de los 800 gramos y permiten guardar el taladro dentro de la funda del cinturón. Si planeas taladrar tableros gruesos o perfiles de aluminio de manera continua, añadir una batería de 3.0 Ah o 6.0 Ah garantiza autonomía para toda la jornada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Bosch GSR 12V-35 FC tiene percutor para taladrar pared o ladrillo?",
+      "answer": "No. En la nomenclatura de Bosch Professional, las siglas GSR indican taladro atornillador sin percusión (los modelos con percusión llevan las siglas GSB). Sirve para madera, metal, aluminio, plástico y pladur, pero no para ladrillo macizo ni hormigón."
+    },
+    {
+      "question": "¿Se pueden usar los cabezales FlexiClick de 12V en un taladro Bosch de 18V?",
+      "answer": "No son compatibles entre voltajes. Los adaptadores GFA 12-B, 12-X, 12-E y 12-W encajan únicamente en los modelos FlexiClick de 12V (como el GSR 12V-15 FC y el GSR 12V-35 FC). Los modelos de 18V utilizan su propia gama de cabezales GFA 18."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el GSR 12V-35 FC y el GSR 12V-15 FC?",
+      "answer": "El GSR 12V-35 FC incorpora motor sin escobillas (brushless), alcanza 1.750 RPM frente a las 1.300 RPM del 12V-15 FC y sube el par máximo de 30 Nm a 35 Nm. Además, es algo más corto y ofrece mayor autonomía por carga de batería."
+    },
+    {
+      "question": "¿Qué diámetro máximo de broca admite el portabrocas GFA 12-B?",
+      "answer": "El cabezal portabrocas Auto-Lock GFA 12-B admite brocas cilíndricas de 1 mm hasta 10 mm. Para brocas de madera de pala o coronas con vástago hexagonal de 1/4\", también puedes acoplarlas directamente en el eje del taladro o en el cabezal GFA 12-X."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-taladros-percutores-bateria-18v",
+    "bosch-professional-gsb-18v-55",
+    "dewalt-dcd796-taladro-percutor-xr",
+    "dewalt-dcd796-vs-makita-dhp484"
+  ]
+}

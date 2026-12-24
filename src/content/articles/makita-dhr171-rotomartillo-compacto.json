@@ -1,0 +1,248 @@
+{
+  "id": 129,
+  "slug": "makita-dhr171-rotomartillo-compacto",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "rotomartillos-impacto",
+  "title": "Makita DHR171 18V LXT: Análisis del SDS-Plus Ultraligero",
+  "metaDescription": "Análisis técnico de Makita DHR171: especificaciones, rendimiento en obra, pros, contras y comparativa frente a Makita DHR202 en Amazon.",
+  "primaryKeyword": "makita dhr171 analisis",
+  "secondaryKeywords": [
+    "makita dhr171",
+    "makita dhr202",
+    "martillo perforador sds",
+    "julios impacto"
+  ],
+  "searchIntentSummary": "Intención comercial específica de modelo: evaluar makita dhr171 analisis con ficha técnica, pros/contras y alternativas en Amazon.",
+  "amazonBrandsModels": [
+    "Makita DHR171",
+    "Makita DHR202",
+    "Bosch GBH 18V-22"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón, ladrillo macizo, techo de forjado, bloque y madera/metal con adaptador",
+    "recommendedBit": "Brocas SDS-Plus de 5 a 12 mm (rango óptimo de velocidad y autonomía)",
+    "rpmAndMode": "0–680 RPM / 0–4,800 IPM; 2 modos (rotación simple + rotación con percusión)",
+    "chuckOrShank": "Portabrocas SDS-Plus fijo (1.2 Julios EPTA, motor Brushless 18V LXT)",
+    "plugMatch": "Tacos de 5, 6, 8 y 10 mm para instalaciones eléctricas, clima y pladur"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "10 min de lectura",
+  "wordCount": 1937,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Makita DHR171 (18V LXT Brushless) es un rotomartillo SDS-Plus subcompacto de 1.2 julios y apenas 2.1 kg con batería, diseñado para perforaciones en serie de 5 a 10 mm con una sola mano o en techos. No incluye modo cincelado ni sirve para brocas de gran diámetro, por lo que si necesitas picar rozas o taladrar 16–20 mm te conviene más el Makita DHR202 o el Bosch GBH 18V-22.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Makita DHR171 frente a Makita DHR202 y Bosch GBH 18V-22",
+    "headers": [
+      "Modelo",
+      "Energía de impacto / Motor",
+      "Peso con batería",
+      "Modos de trabajo",
+      "Precio orientativo (Solo cuerpo)"
+    ],
+    "rows": [
+      [
+        "Makita DHR171Z (18V LXT)",
+        "1.2 J (EPTA) / Brushless sin escobillas",
+        "2.1 – 2.8 kg (según batería)",
+        "2 modos: giro + giro con percusión (sin cincel)",
+        "140 € – 185 € / $155 – $205"
+      ],
+      [
+        "Makita DHR202Z (18V LXT)",
+        "2.0 J (EPTA) / Motor con escobillas",
+        "3.2 – 3.5 kg",
+        "3 modos: giro + percusión + cincelado",
+        "135 € – 175 € / $150 – $195"
+      ],
+      [
+        "Bosch GBH 18V-22",
+        "1.9 J (EPTA) / Brushless + KickBack Control",
+        "2.9 kg",
+        "3 modos: giro + percusión + cincelado",
+        "185 € – 240 € / $205 – $265"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Makita DHR171Z (18V LXT Brushless - Solo cuerpo)",
+      "badge": "Protagonista Analizada",
+      "bestFor": "Electricistas, instaladores de techos y montadores que buscan el mínimo peso en escalera",
+      "shankOrMount": "SDS-Plus (capacidad máx. 17 mm en hormigón)",
+      "materialScope": "Hormigón, ladrillo, bloque de cemento, piedra caliza y mampostería",
+      "powerOrSpec": "1.2 Julios / 680 RPM / 4,800 IPM / Motor sin escobillas",
+      "priceRange": "140 € – 185 € / $155 – $205",
+      "keySpecs": [
+        "Longitud total ultracompacta de 273 mm para entrar entre viguetas y falsos techos",
+        "Peso contenido de 2.1 kg con batería BL1815N (2.5–2.8 kg con 5.0 Ah)",
+        "Carcasa antivibración trasera que absorbe el retroceso en la muñeca",
+        "Luz LED integrada con pre-encendido y retardo de apagado"
+      ],
+      "pros": [
+        "Ergonomía incomparable para trabajar por encima de la cabeza con una mano",
+        "Consumo de batería muy bajo gracias al motor Brushless",
+        "Vibración reducida (9.0 m/s²) ideal para jornadas largas de tacos de 6 y 8 mm"
+      ],
+      "cons": [
+        "Carece de modo cincelado (solo giro y taladro percutor)",
+        "Con 1.2 J se queda justo en diámetros de 14–17 mm sobre hormigón muy duro"
+      ],
+      "analysis": "El Makita DHR171 es una herramienta pensada con un propósito quirúrgico: sustituir al taladro percutor pesado en el 85 % de las fijaciones de obra ligera, es decir, agujeros de 5, 6, 8 y 10 mm. Quien sube y baja de una escalera todo el día colocando bandejas de cables, guías de pladur/tablaroca, luminarias o soportes de aire acondicionado nota de inmediato la diferencia entre cargar 3.5 kg en alto o manejar los 2.5 kg equilibrados de este modelo. Su motor Brushless exprime muchísimo las baterías LXT de 3.0 o 5.0 Ah, permitiendo superar fácilmente los 80–100 taladros de 6 x 40 mm en hormigón con una sola carga. Eso sí, hay que comprarlo sabiendo exactamente lo que no es: no tiene función de martillo cincelador ni está pensado para coronas de 68 mm o brocas pasamuros de 16 mm. En concreto armado muy duro, una broca de 10 mm avanza con nobleza, pero por encima de 12 mm la cadencia cae frente a máquinas de 2 julios como el DHR202 o el Bosch GBH 18V-22. Si ya tienes un martillo pesado en la furgoneta o simplemente quieres un SDS-Plus ágil para casa y montaje fino, el DHR171 es difícil de superar.",
+      "queryES": "Makita DHR171Z 18V SDS-Plus",
+      "queryUS": "Makita XRH06Z 18V LXT Sub-Compact SDS-Plus"
+    },
+    {
+      "name": "Makita DHR202Z (18V LXT - Solo cuerpo)",
+      "badge": "Más Potencia y Cincelado",
+      "bestFor": "Quienes necesitan modo cincel para pequeñas rozas y brocas de 12 a 20 mm",
+      "shankOrMount": "SDS-Plus (capacidad máx. 20 mm en hormigón)",
+      "materialScope": "Hormigón armado, ladrillo, piedra dura y demolición ligera de azulejos",
+      "powerOrSpec": "2.0 Julios / 1,100 RPM / 4,000 IPM / 3 modos",
+      "priceRange": "135 € – 175 € / $150 – $195",
+      "keySpecs": [
+        "Selector de 3 posiciones: rotación, rotación con impacto y solo impacto (cincel)",
+        "Energía de 2.0 julios para perforar diámetros de 12 a 20 mm con solvencia",
+        "Embrague de seguridad mecánico ante bloqueo de broca",
+        "Construcción clásica muy probada con repuestos económicos"
+      ],
+      "pros": [
+        "Incluye función cincelador con bloqueo de giro en 40 ángulos",
+        "Precio similar o incluso inferior al DHR171 en ofertas",
+        "Claramente más rápido en brocas de 12, 14 y 16 mm"
+      ],
+      "cons": [
+        "Motor antiguo con escobillas de carbón (mayor consumo de batería)",
+        "Pesa casi un kilo más y es bastante más largo e incómodo en techos"
+      ],
+      "analysis": "El Makita DHR202 es el eterno rival dentro de la propia casa Makita porque cuesta prácticamente lo mismo que el DHR171 pero ofrece 2.0 julios y modo cincelado. Sin embargo, pertenece a una generación anterior con motor de escobillas y un cuerpo bastante más voluminoso. Si solo vas a tener un único rotomartillo para todo —incluyendo picar un trozo de pared o meter tacos de 14 mm—, el DHR202 es más versátil; pero para colgar techos y trabajar rápido con 6 y 8 mm, el DHR171 resulta mucho más cómodo.",
+      "queryES": "Makita DHR202Z 18V SDS-Plus",
+      "queryUS": "Makita DHR202Z 18V LXT Rotary Hammer"
+    },
+    {
+      "name": "Bosch Professional GBH 18V-22",
+      "badge": "Equilibrio Brushless 3 Modos",
+      "bestFor": "Profesionales que buscan compacidad moderna sin renunciar al cincelado ni a 1.9 J",
+      "shankOrMount": "SDS-Plus (capacidad máx. 22 mm en hormigón)",
+      "materialScope": "Hormigón armado, mampostería, piedra natural y picado ligero",
+      "powerOrSpec": "1.9 Julios / Brushless / KickBack Control / 3 modos",
+      "priceRange": "185 € – 240 € / $205 – $265",
+      "keySpecs": [
+        "Control electrónico KickBack Control que frena el motor si la broca se clava en ferralla",
+        "Sistema Vibration Control para reducir fatiga en uso diario",
+        "Compatible con módulo de aspiración acoplable GDE 18V-12",
+        "3 modos completos en un cuerpo compacto de 2.9 kg con batería"
+      ],
+      "pros": [
+        "Combina motor Brushless moderno con 1.9 J reales y modo cincel",
+        "Mayor seguridad en muñeca gracias al freno electrónico anti-retroceso",
+        "Mejor capacidad en hormigón armado de 10 a 16 mm"
+      ],
+      "cons": [
+        "Más caro y algo más pesado que el Makita DHR171",
+        "Requiere entrar en el ecosistema de baterías Bosch 18V / AMPShare"
+      ],
+      "analysis": "El Bosch GBH 18V-22 ocupa el punto intermedio moderno que Makita cubre por separado entre el DHR171 y el DHR242. Con 1.9 julios, motor sin escobillas y freno KickBack Control, supera al DHR171 en versatilidad y seguridad ante varillas de acero, aunque pagando un sobreprecio y cargando alrededor de 600 gramos extra en mano.",
+      "queryES": "Bosch GBH 18V-22 Professional",
+      "queryUS": "Bosch GBH 18V-22 rotary hammer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-y-peso-en-mano",
+      "heading": "Ergonomía subcompacta: por qué 2.1 kg cambian tu jornada",
+      "level": 2,
+      "paragraphs": [
+        "Quien no ha pasado cuatro horas seguidas taladrando techos de hormigón sobre una escalera suele fijarse únicamente en los julios de impacto de la ficha técnica. Sin embargo, en instalaciones reales de conductos, carriles de pladur, canaletas o bandejas eléctricas, el 90 % de los agujeros son de 6 u 8 mm y rara vez superan los 50 mm de profundidad.",
+        "Ahí es donde el Makita DHR171 marca diferencias claras. Con solo 273 mm de largo y un centro de gravedad muy pegado a la empuñadura, puedes manejarlo con una mano mientras sujetas el perfil o la abrazadera con la otra. La carcasa trasera incorpora un sistema de amortiguación que desacopla la empuñadura del bloque percutor, reduciendo el hormigueo en los dedos al final del día."
+      ],
+      "bullets": [
+        "Con batería de 2.0 Ah o 3.0 Ah queda ultraligero para trabajos puntuales en altura.",
+        "Con batería de 5.0 Ah mejora el equilibrio horizontal y rinde toda la mañana.",
+        "Anilla lateral compatible con gancho de cinturón o eslinga anticaídas en andamios."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Para aprovechar la ligereza del DHR171 en techos, combínalo con brocas SDS-Plus de 110 mm de largo total (en lugar de 160 mm) cuando pongas tacos de 6 x 35 mm: entrarás en huecos más estrechos y con menos flexión."
+      }
+    },
+    {
+      "id": "rendimiento-real-con-1-2-julios",
+      "heading": "Rendimiento real de 1.2 julios en hormigón y ladrillo",
+      "level": 2,
+      "paragraphs": [
+        "Los 1.2 julios EPTA del Makita DHR171 engañan a quien viene de un taladro percutor convencional de mandril (que no tiene pistón neumático real). Aunque sobre el papel parezca una cifra modesta frente a martillos de 2.4 julios, perfora un taladro de 6 x 40 mm en hormigón estándar en apenas 3 a 4 segundos, dejando atrás por completo a cualquier taladro percutor combinado a batería.",
+        "En 8 mm y 10 mm sigue manteniendo un ritmo muy digno en hormigón convencional y vuela sobre ladrillo o bloque. Donde sí se nota su límite físico es a partir de 12 mm en concreto antiguo muy duro o al intentar hacer agujeros profundos de 14–16 mm para varillas roscadas pesadas: ahí la cadencia baja y conviene pasar a un martillo mayor."
+      ]
+    },
+    {
+      "id": "dhr171-vs-dhr202-cual-elegir",
+      "heading": "Makita DHR171 frente a DHR202: la gran duda en 18V LXT",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar en Amazon, es casi inevitable dudar entre el DHR171 y el DHR202 porque ambos comparten baterías Makita 18V LXT y cuestan parecido. La decisión se resume en dos preguntas muy simples: ¿vas a cincelar alguna vez? ¿vas a usar brocas de más de 12 mm?",
+        "Si la respuesta es sí a cualquiera de las dos, elige el DHR202 (o sube al DHR242 Brushless si el presupuesto lo permite), ya que el DHR171 no tiene bloqueo de rotación para cinceles. Si tu respuesta es no porque ya tienes otro martillo más grande o porque solo haces fijaciones de tacos de 5 a 10 mm, el DHR171 es superior en motor Brushless, autonomía, tamaño y comodidad."
+      ]
+    },
+    {
+      "id": "pros-contras-y-limitaciones",
+      "heading": "Pros, contras y limitaciones que debes conocer",
+      "level": 2,
+      "paragraphs": [
+        "Además de la ausencia de modo cincelado, conviene tener en cuenta que el DHR171 no incluye embrague electrónico KickBack de parada instantánea como el Bosch GBH 18V-22, aunque su par moderado hace que un enganche en ferralla sea mucho más controlable que en un martillo de 2.8 julios.",
+        "Tampoco incluye portabrocas intercambiable rápido para brocas cilíndricas de madera o metal. Si necesitas hacer un taladro puntual en hierro o madera con él, tendrás que acoplar un adaptador de mandril SDS-Plus a 3 mordazas en modo solo giro."
+      ],
+      "bullets": [
+        "A favor: motor Brushless sin mantenimiento de escobillas, peso mínimo y excelente precio solo cuerpo.",
+        "En contra: sin modo cincel, límite práctico real en 10–12 mm en hormigón duro y sin maletín Makpac en la versión Z."
+      ]
+    },
+    {
+      "id": "baterias-y-brocas-recomendadas",
+      "heading": "Qué baterías y brocas sacan el máximo partido al DHR171",
+      "level": 2,
+      "paragraphs": [
+        "Al contar con motor sin escobillas de bajo consumo, el Makita DHR171 funciona perfectamente con baterías LXT de 3.0 Ah (BL1830B) para mantener el conjunto muy ágil, aunque la de 5.0 Ah (BL1850B) es el estándar dorado si pasas la jornada entera montando fijaciones.",
+        "En cuanto a consumibles, la mejor forma de compensar sus 1.2 julios es montar brocas SDS-Plus de buena calidad y punta afilada de 4 aristas (como Bosch SDS-Plus-5X/7X o Makita Nemesis II) en diámetros de 6 a 10 mm: requieren menos empuje manual y evitan que el pistón trabaje forzado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar el Makita DHR171 en Amazon",
+    "paragraphs": [
+      "Fíjate bien en la letra final de la referencia antes de confirmar el pedido. El código Makita DHR171Z corresponde a la máquina sola en caja de cartón, sin baterías ni cargador, ideal si ya posees otras herramientas Makita 18V LXT (es equivalente al modelo XRH06Z en el mercado norteamericano).",
+      "Si es tu primera herramienta Makita, busca el kit con dos baterías de 3.0 Ah o 5.0 Ah y cargador rápido DC18RC, o bien valora comprar la versión Z por separado junto a un pack de baterías originales LXT si encuentras mejor oferta. Evita las baterías genéricas sin marca de capacidad dudosa: en rotomartillos provocan cortes de tensión cuando la broca exige pico de corriente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Makita DHR171 sirve para picar azulejos o hacer rozas?",
+      "answer": "No. El Makita DHR171 solo dispone de dos modos de trabajo: rotación simple y rotación con percusión. No tiene selector de solo impacto con bloqueo de giro, por lo que no admite cinceles ni punteros para picar."
+    },
+    {
+      "question": "¿Cuál es el diámetro máximo real que perfora bien en hormigón?",
+      "answer": "Aunque su ficha técnica indica un máximo de 17 mm en hormigón, su zona óptima de velocidad y eficiencia está entre 5 y 10 mm, llegando a 12 mm de forma puntual. Para perforaciones habituales de 14 o 16 mm conviene un martillo de al menos 2.0 julios."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Makita DHR171Z y DHR171ZJ?",
+      "answer": "La máquina interior es exactamente la misma (solo cuerpo, sin batería ni cargador). La terminación Z viene en caja de cartón sencilla, mientras que la ZJ incluye el maletín apilable Makita Makpac con bandeja interior."
+    },
+    {
+      "question": "¿Puedo usar brocas normales de madera o metal en el DHR171?",
+      "answer": "Directamente no, porque su portabrocas es SDS-Plus fijo. Para usar brocas cilíndricas en madera o metal debes poner el selector en modo solo giro (sin percusión) y acoplar un mandril adaptador SDS-Plus de tres mordazas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rotomartillos-sds-plus",
+    "mejores-atornilladores-impacto",
+    "bosch-professional-gbh-2-26-f",
+    "makita-hr2470-martillo-ligero"
+  ]
+}

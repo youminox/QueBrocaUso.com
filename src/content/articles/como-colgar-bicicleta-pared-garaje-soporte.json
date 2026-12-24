@@ -1,0 +1,208 @@
+{
+  "id": 194,
+  "slug": "como-colgar-bicicleta-pared-garaje-soporte",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tacos-fijaciones-pared",
+  "title": "Cómo Instalar un Soporte de Bicicleta en Pared de Ladrillo o Pladur",
+  "metaDescription": "Guía paso a paso para colgar una bicicleta en pared de ladrillo, hormigón o pladur: qué broca, taco Fischer DuoPower o DuoTec, RPM y carga segura usar.",
+  "primaryKeyword": "colgar bicicleta pared tacos broca",
+  "secondaryKeywords": [
+    "fischer duopower 8x40",
+    "fischer duotec 10",
+    "tacos taquetes tarugos",
+    "tabla broca taco"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso colgar bicicleta pared tacos broca con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Fischer DuoPower 8x40",
+    "Fischer DuoTec 10"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón/concreto, ladrillo macizo, ladrillo hueco o pladur/tablaroca",
+    "recommendedBit": "Broca SDS-Plus o multimaterial 8 mm (ladrillo/hormigón) | 10 mm (DuoTec en pladur)",
+    "rpmAndMode": "800–1,200 RPM | Sin percusión en pladur y ladrillo hueco | Con percusión en hormigón",
+    "chuckOrShank": "SDS-Plus en hormigón | Portabrocas cilíndrico estándar en ladrillo y pladur",
+    "plugMatch": "Fischer DuoPower 8x40 / 10x50 en obra | Fischer DuoTec 10 o fijación a montante en pladur"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1464,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colgar una bicicleta en pared de ladrillo u hormigón, perfora con broca de 8 mm y usa tacos Fischer DuoPower 8x40 o 10x50 con tirafondos gruesos. En pladur o tablaroca, evita los tacos plásticos simples: fija el soporte directamente sobre un montante estructural o emplea tacos basculantes Fischer DuoTec 10, especialmente si el brazo ejerce palanca.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de broca, taco y carga recomendada para soportes de bicicleta",
+    "headers": [
+      "Tipo de pared",
+      "Broca y modo",
+      "Taco / fijación recomendada",
+      "Capacidad orientativa"
+    ],
+    "rows": [
+      [
+        "Hormigón / Concreto",
+        "8 mm SDS-Plus | Con percusión (1,000 RPM)",
+        "Fischer DuoPower 8x40 (tornillo 5x50)",
+        "Hasta 110 kg por punto (tracción directa)"
+      ],
+      [
+        "Ladrillo macizo",
+        "8 mm carburo | Percusión moderada",
+        "Fischer DuoPower 8x40 (tornillo 5x50)",
+        "Hasta 60–75 kg por punto"
+      ],
+      [
+        "Ladrillo hueco doble",
+        "8 mm multimaterial | SIN percusión",
+        "Fischer DuoPower 8x65 o 10x50 largo",
+        "25–35 kg por punto (repartido en 3–4 puntos)"
+      ],
+      [
+        "Pladur / Tablaroca",
+        "10 mm madera/multi | SIN percusión",
+        "Fischer DuoTec 10 basculante (o a montante)",
+        "20–40 kg por punto según placa (12.5/15 mm)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fischer DuoPower 8x40 con Tornillos (Caja de 50 uds)",
+      "badge": "Estándar en Garaje de Obra",
+      "bestFor": "Colgar ganchos verticales u horizontales en hormigón, bloque y ladrillo",
+      "shankOrMount": "Taco bimaterial 8x40 mm + tirafondo 5x50 mm",
+      "materialScope": "Hormigón, ladrillo macizo, ladrillo hueco y bloque de cemento",
+      "powerOrSpec": "Diámetro broca 8 mm · Profundidad mínima 50 mm",
+      "priceRange": "11 € – 17 € / $13 – $20",
+      "keySpecs": [
+        "Cuerpo bimaterial que expande en macizo y anuda en cámaras huecas",
+        "Incluye tornillos de cabeza avellanada o hexagonal adecuados al diámetro",
+        "Collarín fino que evita que el taco se hunda en el taladro",
+        "Aletas laterales que impiden que gire al apretar"
+      ],
+      "pros": [
+        "Sujeción muy superior a los tacos grises genéricos que suelen traer los soportes",
+        "No gira dentro de paredes de ladrillo hueco con revoque blando",
+        "Permite reaprietes sin holguras con el paso del tiempo"
+      ],
+      "cons": [
+        "En ladrillo hueco muy fino conviene pasar al formato largo 8x65 mm",
+        "No incluye broca en la caja estándar"
+      ],
+      "analysis": "Los tacos de plástico blanco o amarillo que vienen de regalo dentro de la caja de muchos soportes de bicicleta económicos son el motivo principal de caídas en el garaje. Sustituirlos desde el minuto uno por unos Fischer DuoPower 8x40 (o 10x50 si el soporte tiene brazos largos horizontales) multiplica la seguridad. En hormigón y ladrillo macizo ofrecen una expansión limpia y firme; en ladrillo hueco o bloque de garaje se pliegan formando un nudo interno que soporta sin ceder las sacudidas diarias al colgar y descolgar la bici.",
+      "queryES": "Fischer DuoPower 8x40 con tornillos",
+      "queryUS": "Fischer DuoPower 8x40 anchors"
+    },
+    {
+      "name": "Fischer DuoTec 10 Taco Basculante Nylon",
+      "badge": "Seguridad en Pladur / Tablaroca",
+      "bestFor": "Soportes verticales de rueda en paredes de cartón-yeso donde no coincide un montante",
+      "shankOrMount": "Taco basculante de nailon reforzado con fibra de vidrio",
+      "materialScope": "Pladur / tablaroca simple o doble, tableros de madera y techos huecos",
+      "powerOrSpec": "Diámetro broca 10 mm · Admite tornillos de 4.5–5 mm o varilla M5",
+      "priceRange": "12 € – 19 € / $14 – $22",
+      "keySpecs": [
+        "Elemento basculante bimedia que reparte la carga tras la placa de yeso",
+        "Manguito gris de refuerzo que protege el borde del agujero",
+        "Tira dentada para ajustar al espesor exacto de la pared y cortar el sobrante",
+        "Funciona también como taco de expansión si tropieza con macizo"
+      ],
+      "pros": [
+        "Mucho más resistente a la extracción que un taco de plástico en espiral",
+        "Requiere un agujero compacto de 10 mm frente a los paraguas metálicos grandes",
+        "Permite desmontar y volver a atornillar el soporte sin perder la pieza trasera"
+      ],
+      "cons": [
+        "Exige un hueco libre de al menos 40 mm detrás de la placa",
+        "En soportes horizontales de brazo largo con bicis eléctricas (>22 kg) es mejor atornillar sobre listón fijado a montantes"
+      ],
+      "analysis": "Colgar una bicicleta de 12 a 16 kg en una pared de pladur exige anclajes que trabajen por detrás de la placa sin desgarrar el cartón-yeso. El Fischer DuoTec 10 utiliza un brazo basculante de nailon reforzado con fibra de vidrio que se cruza en el interior de la cámara y apoya con suavidad sobre una superficie amplia. Su casquillo exterior impide que el tornillo corte el yeso al colgar la bici día tras día. Es la opción más fiable cuando debes fijar un gancho vertical de rueda delantera directamente sobre placa simple.",
+      "queryES": "Fischer DuoTec 10 pladur",
+      "queryUS": "Fischer DuoTec 10 toggle anchor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-bicicleta-efecto-palanca",
+      "heading": "1. Evalúa el peso real de tu bici y el efecto palanca del soporte",
+      "level": 2,
+      "paragraphs": [
+        "No ejerce la misma fuerza sobre la pared un gancho vertical que cuelga la bicicleta por la rueda delantera (donde el peso tira casi paralelo hacia abajo, en cizalladura) que un soporte horizontal de brazos extensibles donde el cuadro queda separado 35 cm del muro.",
+        "En un soporte horizontal largo, el brazo actúa como una palanca que multiplica la fuerza de extracción sobre los tornillos superiores. Si tienes una bicicleta eléctrica (e-bike) de 22 a 26 kg, evita los ganchos de dos tornillos y elige soportes de placa ancha con al menos cuatro puntos de anclaje bien separados."
+      ],
+      "bullets": [
+        "Gancho vertical de rueda: carga principalmente a cizalladura (más fácil de soportar).",
+        "Soporte horizontal de cuadro o pedal: fuerte tracción en los tornillos superiores."
+      ]
+    },
+    {
+      "id": "preparacion-pared-y-medidas",
+      "heading": "2. Mide la altura útil y localiza montantes o cables",
+      "level": 2,
+      "paragraphs": [
+        "Antes de marcar con lápiz, presenta la bicicleta contra la pared en la posición deseada. En ganchos verticales de rueda, la cubierta trasera suele quedar apoyada sobre una pequeña pletina inferior para no manchar la pintura de goma. Calcula esa altura para que no tropiece con el rodapié o zócalo.",
+        "Si la pared es de pladur, busca los perfiles metálicos o de madera verticales (normalmente cada 40 o 60 cm) con un detector o imán potente. Si puedes fijar una tabla de madera maciza de 18–20 mm atornillada a dos montantes y sobre ella instalar el soporte de la bici, tendrás una fijación indestructible incluso para bicicletas eléctricas."
+      ]
+    },
+    {
+      "id": "perforacion-ladrillo-hormigon-vs-pladur",
+      "heading": "3. Perforación paso a paso según el material del garaje",
+      "level": 2,
+      "paragraphs": [
+        "En pared de hormigón o ladrillo macizo, marca los orificios con nivel de burbuja y taladra con broca de 8 mm activando la percusión. Haz el agujero unos 10 mm más profundo que el largo del taco (por ejemplo, 50 mm para un DuoPower 8x40) y aspira o sopla bien el polvo del interior antes de meter el taco con unos golpes suaves de martillo.",
+        "En ladrillo hueco y pladur, desactiva por completo la percusión para no destrozar el tabique. En ladrillo hueco usa una broca multimaterial afilada de 8 mm y tacos largos; en pladur usa broca de 10 mm si montas Fischer DuoTec 10, introduce el basculante plegado, tira del vástago para que asiente por detrás y encaja el collarín a ras de la placa."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Tira siempre los tacos genéricos que vienen en la bolsa del soporte barato. Suelen ser de polipropileno rígido que se agrieta o patina en el agujero al primer apretón."
+      }
+    },
+    {
+      "id": "apriete-final-prueba-carga",
+      "heading": "4. Apriete controlado y comprobación de seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Aprieta los tirafondos con llave fija o vaso hexagonal (si traen cabeza de 10 o 13 mm) o con atornillador regulando el embrague para no pasar de rosca el taco. En tacos bimateriales y basculantes notarás un tope firme claro cuando el cuerpo ha expandido o anudado por detrás.",
+        "Antes de soltar tu bicicleta, haz una prueba sencilla colgando tu propio peso con las manos progresivamente sobre el soporte durante unos segundos (o tirando hacia abajo y hacia fuera con firmeza). Si no cruje ni cede ni un milímetro, la instalación está lista."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de tornillería y accesorios que marcan la diferencia",
+    "paragraphs": [
+      "Utiliza siempre arandelas anchas entre la cabeza del tirafondo y la chapa del soporte si los agujeros de la pletina son alargados; así repartes la presión y evitas que el tornillo se escurra. Para tirafondos de 5 mm o 6 mm, los tacos de diámetro 8 mm y 10 mm ofrecen el margen óptimo de expansión.",
+      "Si el soporte queda en un garaje comunitario húmedo, elige tornillería de acero inoxidable A2 o bicromatada de calidad para que el óxido no debilite la fijación con los años."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo colgar una bicicleta eléctrica de 24 kg en pladur sin montante?",
+      "answer": "En un soporte vertical de rueda con dos o tres tacos Fischer DuoTec 10 bien separados sobre placa de 12,5 o 15 mm es viable, pero en un soporte horizontal de brazo largo no es recomendable. Para una e-bike en brazo horizontal, atornilla un listón de madera entre dos montantes estructurales."
+    },
+    {
+      "question": "¿Qué broca necesito exactamente para el taco Fischer DuoPower 8x40?",
+      "answer": "Necesitas una broca de 8 mm de diámetro exacto, perforando a una profundidad mínima de 50 mm para que la punta del tornillo (normalmente de 5x50 mm) pueda sobresalir por el extremo del taco y completar la expansión."
+    },
+    {
+      "question": "¿Por qué el taco da vueltas al atornillar en mi pared de ladrillo?",
+      "answer": "Ocurre cuando la pared es de ladrillo hueco y se ha usado percusión al taladrar, dejando el agujero ovalado y más ancho de 8 mm, o cuando el tornillo es demasiado fino. Cambia a un taco más largo (8x65 o 10x50) o aplica taco químico con tamiz si el agujero quedó muy deteriorado."
+    },
+    {
+      "question": "¿Es mejor un soporte vertical que cuelga de la llanta o uno horizontal del cuadro?",
+      "answer": "El vertical ocupa menos espacio lateral y carga menos los tornillos por palanca, aunque requiere levantar la bici hasta la altura del gancho y evitar golpes en llantas de carbono ligeras. El horizontal exige pared más firme pero resulta cómodo para cuadros rígidos."
+    }
+  ],
+  "relatedSlugs": [
+    "fischer-duopower-tacos-bimaterial",
+    "mejores-tacos-pared-cargas-pesadas",
+    "mejores-tacos-pladur-tablaroca",
+    "mejores-tacos-fischer-guia-completa"
+  ]
+}

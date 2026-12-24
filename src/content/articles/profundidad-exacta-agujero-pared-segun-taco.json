@@ -1,0 +1,230 @@
+{
+  "id": 286,
+  "slug": "profundidad-exacta-agujero-pared-segun-taco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-hormigon-pared",
+  "title": "Cuánta Profundidad Debe Tener el Agujero Respecto al Taco",
+  "metaDescription": "Aprende cuánta profundidad debe tener el agujero según el largo del taco, qué broca usar, RPM recomendadas y cómo calcular la longitud exacta del tornillo.",
+  "primaryKeyword": "profundidad agujero pared segun taco",
+  "secondaryKeywords": [
+    "fischer duopower",
+    "bosch gsb 18v-55",
+    "broca concreto",
+    "taladrar pared"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso profundidad agujero pared segun taco con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Fischer DuoPower",
+    "Bosch GSB 18V-55"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Ladrillo macizo, ladrillo hueco, hormigón y tabique interior",
+    "recommendedBit": "Broca widia o multimaterial del mismo diámetro que el taco",
+    "rpmAndMode": "1.000-1.500 RPM con percusión en macizo/hormigón; sin percusión en hueco",
+    "chuckOrShank": "Portabrocas 13 mm o SDS-Plus en hormigón armado",
+    "plugMatch": "Profundidad = Largo del taco + 10 mm extra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "8 min de lectura",
+  "wordCount": 1532,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El agujero en la pared debe tener entre 5 y 10 mm más de profundidad que la longitud total del taco, y el mismo diámetro exacto que indica el fabricante. Este margen adicional deja espacio para el polvo residual y permite que el tornillo atraviese el extremo del taco para lograr una expansión completa sin que la cabeza sobresalga.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de profundidad de taladrado y tornillo según medida del taco",
+    "headers": [
+      "Taco (Diámetro x Largo)",
+      "Broca exacta",
+      "Profundidad mínima del agujero",
+      "Largo de tornillo (espesor pieza 10 mm)"
+    ],
+    "rows": [
+      [
+        "5 x 25 mm",
+        "5 mm",
+        "35 mm",
+        "35 – 40 mm"
+      ],
+      [
+        "6 x 30 mm",
+        "6 mm",
+        "40 mm",
+        "40 – 45 mm"
+      ],
+      [
+        "6 x 50 mm (largo)",
+        "6 mm",
+        "60 mm",
+        "60 – 65 mm"
+      ],
+      [
+        "8 x 40 mm",
+        "8 mm",
+        "50 mm",
+        "50 – 55 mm"
+      ],
+      [
+        "10 x 50 mm",
+        "10 mm",
+        "60 mm",
+        "65 – 70 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fischer DuoPower (Caja Surtida de Tacos Bimateriales)",
+      "badge": "Estándar de Referencia",
+      "bestFor": "Cualquier pared doméstica (ladrillo macizo, hueco, concreto y pladur)",
+      "shankOrMount": "Tacos de 5, 6, 8 y 10 mm con borde antideslizante",
+      "materialScope": "Hormigón, ladrillo macizo, bloque hueco, piedra natural y cartón yeso",
+      "powerOrSpec": "Doble componente nailon gris/rojo: expande, pliega o anuda según el hueco",
+      "priceRange": "12 € – 22 € / $14 – $24",
+      "keySpecs": [
+        "Collarín estrecho que impide que el taco se cuele dentro del muro",
+        "Aletas antirrotación para que no gire al atornillar",
+        "Disponible en versión estándar y versión larga (6x50, 8x65 mm)",
+        "Indica en la caja diámetro, profundidad mínima y grosor de tornillo"
+      ],
+      "pros": [
+        "Adapta su agarre automáticamente tanto en pared maciza como en cámara hueca",
+        "Tacto de apriete muy claro al llegar al tope final",
+        "Menor riesgo de que gire loco respecto a tacos genéricos de PVC"
+      ],
+      "cons": [
+        "Más caro por unidad que los tacos básicos de nailon liso",
+        "En cargas dinámicas muy pesadas sobre hormigón sigue siendo mejor un anclaje metálico"
+      ],
+      "analysis": "Cuando dudas de si detrás del yeso hay ladrillo hueco, macizo o una cámara de aire, el Fischer DuoPower elimina las conjeturas. Su cuerpo bimaterial combina nailon gris rígido para transmitir fuerza y un componente rojo flexible que expande en macizo o se pliega formando un nudo en paredes huecas. Además, Fischer imprime directamente en la caja la profundidad exacta de perforación (por ejemplo, 40 mm para un 6x30 mm) y el rango de diámetro del tornillo, lo que evita errores de cálculo.",
+      "queryES": "Fischer DuoPower caja surtida tacos",
+      "queryUS": "Fischer DuoPower wall plugs assortment"
+    },
+    {
+      "name": "Bosch GSB 18V-55 Taladro Percutor a Batería",
+      "badge": "Control de Profundidad",
+      "bestFor": "Perforación precisa en pared doméstica con tope o marca en broca",
+      "shankOrMount": "Portabrocas metálico 13 mm con empuñadura auxiliar compatible",
+      "materialScope": "Ladrillo, mortero, hormigón ligero, madera y metal",
+      "powerOrSpec": "55 Nm, 2 velocidades (0-460 / 0-1.800 RPM), 27.000 IPM",
+      "priceRange": "135 € – 175 € / $145 – $190",
+      "keySpecs": [
+        "Control electrónico del gatillo para perforar sin pasarse",
+        "Portabrocas metálico de sujeción firme",
+        "Luz LED enfocada sobre el punto de perforación",
+        "Modo rotación pura para ladrillo hueco y percusión para macizo"
+      ],
+      "pros": [
+        "Muy fácil de detener al milímetro al llegar a la marca de cinta",
+        "Permite desactivar la percusión en tabiques finos para no romper la cara trasera",
+        "Suficiente par para introducir tornillos largos de 6x60 mm tras colocar el taco"
+      ],
+      "cons": [
+        "En hormigón vibrado antiguo conviene usar rotomartillo SDS-Plus",
+        "No incluye tope de profundidad físico de serie en todos los packs"
+      ],
+      "analysis": "Medir la profundidad no sirve de nada si el taladro entra desbocado o con vibración excesiva. El Bosch GSB 18V-55 facilita clavar la medida porque su gatillo dosifica las revoluciones desde cero, permitiendo avanzar suave en ladrillo hueco o yeso y activar la percusión solo cuando encuentras material duro.",
+      "queryES": "Bosch GSB 18V-55 taladro percutor",
+      "queryUS": "Bosch GSB18V-55 hammer drill"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-oro-profundidad",
+      "heading": "La regla exacta: largo del taco más 10 mm",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes miden el taco contra la broca y taladran exactamente esa misma distancia. El problema aparece al instante: aunque aspires el agujero, siempre quedan unos milímetros de polvillo en el fondo y la punta de la broca tiene forma cónica, no plana. Resultado: el taco sobresale 3 o 4 mm de la pared.",
+        "La regla práctica en obra y bricolaje es sumar entre 5 y 10 mm al largo total del taco. Si instalas un taco de 6 x 30 mm, perfora a 40 mm. Si usas un taco de 8 x 40 mm, baja hasta los 50 mm. Ese hueco libre permite además que la punta del tornillo asome por detrás del taco y abra por completo las aletas de expansión."
+      ],
+      "bullets": [
+        "Taco de 5 x 25 mm: perforar a 35 mm.",
+        "Taco de 6 x 30 mm: perforar a 40 mm.",
+        "Taco de 8 x 40 mm: perforar a 50 mm.",
+        "Taco de 10 x 50 mm: perforar a 60 mm."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "En paredes con capa gruesa de yeso o enlucido (10-15 mm), ese recubrimiento no aguanta peso. En esos casos usa tacos largos (como 6x50 o 8x65 mm) y perfora hasta atravesar el yeso y anclar dentro del ladrillo."
+      }
+    },
+    {
+      "id": "como-medir-sin-tope-profundidad",
+      "heading": "Cómo controlar la profundidad exacta en la broca paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si tu taladro incluye varilla de tope de profundidad en la empuñadura lateral, ajústala midiendo con un metro desde la punta de la broca. Si no tienes tope físico, el método más fiable y rápido sigue siendo la cinta de carrocero o cinta aislante.",
+        "Coloca el taco al lado de la broca alineando su cabeza con la punta de carburo, añade 10 mm hacia atrás y rodea la broca con una vuelta de cinta dejando una pequeña banderita. Cuando la cinta roce la pared y empiece a barrer el polvo en círculo, detén el taladro."
+      ],
+      "bullets": [
+        "Paso 1: Mide el taco + 10 mm desde la punta de la broca y pega la cinta.",
+        "Paso 2: Taladra perpendicularmente sin forzar la máquina.",
+        "Paso 3: Aspira o sopla el orificio con una pera de aire antes de introducir el taco.",
+        "Paso 4: Empuja el taco con la mano o con golpes suaves de martillo hasta que el collarín quede a ras."
+      ]
+    },
+    {
+      "id": "calculo-largo-tornillo",
+      "heading": "No olvides el largo del tornillo: la segunda mitad del anclaje",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve clavar la profundidad del agujero si luego metes un tornillo demasiado corto. Para que un taco trabaje al 100% de su capacidad de carga, el tornillo debe recorrer todo el interior del taco y asomar al menos su propio diámetro por el extremo posterior.",
+        "La fórmula es sencilla: Longitud del tornillo = Largo del taco + Espesor de la pieza a fijar + 5 mm (o el diámetro del tornillo). Por ejemplo, si fijas una escuadra metálica de 5 mm de grosor con un taco de 8 x 40 mm, necesitas un tornillo de 8 + 40 + 5 = al menos 50 o 55 mm de largo."
+      ],
+      "bullets": [
+        "Tornillo demasiado corto: solo expande la boca del taco y puede arrancarse con peso.",
+        "Tornillo demasiado largo: choca con el fondo del agujero antes de apretar el soporte y puede doblarse o romper la cabeza."
+      ]
+    },
+    {
+      "id": "pared-hueca-vs-maciza",
+      "heading": "Qué cambia en ladrillo hueco o tablaroca (pladur)",
+      "level": 2,
+      "paragraphs": [
+        "En un tabique de ladrillo hueco doble o sencillo, cuando la broca atraviesa la primera pared del ladrillo (de unos 10-15 mm) entra en una cámara vacía. En ese momento notarás que la broca avanza de golpe sin resistencia. No sigas empujando hacia el fondo sin control o podrías perforar la pared de la habitación contigua.",
+        "En pladur (cartón yeso) de 12,5 o 15 mm de espesor, la profundidad la marca el hueco tras la placa. Aquí necesitas al menos 35-45 mm de espacio libre detrás del tablero para que un taco de vuelco, paraguas o bimaterial pueda abrirse o anudarse sin chocar con el aislamiento o el muro trasero."
+      ],
+      "bullets": [
+        "En ladrillo hueco taladra sin percusión para evitar que se desprenda un trozo grande por la cara interior.",
+        "Si encuentras madera o perfil metálico detrás del pladur, cambia a tornillo directo para madera o chapa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con el diámetro y el taco en cada pared",
+    "paragraphs": [
+      "Respeta siempre la correspondencia exacta de diámetros: taco de 6 mm con broca de 6 mm. Si usas una broca desgastada o de 6,5 mm, el taco entrará flojo y perderá toda su fuerza de tracción.",
+      "Para cargas ligeras (cuadros, regletas, percheros) basta con tacos de 5 o 6 mm. Para muebles de cocina, soportes de televisor o estanterías con libros, sube a tacos de 8 x 40 mm o 10 x 50 mm con tornillos tirafondos de 5 o 6 mm de grosor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué pasa si hago el agujero demasiado profundo en la pared?",
+      "answer": "En ladrillo macizo o concreto no pasa nada grave mientras no hayas atravesado una tubería o salido al otro lado del tabique; el taco quedará sujeto por el collarín en la boca del agujero. Sin embargo, si usas un taco sin collarín, podría colarse hacia el fondo al empujarlo."
+    },
+    {
+      "question": "¿Qué hago si el taco no entra del todo y sobresale 5 mm?",
+      "answer": "No lo cortes con cúter ni lo machaques a martillazos porque deformarás la entrada del tornillo. Sácalo con un tornillo roscado dos vueltas y unos alicates, limpia el polvo del fondo y profundiza esos 5-10 mm extra con la broca."
+    },
+    {
+      "question": "¿Qué grosor de tornillo lleva un taco de 6 mm y uno de 8 mm?",
+      "answer": "Como norma general, un taco de 6 mm admite tornillos de 4 a 4,5 mm de diámetro, y un taco de 8 mm trabaja perfecto con tornillos de 5 a 6 mm de diámetro. Usar un tornillo muy fino impide que el taco expanda."
+    },
+    {
+      "question": "¿Se puede usar la misma broca de 6 mm si la pared tiene azulejo delante del ladrillo?",
+      "answer": "Puedes usar una broca multimaterial de 6 mm sin percusión hasta atravesar el azulejo y luego activar la percusión en el ladrillo, o empezar con broca de cerámica de 6 mm y terminar la profundidad con broca de widia de 6 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-hormigon-armado-sds-plus",
+    "bosch-expert-cyl-9-multiconstruction",
+    "mejores-brocas-multimaterial-pared-madera-metal",
+    "bosch-expert-sds-plus-7x"
+  ]
+}

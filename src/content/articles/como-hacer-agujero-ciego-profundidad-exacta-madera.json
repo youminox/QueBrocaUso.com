@@ -1,0 +1,206 @@
+{
+  "id": 228,
+  "slug": "como-hacer-agujero-ciego-profundidad-exacta-madera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-madera-coronas",
+  "title": "Cómo Hacer Agujeros Ciegos con Tope de Profundidad Exacto",
+  "metaDescription": "Guía paso a paso: cómo hacer agujeros ciegos con tope de profundidad exacto. Broca exacta, diámetro, RPM, modo de percusión, errores a evitar y accesorios clave.",
+  "primaryKeyword": "como hacer agujeros ciegos profundidad madera",
+  "secondaryKeywords": [
+    "wolfcraft topes profundidad",
+    "cmt forstner",
+    "carpinteria bricolaje",
+    "corte limpio madera"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como hacer agujeros ciegos profundidad madera con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Wolfcraft Topes Profundidad",
+    "CMT Forstner"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Madera maciza, contrachapado, melamina y tablero MDF",
+    "recommendedBit": "Broca de madera 3 puntas (3–12 mm) o broca Forstner (15–35 mm)",
+    "rpmAndMode": "1,000–1,800 RPM (broca 3 puntas) / 400–800 RPM (Forstner), sin percusión",
+    "chuckOrShank": "Portabrocas cilíndrico 10/13 mm o taladro de columna",
+    "plugMatch": "Espigas/tubillones de madera, excéntricas Minifix o cazoletas de bisagra 35 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1510,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un agujero ciego con profundidad exacta en madera sin atravesar el tablero, utiliza una broca de 3 puntas o una broca Forstner junto con un anillo tope de profundidad metálico fijado con llave Allen (o la regla de tope del taladro de columna). Trabaja siempre sin percusión, ajusta las RPM según el diámetro y descuenta la altura de la punta centradora al medir.",
+  "comparisonTable": {
+    "caption": "Guía de RPM y broca recomendada para agujeros ciegos en madera según diámetro",
+    "headers": [
+      "Diámetro y aplicación",
+      "Tipo de broca ideal",
+      "RPM madera blanda / MDF",
+      "RPM madera dura (roble/haya)"
+    ],
+    "rows": [
+      [
+        "6 – 8 – 10 mm (espigas / tubillones)",
+        "Broca de 3 puntas HSS o CrV",
+        "1,500 – 2,000 RPM",
+        "1,000 – 1,400 RPM"
+      ],
+      [
+        "15 mm (excéntricas Minifix)",
+        "Broca Forstner 15 mm",
+        "800 – 1,100 RPM",
+        "500 – 750 RPM"
+      ],
+      [
+        "20 – 26 mm (cazoletas pequeñas / imanes)",
+        "Broca Forstner",
+        "600 – 900 RPM",
+        "400 – 600 RPM"
+      ],
+      [
+        "35 mm (bisagras de cazoleta cocina)",
+        "Broca Forstner con corte periférico",
+        "450 – 650 RPM",
+        "300 – 450 RPM"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft Topes Profundidad",
+      "badge": "Accesorio Imprescindible",
+      "bestFor": "Limitar con exactitud la penetración de brocas cilíndricas de 6, 8 y 10 mm",
+      "shankOrMount": "Anillos ajustables sobre brocas de 6, 8 y 10 mm",
+      "materialScope": "Madera maciza, tablero aglomerado, MDF y melamina",
+      "powerOrSpec": "Set de 3 anillos de acero con tornillo prisionero Allen",
+      "priceRange": "7 € – 12 € / $8 – $14",
+      "keySpecs": [
+        "Incluye topes para brocas de 6 mm, 8 mm y 10 mm",
+        "Fijación firme mediante tornillo prisionero y llave hexagonal",
+        "Evita el desplazamiento accidental que sufre la cinta adhesiva",
+        "Permite repetir decenas de taladros con idéntica profundidad"
+      ],
+      "pros": [
+        "Precisión milimétrica en ensamblajes con espigas y tubillones",
+        "Barato, reutilizable de por vida y compatible con cualquier broca estándar",
+        "Detiene el avance de forma física en cuanto el anillo toca la madera"
+      ],
+      "cons": [
+        "Si aprietas demasiado fuerte sobre el filo de la hélice puede mellar ligeramente el borde",
+        "Requiere proteger la madera blanda con una arandela fina si quieres cero marcas superficiales"
+      ],
+      "analysis": "Marcar la broca con cinta de carrocero funciona para un agujero puntual, pero en ensamblajes con espigas o herrajes de mueble basta un descuido de dos milímetros para atravesar una puerta de melamina de 16 mm. El juego de topes de profundidad Wolfcraft (6, 8 y 10 mm) soluciona este problema con tres anillos de acero macizo que abrazan la broca y se bloquean con un prisionero Allen. Una vez ajustada la distancia desde el hombro de corte hasta el anillo, puedes taladrar en serie con total confianza sabiendo que la broca se detendrá físicamente al llegar a la cota exacta. Para evitar que el anillo metálico gire al tocar el tablero y deje un círculo brillante en maderas blandas o chapas delicadas, un truco sencillo es interponer una arandela de plástico o detener la máquina justo al sentir el contacto del tope.",
+      "queryES": "Wolfcraft topes profundidad brocas madera",
+      "queryUS": "Wolfcraft drill depth stop set"
+    },
+    {
+      "name": "CMT Forstner",
+      "badge": "Corte Limpio de Fondo Plano",
+      "bestFor": "Cazoletas de bisagra de 35 mm, alojamientos de imanes y ensambles ocultos de fondo plano",
+      "shankOrMount": "Vástago cilíndrico de 8 mm o 10 mm",
+      "materialScope": "Madera maciza, contrachapado, melamina y maderas exóticas",
+      "powerOrSpec": "Acero especial con punta de centrado y 2 cortadores periféricos",
+      "priceRange": "14 € – 30 € (según diámetro) / $16 – $34",
+      "keySpecs": [
+        "Fondo completamente plano con mínima huella de punta centradora",
+        "Borde cortante continuo o dentado que evita astillar la entrada",
+        "Acero aleado de alta resistencia térmica",
+        "Disponible en diámetros de 10 mm hasta 50 mm"
+      ],
+      "pros": [
+        "Deja paredes cilíndricas limpias y un fondo plano perfecto",
+        "No empuja la fibra hacia fuera como las brocas de pala planas",
+        "Permite hacer incluso agujeros solapados o en ángulo con soporte fijo"
+      ],
+      "cons": [
+        "Exige trabajar a bajas revoluciones (400–650 RPM) para no destemplar el filo",
+        "En diámetros de 35 mm es muy recomendable usar soporte vertical o taladro de columna"
+      ],
+      "analysis": "Cuando el agujero ciego supera los 12 mm de diámetro —por ejemplo, para embutir una bisagra de cazoleta de 35 mm, una excéntrica de 15 mm o un imán de neodimio— las brocas helicoidales normales quedan descartadas y las brocas de pala atraviesan el tablero por culpa de su larga punta de lanza. La broca CMT Forstner está diseñada específicamente para este tipo de vaciados: su corona exterior corta primero las fibras perimetrales dibujando un círculo nítido sin desportillar la melamina, mientras los dos filos planos interiores rebajan el fondo de manera uniforme. Su punta centradora es muy corta, lo que te permite apurar un agujero de 12.5 mm de profundidad en un tablero de apenas 16 mm sin asomar por la cara vista.",
+      "queryES": "CMT broca Forstner madera",
+      "queryUS": "CMT Forstner bit wood"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medir-descontando-punta-centradora",
+      "heading": "1. Cómo medir la profundidad real (el error de la punta centradora)",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno al ajustar un tope de profundidad en madera es medir desde la punta de centrado de la broca en lugar de medir desde el hombro de corte (o viceversa). Una broca de 3 puntas estándar tiene una aguja central que sobresale entre 2 y 3 mm respecto a los filos laterales; en una broca Forstner de 35 mm esa punta mide unos 2 mm, pero en una broca de pala supera los 8 mm.",
+        "Si estás perforando un tablero de 16 mm para una bisagra de cazoleta que pide 12.5 mm de profundidad de alojamiento, debes medir los 12.5 mm desde el filo plano de la fresa hasta el anillo tope, comprobando antes que la punta centradora de 2 mm suma 14.5 mm totales y no perforará los 16 mm del tablero."
+      ],
+      "bullets": [
+        "Para calcular el margen de seguridad: Profundidad del herraje + altura de la punta centradora < Espesor del tablero.",
+        "Deja siempre un mínimo de 2 mm de madera sana bajo la punta centradora."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Antes de taladrar la pieza definitiva del mueble, haz siempre un agujero de prueba en un retal del mismo espesor y prueba dentro el tubillón o la bisagra. Comprobarás al tacto si la cazoleta queda perfectamente enrasada sin peligro para la cara vista."
+      }
+    },
+    {
+      "id": "metodos-controlar-profundidad",
+      "heading": "2. Tres métodos fiables para clavar la profundidad exacta",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo de la herramienta que tengas en el taller, puedes controlar la profundidad de tres maneras con distintos grados de precisión:",
+        "El anillo tope mecánico (como los Wolfcraft) es el sistema más fiable para taladro manual con brocas de 6 a 12 mm. El tope físico de un taladro de columna o soporte vertical es el estándar profesional cuando usas brocas Forstner de 15 a 35 mm, porque además garantiza los 90° perfectos respecto al tablero. Por último, la varilla de profundidad lateral del taladro solo sirve para aproximaciones en pared, ya que en madera tiende a flexar o resbalar."
+      ],
+      "bullets": [
+        "Anillo metálico con prisionero Allen: precisión de ±0.5 mm en taladro de mano.",
+        "Tope roscado de taladro de columna: precisión de ±0.2 mm y perpendicularidad total.",
+        "Casquillo de madera improvisado sobre la broca: útil si no tienes anillo tope comercial."
+      ]
+    },
+    {
+      "id": "rpm-evacuacion-viruta-y-quemado",
+      "heading": "3. Velocidad, evacuación de viruta y cómo evitar quemar la madera",
+      "level": 2,
+      "paragraphs": [
+        "Un agujero ciego no tiene salida inferior para el serrín. Si taladras de un tirón a 2,000 RPM con una broca Forstner o en maderas resinosas y duras como el roble o el cerezo, la viruta se comprime contra las paredes, la fricción dispara la temperatura y la broca acaba azulada y sin filo en tres agujeros.",
+        "Ajusta el taladro en primera marcha (velocidad lenta), aplica presión firme y realiza pausas cortas cada 4 o 5 mm de avance sacando un poco la broca para vaciar las virutas acumuladas. Así mantienes el filo frío y el fondo del agujero queda limpio sin marcas negras de quemadura."
+      ]
+    },
+    {
+      "id": "errores-en-tablero-y-melamina",
+      "heading": "4. Errores frecuentes al hacer agujeros ciegos en melamina y macizo",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual es iniciar el taladro inclinado. En un agujero ciego de 12 mm, una inclinación de apenas 5 grados hace que un lado del borde quede hundido mientras el opuesto asoma, o peor aún, que una esquina de la broca Forstner asome por la cara exterior.",
+        "Otro descuido frecuente es no fijar la pieza con sargentos. Si sujetas un listón estrecho con la mano y la broca muerde una veta dura, la pieza puede girar de golpe y estropear el taladro. Inmoviliza siempre el tablero sobre un mártir de madera antes de pulsar el gatillo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no debo usar una broca de pala plana para agujeros ciegos en puertas?",
+      "answer": "Las brocas de pala tienen una punta de lanza triangular muy larga (de 8 a 12 mm) pensada para centrar en agujeros pasantes. En una puerta o tablero de 16 a 19 mm, esa punta atravesará la cara exterior mucho antes de que las palas planas alcancen la profundidad necesaria para una bisagra."
+    },
+    {
+      "question": "¿Puedo usar cinta aislante o de carrocero como tope de profundidad?",
+      "answer": "Sirve únicamente para una emergencia o un agujero poco crítico, porque la cinta solo es una referencia visual y no frena la broca físicamente. Además, el serrín al girar suele despegarla o desplazarla varios milímetros hacia arriba sin que lo notes."
+    },
+    {
+      "question": "¿Qué broca necesito para hacer los agujeros de las bisagras de cocina?",
+      "answer": "La inmensa mayoría de bisagras de cazoleta ocultas estándar utilizan un diámetro de 35 mm y una profundidad de entre 12 y 13 mm. La herramienta exacta es una broca Forstner de 35 mm utilizada a bajas revoluciones (450–600 RPM), idealmente con soporte vertical."
+    },
+    {
+      "question": "¿Cómo evito que la broca se desvíe al empezar en una veta dura de pino o roble?",
+      "answer": "Marca primero el centro exacto con un punzón o lezna de carpintero para crear una pequeña huella cónica. Coloca la punta de centrado de la broca dentro de esa marca, verifica la verticalidad desde dos ángulos distintos y arranca suavemente a bajas RPM."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletines-brocas-puntas-completos",
+    "mejores-brocas-madera-carpinteria",
+    "mejores-coronas-perforadoras-bimetalicas-diamante",
+    "mejores-brocas-dewalt-extreme-toughcase"
+  ]
+}

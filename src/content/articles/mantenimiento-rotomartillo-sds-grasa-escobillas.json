@@ -1,0 +1,233 @@
+{
+  "id": 170,
+  "slug": "mantenimiento-rotomartillo-sds-grasa-escobillas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rotomartillos-impacto",
+  "title": "Mantenimiento Preventivo de un Rotomartillo SDS-Plus para Obra",
+  "metaDescription": "Guía paso a paso para el mantenimiento preventivo de un rotomartillo SDS-Plus: engrase de vástago, revisión de escobillas, limpieza del portabrocas y averías.",
+  "primaryKeyword": "mantenimiento rotomartillo sds plus",
+  "secondaryKeywords": [
+    "bosch gbh 2-26 f",
+    "makita hr2470",
+    "martillo perforador sds",
+    "julios impacto"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso mantenimiento rotomartillo sds plus con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch GBH 2-26 F",
+    "Makita HR2470"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Portabrocas SDS-Plus, mecanismo neumático y colector",
+    "recommendedBit": "Vástago SDS-Plus limpio con grasa de litio o grafito",
+    "rpmAndMode": "0–900 RPM en prueba sin carga; modo rotación y percusión",
+    "chuckOrShank": "Anclaje SDS-Plus (10 mm) con casquillo de goma antipolvo",
+    "plugMatch": "No aplica (mantenimiento de máquina y portaherramientas)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1656,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mantenimiento de un rotomartillo SDS-Plus exige limpiar y aplicar grasa específica en el vástago de cada broca tras cada jornada, revisar las escobillas de carbón cada 80 a 120 horas de uso, sopletear las rejillas de ventilación y comprobar la estanqueidad del retén antipolvo. Un martillo seco pierde julios de impacto y gripa el casquillo en pocas semanas.",
+  "comparisonTable": {
+    "caption": "Intervalos de mantenimiento preventivo para rotomartillos SDS-Plus de 2 a 3 julios",
+    "headers": [
+      "Componente",
+      "Frecuencia de revisión",
+      "Lubricante o recambio",
+      "Síntoma de desgaste"
+    ],
+    "rows": [
+      [
+        "Vástago SDS-Plus y bolas de bloqueo",
+        "Cada cambio de broca / diario",
+        "Grasa específica para vástago SDS (Bosch/Makita)",
+        "Broca atascada o juego axial excesivo"
+      ],
+      [
+        "Retén de goma antipolvo frontal",
+        "Semanal o tras perforar en techo",
+        "Sustitución de capuchón de caucho",
+        "Polvo de sílice entrando en el casquillo"
+      ],
+      [
+        "Escobillas de carbón (motores con escobillas)",
+        "Cada 80 – 120 horas de trabajo",
+        "Juego de escobillas originales con auto-stop",
+        "Chispazo excesivo, olor a ozono o cortes"
+      ],
+      [
+        "Cámara de percusión neumática",
+        "Cada 250 – 300 horas o 1 vez al año",
+        "Grasa sintética de alta temperatura (30–40 g)",
+        "Golpe débil en hormigón o calentamiento rápido"
+      ],
+      [
+        "Cable de alimentación y pasacables",
+        "Antes de cada jornada en obra",
+        "Cable H07RN-F 2x1,0 mm² o 2x1,5 mm²",
+        "Cortes intermitentes al mover la máquina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GBH 2-26 F",
+      "badge": "Referencia de Obra con Portabrocas Intercambiable",
+      "bestFor": "Instaladores y albañiles que alternan hormigón con broca SDS-Plus y madera/metal con portabrocas automático.",
+      "shankOrMount": "SDS-Plus + Portabrocas de cierre rápido",
+      "materialScope": "Hormigón armado hasta 26 mm, mampostería, ladrillo, acero (13 mm) y madera (30 mm).",
+      "powerOrSpec": "830 W / 2,7 Julios / 0–900 RPM / 0–4.000 ipm",
+      "priceRange": "175 € – 215 € / $195 – $240",
+      "keySpecs": [
+        "Energía de impacto de 2,7 J con mecanismo electroneumático",
+        "Portabrocas intercambiable sin herramientas (SDS-Plus y rápido)",
+        "Embrague de seguridad contra bloqueos en varilla",
+        "Peso de 2,9 kg con empuñadura auxiliar regulable"
+      ],
+      "pros": [
+        "Repuestos universales: escobillas, retenes y pistones fáciles de conseguir",
+        "Excelente refrigeración interna en series largas de tacos de 8 y 10 mm",
+        "Cabezal robusto con baja holgura tras miles de perforaciones"
+      ],
+      "cons": [
+        "Requiere engrase periódico del anillo de cambio rápido para no endurecerse",
+        "Cable de 4 metros rígido con temperaturas bajo cero"
+      ],
+      "analysis": "El Bosch GBH 2-26 F es el estándar de batalla en obra porque su despiece es sencillo y admite mantenimiento de taller en menos de veinte minutos. Sus escobillas cuentan con placa giratoria para mantener la misma potencia en giro inverso al liberar una broca clavada, y el acceso trasero permite comprobar su longitud sin abrir la carcasa completa de engranajes. Mantener limpio el acople rápido entre el husillo SDS y el portabrocas automático evita que el polvo fino bloquee las bolas de retención.",
+      "queryES": "Bosch GBH 2-26 F grasa SDS escobillas",
+      "queryUS": "Bosch GBH2-26 rotary hammer grease brushes"
+    },
+    {
+      "name": "Makita HR2470",
+      "badge": "Durabilidad Mecánica Probada",
+      "bestFor": "Perforación continua de hormigón y ladrillo con bajo coste de mantenimiento y recambios económicos.",
+      "shankOrMount": "SDS-Plus fijo",
+      "materialScope": "Hormigón hasta 24 mm, piedra natural, ladrillo macizo y cincelado ligero.",
+      "powerOrSpec": "780 W / 2,4 Julios / 0–1.100 RPM / 0–4.500 ipm",
+      "priceRange": "135 € – 165 € / $155 – $185",
+      "keySpecs": [
+        "Motor de 780 W con 2,4 J de energía de impacto",
+        "40 posiciones de ángulo de cincelado",
+        "Limitador de par mecánico de protección",
+        "Peso ligero de 2,6 kg ideal para trabajo en altura"
+      ],
+      "pros": [
+        "Mecanismo interno muy tolerante al polvo de obra",
+        "Escobillas CB-325 económicas y rápidas de sustituir",
+        "Diseño compacto que fatiga menos en perforaciones de techo"
+      ],
+      "cons": [
+        "No incluye portabrocas intercambiable para brocas cilíndricas",
+        "Menor potencia de impacto que modelos de 2,7 a 3,0 julios"
+      ],
+      "analysis": "El Makita HR2470 destaca por una arquitectura mecánica minimalista donde el cilindro de impacto y el pistón libre sufren menos desgaste térmico que otros martillos de su peso. Al no incorporar cabezal desmontable, tiene un punto menos de entrada de polvo, aunque exige cuidar igualmente el capuchón frontal de goma. Si perforas techos con frecuencia, usar un colector de polvo en la broca multiplica por tres la vida útil de su casquillo delantero.",
+      "queryES": "Makita HR2470 rotomartillo SDS Plus escobillas",
+      "queryUS": "Makita HR2470 SDS Plus rotary hammer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limpieza-engrase-vastago-sds",
+      "heading": "Limpieza y engrase del vástago SDS-Plus tras cada jornada",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual en obra es insertar una broca SDS-Plus seca o cubierta de polvo de cemento directamente en el portabrocas. Las estrías de arrastre y las ranuras de bloqueo trabajan bajo fricción constante mientras el percutor golpea a más de 4.000 impactos por minuto. Sin una película fina de grasa, el acero de la broca y el casquillo interno se desgastan de forma prematura.",
+        "Antes de guardar el rotomartillo, retira la broca, limpia el vástago con un trapo seco y aplica una gota del tamaño de un guisante de grasa específica para vástagos SDS. Extiéndela ligeramente por las ranuras abiertas y nunca uses aceite multiusos tipo WD-40 ni grasa consistente de chasis, ya que los aceites finos escurren hacia el interior y disuelven la grasa densa de la caja de engranajes."
+      ],
+      "bullets": [
+        "Limpia el interior de la boca del portabrocas con aire comprimido a baja presión o una brocha seca.",
+        "Comprueba que el retén de goma negro no tenga grietas ni cortes; si está roto, cámbialo antes de perforar en vertical.",
+        "Evita sumergir el cabezal en disolventes o desengrasantes agresivos."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Un exceso de grasa es casi tan malo como la falta de ella: si pones demasiada, atrapará el polvo abrasivo de hormigón formando una pasta esmeril que lija las bolas de retención."
+      }
+    },
+    {
+      "id": "revision-sustitucion-escobillas",
+      "heading": "Cuándo y cómo revisar las escobillas de carbón",
+      "level": 2,
+      "paragraphs": [
+        "En rotomartillos con cable como el Bosch GBH 2-26 F o el Makita HR2470, las escobillas de carbón transfieren la corriente al colector del rotor. Con el uso, se desgastan hasta alcanzar un mínimo de seguridad, normalmente entre 5 y 6 milímetros de longitud útil. Si la máquina empieza a perder fuerza de forma intermitente, chispea en exceso por las rejillas traseras o huele a ozono quemado, detén el trabajo de inmediato.",
+        "La mayoría de modelos profesionales incorporan escobillas con sistema de autodesconexión que cortan el motor antes de que el muelle metálico raye las delgas de cobre del inducido. Para inspeccionarlas, desenchufa la máquina, retira las tapas laterales o la carcasa trasera según el modelo, mide ambos carbones y sustituye siempre la pareja completa aunque uno parezca algo más largo."
+      ],
+      "bullets": [
+        "Limpia el polvo negro de grafito acumulado en el portaescobillas con aire seco antes de montar el juego nuevo.",
+        "Asegúrate de que el carbón desliza libremente dentro de su guía de latón sin rozamientos.",
+        "Tras montar escobillas nuevas, haz girar el martillo en vacío durante 2 minutos sin percusión para que asienten contra el colector."
+      ],
+      "callout": null
+    },
+    {
+      "id": "mantenimiento-camara-neumatica",
+      "heading": "Grasa de la caja de engranajes y juntas tóricas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un taladro percutor de carraca, un rotomartillo SDS-Plus genera su golpe mediante un pistón libre y un colchón de aire comprimido dentro de un cilindro. Si las juntas tóricas de goma viton pierden elasticidad o la grasa interna se degrada por calor, el martillo gira con normalidad pero golpea sin fuerza sobre el hormigón.",
+        "Cada 250 o 300 horas de obra conviene abrir la tapa superior de la caja de engranajes, retirar la grasa vieja ennegrecida con papel absorbente y rellenar exactamente con la cantidad indicada por el fabricante, habitualmente entre 30 y 45 gramos de grasa sintética para martillos. Llenar la cámara hasta arriba impide que el pistón compresor desplace el aire y anula el golpe."
+      ],
+      "bullets": [
+        "Sustituye la junta tórica del percutor si notas aceite rezumando por la unión de la carcasa.",
+        "Revisa los dientes del piñón cónico y la biela por si hubiera virutas metálicas.",
+        "Respeta el par de apriete de los tornillos de la carcasa plástica para no pasar las roscas."
+      ],
+      "callout": null
+    },
+    {
+      "id": "cuidado-cable-ventilacion-baterias",
+      "heading": "Refrigeración, cableado y uso correcto en perforación vertical",
+      "level": 2,
+      "paragraphs": [
+        "El polvo de ladrillo y hormigón rico en sílice es conductor de humedad y sumamente abrasivo para el bobinado del estator. Al perforar techos hacia arriba, coloca siempre un capuchón recogepolvo de goma en la broca o un sistema de aspiración acoplado. Además, sopla las ranuras de ventilación al terminar la jornada para mantener el flujo de aire.",
+        "Por último, no presiones el rotomartillo con todo el peso de tu cuerpo. El mecanismo neumático necesita unos milímetros de rebote para cargar el siguiente impacto. Si empujas en exceso, comprimes el pistón, reduces los julios efectivos y sobrecalientas tanto la broca de carburo como el motor."
+      ],
+      "bullets": [
+        "Nunca enrolles el cable tenso alrededor de la empuñadura; deja un bucle holgado en el pasacables.",
+        "Si usas rotomartillo a batería 18V o 36V, limpia los terminales metálicos y evita descargar las celdas por debajo de su corte térmico.",
+        "Alterna brocas en series largas de más de 15 agujeros seguidos en hormigón armado para evitar destemplar la soldadura de la punta."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave para elegir consumibles de mantenimiento SDS-Plus",
+    "paragraphs": [
+      "No todas las grasas sirven para un martillo perforador. Busca tubos formulados específicamente para vástagos SDS-Plus y cajas de martillos (como Bosch 1615430010 o Makita P-08361), que mantienen su viscosidad entre -15 °C y +140 °C sin licuarse ni carbonizarse bajo impacto continuo.",
+      "Cuando compres escobillas de repuesto, prioriza siempre el código original del fabricante frente a genéricos baratos. Una mezcla de grafito y cobre demasiado dura desgasta el colector del motor en pocas semanas, convirtiendo un mantenimiento de 12 euros en una reparación de inducido que supera la mitad del valor de la máquina."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que engrasar la broca SDS-Plus?",
+      "answer": "Debes limpiar el vástago y aplicar una fina capa de grasa SDS al inicio de cada jornada o cada vez que cambies de broca tras perforar en hormigón polvoriento. Nunca trabajes en seco ni mezcles polvo acumulado con grasa nueva dentro del portabrocas."
+    },
+    {
+      "question": "¿Qué pasa si uso grasa normal de litio o aceite WD-40 en el portabrocas?",
+      "answer": "El aceite fino tipo WD-40 no soporta la presión de impacto, escurre hacia la caja de engranajes y contamina la grasa interna. La grasa de litio común puede servir en una emergencia puntual para el vástago, pero tiende a licuarse con el calor y expulsarse rápidamente."
+    },
+    {
+      "question": "¿Por qué mi rotomartillo gira pero ya no golpea el hormigón?",
+      "answer": "Las causas más frecuentes son una junta tórica del pistón desgastada que pierde compresión neumática, grasa interna degradada o falta de ella, o un fallo en el selector mecánico de percusión. En máquinas muy castigadas también puede haberse partido la biela o el percutor volante."
+    },
+    {
+      "question": "¿Cuándo cambiar las escobillas de un rotomartillo Bosch o Makita?",
+      "answer": "Conviene revisarlas cada 80 a 120 horas de trabajo real y cambiarlas en pareja cuando midan menos de 5 a 6 mm de longitud. Si notas chispas anormales en la parte trasera o cortes intermitentes al arrancar, revísalas antes de dañar el colector."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rotomartillos-sds-plus",
+    "mejores-atornilladores-impacto",
+    "bosch-professional-gbh-2-26-f",
+    "makita-hr2470-martillo-ligero"
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "id": 299,
+  "slug": "mejores-brocas-irwin-madera-metal",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "brocas-madera-coronas",
+  "title": "Mejores Brocas Irwin: Speedbor Madera, Cobalto y Extractores",
+  "metaDescription": "Guía del catálogo real Irwin: comparamos Speedbor Blue-Groove, extractores Hanson EX-5, brocas Cobalt y WeldTec por material, vástago y relación calidad-precio.",
+  "primaryKeyword": "mejores brocas irwin",
+  "secondaryKeywords": [
+    "irwin speedbor blue-groove",
+    "irwin hanson ex-5",
+    "carpinteria bricolaje",
+    "corte limpio madera"
+  ],
+  "searchIntentSummary": "Intención comercial de marca: diferenciar gamas y modelos actuales de mejores brocas irwin en Amazon.",
+  "amazonBrandsModels": [
+    "Irwin Speedbor Blue-Groove",
+    "Irwin Hanson EX-5",
+    "Irwin Cobalt",
+    "Irwin WeldTec"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Madera estructural (Speedbor / WeldTec), acero inoxidable (Cobalt) y tornillos rotos (Hanson)",
+    "recommendedBit": "Irwin Speedbor Blue-Groove 4X / 6X para madera; Irwin Cobalt M35 para metal duro",
+    "rpmAndMode": "1,000–2,000 RPM madera | 400–800 RPM cobalto | < 300 RPM reversa extractores",
+    "chuckOrShank": "Hexagonal 1/4\" cambio rápido (Blue-Groove) / Cilíndrico (Cobalt)",
+    "plugMatch": "Paso de cables, cerraduras, tornillería métrica y pernos dañados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "10 min de lectura",
+  "wordCount": 1921,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El catálogo de Irwin destaca en dos frentes muy claros: las brocas de pala Speedbor Blue-Groove (especialmente las versiones 4X y 6X con rosca de arrastre) para taladrar madera gruesa a máxima velocidad, y los extractores Hanson EX-5 para sacar tornillos partidos. En metal exigente, la serie Irwin Cobalt HSS-Co5 ofrece gran resistencia térmica.",
+  "comparisonTable": {
+    "caption": "Comparativa de las 4 gamas principales de brocas y extractores Irwin",
+    "headers": [
+      "Línea Irwin",
+      "Tipo de herramienta",
+      "Encastre / Vástago",
+      "Material y aplicación principal"
+    ],
+    "rows": [
+      [
+        "Irwin Speedbor Blue-Groove",
+        "Brocas de pala / espiral para madera",
+        "Hexagonal 1/4\" (cambio rápido)",
+        "Vigas, rastreles y carpintería rápida (10–32 mm)"
+      ],
+      [
+        "Irwin Hanson EX-5",
+        "Juego extractores espirales",
+        "Cuadradillo para giramachos",
+        "Extracción de tornillos y espárragos rotos (M3–M18)"
+      ],
+      [
+        "Irwin Cobalt (HSS-Co5)",
+        "Brocas helicoidales para metal",
+        "Cilíndrico (3 planos en >10 mm)",
+        "Acero inoxidable, hierro fundido y chapa gruesa"
+      ],
+      [
+        "Irwin WeldTec",
+        "Brocas para madera con clavos",
+        "Hexagonal 1/4\" / SDS o rápido",
+        "Madera de obra o palets con clavos incrustados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Irwin Speedbor Blue-Groove (4X / 6X)",
+      "badge": "Referencia en Carpintería",
+      "bestFor": "Perforaciones rápidas en vigas, listones, instalación de cerraduras y paso de cables en madera",
+      "shankOrMount": "Hexagonal 1/4\" (compatible con atornillador de impacto y taladro)",
+      "materialScope": "Pino, abeto, roble, tableros MDF y contrachapado grueso",
+      "powerOrSpec": "Filos parabólicos Blue-Groove + punta roscada autoalimentada",
+      "priceRange": "18 € – 34 € / $20 – $38 (set de 6 a 8 piezas)",
+      "keySpecs": [
+        "Ranura parabólica patentada que evacua la viruta 4 veces más rápido",
+        "Doble espolón exterior que marca la fibra antes de cortar para reducir astillado",
+        "Punta roscada Blue-Groove que tira de la broca sin necesidad de empujar fuerte",
+        "Vástago hexagonal de 1/4\" anti-deslizamiento en portabrocas"
+      ],
+      "pros": [
+        "Velocidad de perforación muy superior a las brocas de pala planas económicas",
+        "La punta roscada permite trabajar en posiciones incómodas sin hacer fuerza",
+        "El vástago hexagonal encaja directo en atornilladores de impacto"
+      ],
+      "cons": [
+        "En maderas muy finas o tableros de melamina, la salida trasera astilla si no pones mártir",
+        "La versión 6X (con flauta completa) es más cara que la pala plana 4X"
+      ],
+      "analysis": "Las Irwin Speedbor Blue-Groove son un clásico indiscutible entre carpinteros, fontaneros y electricistas que pasan tuberías o corrugado a través de vigas de madera. A diferencia de una broca de pala plana convencional que raspa la madera y obliga a empujar con todo el brazo, las Blue-Groove incorporan una pequeña punta roscada cónica que arrastra la broca hacia el interior de forma automática, junto con dos espolones laterales afilados que cortan la fibra en el perímetro antes de vaciar el centro. Su versión 4X (pala con doble filo acanalado) ofrece una relación precio-rendimiento excelente, mientras que la gama Blue-Groove 6X añade cuerpo espiral completo de doble hélice para sacar viruta en taladros profundos sin atascarse.",
+      "queryES": "Irwin Speedbor Blue-Groove juego brocas madera",
+      "queryUS": "Irwin Speedbor Blue-Groove wood drill bit set"
+    },
+    {
+      "name": "Irwin Hanson EX-5",
+      "badge": "Imprescindible de Taller",
+      "bestFor": "Extraer tornillos descabezados, pernos oxidados y espárragos partidos a ras de superficie",
+      "shankOrMount": "Cuadradillo para maneral / llave fija",
+      "materialScope": "Tornillería de acero, latón y pernos agarrotados en bloques o chasis",
+      "powerOrSpec": "Juego de 5 extractores espirales estriados (n.º 1 a n.º 5)",
+      "priceRange": "14 € – 24 € / $15 – $26",
+      "keySpecs": [
+        "Espiral agresiva a izquierdas diseñada para morder el metal al girar en sentido antihorario",
+        "Cubre tornillos desde 3 mm hasta 18 mm (1/8\" a 3/4\")",
+        "Acero al carbono templado de alta torsión",
+        "Incluye grabado de la broca guía recomendada en cada extractor"
+      ],
+      "pros": [
+        "Solución limpia que salva roscas hembra costosas sin tener que rehacer el paso",
+        "Fácil de usar con un giramachos estándar o llave inglesa",
+        "Precio económico para tener siempre en la caja de herramientas"
+      ],
+      "cons": [
+        "No incluye las brocas guía en el estuche básico EX-5 (solo los 5 extractores)",
+        "Si fuerzas un extractor fino con un taladro a altas RPM puedes partirlo dentro del tornillo"
+      ],
+      "analysis": "El juego Irwin Hanson EX-5 no perfora por sí solo, pero es el salvavidas que todo usuario de taladros acaba necesitando cuando un tornillo se parte dentro de una bisagra, un bloque motor o una pletina metálica. Su funcionamiento es mecánico y directo: primero perforas un agujero piloto en el centro del tornillo roto usando la broca de metal indicada en el propio extractor; después introduces el extractor Hanson y lo giras a mano en sentido antihorario (de aflojado). Cuanto más giras para aflojar, más se clava su espiral cónica a izquierdas en las paredes del taladro piloto. La calidad del acero Hanson evita que el extractor se deforme con facilidad, siempre que trabajes a mano con un giramachos y apliques aflojatodo previo.",
+      "queryES": "Irwin Hanson EX-5 extractor tornillos",
+      "queryUS": "Irwin Hanson EX-5 screw extractor set"
+    },
+    {
+      "name": "Irwin Cobalt HSS-Co5",
+      "badge": "Mejor para Acero Inox",
+      "bestFor": "Perforación en acero inoxidable, aleaciones duras y chapa gruesa de hierro",
+      "shankOrMount": "Cilíndrico estándar (con 3 caras planas en diámetros grandes)",
+      "materialScope": "Acero inoxidable, acero al carbono, fundición y metales no ferrosos",
+      "powerOrSpec": "Acero rápido M35 con 5 % de cobalto, punta 135° Split Point",
+      "priceRange": "24 € – 42 € / $26 – $46",
+      "keySpecs": [
+        "Aleación M35 al 5 % de cobalto resistente a altas temperaturas",
+        "Punta de 135 grados con afilado en cruz que evita patinaje sin granete",
+        "Flauta rectificada para evacuación suave de viruta metálica",
+        "Estuche Pro-Set de plástico ABS resistente a caídas"
+      ],
+      "pros": [
+        "Gran resistencia al destemple en taladros repetitivos sobre chapa de acero",
+        "Arranque preciso en superficies curvas o tubos sin bailar",
+        "Estuche compacto con sujeción firme de cada broca"
+      ],
+      "cons": [
+        "Las brocas menores de 3 mm requieren pulso muy recto para no quebrarse",
+        "Menor disponibilidad de repuestos sueltos en España que Izar o Ruko"
+      ],
+      "analysis": "La gama Irwin Cobalt (fabricada con acero rápido M35 al 5 % de cobalto) compite directamente con las series profesionales de metal en entornos de mantenimiento y montaje. Su punta a 135 grados Split Point elimina la necesidad de marcar con punzón en la mayoría de perfiles planos y reduce la presión axial necesaria para empezar a cortar acero inoxidable. Al igual que ocurre con otras brocas de cobalto de calidad, el secreto de su longevidad está en mantener las revoluciones bajas y lubricar con aceite de corte en espesores superiores a 3 mm. En diámetros de 10 mm en adelante, muchos modelos de Irwin incorporan un vástago rebajado con tres caras planas para impedir que el portabrocas patine cuando la broca muerde.",
+      "queryES": "Irwin Cobalt HSS brocas metal juego",
+      "queryUS": "Irwin Cobalt M35 drill bit set"
+    },
+    {
+      "name": "Irwin WeldTec",
+      "badge": "Madera con Clavos Incrustados",
+      "bestFor": "Reformas, desmontaje de palets, suelos viejos y carpintería donde hay riesgo de encontrar clavos",
+      "shankOrMount": "Hexagonal 1/4\" cambio rápido",
+      "materialScope": "Madera dura, madera de obra con clavos o tornillos ocultos, tableros",
+      "powerOrSpec": "Punta con filo de corte soldado de alta dureza",
+      "priceRange": "16 € – 28 € / $18 – $32",
+      "keySpecs": [
+        "Filo de corte soldado (WeldTec) resistente al impacto contra clavos de acero",
+        "Diseño de flauta que reduce el atascamiento en madera húmeda",
+        "Vástago hexagonal de 1/4\" apto para atornilladores de impacto",
+        "Larga vida útil frente a brocas convencionales de acero al carbono"
+      ],
+      "pros": [
+        "No pierde el filo al instante si tropiezas con un clavo oculto en una viga vieja",
+        "Ahorra tiempo y brocas rotas en trabajos de rehabilitación",
+        "Buena evacuación en maderas resinosas"
+      ],
+      "cons": [
+        "No deja un acabado tan fino como una broca Forstner o de tres puntas en ebanistería",
+        "Menos común encontrar todas las medidas sueltas fuera de packs"
+      ],
+      "analysis": "Quien ha trabajado reformando techos antiguos o reciclando madera de palet sabe lo frustrante que es estrenar una broca de madera y arruinarla en tres segundos contra un clavo oculto. La tecnología Irwin WeldTec resuelve ese problema soldando un filo de corte mucho más duro en la punta de la broca de madera. Si bien no está pensada para perforar vigas de hierro puro, cuando atraviesa una tabla y roza un clavo o grapa metálica, el filo corta el obstáculo y sigue trabajando sin descascarillarse. Es la herramienta específica para electricistas y fontaneros de obra nueva o rehabilitación que necesitan fiabilidad por encima de un acabado de ebanistería.",
+      "queryES": "Irwin WeldTec broca madera clavos",
+      "queryUS": "Irwin WeldTec ship auger drill bit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-speedbor-4x-vs-6x",
+      "heading": "Irwin Speedbor Blue-Groove 4X frente a 6X: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la familia Blue-Groove de Irwin existen dos variantes muy parecidas en nombre pero distintas en estructura. La serie 4X es una broca de pala clásica mejorada con canal parabólico y punta roscada: es ligera, económica y sobrada para tableros, rastreles y vigas de hasta 50–70 mm.",
+        "La serie 6X sustituye la pala plana por un cuerpo espiral completo de doble hélice (estilo salomónica compacta). Si perforas vigas laminadas de 100 a 150 mm de espesor, la 6X evacua la viruta de forma continua sin tener que sacar la broca cada dos segundos, evitando que la madera se queme por fricción."
+      ],
+      "bullets": [
+        "Speedbor 4X: mejor precio y perfecta para carpintería general y cerraduras.",
+        "Speedbor 6X: evacuación continua en maderas gruesas y agujeros profundos."
+      ],
+      "callout": {
+        "label": "Precaución con el Impacto",
+        "text": "Si usas las Speedbor con un atornillador de impacto, ten cuidado al atravesar la cara opuesta de la madera: la punta roscada tira fuerte y puede hacer una salida brusca. Para acabado limpio, apoya un taco mártir detrás."
+      }
+    },
+    {
+      "id": "como-usar-extractores-hanson-sin-romperlos",
+      "heading": "Cómo usar los extractores Irwin Hanson sin partirlos dentro",
+      "level": 2,
+      "paragraphs": [
+        "El mayor riesgo al usar un extractor espiral como el Hanson EX-5 es la impaciencia. Los extractores están fabricados con acero muy duro para morder el tornillo roto, lo que significa que también son frágiles si se les aplica torsión inclinada o golpes secos de un taladro.",
+        "Antes de taladrar el tornillo partido, aplana ligeramente su superficie con una lima si quedó irregular, marca el centro exacto con un granete y usa una broca HSS-Co5 de buena calidad (por ejemplo de la gama Irwin Cobalt) a bajas revoluciones. Luego gira el extractor estrictamente a mano con un giramachos en T."
+      ],
+      "bullets": [
+        "Nunca uses un taladro eléctrico para girar un extractor espiral pequeño.",
+        "Aplica aceite penetrante (aflojatodo) y espera 15 minutos antes de hacer fuerza."
+      ]
+    },
+    {
+      "id": "irwin-cobalt-vs-black-oxide",
+      "heading": "Irwin Cobalt frente a las gamas básicas Black Oxide",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon encontrarás maletines Irwin muy baratos con acabado negro (Black Oxide) o dorado ligero. Esas líneas están pensadas para acero dulce fino, aluminio, plástico y madera ocasional, pero fracasan rápidamente en acero inoxidable o hierro fundido.",
+        "Si vas a trabajar sobre pletinas de acero, tornillería endurecida o chapa de coche, merece la pena invertir directamente en los estuches marcados como Irwin Cobalt M35. La diferencia de precio es pequeña comparada con la frustración de quemar tres brocas seguidas."
+      ],
+      "bullets": [
+        "Black Oxide / HSS básico: solo hierro blando, aluminio y chapa fina.",
+        "Irwin Cobalt (M35): acero inoxidable, aceros aleados y larga duración."
+      ]
+    },
+    {
+      "id": "compatibilidad-vastagos-irwin",
+      "heading": "Vástagos hexagonales 1/4\" vs cilíndricos en tus máquinas",
+      "level": 2,
+      "paragraphs": [
+        "Gran parte del catálogo de madera de Irwin (Speedbor Blue-Groove y WeldTec) utiliza vástago hexagonal de 1/4 de pulgada con ranura de retención rápida. Esto te permite usarlas tanto en un portabrocas de tres mordazas de taladro convencional como en un atornillador de impacto.",
+        "Por el contrario, las brocas de metal Irwin Cobalt mantienen el vástago cilíndrico estándar (con rebaje de tres caras planas en diámetros grandes para evitar deslizamientos), ya que el portabrocas de mordazas garantiza mayor concentricidad en perforaciones metálicas."
+      ],
+      "bullets": [
+        "Para carpintería rápida y cambio frecuente de broca: busca siempre el hexágono de 1/4\".",
+        "Para precisión en metal: vástago cilíndrico en taladro rotativo sin percusión."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué juego de brocas Irwin comprar según tu perfil",
+    "paragraphs": [
+      "Si haces carpintería doméstica, montas puertas o instalas cableado en vigas de madera, empieza por un set de Irwin Speedbor Blue-Groove (6 u 8 piezas, medidas de 10 a 25 mm). Notarás al instante la diferencia frente a las brocas de pala planas sin punta roscada.",
+      "Para completar una caja de herramientas versátil de taller mecánico o mantenimiento en casa, combina un estuche Irwin Cobalt HSS-Co5 para metales con el set de extractores Hanson EX-5: son dos compras puntuales que duran años si respetas las revoluciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las brocas Irwin Speedbor sirven para madera de melamina o tableros finos?",
+      "answer": "Sirven para hacer pasacables rápidos, pero su punta roscada agresiva puede astillar la melamina o el chapado delicado al atravesarlo. Para agujeros vistos impecables en muebles de melamina, es preferible usar brocas Forstner o brocas de tres puntas para madera."
+    },
+    {
+      "question": "¿Puedo usar brocas Irwin WeldTec para perforar perfiles de hierro?",
+      "answer": "No. Las WeldTec están diseñadas para madera que ocasionalmente contiene clavos o tornillos ocultos, no para mecanizar metal estructural. Si intentas perforar hierro o acero de forma directa con ellas, dañarás su geometría de corte."
+    },
+    {
+      "question": "¿Qué tamaño de extractor Hanson EX-5 necesito para un tornillo M6 partido?",
+      "answer": "Para un tornillo métrico M6 (aproximadamente 1/4 de pulgada) suele emplearse el extractor n.º 2 o n.º 3 del juego EX-5, perforando previamente con una broca de metal de 3 mm o 3.5 mm justo en el centro del espárrago."
+    },
+    {
+      "question": "¿Cómo se afilan las brocas Speedbor Blue-Groove si pierden corte?",
+      "answer": "Puedes repasar ligeramente los dos filos horizontales con una lima plana fina diamantada manteniendo el ángulo original de fábrica. Nunca limes la rosca cónica de la punta ni los espolones exteriores desde fuera para no reducir el diámetro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletines-brocas-puntas-completos",
+    "mejores-brocas-madera-carpinteria",
+    "mejores-coronas-perforadoras-bimetalicas-diamante",
+    "mejores-brocas-dewalt-extreme-toughcase"
+  ]
+}

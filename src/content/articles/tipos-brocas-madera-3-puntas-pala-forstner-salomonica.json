@@ -1,0 +1,210 @@
+{
+  "id": 66,
+  "slug": "tipos-brocas-madera-3-puntas-pala-forstner-salomonica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-madera-coronas",
+  "title": "Tipos de Brocas para Madera: 3 Puntas, Pala, Forstner y Salomónica",
+  "metaDescription": "Guía paso a paso: tipos de brocas para madera: 3 puntas, pala, forstner y salomónica. Broca exacta, diámetro, RPM, modo de percusión, errores a evitar y.",
+  "primaryKeyword": "tipos de brocas para madera",
+  "secondaryKeywords": [
+    "bosch expert self cut speed",
+    "cmt orange tools forstner",
+    "carpinteria bricolaje",
+    "corte limpio madera"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso tipos de brocas para madera con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch Expert Self Cut Speed",
+    "CMT Orange Tools Forstner"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Madera blanda, madera dura, aglomerado, MDF y melamina",
+    "recommendedBit": "3 puntas (3–12 mm), Pala (14–32 mm), Forstner (15–50 mm), Salomónica (vigas)",
+    "rpmAndMode": "400–2,000 RPM según diámetro · SIEMPRE sin percusión (modo rotación)",
+    "chuckOrShank": "Cilíndrico 3–13 mm o Hexagonal 1/4\" (6.35 mm)",
+    "plugMatch": "No usa taco en madera: tirafondo directo, espiga/tubillón o tuerca embutida"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1486,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para taladrar madera sin astillar ni quemar el material debes elegir entre cuatro geometrías: broca de 3 puntas para agujeros precisos de 3 a 12 mm; broca de pala para pasos rápidos de 14 a 38 mm; broca Forstner para cajeados ciegos de bisagras con fondo plano; y broca salomónica para perforaciones profundas en vigas gruesas.",
+  "comparisonTable": {
+    "caption": "Guía técnica de selección de brocas para madera: diámetros, RPM y acabado",
+    "headers": [
+      "Tipo de broca",
+      "Rango habitual",
+      "RPM recomendadas",
+      "Acabado y uso principal"
+    ],
+    "rows": [
+      [
+        "3 puntas (Brad Point)",
+        "3 a 12 mm (1/8\" a 1/2\")",
+        "1,200 – 2,000 RPM",
+        "Corte muy limpio; espigas, tornillos guía y melamina"
+      ],
+      [
+        "Pala / Plana (Spade)",
+        "14 a 38 mm (9/16\" a 1-1/2\")",
+        "800 – 1,400 RPM",
+        "Corte rápido y basto; paso de cables y tuberías"
+      ],
+      [
+        "Forstner",
+        "15 a 50 mm (5/8\" a 2\")",
+        "400 – 800 RPM",
+        "Fondo plano perfecto sin astillas; bisagras de cazoleta"
+      ],
+      [
+        "Salomónica / Auger",
+        "10 a 32 mm (hasta 450 mm largo)",
+        "500 – 900 RPM (Marcha 1)",
+        "Perforación profunda en vigas, pérgolas y traviesas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional Expert Self Cut Speed (Juego de Brocas de Pala)",
+      "badge": "Mejor Broca de Pala",
+      "bestFor": "Electricistas y fontaneros que abren pasos rápidos en madera blanda y tableros",
+      "shankOrMount": "Vástago hexagonal 1/4\" (compatible con atornillador de impacto y portabrocas)",
+      "materialScope": "Pino, abeto, tableros OSB, aglomerado y madera de construcción",
+      "powerOrSpec": "Punta autorroscante · Geometría de pala ranurada · 14–32 mm",
+      "priceRange": "18 € – 32 € / $20 – $35",
+      "keySpecs": [
+        "Punta roscada que tracciona la broca hacia dentro sin apenas empujar",
+        "Filo en forma de pala diseñado para evacuar viruta gruesa rápidamente",
+        "Vástago hexagonal de cambio rápido antideslizante",
+        "Hasta 3 veces más rápida que una broca plana convencional"
+      ],
+      "pros": [
+        "Avance rapidísimo en madera blanda incluso con taladros de 18V medios",
+        "No patina al iniciar el taladro gracias a su punta roscada central"
+      ],
+      "cons": [
+        "Deja astillado en la cara de salida si no se coloca un mártir detrás",
+        "La punta autorroscante exige soltar presión al final para no dar tirón"
+      ],
+      "analysis": "Las brocas de pala Bosch Expert Self Cut Speed resuelven el mayor defecto de las brocas planas baratas: la lentitud y la necesidad de empujar con todo el peso del cuerpo. Su punta roscada tira de la broca de forma continua, mientras las dos aristas laterales perfiladas cortan las fibras antes de arrancar la viruta. Son ideales para pasar tubos corrugados por rastreles o hacer agujeros ocultos en carpintería de obra, donde prima la velocidad sobre un acabado de ebanistería.",
+      "queryES": "Bosch Expert Self Cut Speed brocas pala",
+      "queryUS": "Bosch Daredevil spade bit set"
+    },
+    {
+      "name": "CMT Orange Tools Juego de Brocas Forstner (Serie 537)",
+      "badge": "Precisión en Ebanistería",
+      "bestFor": "Cajeado de bisagras de cazoleta de 35 mm y agujeros ciegos de fondo plano",
+      "shankOrMount": "Vástago cilíndrico de 8 mm o 10 mm con planos de agarre",
+      "materialScope": "Maderas duras (roble, haya, nogal), MDF, melamina y contrachapado",
+      "powerOrSpec": "Acero de alta resistencia · Doble cortador y corona perimetral",
+      "priceRange": "35 € – 65 € / $40 – $72",
+      "keySpecs": [
+        "Punta centradora corta que evita traspasar tableros de 16–19 mm",
+        "Borde perimetral continuo que secciona la fibra antes del vaciado",
+        "Fondo completamente plano para asentar bisagras ocultas o imanes",
+        "Equilibrado dinámico válido tanto para taladro de columna como manual"
+      ],
+      "pros": [
+        "Cero astillado en chapas finas de melamina y madera noble",
+        "Mantiene el diámetro exacto sin ovalar el alojamiento"
+      ],
+      "cons": [
+        "Requiere bajas revoluciones (400–700 RPM) para no quemar madera dura",
+        "Evacua viruta despacio en agujeros profundos; hay que sacar la broca cada pocos segundos"
+      ],
+      "analysis": "La serie Forstner de CMT Orange Tools es un referente en talleres de carpintería cuando necesitas precisión milimétrica. A diferencia de una broca de pala, que deja un surco cónico en el fondo y rasga la superficie superior, la Forstner marca primero un círculo perfecto con su corona exterior y luego cepilla el interior en plano. Es la herramienta obligatoria para instalar bisagras de cazoleta de 26 o 35 mm en puertas de cocina sin perforar la cara vista del tablero.",
+      "queryES": "CMT Orange Tools broca Forstner 35 mm",
+      "queryUS": "CMT Forstner bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "broca-de-3-puntas-precision-en-diametros-pequenos",
+      "heading": "1. Broca de 3 puntas: la reina para espigas y diámetros de 3 a 12 mm",
+      "level": 2,
+      "paragraphs": [
+        "Aunque muchos usuarios emplean brocas helicoidales de metal (HSS) para madera por pura costumbre, la broca específica de 3 puntas (o Brad Point) ofrece un resultado muy superior. Su aguja central fija el punto exacto de entrada sin resbalar sobre la veta, mientras los dos espolones exteriores cortan las fibras superficiales de la madera antes de que la espiral arranque el material.",
+        "Úsala siempre en modo rotación pura (sin percusión) entre 1,200 y 2,000 RPM. Es la broca indicada para ensamblar con tubillones o espigas de 6, 8 y 10 mm, realizar agujeros pasantes limpios en melamina o hacer taladros previos para tirafondos gruesos."
+      ],
+      "bullets": [
+        "Evita usar brocas HSS en tableros chapados: tienden a levantar la chapa a la entrada.",
+        "Coloca un listón de madera de desecho debajo del tablero para evitar astillas en la cara de salida."
+      ]
+    },
+    {
+      "id": "broca-de-pala-velocidad-en-instalaciones",
+      "heading": "2. Broca de pala o plana: rapidez para pasar cables y tubos",
+      "level": 2,
+      "paragraphs": [
+        "La broca de pala cubre diámetros desde 12 hasta 38 mm a un precio muy económico. Su diseño plano con punta guía central o roscada arranca mucha madera en cada vuelta, lo que la convierte en la opción predilecta en obras de entramado ligero para pasar mangueras eléctricas o tuberías multicapa.",
+        "Su punto débil es el acabado: incluso con espolones laterales, tiende a dejar bordes ásperos en maderas resinosas o tableros laminados. Para mejorar el corte en agujeros pasantes, perfora hasta que la punta central asome por el otro lado, da la vuelta a la pieza y termina el taladro desde la cara opuesta."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si trabajas con una broca de pala con punta roscada en un taladro sin embrague electrónico, sujeta la empuñadura con dos manos: si la pala engancha un nudo duro puede girar la muñeca de golpe."
+      }
+    },
+    {
+      "id": "broca-forstner-cajeados-ciegos-y-bisagras",
+      "heading": "3. Broca Forstner: cajeados de fondo plano sin astillas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el agujero no debe atravesar la madera —como ocurre al empotrar bisagras de cazoleta de 35 mm, imanes de neodimio o cabezas de pernos— la broca Forstner es insustituible. Permite incluso realizar taladros solapados o inclinados en el borde de una tabla sin que la broca se desvíe.",
+        "El error más común con una Forstner es llevar el taladro a demasiadas vueltas. A 1,800 RPM el roce perimetral quema la madera en segundos, deja el borde negro y destempla el filo de la broca. Selecciona siempre la primera marcha del taladro (entre 400 y 800 RPM cuanto mayor sea el diámetro) y aplica presión firme pero constante, retirando la broca cada 4 o 5 mm para expulsar la viruta."
+      ]
+    },
+    {
+      "id": "broca-salomonica-vigas-y-madera-estructural",
+      "heading": "4. Broca salomónica (Auger): perforaciones profundas en vigas",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas atravesar una viga laminada de 200 mm para instalar una pérgola con varilla roscada, ninguna de las tres anteriores llega tan lejos ni evacua tanta viruta. La broca salomónica combina una punta roscada cónica que tracciona sola, un filo único muy agresivo y una hélice profunda de paso ancho que saca el serrín desde el fondo del agujero sin atascarse.",
+        "Por su longitud (230 a 460 mm) y el par que exige, utilízala siempre en primera velocidad a bajas RPM (500–800 RPM) y con un taladro capaz de entregar al menos 55–60 Nm. Nunca actives la percusión en ningún tipo de broca para madera."
+      ],
+      "bullets": [
+        "Comprueba que no haya clavos ocultos en vigas recuperadas antes de meter una salomónica.",
+        "Si la broca se queda trabada a mitad de camino, invierte el giro unos segundos para liberarla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido: qué broca elegir según tu proyecto",
+    "paragraphs": [
+      "No compres un maletín genérico de 100 piezas si la mitad de las brocas de madera son HSS pintadas de negro. Para cubrir el 95 % de los trabajos de carpintería y bricolaje en casa basta con un estuche de brocas de 3 puntas de 3 a 10 mm, un juego económico de brocas de pala con punta roscada para diámetros de 16 a 25 mm, y una broca Forstner de 35 mm de calidad si vas a montar puertas de armario.",
+      "Revisa siempre que el vástago se adapte a tu herramienta: si usas atornillador de impacto con porta-puntas hexagonal de 1/4\", elige brocas con encaje Hex; si usas taladro convencional de portabrocas de 13 mm, tanto el vástago cilíndrico como el hexagonal funcionan perfectamente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar el modo percutor del taladro para perforar madera dura?",
+      "answer": "No, nunca debe activarse la percusión en madera. Los golpes axiales rompen las fibras en lugar de cortarlas, astillan la superficie y pueden doblar la punta centradora de las brocas de 3 puntas o dañar el filo de una Forstner."
+    },
+    {
+      "question": "¿Por qué sale humo y se quema la madera al usar una broca Forstner?",
+      "answer": "Ocurre por exceso de velocidad (RPM demasiado altas) o por falta de filo. Una broca Forstner de 35 mm debe girar entre 400 y 600 RPM en primera marcha, realizando pausas breves para vaciar la viruta y refrigerar el corte."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre una broca de 3 puntas y una broca salomónica?",
+      "answer": "La broca de 3 puntas tiene dos flautas cortas y está pensada para agujeros precisos de hasta 12 mm en tableros y listones. La broca salomónica tiene punta roscada, una sola hélice profunda y longitudes de 200 a 450 mm para atravesar vigas y traviesas gruesas."
+    },
+    {
+      "question": "¿Cómo evitar que la broca astille la melamina al salir por la parte trasera?",
+      "answer": "Sujeta con una sargenta un trozo de tablero o madera de descarte firmemente apretado contra la cara de salida. Al mantener las fibras comprimidas, la broca pasa de una pieza a otra sin arrancar el laminado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletines-brocas-puntas-completos",
+    "mejores-brocas-madera-carpinteria",
+    "mejores-coronas-perforadoras-bimetalicas-diamante",
+    "mejores-brocas-dewalt-extreme-toughcase"
+  ]
+}

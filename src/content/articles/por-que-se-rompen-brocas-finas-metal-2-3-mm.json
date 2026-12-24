@@ -1,0 +1,221 @@
+{
+  "id": 240,
+  "slug": "por-que-se-rompen-brocas-finas-metal-2-3-mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Por Qué Se Parten las Brocas Finas de 2–3 mm en Metal y Trucos",
+  "metaDescription": "Descubre por qué se parten las brocas finas de 2 y 3 mm al taladrar metal: RPM exactas, presión, lubricación con aceite de corte y técnica sin roturas.",
+  "primaryKeyword": "por que se rompen brocas finas metal",
+  "secondaryKeywords": [
+    "bosch pointteq hss-g",
+    "bosch gsr 12v-15",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso por que se rompen brocas finas metal con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch PointTeQ HSS-G",
+    "Bosch GSR 12V-15"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Acero dulce, hierro, aluminio y perfiles metálicos finos",
+    "recommendedBit": "HSS-G rectificada (punta 135° Split Point) o HSS-Co5%",
+    "rpmAndMode": "1.800–2.800 RPM sin percusión (modo rotación pura)",
+    "chuckOrShank": "Cilíndrico de precisión en portabrocas de 10 mm o 13 mm",
+    "plugMatch": "No aplica (taladrado pasante o roscado M2.5–M3.5)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1716,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las brocas finas de 2 a 3 mm se parten casi siempre por flexión lateral al trabajar a pulso, por engancharse en la rebaba justo al atravesar la chapa o por falta de lubricación y exceso de avance. Para evitarlo, marca con granete, usa brocas HSS-G con punta autocentrante de 135°, ajusta entre 1.800 y 2.800 RPM sin percusión, lubrica con aceite de corte y reduce la presión al mínimo al romper la cara posterior.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos recomendados para brocas de 2 mm y 3 mm según el metal",
+    "headers": [
+      "Material a perforar",
+      "Diámetro de broca",
+      "Velocidad (RPM)",
+      "Tipo de broca y lubricante"
+    ],
+    "rows": [
+      [
+        "Acero dulce / Hierro",
+        "2,0 mm – 3,0 mm",
+        "1.800 – 2.500 RPM",
+        "HSS-G 135° + aceite de corte"
+      ],
+      [
+        "Acero inoxidable (AISI 304)",
+        "2,0 mm – 3,0 mm",
+        "800 – 1.200 RPM",
+        "HSS-Co5% (M35) + pasta o aceite de corte"
+      ],
+      [
+        "Aluminio y aleaciones ligeras",
+        "2,0 mm – 3,0 mm",
+        "2.500 – 3.500 RPM",
+        "HSS-G pulida + alcohol o WD-40"
+      ],
+      [
+        "Latón y cobre",
+        "2,0 mm – 3,0 mm",
+        "2.000 – 2.800 RPM",
+        "HSS-G (ángulo neutro) en seco o aceite ligero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch PointTeQ HSS-G (Set de brocas para metal DIN 338)",
+      "badge": "Broca Recomendada",
+      "bestFor": "Perforaciones rápidas y precisas en hierro, chapa y perfiles de acero sin que la punta patine",
+      "shankOrMount": "Vástago cilíndrico estándar",
+      "materialScope": "Acero aleado y no aleado hasta 900 N/mm², fundición y plásticos técnicos",
+      "powerOrSpec": "Acero rápido rectificado HSS-G con punta autocentrante de 135°",
+      "priceRange": "12 € – 22 € / $14 – $25",
+      "keySpecs": [
+        "Punta PointTeQ de 135° que evita el desplazamiento inicial",
+        "Cuerpo elástico tratado térmicamente con menor riesgo de rotura por torsión",
+        "Hélice con recubrimiento de óxido negro para evacuación rápida de viruta",
+        "Norma DIN 338 disponible en medidas de 1 mm a 13 mm (incluye 2 y 3 mm)"
+      ],
+      "pros": [
+        "Arranca en el punto exacto incluso sin granete en chapas planas",
+        "Soporta mejor pequeñas desviaciones angulares que una broca de cobalto rígida",
+        "Excelente relación coste por agujero en diámetros finos"
+      ],
+      "cons": [
+        "No está pensada para acero inoxidable grueso (para eso hace falta HSS-Co5%)",
+        "Si se sobrecalienta en seco pierde el temple igual que cualquier HSS"
+      ],
+      "analysis": "En diámetros de 2 y 3 mm la rigidez estructural es mínima, por lo que una broca demasiado dura pero quebradiza suele partirse al menor cabeceo del taladro. La serie PointTeQ HSS-G de Bosch equilibra muy bien la dureza del filo con cierta elasticidad en el núcleo. Su geometría de punta en cruz de 135° muerde el metal al instante sin patinar sobre superficies curvas o lisas, evitando ese deslizamiento lateral que dobla el vástago en el primer segundo de contacto. Además, la flauta ennegrecida reduce la fricción de la viruta fina en taladros profundos.",
+      "queryES": "Bosch PointTeQ HSS-G set brocas metal",
+      "queryUS": "Bosch HSS-G PointTeQ metal drill bit set"
+    },
+    {
+      "name": "Bosch Professional GSR 12V-15 (Atornillador compacto sin percusión)",
+      "badge": "Taladro de Precisión",
+      "bestFor": "Controlar el pulso y la alineación perpendicular con brocas finas de 1,5 a 4 mm",
+      "shankOrMount": "Portabrocas Auto-Lock de 10 mm",
+      "materialScope": "Metal, chapa, madera y perfiles de aluminio",
+      "powerOrSpec": "12 V | 30 Nm | 2 velocidades (0–400 / 0–1.300 RPM) | 0,95 kg",
+      "priceRange": "110 € – 145 € / $120 – $155",
+      "keySpecs": [
+        "Longitud de cabezal de solo 169 mm para acercar la mano al eje de corte",
+        "Peso ligero de menos de 1 kg con batería de 2,0 Ah",
+        "Gatillo electrónico muy progresivo para arrancar lento y modular RPM",
+        "Sin mecanismo percutor que añada holgura axial al portabrocas"
+      ],
+      "pros": [
+        "Alineación mucho más estable que un taladro percutor pesado de 18V",
+        "Portabrocas compacto con buen centrado para vástagos de 2 mm",
+        "Ideal para trabajar con una mano mientras se sujeta la pieza o se aplica aceite"
+      ],
+      "cons": [
+        "Su velocidad máxima de 1.300 RPM queda algo justa en aluminio fino",
+        "No sirve para mampostería u hormigón al carecer de percusión"
+      ],
+      "analysis": "Muchas roturas de brocas de 2 mm no son culpa de la broca, sino de usar un taladro percutor de 2 kg con holgura en el portabrocas. El Bosch GSR 12V-15 ofrece una ventaja mecánica clara: al ser muy corto y ligero, el centro de gravedad queda pegado a la muñeca y permite mantener los 90° respecto a la chapa sin esfuerzo. Al no tener función percutora, el eje del portabrocas tiene menos juego radial, algo crítico cuando un alambre de 2 mm gira a más de mil revoluciones por minuto.",
+      "queryES": "Bosch Professional GSR 12V-15",
+      "queryUS": "Bosch GSR 12V-15 drill driver"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causas-fisicas-rotura-brocas-finas",
+      "heading": "Por qué se parten tan rápido las brocas de 2 y 3 mm en metal",
+      "level": 2,
+      "paragraphs": [
+        "Una broca de 2 mm tiene una sección transversal diminuta: su núcleo central apenas supera los 0,6 mm de espesor. Mientras una broca de 8 mm absorbe sin problemas un ligero temblor de muñeca, una de 2 o 3 mm transforma cualquier desviación angular de apenas dos grados en un esfuerzo de flexión que supera el límite elástico del acero rápido.",
+        "El segundo culpable habitual es el enganchón de salida. Cuando la punta rompe la cara inferior de una chapa de 2 o 3 mm, el diámetro exterior de los filos principales entra de golpe en un agujero todavía estrecho. Si mantienes la misma fuerza de empuje, la hélice se enrosca como un tornillo en la rebaba, frena el motor en seco y retuerce la broca hasta partirla."
+      ],
+      "bullets": [
+        "Desviación lateral al trabajar a pulso con taladros pesados de 18V o con cable.",
+        "Falta de graneteado previo, lo que hace que la punta patine y se doble al arrancar.",
+        "Sobreesfuerzo térmico por taladrar en seco a demasiadas RPM o sin evacuar viruta.",
+        "Holgura en las garras del portabrocas o agarre descentrado sobre una de las estrías."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si necesitas taladrar con broca de 2 mm en un taladro de mano, sujeta la broca dejando sobresalir solo lo imprescindible del portabrocas. Menos longitud libre significa mucha menos flexión."
+      }
+    },
+    {
+      "id": "velocidad-rpm-y-presion-de-avance",
+      "heading": "Velocidad de giro (RPM) y presión de avance correctas",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que todas las brocas de metal deben ir lentas. En realidad, la velocidad de corte depende del diámetro: cuanto más fina es la broca, más rápido debe girar para mantener la velocidad lineal adecuada en el filo. Para acero dulce con broca de 2 mm el rango óptimo ronda las 2.000 a 2.500 RPM, mientras que con 3 mm conviene situarse entre 1.600 y 2.000 RPM.",
+        "La excepción es el acero inoxidable. Este material endurece por deformación en cuanto la broca roza sin cortar. En inox con broca de 2 o 3 mm hay que bajar a 800–1.200 RPM, aplicar presión firme y constante y utilizar brocas de cobalto HSS-Co5% (M35) bien lubricadas."
+      ],
+      "bullets": [
+        "Acero al carbono y hierro: velocidad media-alta (1.800–2.500 RPM) y avance suave.",
+        "Acero inoxidable: velocidad baja (800–1.200 RPM) y presión continua para sacar viruta continua.",
+        "Aluminio: velocidad alta (2.500–3.500 RPM) con lubricante para evitar que el metal se suelde a los canales."
+      ]
+    },
+    {
+      "id": "tecnica-paso-a-paso-sin-partir-la-broca",
+      "heading": "Técnica paso a paso para perforar con brocas de 2–3 mm sin roturas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de apretar el gatillo, fija bien la pieza con un sargento o tornillo de banco; nunca sujetes una chapa pequeña con la mano libre, porque si la broca se traba girará la pieza y partirá el vástago al instante. Marca el centro exacto con un granete automático o un punzón y un golpe seco de martillo.",
+        "Comprueba que la broca quede perfectamente centrada entre las tres garras del portabrocas. Arranca a bajas vueltas para asentar los labios de corte en la marca del granete, añade una gota de aceite de corte o aceite mineral y sube a la velocidad de trabajo. Al notar que la punta empieza a asomar por detrás, afloja casi por completo la presión de empuje y deja que el filo corte por sí solo."
+      ],
+      "bullets": [
+        "Paso 1: Sujeta la pieza en mordaza y marca el punto con granete.",
+        "Paso 2: Verifica que la broca gira recta en vacío (sin cabeceo visible en la punta).",
+        "Paso 3: Lubrica con aceite de corte cada 3–4 segundos de perforación continua.",
+        "Paso 4: En espesores mayores a 4 mm, retira la broca cada pocos milímetros para limpiar la viruta."
+      ]
+    },
+    {
+      "id": "tipos-de-broca-hss-r-hss-g-cobalto",
+      "heading": "Qué tipo de broca aguanta mejor en diámetros finos",
+      "level": 2,
+      "paragraphs": [
+        "Las brocas HSS-R laminadas (negras económicas) tienen menor precisión geométrica y suelen presentar ligeras excentricidades en diámetros de 2 mm. Para trabajos limpios conviene dar el salto a brocas HSS-G rectificadas con afilado en cruz de 135° (Split Point), ya que centran mucho mejor y requieren menos fuerza axial.",
+        "Ojo con las brocas de cobalto HSS-Co5% o HSS-Co8%: resisten muchísimo más el calor en acero inoxidable, pero son más rígidas y quebradizas frente a golpes laterales. Si vas a taladrar hierro normal a pulso, una HSS-G rectificada perdona más errores que una de cobalto puro."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "Si estás taladrando una chapa muy fina (menos de 1,5 mm), apoya debajo un taco de madera mártir y sujeta todo junto con sargentos. La madera impide que la broca se hunda de golpe al atravesar el metal y elimina el enganchón de salida."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir brocas finas y evitar tirarte horas sacando puntas partidas",
+    "paragraphs": [
+      "Compra siempre cajas de recambio de medidas críticas (2 mm, 2,5 mm y 3 mm) en calidad HSS-G DIN 338 o HSS-Co5% según el material, en lugar de maletines genéricos de cien piezas donde las medidas pequeñas vienen mal afiladas. Una buena broca de 2 mm cuesta apenas un euro más y dura diez veces más.",
+      "Si trabajas habitualmente con acero inoxidable o perfiles gruesos a pulso, considera usar un taladro compacto de 12V o un soporte vertical de columna para taladro de mano: eliminar la flexión lateral reduce las roturas en más de un 80 %."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el aceite 3 en 1 o WD-40 para taladrar metal con broca de 2 mm?",
+      "answer": "En aluminio el WD-40 funciona muy bien porque evita que la viruta se pegue al filo. En acero o hierro ayuda a refrigerar algo, pero no tiene la resistencia a extrema presión del aceite de corte específico ni de la taladrina; si no tienes aceite de corte a mano, un aceite mineral denso o grasa de litio protege mejor el filo que un spray multiusos."
+    },
+    {
+      "question": "¿Cómo saco la punta de una broca de 2 mm partida dentro del agujero?",
+      "answer": "Si asoma al menos un milímetro, sujétala con unos alicates de presión finos y gira en sentido antihorario. Si quedó a ras o dentro, nunca intentes taladrar encima con otra broca HSS porque es igual de dura y patinará; usa un punzón fino para intentar girarla o, si la pieza lo permite, perfora desde el lado opuesto."
+    },
+    {
+      "question": "¿Es mejor usar broca de 2 mm primero antes de pasar una de 6 mm?",
+      "answer": "Sí, hacer un agujero guía de 2,5 o 3 mm reduce drásticamente la fuerza necesaria para taladrar con brocas de 6 mm o más. Sin embargo, evita usar una broca guía más fina que el alma central (núcleo) de la broca grande, o los labios exteriores podrían engancharse en el borde."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

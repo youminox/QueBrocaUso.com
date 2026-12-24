@@ -1,0 +1,221 @@
+{
+  "id": 110,
+  "slug": "como-taladrar-bloque-hormigon-termoarcilla-ytong",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-hormigon-pared",
+  "title": "Cómo Taladrar Bloque de Hormigón, Termoarcilla y Hormigón Celular",
+  "metaDescription": "Guía paso a paso: cómo taladrar bloque de hormigón, termoarcilla y hormigón celular (Ytong). Broca exacta, RPM, modo sin percusión y tacos recomendados.",
+  "primaryKeyword": "como taladrar termoarcilla bloque hormigon",
+  "secondaryKeywords": [
+    "bosch cyl-9 multiconstruction",
+    "fischer duopower",
+    "broca concreto",
+    "taladrar pared"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como taladrar termoarcilla bloque hormigon con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch CYL-9 MultiConstruction",
+    "Fischer DuoPower"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Bloque hueco de hormigón, Termoarcilla y Hormigón celular (Ytong)",
+    "recommendedBit": "Broca multimaterial afilada (carburo de tungsteno) o broca helicoidal para madera en Ytong",
+    "rpmAndMode": "600 – 1,000 RPM · SIEMPRE SIN PERCUSIÓN (solo rotación)",
+    "chuckOrShank": "Portabrocas cilíndrico 3 mordazas o Hex 1/4\"",
+    "plugMatch": "Taco universal bimaterial largo (Fischer DuoPower 8x65 o 10x80) o taco específico para Ytong"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "9 min de lectura",
+  "wordCount": 1830,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para taladrar termoarcilla, bloque hueco de hormigón o hormigón celular (Ytong) sin destrozar las celdas internas, utiliza una broca multimaterial afilada (como la Bosch CYL-9 MultiConstruction) a 600–1,000 RPM y desconecta por completo la percusión. El golpeo del rotomartillo fractura los tabiques de arcilla cocida y pulveriza el Ytong, arruinando el agarre del taco.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos según el tipo de bloque hueco o celular",
+    "headers": [
+      "Material de pared",
+      "Broca recomendada",
+      "Modo y RPM",
+      "Taco / Anclaje ideal"
+    ],
+    "rows": [
+      [
+        "Termoarcilla (arcilla aligerada)",
+        "Multimaterial carburo afilado (ej. Bosch CYL-9)",
+        "Solo rotación · 600 – 900 RPM",
+        "Fischer DuoPower largo (8x65 / 10x80) o tamiz químico"
+      ],
+      [
+        "Bloque hueco de hormigón / concreto",
+        "Multimaterial o SDS-Plus en taladro suave",
+        "Rotación pura (percusión muy suave solo si es árido duro) · 800 RPM",
+        "Taco de nudo / expansión larga (UX o DuoPower 8x65)"
+      ],
+      [
+        "Hormigón celular (Ytong / Siporex)",
+        "Broca de madera estándar o multimaterial afilada",
+        "Solo rotación · 1,000 – 1,400 RPM",
+        "Taco helicoidal específico (ej. Fischer GB) o taco largo"
+      ],
+      [
+        "Bloque macizo de hormigón vibrocomprimido",
+        "Broca SDS-Plus 4 aristas de carburo",
+        "Rotomartillo con percusión · 900 – 1,200 RPM",
+        "Taco de expansión nylon o anclaje metálico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch CYL-9 MultiConstruction (Juego de brocas multimaterial)",
+      "badge": "Broca Recomendada",
+      "bestFor": "Perforar termoarcilla, ladrillo hueco y bloque sin reventar las paredes internas",
+      "shankOrMount": "Vástago cilíndrico (compatible con cualquier taladro estándar)",
+      "materialScope": "Termoarcilla, bloque hueco, ladrillo, azulejo, madera, chapa fina",
+      "powerOrSpec": "Punta de carburo rectificada con diamante · Centrador activo",
+      "priceRange": "15 € – 24 € / $18 – $28",
+      "keySpecs": [
+        "Filo cortante de carburo de grano fino afilado con diamante",
+        "Espiral de 2 canales optimizada para evacuación rápida de polvo",
+        "Diseñada específicamente para trabajar sin percutor en materiales huecos",
+        "Diámetros habituales de 4, 5, 6, 8 y 10 mm"
+      ],
+      "pros": [
+        "Corta los tabiques interiores de la termoarcilla limpiamente sin fracturarlos",
+        "Evita el desvío inicial gracias a su punta centradora afilada",
+        "Sirve también si encuentras mortero o cemento cola detrás del bloque"
+      ],
+      "cons": [
+        "No debe usarse con percusión neumática pesada en hormigón armado",
+        "Si toca una varilla de ferralla (acero) pierde el filo rápido"
+      ],
+      "analysis": "La gran diferencia de la Bosch CYL-9 MultiConstruction frente a una broca de albañilería convencional (de punta roma soldada) está en el afilado de sus aristas. Mientras una broca de pared clásica necesita golpes para pulverizar el material, la CYL-9 corta por cizallamiento en rotación pura. En termoarcilla y bloques de hormigón aligerado, esto evita que la salida de cada tabique interno salte en lascas grandes. Al mantener el diámetro exacto del orificio desde la primera celda hasta el fondo, el taco trabaja sobre varias paredes intactas en lugar de quedar bailando en un cráter.",
+      "queryES": "Bosch CYL-9 MultiConstruction juego brocas",
+      "queryUS": "Bosch MultiConstruction drill bit set"
+    },
+    {
+      "name": "Fischer DuoPower (Caja de tacos bimateriales 6x50 / 8x65)",
+      "badge": "Anclaje Imprescindible",
+      "bestFor": "Fijaciones seguras en termoarcilla, bloque hueco y paredes mixtas",
+      "shankOrMount": "Taco de nylon bicomponente (versión larga recomendada)",
+      "materialScope": "Termoarcilla, hormigón celular, ladrillo hueco, pladur y macizo",
+      "powerOrSpec": "Triple función: expansión, plegado y anudado automático",
+      "priceRange": "10 € – 18 € / $12 – $22",
+      "keySpecs": [
+        "Cuerpo gris de nylon de alta resistencia + componente rojo de agarre",
+        "Versiones largas (6x50, 8x65, 10x80) para atravesar al menos dos tabiques",
+        "Aletas antirrotación que impiden que el taco gire al apretar el tornillo",
+        "Borde estrecho que evita que se cuele dentro de la cámara del bloque"
+      ],
+      "pros": [
+        "Se anuda automáticamente dentro de los huecos de la termoarcilla",
+        "Aporta tacto firme al final del apriete para saber que ha fijado bien",
+        "Incluye versiones largas indispensables para bloques de cámara ancha"
+      ],
+      "cons": [
+        "Para cargas muy pesadas (termos de 100 L o muebles altos) sigue siendo mejor el taco químico con tamiz",
+        "Exige respetar al milímetro el diámetro de broca indicado"
+      ],
+      "analysis": "En muros de termoarcilla o bloque hueco de hormigón, un taco de plástico corto convencional apenas muerde la primera pared de 10 o 12 mm y acaba cediendo con la vibración. El Fischer DuoPower en su versión larga (6x50 mm u 8x65 mm) soluciona este problema porque atraviesa el revestimiento de yeso o mortero y al menos dos tabiques internos del bloque. Cuando el tornillo avanza, el cuerpo bimaterial se pliega y forma un nudo compacto detrás de la pared sólida de arcilla o cemento, repartiendo la tracción sin reventar la celda.",
+      "queryES": "Fischer DuoPower 8x65 caja",
+      "queryUS": "Fischer DuoPower wall plugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-percusion",
+      "heading": "Por qué la percusión arruina los taladros en termoarcilla y bloques huecos",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al colgar un mueble o una barra de cortina en una fachada de termoarcilla o bloque de hormigón hueco es activar el modo martillo del taladro. La termoarcilla es arcilla cocida con microporos de aire y tabiques internos delgados (de 8 a 15 mm). Cuando una broca de albañilería golpea ese tabique con percusión, no perfora un círculo limpio: revienta la cara trasera del tabique en forma de cono y deja un boquete irregular.",
+        "Algo similar ocurre en el hormigón celular o Ytong, un material muy ligero lleno de celdillas cerradas de aire. La percusión pulveriza las paredes del orificio y convierte el agujero de 8 mm en una cavidad suelta de 11 o 12 mm donde ningún taco estándar hará presión. Por eso, en ambos materiales la regla de oro es taladrar exclusivamente en modo rotación."
+      ],
+      "bullets": [
+        "Bloques de termoarcilla: tabiques delgados y frágiles al impacto axial.",
+        "Hormigón celular (Ytong / Hebel): textura porosa que se deshace con el martilleo.",
+        "Bloque hueco de hormigón gris: árido más duro, pero paredes exteriores de solo 20-25 mm que pueden desconcharse por detrás."
+      ],
+      "callout": {
+        "label": "Regla de Taller",
+        "text": "Si al retirar la broca ves polvo abundante y un agujero ligeramente ovalado, tenías el percutor puesto o la broca estaba desgastada. En termoarcilla y Ytong, el selector del taladro debe quedar siempre en el dibujo de la broca (rotación pura)."
+      }
+    },
+    {
+      "id": "paso-a-paso-termoarcilla-y-bloque",
+      "heading": "Cómo taladrar termoarcilla y bloque de hormigón paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar, comprueba el espesor del revestimiento exterior (yeso, mortero monocapa o pladur trasdosado). Si la pared tiene 15 mm de yeso, un taco de 40 mm apenas entrará 25 mm en el bloque, quedando en el aire o solo en la primera lámina. Calcula siempre la profundidad del taladro sumando el grosor del revestimiento más la longitud útil del taco largo.",
+        "Monta una broca multimaterial afilada (como la Bosch CYL-9) o una broca de metal HSS nueva si se trata de hormigón celular blando. Marca el punto con un punzón o un toque suave a bajas vueltas para que la punta no resbale sobre la pintura o el mortero. Mantén el taladro perfectamente perpendicular a la pared: cualquier cabeceo lateral agranda la boca del orificio en materiales blandos."
+      ],
+      "bullets": [
+        "1. Selecciona velocidad lenta o media (600 a 900 RPM en termoarcilla; hasta 1,200 RPM en Ytong).",
+        "2. Desactiva la percusión en el collarín del taladro.",
+        "3. Aplica presión constante y moderada sin forzar la entrada al notar que pasas de un tabique a un hueco.",
+        "4. Limpia el polvo con una pera de aire o aspirador antes de introducir el taco.",
+        "5. Para Ytong puro, puedes usar una broca de 1 mm menos que el diámetro nominal del taco si este es de nylon estándar, o seguir la medida exacta si usas tacos helicoidales específicos como Fischer GB."
+      ]
+    },
+    {
+      "id": "eleccion-taco-y-cargas-pesadas",
+      "heading": "Qué taco usar según el peso: del cuadro ligero al termo eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "En albañilería hueca o celular, el éxito de la fijación depende tanto del anclaje como del taladrado. Para cargas ligeras y medias (cuadros, espejos, estanterías pequeñas, soportes de TV fijos de hasta 25-30 kg repartidos en 4 puntos), los tacos universales largos de nylon bimaterial (8x65 mm o 10x80 mm) ofrecen un agarre fiable porque trabajan por anudado y expansión en múltiples paredes.",
+        "Si necesitas colgar un termo eléctrico, un mueble alto de cocina cargado de vajilla, una caldera o un brazo articulado de televisor que ejerce palanca, los tacos de nylon no son suficientes. En termoarcilla y bloque hueco la solución profesional es el taco químico (resina de poliéster o viniléster) combinado con un tamiz de nylon o malla metálica. El tamiz retiene la resina dentro de la cámara hueca creando un bulbo sólido que no se arranca."
+      ],
+      "bullets": [
+        "Cargas ligeras (< 15 kg): Taco DuoPower 6x50 mm o taco específico de Ytong.",
+        "Cargas medias (15 – 40 kg): Taco largo de nudo 8x65 mm o 10x80 mm atravesando al menos 2 celdas.",
+        "Cargas pesadas o con palanca (> 40 kg): Tamiz de 16x85 o 16x130 mm + resina química + varilla roscada M8 o M10."
+      ]
+    },
+    {
+      "id": "diferencias-bloque-macizo-y-celular",
+      "heading": "Cómo distinguir rápido si estás ante bloque hueco, macizo o Ytong",
+      "level": 2,
+      "paragraphs": [
+        "A veces la pared ya está enlucida y no sabes qué hay debajo. Un pequeño taladro de prueba de 4 mm te dará la respuesta en cinco segundos por el color del polvo y la resistencia al avance. Si sale polvo blanco muy fino y la broca entra casi sin esfuerzo como si fuera tiza prensada, es hormigón celular (Ytong).",
+        "Si el polvo es rojo anaranjado y notas pequeños saltos cada 12 o 15 mm (resistencia, vacío, resistencia, vacío), estás perforando termoarcilla o ladrillo hueco doble. Si el polvo es gris cemento y alterna dureza con huecos, es bloque de hormigón hueco. Solo si el polvo es gris y la resistencia es continua y muy dura durante todo el recorrido, se trata de hormigón macizo o un pilar estructural, único escenario donde sí debes activar la percusión."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra rápida para trabajar en albañilería hueca",
+    "paragraphs": [
+      "No necesitas un martillo perforador SDS-Plus caro para colgar cosas en termoarcilla o Ytong; de hecho, un taladro atornillador de 18V estándar en modo rotación ofrece mucho mejor control de velocidad y tacto en el gatillo. Invierte primero en un juego de brocas multimaterial afiladas con vástago cilíndrico o hexagonal y evita las brocas baratas de mampostería que solo sirven para golpear.",
+      "Completa la caja de herramientas con un surtido de tacos largos (8x65 mm) y tornillos de rosca madera o aglomerado del diámetro máximo admitido por el taco (normalmente 5 mm o 6 mm para taco de 8). Un tornillo demasiado fino no expandirá ni anudará correctamente el plástico dentro de la cámara hueca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una broca de madera o metal para taladrar hormigón celular (Ytong)?",
+      "answer": "Sí. El hormigón celular es lo bastante blando como para taladrarlo limpiamente con una broca helicoidal de madera (punta brad-point) o de metal HSS en modo solo rotación. Eso sí, el Ytong es ligeramente abrasivo, por lo que desgastará antes el filo de una broca HSS barata si haces muchos agujeros."
+    },
+    {
+      "question": "¿Qué hago si el taladro ya me ha hecho un agujero demasiado grande en termoarcilla?",
+      "answer": "Si el tabique se ha desmoronado y el taco gira loco, no intentes rellenarlo con masilla o palillos. Limpia bien el polvo e inyecta taco químico con un tamiz de nylon ajustado al tamaño del hueco, o utiliza mortero de reparación rápido dejando fraguar antes de volver a taladrar sin percusión."
+    },
+    {
+      "question": "¿Cuál es la longitud mínima de taco recomendada para bloque de termoarcilla?",
+      "answer": "Como mínimo 50 mm (en diámetro 6) y preferiblemente 65 u 80 mm (en diámetros 8 y 10). Teniendo en cuenta que el revoco de yeso o mortero suele medir entre 10 y 15 mm, un taco corto de 30 o 40 mm no llega a agarrar en las paredes internas del bloque."
+    },
+    {
+      "question": "¿Cuándo sí se puede activar la percusión en un bloque de hormigón?",
+      "answer": "Únicamente en bloques de hormigón macizos o en las juntas gruesas de mortero muy duro, y aun así conviene empezar sin percusión los primeros milímetros para no desconchar la superficie. En bloques huecos de pared fina o termoarcilla, la percusión debe permanecer apagada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-hormigon-armado-sds-plus",
+    "bosch-expert-cyl-9-multiconstruction",
+    "mejores-brocas-multimaterial-pared-madera-metal",
+    "bosch-expert-sds-plus-7x"
+  ]
+}

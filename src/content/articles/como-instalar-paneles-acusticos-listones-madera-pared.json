@@ -1,0 +1,206 @@
+{
+  "id": 98,
+  "slug": "como-instalar-paneles-acusticos-listones-madera-pared",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-madera-coronas",
+  "title": "Cómo Instalar Paneles Acústicos de Listones de Madera en Pared",
+  "metaDescription": "Guía paso a paso: cómo instalar paneles acústicos de listones de madera en pared. Broca exacta, diámetro, RPM, modo de percusión, errores a evitar y.",
+  "primaryKeyword": "como instalar paneles acusticos pared",
+  "secondaryKeywords": [
+    "fischer duopower",
+    "bosch gsb 18v-55",
+    "carpinteria bricolaje",
+    "corte limpio madera"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como instalar paneles acusticos pared con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Fischer DuoPower",
+    "Bosch GSB 18V-55"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Pared de pladur/tablaroca, ladrillo hueco, hormigón o rastreles de madera",
+    "recommendedBit": "Broca multimaterial CYL-9 (6 mm) y sierra de corona bimetal para enchufes",
+    "rpmAndMode": "800–1.500 RPM (SIN percusión en pladur y ladrillo hueco; percusión en hormigón)",
+    "chuckOrShank": "Portabrocas de 13 mm + punta PH2 negra/fosfatada de 50 mm",
+    "plugMatch": "Taco universal Fischer DuoPower 6x30 mm (pared) o 6x50 mm con tornillo negro 4,5x45 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1354,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar paneles acústicos de listones de madera con fieltro en pared, marca los puntos directamente a través del fieltro negro, taladra con broca de 6 mm (sin percusión en pladur o ladrillo hueco) e inserta tacos universales Fischer DuoPower 6x30 mm. Fija el panel usando tornillos negros fosfatados de 4,5x40 o 4,5x45 mm que quedan ocultos en el fieltro, o bien combina adhesivo de montaje MS polímero en paredes lisas.",
+  "comparisonTable": {
+    "caption": "Especificaciones exactas de broca, taco y tornillo según el tipo de pared",
+    "headers": [
+      "Tipo de pared",
+      "Broca y diámetro",
+      "Modo de taladro",
+      "Taco recomendado",
+      "Tornillo ideal"
+    ],
+    "rows": [
+      [
+        "Pladur / Tablaroca (13 mm)",
+        "Multimaterial o metal 6 mm",
+        "Rotación pura (800 RPM)",
+        "Fischer DuoPower 6x30 mm",
+        "Negro fosfatado 4,5x40 mm"
+      ],
+      [
+        "Ladrillo hueco / Yeso",
+        "Multimaterial 6 mm",
+        "Rotación pura (1.000 RPM)",
+        "Fischer DuoPower 6x30 mm",
+        "Negro fosfatado 4,5x45 mm"
+      ],
+      [
+        "Ladrillo macizo / Hormigón",
+        "SDS-Plus o HM pared 6 mm",
+        "Percusión activa (1.200 RPM)",
+        "Fischer DuoPower 6x30 o 6x50",
+        "Negro fosfatado 4,5x50 mm"
+      ],
+      [
+        "Rastrel de madera previo",
+        "Sin broca (punta PH2 directa)",
+        "Atornillado par medio",
+        "No requiere taco",
+        "Tirafondo negro 4x35 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fischer DuoPower",
+      "badge": "Fijación Imprescindible",
+      "bestFor": "Asegurar paneles acústicos pesados (10–15 kg por módulo) sin tener que adivinar si detrás hay ladrillo hueco, macizo o pladur",
+      "shankOrMount": "Diámetro 6 x 30 mm (o 6 x 50 mm)",
+      "materialScope": "Pladur/cartón-yeso, ladrillo hueco, hormigón, bloque y piedra",
+      "powerOrSpec": "Bicomponente nailon gris + rojo",
+      "priceRange": "12 € – 18 € / $14 – $20 (caja 100 uds)",
+      "keySpecs": [
+        "Se expande en materiales macizos y se anuda/pliega en cavidades huecas",
+        "Cuello estrecho que evita que el taco gire loco al apretar el tornillo",
+        "Soporta hasta 15 kg por punto en pladur y más de 50 kg en hormigón",
+        "Compatible con tornillos de madera y aglomerado de 4 a 5 mm"
+      ],
+      "pros": [
+        "Elimina el riesgo de que un taco clásico patine dentro de ladrillo hueco o tablaroca",
+        "Permite desmontar los paneles en el futuro sin destrozar la pared como hace el pegamento"
+      ],
+      "cons": [
+        "Exige respetar la profundidad exacta de taladrado en pared maciza",
+        "Ligero sobrecoste frente al taco gris básico de ferretería"
+      ],
+      "analysis": "Un panel acústico estándar de 240 x 60 cm pesa entre 11 y 14 kg. Si decides atornillarlo a la pared a través del fieltro, necesitas un taco que trabaje bien tanto si topas con un hueco del ladrillo como con una placa de yeso laminado. El Fischer DuoPower de 6x30 mm resuelve esa incertidumbre gracias a su doble función de expansión y anudado trasero, garantizando una sujeción limpia sin que el panel ceda con el tiempo.",
+      "queryES": "Fischer DuoPower 6x30 caja 100",
+      "queryUS": "Fischer DuoPower wall plugs 6x30"
+    },
+    {
+      "name": "Bosch GSB 18V-55",
+      "badge": "Taladro Recomendado",
+      "bestFor": "Perforar la pared a través del fieltro y atornillar decenas de tornillos negros con precisión gracias a su motor brushless",
+      "shankOrMount": "Portabrocas metálico Roehm 13 mm",
+      "materialScope": "Madera, pladur, ladrillo, metal y percusión ligera",
+      "powerOrSpec": "18V Brushless / 55 Nm",
+      "priceRange": "155 € – 195 € / $170 – $210",
+      "keySpecs": [
+        "Motor sin escobillas de larga duración y tamaño compacto",
+        "Portabrocas metálico de 13 mm que sujeta firmemente brocas y coronas",
+        "20 posiciones de par para no hundir demasiado el tornillo en el fieltro",
+        "Selector independiente de percusión"
+      ],
+      "pros": [
+        "Control milimétrico del gatillo al atornillar entre los listones estrechos",
+        "Potencia sobrada para pasar coronas de 68 mm en el fieltro y MDF"
+      ],
+      "cons": [
+        "Las baterías ProCORE o GBA suelen venderse aparte en versiones solo cuerpo"
+      ],
+      "analysis": "Al instalar paneles acústicos trabajarás en un espacio estrecho: los huecos entre listones de madera suelen medir apenas 13 o 15 mm. Un taladro compacto y equilibrado como el Bosch GSB 18V-55, combinado con una punta larga de 50 mm o 75 mm, permite atornillar perpendicularmente sin rozar los laterales de los listones chapados.",
+      "queryES": "Bosch Professional GSB 18V-55",
+      "queryUS": "Bosch 18V brushless hammer drill"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-cortes-y-ajuste-de-enchufes",
+      "heading": "Preparación de la pared y cortes limpios en los paneles",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sacar el taladro, limpia el polvo de la pared, retira los rodapiés si quieres que el panel apoye desde el suelo y comprueba el aplomado con un nivel láser o de burbuja de al menos 120 cm. Casi ninguna pared de vivienda está perfectamente a escuadra, así que marca una línea vertical de referencia para el primer panel.",
+        "Si necesitas ajustar la altura del panel, usa una sierra circular con guía o una sierra de mano de diente fino cortando por la cara trasera con cinta de carrocero sobre la madera para evitar astillados. El fieltro acústico de poliéster reciclado se corta limpiamente con un cúter afilado y regla metálica."
+      ],
+      "bullets": [
+        "Para librar cajas de mecanismos o enchufes, retira el embellecedor plástico.",
+        "Traslada la medida al panel y perfora con una sierra de corona bimetal de 68 mm a bajas RPM (600 RPM), sujetando el panel firmemente sobre un tablero mártir."
+      ]
+    },
+    {
+      "id": "elegir-sistema-fijacion-adhesivo-o-tornillos",
+      "heading": "Adhesivo de montaje vs tornillos: qué método elegir",
+      "level": 2,
+      "paragraphs": [
+        "Existen tres métodos habituales para fijar paneles de listones: adhesivo polimérico de alto agarre inicial, atornillado directo a pared mediante tacos, o atornillado sobre rastreles de madera previos (lo único que aporta absorción acústica real en bajas frecuencias si añades lana mineral detrás).",
+        "El pegado con adhesivo MS polímero es rápido y no requiere taladrar, pero tiene un inconveniente serio: si la pintura de la pared es plástica de baja calidad o tienes gotelé, el peso del panel puede arrancar la capa de pintura. Además, si te mudas o redecoras, arrancar el adhesivo destroza el yeso. Atornillar con 12 a 15 tornillos negros por panel queda prácticamente invisible dentro del fieltro oscuro y es 100 % reversible."
+      ]
+    },
+    {
+      "id": "paso-a-paso-taladrado-y-atornillado",
+      "heading": "Paso a paso: cómo taladrar a través del fieltro sin enrollarlo en la broca",
+      "level": 2,
+      "paragraphs": [
+        "Un problema clásico al taladrar a través de paneles acústicos es que la broca helicoidal enganche las fibras del fieltro de PET y las enrolle formando una bola. Para evitarlo, presenta el panel en la pared, marca los puntos con un punzón o lápiz blanco a través del fieltro y retira el panel para hacer los agujeros de 6 mm en la pared.",
+        "Si prefieres taladrar con el panel sujeto en su sitio, realiza primero un pequeño corte en cruz con la punta de un cúter en cada punto de fijación del fieltro antes de introducir la broca de 6 mm. Inserta los tacos Fischer DuoPower 6x30 mm empujándolos con un martillo suave hasta que queden a ras de la pared, vuelve a colocar el panel y fija los tornillos negros fosfatados."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Usa puntas PH2 largas (50 mm o 75 mm) en tu portapuntas. Si usas una punta corta de 25 mm con portapuntas ancho, el portabrocas rozará y marcará los cantos de los listones de madera al apretar el tornillo."
+      }
+    },
+    {
+      "id": "errores-comunes-que-estropean-el-acabado",
+      "heading": "Errores comunes que estropean la instalación",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente es apretar demasiado los tornillos negros con el taladro en modo perforación sin limitar el par. Si hundes la cabeza del tornillo en exceso, aplastarás el fieltro y los dos listones adyacentes se juntarán hacia dentro, rompiendo la uniformidad visual de las líneas verticales.",
+        "Otro fallo habitual es activar la percusión sobre pladur o ladrillo hueco fino: la broca agranda el agujero de 6 mm hasta convertirlo en un cráter de 8 mm donde el taco bailará sin hacer fuerza."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista de material necesario antes de empezar",
+    "paragraphs": [
+      "Calcula entre 12 y 15 tornillos y tacos por cada panel estándar de 240 x 60 cm (repartidos en 3 columnas de 4 o 5 fijaciones). Para una pared de 3 metros (5 paneles) necesitarás una caja de 100 tacos Fischer DuoPower 6x30 mm y una caja de 100 tornillos cabeza trompeta negros de 4,5x45 mm.",
+      "Ten a mano un detector de cables y tuberías antes de perforar cerca de interruptores o bajantes de baño, además de cinta de carrocero y una corona de 68 mm si hay tomas eléctricas en esa pared."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos tornillos lleva cada panel acústico de 240x60 cm?",
+      "answer": "Lo recomendable es colocar entre 12 y 15 tornillos por panel, distribuidos en tres hileras verticales (izquierda, centro y derecha) con una separación aproximada de 50 a 60 cm en altura. Esto evita que el fieltro se abombe entre fijaciones."
+    },
+    {
+      "question": "¿Se ven los tornillos una vez instalados en el panel?",
+      "answer": "Si utilizas tornillos fosfatados negros (como los de pladur) de cabeza trompeta de 4,5 mm de diámetro y los colocas en la zona central entre listones sobre el fieltro negro, quedan prácticamente imperceptibles a medio metro de distancia."
+    },
+    {
+      "question": "¿Cómo evitar que se deshilache el fieltro al pasar la broca?",
+      "answer": "No perfores el fieltro girando la broca rápido. Marca los puntos en la pared y taladra con el panel apartado, o bien haz una pequeña incisión con la punta de un cúter o un punzón caliente en el fieltro antes de meter la broca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletines-brocas-puntas-completos",
+    "mejores-brocas-madera-carpinteria",
+    "mejores-coronas-perforadoras-bimetalicas-diamante",
+    "mejores-brocas-dewalt-extreme-toughcase"
+  ]
+}

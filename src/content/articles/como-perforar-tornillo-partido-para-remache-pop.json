@@ -1,0 +1,204 @@
+{
+  "id": 256,
+  "slug": "como-perforar-tornillo-partido-para-remache-pop",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Qué Broca Usar para Quitar Remaches Pop y Colocar Nuevos",
+  "metaDescription": "Guía paso a paso: qué broca usar para quitar remaches pop y colocar nuevos. Broca exacta, diámetro, RPM, modo de percusión y errores a evitar.",
+  "primaryKeyword": "que broca usar para quitar remaches",
+  "secondaryKeywords": [
+    "dewalt extreme 2 hss-g",
+    "milwaukee shockwave tin",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso que broca usar para quitar remaches con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "DeWalt Extreme 2 HSS-G",
+    "Milwaukee Shockwave TiN"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Remaches pop de aluminio, acero o acero inoxidable sobre chapa y perfiles",
+    "recommendedBit": "Broca HSS-G o HSS-Co (Cobalto 5%) del mismo diámetro nominal del remache",
+    "rpmAndMode": "600 – 1.200 RPM sin percusión (giro liso)",
+    "chuckOrShank": "Portabrocas estándar de 10/13 mm o hexágono 1/4\" para atornillador",
+    "plugMatch": "Remache ciego de reposición de idéntico diámetro (3,2 / 4,0 / 4,8 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1425,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar un remache pop debes usar una broca para metal HSS-G (aluminio) o HSS-Co al cobalto (acero o inox) exactamente del mismo diámetro que el cuerpo del remache: 3,2 mm, 4 mm o 4,8 mm. Taladra sin percusión a 600–1.200 RPM apoyado en el agujero central de la cabeza hasta que esta se desprenda sin agrandar la chapa.",
+  "comparisonTable": {
+    "caption": "Guía rápida de broca y velocidad según el diámetro y material del remache",
+    "headers": [
+      "Diámetro del remache",
+      "Broca recomendada",
+      "RPM en aluminio",
+      "RPM en acero / inox"
+    ],
+    "rows": [
+      [
+        "3,2 mm (1/8\")",
+        "3,2 mm (o 3,0 mm si la chapa es fina)",
+        "1.200 – 1.500 RPM",
+        "700 – 900 RPM (HSS-Co)"
+      ],
+      [
+        "4,0 mm (5/32\")",
+        "4,0 mm punta autocentrante 135°",
+        "1.000 – 1.200 RPM",
+        "600 – 800 RPM (HSS-Co)"
+      ],
+      [
+        "4,8 mm (3/16\")",
+        "4,8 mm o 5,0 mm (solo cabeza)",
+        "800 – 1.000 RPM",
+        "500 – 700 RPM (HSS-Co)"
+      ],
+      [
+        "6,0 mm – 6,4 mm (1/4\")",
+        "6,0 mm / 6,4 mm con aceite de corte",
+        "600 – 800 RPM",
+        "400 – 550 RPM (HSS-Co)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt Extreme 2 HSS-G Juego de Brocas para Metal",
+      "badge": "Precisión sin Deslizamiento",
+      "bestFor": "Quitar remaches de aluminio, latón y acero suave sin que la broca resbale sobre la cabeza",
+      "shankOrMount": "Cilíndrico con 3 caras planas antideslizamiento (desde 5 mm)",
+      "materialScope": "Aluminio, chapa galvanizada, acero dulce, cobre y plásticos duros",
+      "powerOrSpec": "Acero rápido rectificado HSS-G con punta pilota 135°",
+      "priceRange": "18 € – 32 € / $20 – $35",
+      "keySpecs": [
+        "Punta escalonada Speed Tip que evita el desplazamiento inicial sobre el remache",
+        "Acero HSS-G rectificado de alta concentricidad para no ovalar el agujero",
+        "Vástago con planos antideslizamiento en medidas intermedias",
+        "Estuche ToughCase compacto compatible con sistema modular"
+      ],
+      "pros": [
+        "Se centra de inmediato en el hueco dejado por el vástago del remache",
+        "Deja bordes limpios sin rebabas gruesas en chapas finas",
+        "Excelente relación durabilidad-precio para taller y carpintería metálica"
+      ],
+      "cons": [
+        "No es la opción ideal si los remaches son de acero inoxidable A2/A4; ahí conviene cobalto",
+        "No incluye vástago hexagonal de 1/4\" para atornillador de impacto"
+      ],
+      "analysis": "El mayor problema al taladrar un remache pop es que, tras perforar la cabeza, la broca tiende a girar loca arrastrando todo el cuerpo del remache o muerde la chapa base. La geometría Speed Tip de las DeWalt Extreme 2 HSS-G ataca primero con una micropunta central que aprovecha el orificio donde rompió el clavo interior del remache, centrándose sin necesidad de granete previo. En remaches de aluminio y acero estándar corta la arandela superior en apenas dos o tres segundos a velocidad media, permitiendo retirarla con el dedo o con un botador fino sin deformar la chapa original.",
+      "queryES": "DeWalt Extreme 2 HSS-G brocas metal",
+      "queryUS": "DeWalt Extreme 2 HSS-G drill bit set"
+    },
+    {
+      "name": "Milwaukee Shockwave Red Hex TiN Juego de Brocas HSS",
+      "badge": "Ideal Atornilladores Hex 1/4\"",
+      "bestFor": "Instaladores que quitan remaches en obra usando atornillador con portapuntas hexagonal",
+      "shankOrMount": "Hexagonal 1/4\" (cambio rápido)",
+      "materialScope": "Aluminio, acero aleado, chapa perfilada y hierro",
+      "powerOrSpec": "HSS con recubrimiento de nitruro de titanio (TiN) y punta 135°",
+      "priceRange": "24 € – 38 € / $25 – $42",
+      "keySpecs": [
+        "Vástago hexagonal 1/4\" apto para taladro convencional y atornillador de impacto",
+        "Recubrimiento de titanio TiN que disipa fricción y calor en acero",
+        "Ángulo de punta de 135° con afilado en cruz (Split Point)",
+        "Diseño de hélice variable para expulsar viruta corta rápidamente"
+      ],
+      "pros": [
+        "Cambio ultrarrápido entre broca y remachadora o punta de atornillar",
+        "Resiste bien el giro brusco si el remache queda mordido",
+        "El recubrimiento TiN mantiene el filo más tiempo que una HSS negra básica"
+      ],
+      "cons": [
+        "El vástago hex tiene una mínima tolerancia axial frente a un portabrocas de 3 mordazas",
+        "Para acero inoxidable grueso sigue siendo preferible una HSS-Co M35 pura"
+      ],
+      "analysis": "Cuando trabajas en carpintería de aluminio, canalones o carrocerías de furgonetas, cambiar de broca en un portabrocas tradicional resulta lento. Las Milwaukee Shockwave TiN permiten montar la broca de 4 o 4,8 mm directamente en el portapuntas magnético o de bloqueo rápido de tu atornillador. Su punta a 135° en cruz evita que la broca patine por la cúpula del remache y el recubrimiento dorado de titanio reduce la temperatura cuando el cuerpo del remache es de acero galvanizado. Recuerda, eso sí, usarlas en modo taladro suave y sin dejar que el mecanismo de impacto entre en acción sobre chapa fina.",
+      "queryES": "Milwaukee Shockwave TiN brocas metal",
+      "queryUS": "Milwaukee Shockwave Red Hex Titanium drill bits"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-identificar-tamano-y-material",
+      "heading": "Paso 1: Identifica el diámetro y material del remache",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual es coger una broca más gruesa 'para acabar antes'. Si el remache es de 4 mm y metes una broca de 5 mm, destruirás el agujero de la chapa y el remache nuevo quedará suelto. Mide la cabeza: en remaches estándar de ala normal, una cabeza de ~6,5 mm corresponde a un cuerpo de 3,2 mm; una de ~8 mm a un cuerpo de 4,0 mm; y una de ~9,5 mm a uno de 4,8 mm.",
+        "También comprueba el material con un imán. Si no se pega, es aluminio (muy blando, basta HSS-G). Si se pega fuerte, es acero; y si apenas tiene magnetismo pero brilla muy duro, es acero inoxidable y necesitarás broca de cobalto al 5% (HSS-Co M35) para no quemar el filo."
+      ]
+    },
+    {
+      "id": "tecnica-perforacion-paso-a-paso",
+      "heading": "Paso 2: Cómo perforar la cabeza sin dañar la chapa",
+      "level": 2,
+      "paragraphs": [
+        "Coloca el taladro completamente perpendicular a la superficie, en modo rotación pura (nunca con percusión) y con la velocidad seleccionada en marcha 1 o a medio gatillo. Apoya la punta de la broca justo en el orificio central donde partió el vástago original.",
+        "Aplica presión firme pero controlada hasta que la cabeza del remache gire con la broca o salte como una arandela suelta. En ese instante detén el taladro: no sigas empujando hacia dentro. Si el cilindro interior del remache sigue metido en el agujero, empújalo hacia atrás con un botador o un clavo del mismo grosor y un golpe suave de martillo."
+      ],
+      "bullets": [
+        "Si el remache empieza a girar loco sobre sí mismo, sujeta la cabeza con unos alicates de presión o pasa a una broca 0,5 mm más fina inclinándola ligeramente para debilitar el cuello.",
+        "En remaches de acero o inoxidable, aplica una gota de aceite de corte o 3-en-1 antes de empezar para evitar el temple por calor."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "Si el clavo interior de acero quedó atascado dentro de un remache de aluminio, empújalo primero hacia dentro con un punzón fino y un martillo antes de meter la broca; evitarás que ese vástago duro parta la punta de tu broca."
+      }
+    },
+    {
+      "id": "colocar-remache-nuevo-limpiamente",
+      "heading": "Paso 3: Preparar el orificio y colocar el remache pop nuevo",
+      "level": 2,
+      "paragraphs": [
+        "Una vez extraído el remache viejo, retira las virutas metálicas entre las dos chapas para que asienten a ras. Pasa manualmente la broca de la medida exacta (por ejemplo 4,1 mm para remache de 4,0 mm) solo para limpiar rebabas sin ensanchar el diámetro.",
+        "Elige un remache nuevo cuyo rango de apriete coincida con la suma del espesor de ambas piezas. Introduce el cuerpo hasta hacer tope con la cabeza contra la chapa, acciona la remachadora manteniendo presión firme hacia la pared para que no quede separación entre chapas, y aprieta hasta que el vástago parta con un chasquido limpio."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-quitar-remaches",
+      "heading": "Errores frecuentes que arruinan el agujero original",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno es taladrar a 2.500 RPM pensando que cortará más rápido: el roce quema la punta de la broca en segundos y endurece el acero inoxidable por trabajo en frío, haciéndolo casi imposible de perforar después.",
+        "El segundo error es usar brocas desgastadas para madera o pared. Una broca sin filo calienta la chapa, deforma el aluminio fino y acaba agrandando el orificio, obligándote a pasar al siguiente tamaño de remache o a colocar una arandela de respaldo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué juego de brocas conviene tener para remaches",
+    "paragraphs": [
+      "Si solo reparas persianas, canalones o carpintería de aluminio de forma ocasional, un estuche de brocas HSS-G rectificadas con medidas intermedias (3,0 / 3,2 / 4,0 / 4,8 / 5,0 mm) te durará años.",
+      "Si trabajas en cerrajería, náutica o automoción donde abundan los remaches de acero estructural o inox, invierte directamente en brocas HSS-Co con 5% de cobalto (norma DIN 338) y úsalas siempre a bajas revoluciones con lubricación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué medida de broca uso si no sé si el remache es de 4 mm o de 4,8 mm?",
+      "answer": "Empieza siempre con la broca más pequeña, de 3,2 mm o 4,0 mm. Es mucho más seguro debilitar el centro del remache poco a poco y ver si la cabeza se desprende que arriesgarte a usar una broca de 5 mm y agrandar sin remedio el agujero de la chapa."
+    },
+    {
+      "question": "¿Qué hago si el remache gira junto con la broca y no corta?",
+      "answer": "Cuando la chapa está ligeramente floja, el remache patina en lugar de dejarse cortar. Detén el taladro, sujeta el borde de la cabeza con unos alicates de boca fina o un destornillador plano haciendo cuña, y taladra a pocas revoluciones con presión firme pero sin acelerar de golpe."
+    },
+    {
+      "question": "¿Sirven las brocas negras económicas (HSS-R) para quitar remaches?",
+      "answer": "Sirven únicamente para remaches blandos de aluminio muy ocasionales. En cuanto te encuentres con un remache de acero o con el resto del clavo interior endurecido, las HSS-R laminadas pierden el filo de inmediato y tienden a deslizar sobre la cabeza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

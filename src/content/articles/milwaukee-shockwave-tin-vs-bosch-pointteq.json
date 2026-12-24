@@ -1,0 +1,234 @@
+{
+  "id": 285,
+  "slug": "milwaukee-shockwave-tin-vs-bosch-pointteq",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Milwaukee Shockwave TiN vs Bosch PointTeQ HSS-G en Metal",
+  "metaDescription": "Comparativa directa Milwaukee Shockwave Red Hex HSS-G TiN vs Bosch PointTeQ HSS-G: tabla técnica, durabilidad, velocidad de corte y veredicto para elegir bien.",
+  "primaryKeyword": "milwaukee shockwave vs bosch pointteq",
+  "secondaryKeywords": [
+    "milwaukee shockwave red hex hss-g tin",
+    "bosch pointteq hss-g",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención comercial de decisión cara a cara: elegir entre los dos modelos de milwaukee shockwave vs bosch pointteq.",
+  "amazonBrandsModels": [
+    "Milwaukee Shockwave Red Hex HSS-G TiN",
+    "Bosch PointTeQ HSS-G"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Acero dulce, hierro, perfiles metálicos, aluminio y chapa",
+    "recommendedBit": "HSS-G TiN Hex 1/4\" (Milwaukee) vs HSS-G cilíndrica PointTeQ (Bosch)",
+    "rpmAndMode": "500-1.200 RPM sin percusión (bajar RPM en diámetros > 8 mm)",
+    "chuckOrShank": "Hexagonal 1/4\" (6,35 mm) en Milwaukee / Cilíndrico en Bosch",
+    "plugMatch": "No aplica (perforación directa en metal y perfilería)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "8 min de lectura",
+  "wordCount": 1668,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige Milwaukee Shockwave Red Hex HSS-G TiN si trabajas con atornillador de impacto o necesitas cambios rápidos de broca en chapa, perfiles y mantenimiento en obra gracias a su vástago hexagonal de 1/4\" y recubrimiento de nitruro de titanio. Opta por Bosch PointTeQ HSS-G si usas taladro tradicional o taladro de columna, buscas el menor coste por agujero y prefieres máxima concentricidad en vástago cilíndrico.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: Milwaukee Shockwave Red Hex TiN vs Bosch PointTeQ HSS-G",
+    "headers": [
+      "Especificación",
+      "Milwaukee Shockwave Red Hex TiN",
+      "Bosch PointTeQ HSS-G"
+    ],
+    "rows": [
+      [
+        "Tipo de vástago",
+        "Hexagonal 1/4\" (6,35 mm) Impact Duty",
+        "Cilíndrico estándar (portabrocas 10/13 mm)"
+      ],
+      [
+        "Acero y recubrimiento",
+        "HSS-G con recubrimiento TiN (nitruro de titanio)",
+        "HSS-G rectificado con óxido negro en espiral"
+      ],
+      [
+        "Ángulo de punta",
+        "135° con afilado en cruz (Split Point)",
+        "135° punta autocentrante PointTeQ"
+      ],
+      [
+        "Compatibilidad con impacto",
+        "Sí, diseñada para atornilladores de impacto",
+        "No recomendada para impacto (solo rotación)"
+      ],
+      [
+        "Evacuación de viruta",
+        "Espiral variable Quad Edge para menor fricción",
+        "Espiral de óxido negro muy fluida en hierro"
+      ],
+      [
+        "Precio aproximado (set)",
+        "28 € – 42 € (set 10-19 piezas)",
+        "15 € – 25 € (set 10-19 piezas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Milwaukee Shockwave Red Hex HSS-G TiN (Juego de Brocas)",
+      "badge": "Mejor para Atornillador de Impacto",
+      "bestFor": "Montadores, cerrajeros en obra y usuarios de atornilladores de impacto 1/4\"",
+      "shankOrMount": "Vástago hexagonal 1/4\" (6,35 mm) Shockwave Impact Duty",
+      "materialScope": "Chapa de acero, perfiles galvanizados, aluminio, PVC y acero hasta 800 N/mm²",
+      "powerOrSpec": "Punta 135° Quad Edge + recubrimiento TiN disipador de calor",
+      "priceRange": "28 € – 42 € / $30 – $48",
+      "keySpecs": [
+        "Vástago Hex 1/4\" compatible con portapuntas rápidos y portabrocas",
+        "Recubrimiento de nitruro de titanio (TiN) dorado",
+        "Geometría Quad Edge de 4 aristas de corte",
+        "Alma cónica reforzada resistente a torsión"
+      ],
+      "pros": [
+        "Cambio instantáneo entre broca y punta de atornillar en una sola máquina",
+        "Soporta golpes rotativos moderados de un atornillador de impacto sin partir el vástago",
+        "No patina al iniciar en tubos redondos gracias a la punta en cruz de 135°"
+      ],
+      "cons": [
+        "Casi el doble de precio por broca frente a una HSS-G cilíndrica estándar",
+        "Ligeramente menos concéntrica en portapuntas rápidos con holgura que una cilíndrica en portabrocas"
+      ],
+      "analysis": "Milwaukee diseñó la serie Shockwave Red Hex HSS-G TiN para un perfil muy concreto: el instalador que sube a una escalera con un solo atornillador de impacto y necesita perforar un perfil metálico antes de meter un tornillo roscachapa. Su recubrimiento dorado de nitruro de titanio reduce el coeficiente de fricción y aguanta mejor los picos de temperatura cuando se trabaja sin aceite de corte en obra. Además, la geometría Quad Edge rompe la viruta en trozos pequeños para que no se atasque en el canal. Frente a Bosch PointTeQ, pierde en precio y en precisión pura sobre taladro de columna, pero gana por goleada en versatilidad de obra y resistencia al par de impacto.",
+      "queryES": "Milwaukee Shockwave Red Hex HSS-G TiN",
+      "queryUS": "Milwaukee Shockwave Red Hex Titanium drill bit set"
+    },
+    {
+      "name": "Bosch PointTeQ HSS-G (Estuche de Brocas Metal)",
+      "badge": "Mejor Relación Calidad-Precio",
+      "bestFor": "Taller doméstico, taladro tradicional y perforación en serie de acero dulce",
+      "shankOrMount": "Vástago cilíndrico estándar",
+      "materialScope": "Acero aleado y no aleado hasta 900 N/mm², fundición, aluminio y plásticos",
+      "powerOrSpec": "Punta 135° PointTeQ autocentrante con canal recubierto de óxido negro",
+      "priceRange": "15 € – 25 € / $18 – $28",
+      "keySpecs": [
+        "Diseño de punta PointTeQ de ataque rápido sin punzonado previo",
+        "Cuerpo elástico resistente a roturas en diámetros pequeños (< 6 mm)",
+        "Espiral rectificada (HSS-G) con recubrimiento de óxido negro",
+        "Cumple norma DIN 338"
+      ],
+      "pros": [
+        "Precio muy contenido por estuche completo de 1 a 10 mm o 19 piezas",
+        "Perfora muy rápido en hierro y acero dulce con taladro de mano o columna",
+        "Gran elasticidad que reduce fracturas si la muñeca cabecea ligeramente"
+      ],
+      "cons": [
+        "No sirve para atornillador de impacto de 1/4\"",
+        "Sin recubrimiento TiN, exige controlar las RPM y lubricar en aceros duros"
+      ],
+      "analysis": "Bosch PointTeQ HSS-G es probablemente la broca cilíndrica más equilibrada del mercado para el día a día en acero dulce, hierro y perfilería. Aunque no lleva recubrimiento dorado de titanio, su punta especial PointTeQ muerde el metal al primer contacto sin necesidad de marcar con granete, evitando el típico patinazo que raya la pieza. La espiral de óxido negro evacua la viruta con mucha suavidad y el cuerpo mantiene cierta elasticidad para que las brocas finas de 3 o 4 mm no se partan al menor descuido. Frente a la Milwaukee Shockwave, es más barata, ofrece mejor concentricidad en un portabrocas clásico de 13 mm, pero queda fuera de juego si tu herramienta principal es un atornillador de impacto.",
+      "queryES": "Bosch PointTeQ HSS-G juego brocas metal",
+      "queryUS": "Bosch PointTeQ HSS-G metal drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-vastago-y-herramienta",
+      "heading": "Vástago Hex 1/4\" vs Cilíndrico: la diferencia que decide la compra",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comparar durezas o recubrimientos, conviene fijarse en el extremo trasero de la broca. La Milwaukee Shockwave Red Hex monta un vástago hexagonal de 1/4\" (6,35 mm) pensado para encajar directamente en el portapuntas de un atornillador de impacto, aunque también se puede apretar en un taladro convencional.",
+        "La Bosch PointTeQ utiliza vástago cilíndrico clásico. Esto significa que solo funciona en taladros con portabrocas de tres mordazas o en taladros de columna. A cambio de perder el acople rápido, el vástago cilíndrico ofrece un centrado más firme y sin la pequeña holgura axial típica de los portapuntas hexagonales."
+      ],
+      "bullets": [
+        "Si usas atornillador de impacto para ahorrar tiempo en montajes, necesitas Milwaukee Shockwave.",
+        "Si perforas en taladro de columna o taladro percutor tradicional con portabrocas de 13 mm, Bosch PointTeQ gira más centrada."
+      ],
+      "callout": {
+        "label": "Dato de Taller",
+        "text": "Nunca metas una broca HSS-G cilíndrica con adaptador portabrocas barato en un atornillador de impacto para perforar acero grueso: el golpeo lateral acaba rompiendo el adaptador o el alma de la broca."
+      }
+    },
+    {
+      "id": "rendimiento-corte-y-recubrimiento",
+      "heading": "Velocidad de ataque, temperatura y recubrimiento TiN vs óxido negro",
+      "level": 2,
+      "paragraphs": [
+        "Ambas marcas utilizan acero rápido rectificado (HSS-G) con punta a 135°, un ángulo más plano que el clásico de 118° y pensado específicamente para morder metales sin caminar sobre la superficie. En chapa fina y perfiles de hierro, la velocidad de entrada es muy pareja: ninguna requiere granete previo si entras con tacto en primera velocidad.",
+        "La diferencia aparece en perforaciones repetitivas o en seco. El recubrimiento de nitruro de titanio (TiN) de la Milwaukee aporta una dureza superficial superior y disipa mejor el calor cuando trabajas en escalera sin aceite de corte. La Bosch PointTeQ compensa con un canal rectificado y óxido negro que retiene bien el lubricante cuando trabajas en banco de taller."
+      ],
+      "bullets": [
+        "En acero dulce de 3 a 5 mm con aceite, Bosch PointTeQ mantiene el filo durante decenas de taladros sin perder ritmo.",
+        "En montajes rápidos en seco sobre chapa galvanizada, Milwaukee aguanta mejor el sobrecalentamiento puntual."
+      ]
+    },
+    {
+      "id": "que-pasa-en-acero-inoxidable",
+      "heading": "Límites reales: ¿sirven para acero inoxidable?",
+      "level": 2,
+      "paragraphs": [
+        "Aquí conviene ser completamente claros para evitar frustraciones y dinero tirado. Ninguna de las dos es una broca de cobalto (HSS-Co 5% M35). Tanto la Milwaukee Shockwave TiN como la Bosch PointTeQ pueden hacer un agujero puntual en acero inoxidable fino si trabajas a muy bajas RPM (300-500 RPM) y con abundante aceite de corte.",
+        "Sin embargo, si tienes que perforar pasamanos, placas o tornillería de acero inoxidable AISI 304 o 316 de forma habitual, ambas perderán el filo en pocos minutos. El nitruro de titanio de la Milwaukee es solo una capa superficial muy fina; en cuanto se desgasta en la arista, debajo hay acero HSS estándar. Para inoxidable real, sube a una gama HSS-Co al cobalto."
+      ],
+      "bullets": [
+        "Hierro, acero al carbono, aluminio, latón y chapa galvanizada: territorio ideal para ambas.",
+        "Acero inoxidable grueso o fundición dura: mejor dar el salto a brocas Bosch Pro HSS-Co o Milwaukee Cobalt Red Hex."
+      ]
+    },
+    {
+      "id": "durabilidad-y-coste-por-agujero",
+      "heading": "Durabilidad, afilado y coste por agujero",
+      "level": 2,
+      "paragraphs": [
+        "Si valoras el coste puro por broca, Bosch PointTeQ juega con mucha ventaja. Un estuche de 19 piezas (de 1 a 10 mm en saltos de 0,5 mm) cuesta casi la mitad que un maletín equivalente de Milwaukee Shockwave TiN. Además, las brocas cilíndricas permiten aprovechar casi toda su longitud útil en el portabrocas y se pueden reafilado en esmeriladora sin complicaciones.",
+        "Por su parte, las Milwaukee Shockwave justifican su sobrecoste en entorno profesional porque evitan llevar dos máquinas encima o andar abriendo y cerrando el portabrocas cada dos minutos. En diámetros de 3 a 6 mm, su núcleo cónico reforzado resiste muy bien la torsión brusca del impacto."
+      ],
+      "bullets": [
+        "Coste de reposición: Bosch PointTeQ es mucho más económica si rompes brocas finas de 2 o 3 mm.",
+        "Productividad en obra: Milwaukee Shockwave ahorra minutos valiosos en cada jornada de montaje."
+      ]
+    },
+    {
+      "id": "veredicto-final",
+      "heading": "Veredicto claro: cuál deberías comprar",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre Milwaukee Shockwave Red Hex HSS-G TiN y Bosch PointTeQ HSS-G se resuelve mirando primero tu máquina y después tu presupuesto. No compiten por ser exactamente lo mismo, sino por dos formas distintas de trabajar el metal.",
+        "Si tu herramienta principal es un atornillador de impacto de 1/4\", montas estructuras metálicas ligeras en altura o alternas taladro y atornillado sin parar, compra el estuche Milwaukee Shockwave TiN. Si trabajas con taladro convencional o de columna en banco de taller, perforas hierro o aluminio con calma y buscas la mejor relación entre velocidad de corte y precio, quédate con Bosch PointTeQ HSS-G."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de elegir el estuche",
+    "paragraphs": [
+      "Fíjate en el rango de diámetros del estuche. Para bricolaje y cerrajería ligera conviene un juego que incluya saltos de 0,5 mm entre 2 y 6 mm, ya que ahí es donde se concentran los tornillos roscachapa, remaches y pasadores más habituales.",
+      "Recuerda ajustar las revoluciones según el diámetro: una broca de 3 mm en acero trabaja cómoda entre 1.000 y 1.400 RPM, mientras que una de 10 mm debe bajar a 400-500 RPM para no destemplar el filo en el primer contacto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar las Milwaukee Shockwave TiN en un taladro normal con portabrocas?",
+      "answer": "Sí, sin ningún problema. Las tres mordazas del portabrocas estándar agarran perfectamente las caras planas del vástago hexagonal de 1/4\" y evitan que la broca patine incluso bajo mucha carga."
+    },
+    {
+      "question": "¿Sirven las Bosch PointTeQ para un atornillador de impacto?",
+      "answer": "No directamente, porque tienen vástago cilíndrico. Aunque existen portabrocas adaptadores de 1/4\", usar brocas cilíndricas convencionales en un atornillador de impacto aumenta el riesgo de rotura del vástago y genera mucha holgura."
+    },
+    {
+      "question": "¿El recubrimiento dorado de titanio (TiN) dura para siempre?",
+      "answer": "No. El recubrimiento TiN es una capa micrométrica que reduce la fricción y el calor mientras está intacta, pero en la arista de corte se desgasta con el uso y desaparece si afilas la broca en una piedra."
+    },
+    {
+      "question": "¿Necesito marcar con granete antes de taladrar con estas brocas?",
+      "answer": "En superficies planas de hierro o aluminio no suele hacer falta gracias a su punta de 135° autocentrante. Sin embargo, en tubos redondos o si buscas precisión milimétrica, un toque de granete sigue siendo muy recomendable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "id": 106,
+  "slug": "como-usar-rotomartillo-modo-cincelador-picar-azulejos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rotomartillos-impacto",
+  "title": "Cómo Picar Azulejos y Rozas con un Rotomartillo en Modo Cincelador",
+  "metaDescription": "Guía paso a paso: cómo picar azulejos y rozas con un rotomartillo en modo cincelador. Broca exacta, diámetro, RPM, modo de percusión y errores a evitar.",
+  "primaryKeyword": "picar azulejos con rotomartillo cincelador",
+  "secondaryKeywords": [
+    "bosch gbh 2-28 f",
+    "makita hr2630",
+    "martillo perforador sds",
+    "julios impacto"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso picar azulejos con rotomartillo cincelador con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch GBH 2-28 F",
+    "Makita HR2630"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Azulejo cerámico, mortero de agarre, ladrillo hueco, bloque de hormigón y yeso",
+    "recommendedBit": "Cincel plano SDS-Plus 20–40 mm (azulejo) o cincel acanalado (rozas)",
+    "rpmAndMode": "0 RPM (giro bloqueado) · Modo SOLO CINCELADO (martillo) · 3,800–4,600 IPM",
+    "chuckOrShank": "Inserción SDS-Plus con bloqueo Vario-Lock (36 a 40 posiciones)",
+    "plugMatch": "No aplica (demolición ligera y apertura de regatas para tubo corrugado)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "8 min de lectura",
+  "wordCount": 1478,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para picar azulejos o abrir rozas con un rotomartillo SDS-Plus debes seleccionar el modo solo martillo (icono de cincel sin broca, 0 RPM), montar un cincel plano o acanalado con engrase previo en el vástago y atacar el revestimiento en un ángulo de 25° a 35° respecto a la pared. Nunca presiones a 90° ni uses un taladro percutor doméstico sin giro bloqueado.",
+  "comparisonTable": {
+    "caption": "Parámetros de trabajo según tarea en modo cincelador (rotomartillo SDS-Plus 2.4–3.2 J)",
+    "headers": [
+      "Tarea",
+      "Accesorio SDS-Plus",
+      "Ángulo de ataque",
+      "Energía / Modo",
+      "Precaución clave"
+    ],
+    "rows": [
+      [
+        "Levantar azulejos de baño/cocina",
+        "Cincel plano ancho 40 mm (espatulado)",
+        "25°–35° paralelo al muro",
+        "Solo martillo (0 RPM), 2.0–3.2 J",
+        "Atacar el mortero trasero, no el esmalte frontal"
+      ],
+      [
+        "Abrir rozas en ladrillo hueco",
+        "Cincel acanalado (gubia) 22 mm",
+        "30°–45° siguiendo línea marcada",
+        "Solo martillo (0 RPM), 2.4–3.2 J",
+        "Cortar bordes antes con amoladora y disco diamante"
+      ],
+      [
+        "Picar solera o mortero duro",
+        "Puntero cónico o cincel plano 20 mm",
+        "45°–60° progresivo",
+        "Solo martillo (0 RPM), >2.8 J",
+        "Descansar cada 15 min para no sobrecalentar el cilindro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GBH 2-28 F",
+      "badge": "Referencia profesional 3.2 J",
+      "bestFor": "Picar azulejos, levantar mortero y abrir rozas continuas sin vibración excesiva",
+      "shankOrMount": "SDS-Plus + Portabrocas intercambiable",
+      "materialScope": "Cerámica, ladrillo, hormigón, bloque y piedra",
+      "powerOrSpec": "880 W · 3.2 Julios · Control activo de vibración (11 m/s²)",
+      "priceRange": "195 € – 240 € / $210 – $265",
+      "keySpecs": [
+        "3.2 J de energía de impacto con 4,000 IPM en modo cincelador",
+        "Sistema Vario-Lock para orientar el cincel plano en 36 ángulos distintos",
+        "Amortiguador de vibraciones activo para reducir fatiga en muñecas",
+        "KickBack Control y embrague de seguridad"
+      ],
+      "pros": [
+        "Potencia de sobra para despegar mortero antiguo sin atascarse",
+        "Nivel de vibración muy contenido en jornadas largas de picado",
+        "Selector robusto que permite orientar la pala sin esfuerzo"
+      ],
+      "cons": [
+        "Peso de 3.1 kg que cansa al picar por encima del hombro",
+        "Cable rígido en climas fríos"
+      ],
+      "analysis": "El Bosch GBH 2-28 F es uno de los martillos combinados más equilibrados cuando necesitas alternar perforación en hormigón y cincelado ligero en reformas de baño o cocina. Sus 3.2 julios despegan azulejo con cemento cola duro sin tener que forzar la máquina, y el sistema Vario-Lock permite girar el cincel ancho paralelo a la pared para trabajar cómodo tanto en vertical como en horizontal.",
+      "queryES": "Bosch Professional GBH 2-28 F rotomartillo",
+      "queryUS": "Bosch GBH 2-28 F rotary hammer"
+    },
+    {
+      "name": "Makita HR2630",
+      "badge": "Mejor relación peso-rendimiento",
+      "bestFor": "Reformas domésticas, picado de azulejo y rozas en tabique de ladrillo",
+      "shankOrMount": "SDS-Plus (3 modos)",
+      "materialScope": "Azulejo, ladrillo, yeso, hormigón y mampostería",
+      "powerOrSpec": "800 W · 2.4 Julios · 4,600 IPM",
+      "priceRange": "135 € – 170 € / $155 – $190",
+      "keySpecs": [
+        "2.4 J de impacto con 4,600 golpes por minuto",
+        "40 posiciones de ángulo para ajustar el cincel plano",
+        "Peso ligero de 2.8 kg para trabajar a media altura",
+        "Selector inferior protegido contra golpes accidentales"
+      ],
+      "pros": [
+        "Muy manejable para picar paredes completas de azulejo",
+        "Precio competitivo con fiabilidad contrastada de Makita",
+        "Buen ritmo de golpes por minuto en ladrillo hueco"
+      ],
+      "cons": [
+        "Los 2.4 J se quedan justos si hay que picar hormigón armado grueso",
+        "No incluye portabrocas intercambiable de serie (modelo HR2630T sí)"
+      ],
+      "analysis": "El Makita HR2630 es un clásico de reforma por su ligereza (2.8 kg) y sus 4,600 impactos por minuto. Para retirar azulejos pegados sobre tabique de ladrillo hueco, 2.4 julios son incluso más seguros que un martillo grande de 5 J porque reducen el riesgo de atravesar el tabique hacia la habitación contigua.",
+      "queryES": "Makita HR2630 martillo ligero SDS Plus",
+      "queryUS": "Makita HR2630 rotary hammer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-y-seguridad-antes-de-picar",
+      "heading": "1. Preparación, Seguridad y Comprobación de Instalaciones",
+      "level": 2,
+      "paragraphs": [
+        "Antes de acercar un cincel a la pared, corta el suministro eléctrico y la llave de paso de agua de la estancia si vas a picar cerca de enchufes, llaves de escuadra o bajantes. En baños y cocinas las tuberías de cobre o multicapa suelen discurrir en horizontal a 30–50 cm del suelo o en vertical hacia los grifos.",
+        "Equípate siempre con gafas cerradas antisalpicaduras (las esquirlas de esmalte cerámico cortan como vidrio), guantes antivibración, mascarilla FFP2 contra el polvo de sílice y protección auditiva. Cierra la puerta de la estancia y coloca un plástico en el suelo para recoger los cascotes sin rayar el pavimento existente."
+      ]
+    },
+    {
+      "id": "configurar-modo-cincelador-vario-lock",
+      "heading": "2. Cómo Configurar el Rotomartillo y Orientar el Cincel (Vario-Lock)",
+      "level": 2,
+      "paragraphs": [
+        "Aplica una fina capa de grasa específica para vástagos SDS-Plus en la cola del cincel antes de insertarlo en el portaherramientas. Esto evita el desgaste prematuro de los retenes y facilita la extracción cuando la herramienta se caliente.",
+        "Gira el selector principal del rotomartillo hasta el icono exclusivo de martillo (solo cincelado, 0 RPM). Si tu máquina dispone de posición Vario-Lock (un punto intermedio con el símbolo del cincel y flechas), colócala ahí para girar libremente la pala del cincel plano hasta que quede paralela a la pared, y luego fija el selector en modo martillo firme."
+      ],
+      "bullets": [
+        "Cincel plano ancho o tipo espátula (40–75 mm): ideal para despegar azulejos enteros o en grandes placas.",
+        "Cincel acanalado o de gubia (22 mm): diseñado para vaciar rozas de 20–25 mm de ancho para tubo eléctrico."
+      ],
+      "callout": {
+        "label": "Regla de Oro en Obra",
+        "text": "Un rotomartillo SDS-Plus de 2.4 a 3.2 julios está pensado para cincelado ligero e intermitente. Si picas durante más de 15–20 minutos seguidos sin pausa, deja enfriar la carcasa unos minutos para proteger la grasa interna y las juntas tóricas."
+      }
+    },
+    {
+      "id": "tecnica-picar-azulejos-sin-destrozar-tabique",
+      "heading": "3. Técnica Paso a Paso para Picar Azulejos Sin Romper el Tabique",
+      "level": 2,
+      "paragraphs": [
+        "Empieza por una esquina abierta o retira la primera pieza rompiéndola con cuidado en el centro mediante un puntero o un par de golpes suaves de maceta. Una vez tengas un borde libre, introduce la pala ancha del cincel justo por detrás de la baldosa, entre el azulejo y el mortero de agarre.",
+        "Mantén un ángulo de 25° a 35° respecto al plano de la pared. Deja que los golpes del martillo trabajen por sí solos sin empujar con fuerza bruta hacia el fondo del ladrillo: si entras a 90° perforarás el tabique del tirón y luego tendrás que rehacer medio muro antes de volver a alicatar."
+      ]
+    },
+    {
+      "id": "como-abrir-rozas-limpias-con-cincel-acanalado",
+      "heading": "4. Cómo Abrir Rozas Limpias para Cableado o Tuberías",
+      "level": 2,
+      "paragraphs": [
+        "Nunca abras una roza en ladrillo hueco directamente a golpes de cincel sobre la línea de lápiz, porque la vibración fractura la cara del ladrillo en trozos irregulares mucho más anchos de lo necesario. Marca primero los dos bordes paralelos de la regata con una amoladora y disco de diamante segmentado (o una rozadora), dando una profundidad de 20 a 25 mm.",
+        "Con los bordes ya cortados, pasa el rotomartillo en modo cincelador con un cincel plano de 20 mm o un cincel acanalado en ángulo de 30° a 45° por el centro del canal. El tabique vaciará limpio entre las dos líneas de corte en cuestión de segundos y con mucho menos polvo en suspensión."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-que-danan-la-maquina",
+      "heading": "5. Errores Frecuentes que Dañan el Rotomartillo o la Pared",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es dejar el selector en modo martillo + giro (perforación con percusión) creyendo que así pica más rápido: el cincel girará descontrolado y puede partirse o lesionarte la muñeca. El segundo error habitual es usar el cincel como palanca para arrancar bloques atascados; la palanca lateral dobla el vástago SDS-Plus y daña el casquillo delantero de la máquina.",
+        "Por último, nunca intentes picar azulejos con un taladro percutor convencional de portabrocas de tres mordazas: sus engranajes de percusión mecánica dependen del giro y carecen de pistón neumático, por lo que quemarás el motor en pocos minutos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué Cinceles y Rotomartillo Elegir Según la Envergadura de la Reforma",
+    "paragraphs": [
+      "Para quitar los azulejos de un baño pequeño o abrir 5 metros de rozas en ladrillo, un rotomartillo compacto de 2.4 a 3.2 julios (como el Makita HR2630 o el Bosch GBH 2-28 F) es más cómodo y manejable que un martillo demoledor de 5 kilos, especialmente cuando trabajas por encima de la cintura.",
+      "Invierte en cinceles autoafilables o tipo espátula curva de marca reconocida (Bosch, Makita, Alpen o DeWalt). Los cinceles genéricos muy baratos suelen destemplarse en la punta tras media hora de mortero duro o incluso gripar dentro del portaherramientas SDS-Plus."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cincel ancho en un rotomartillo de menos de 2 julios?",
+      "answer": "Se puede para azulejos pegados con pasta blanca o yeso muy blando, pero si hay cemento cola duro o mortero tradicional de arena y cemento, un martillo por debajo de 2.0 J avanzará muy lento y calentará en exceso. Lo ideal para picado ligero son 2.4 a 3.2 J."
+    },
+    {
+      "question": "¿Por qué se queda atascado el cincel dentro del portaherramientas SDS-Plus?",
+      "answer": "Suele ocurrir por trabajar en seco sin lubricar la cola del cincel con grasa SDS o por usar cinceles con vástago de baja calidad que se deforman por el golpeteo. Si se bloquea, deja enfriar la máquina, aplica aceite aflojatodo y tira del collarín girando suavemente."
+    },
+    {
+      "question": "¿Es mejor picar azulejos desde arriba hacia abajo o de abajo hacia arriba?",
+      "answer": "Resulta más seguro y controlado empezar desde la parte superior e ir bajando por filas. De este modo las piezas superiores nunca quedan descalzadas ni corren riesgo de desprenderse de golpe sobre tus manos o pies."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un cincel plano normal y uno tipo espátula para azulejos?",
+      "answer": "El cincel tipo espátula suele medir entre 40 y 75 mm de ancho y tiene la hoja ligeramente curvada en ángulo. Esa curvatura te permite apoyar la herramienta casi paralela a la pared y despegar baldosas enteras sin clavar la punta en el ladrillo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rotomartillos-sds-plus",
+    "mejores-atornilladores-impacto",
+    "bosch-professional-gbh-2-26-f",
+    "makita-hr2470-martillo-ligero"
+  ]
+}

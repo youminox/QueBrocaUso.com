@@ -1,0 +1,225 @@
+{
+  "id": 250,
+  "slug": "que-puntas-atornillar-no-se-parten-con-impacto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rotomartillos-impacto",
+  "title": "Por Qué Se Rompen las Puntas Normales en Atornilladores de Impacto",
+  "metaDescription": "Descubre por qué se parten las puntas convencionales en atornilladores de impacto, qué acero y zona de torsión elegir y cómo ajustar par y RPM.",
+  "primaryKeyword": "puntas para atornillador de impacto",
+  "secondaryKeywords": [
+    "milwaukee shockwave impact duty",
+    "dewalt impact torsion",
+    "martillo perforador sds",
+    "julios impacto"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso puntas para atornillador de impacto con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Milwaukee Shockwave Impact Duty",
+    "DeWalt Impact Torsion"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Tornillería estructural, tirafondos en madera y chapa metálica",
+    "recommendedBit": "Puntas con zona de torsión (acero S2 modificado, vástago Hex 1/4\")",
+    "rpmAndMode": "0–2,800 RPM / 0–3,600 IPM en modo impacto tangencial",
+    "chuckOrShank": "Portapuntas rápido hexagonal de 1/4\" (6.35 mm)",
+    "plugMatch": "Tacos de nylon 6x30 a 10x50 y tornillos autotaladrantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1705,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las puntas normales de cromo-vanadio (Cr-V) se parten en un atornillador de impacto porque son demasiado rígidas y frágiles frente a los picos de par tangencial de 150 a 220 Nm. Para evitar roturas necesitas puntas de impacto con acero S2 tratado térmicamente y zona de torsión flexible capaz de absorber cada golpe.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: puntas convencionales frente a puntas de impacto reales",
+    "headers": [
+      "Tipo de punta / Modelo",
+      "Aleación y dureza",
+      "Zona de torsión",
+      "Par y uso recomendado"
+    ],
+    "rows": [
+      [
+        "Punta estándar Cr-V (25 mm)",
+        "Cromo-Vanadio / 56-58 HRC rígido",
+        "No tiene",
+        "Hasta 40 Nm; solo taladro con embrague"
+      ],
+      [
+        "Milwaukee Shockwave Impact Duty",
+        "Acero Alloy76 / tratamiento térmico",
+        "Shockzone geométrica",
+        "Hasta 220 Nm; tirafondos largos y metal"
+      ],
+      [
+        "DeWalt Impact Torsion (FlexTorq)",
+        "Acero S2 optimizado",
+        "Cuello estrecho Torsion Zone",
+        "Hasta 205 Nm; carpintería y pladur/tablaroca"
+      ],
+      [
+        "Punta larga 50-89 mm Impact",
+        "Acero S2 templado por inducción",
+        "Cuerpo completo elástico",
+        "Mejor absorción que puntas cortas de 25 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Milwaukee Shockwave Impact Duty (Estuche 32/40 piezas)",
+      "badge": "Máxima Resistencia a Impacto",
+      "bestFor": "Tirafondos estructurales, tornillería Torx/PZ en obra y atornilladores de más de 180 Nm",
+      "shankOrMount": "Hexagonal 1/4\" (DIN 3126 E6.3)",
+      "materialScope": "Acero, madera densa, chapa metálica y fijaciones en hormigón/concreto",
+      "powerOrSpec": "Acero patentado Alloy76 + geometría Shockzone",
+      "priceRange": "20 € – 32 € / $22 – $35",
+      "keySpecs": [
+        "Punta fresada con láser para minimizar el deslizamiento (cam-out)",
+        "Zona Shockzone diseñada para flexionar bajo picos de par",
+        "Vástago de 50 mm y 25 mm con portapuntas magnético",
+        "Marcado de medida grabado con láser resistente al desgaste"
+      ],
+      "pros": [
+        "Aguanta atornilladores de impacto de 18V sin partir la cabeza Torx o Pozidriv",
+        "Excelente ajuste en tornillos Spax y tirafondos de 6x100 mm",
+        "El portapuntas Shockwave absorbe parte de la vibración en puntas cortas"
+      ],
+      "cons": [
+        "El recubrimiento rojo se raya rápido en uso intensivo",
+        "Las puntas PH2 cortas de 25 mm duran menos si se usan sin portapuntas de torsión"
+      ],
+      "analysis": "La gama Milwaukee Shockwave Impact Duty está pensada específicamente para la violencia mecánica del impacto tangencial. A diferencia de una punta genérica de ferretería, su aleación Alloy76 combina una cabeza muy dura —que no se redondea al primer tornillo agarrado— con un cuello central rebajado llamado Shockzone. Ese rebaje actúa como un muelle torsional: cuando el yunque interno del atornillador golpea a 3,200 impactos por minuto, la punta cede unas décimas de grado y recupera su posición en lugar de fracturarse por fatiga. En pruebas reales metiendo tirafondos de 8x120 mm en viga de pino sin pretaladro, una punta de 50 mm Shockwave resiste decenas de ciclos donde una de cromo-vanadio se degolla en el tercer tornillo.",
+      "queryES": "milwaukee shockwave impact duty estuche puntas",
+      "queryUS": "milwaukee shockwave impact duty bit set"
+    },
+    {
+      "name": "DeWalt Impact Torsion / FlexTorq",
+      "badge": "Mejor Control en Obra",
+      "bestFor": "Instaladores de pladur/tablaroca, estructuras de madera y montaje rápido",
+      "shankOrMount": "Hexagonal 1/4\" con anillo magnético opcional",
+      "materialScope": "Madera, perfiles metálicos galvanizados y tacos de nylon",
+      "powerOrSpec": "Acero S2 tratado + zona Reflex Core",
+      "priceRange": "18 € – 28 € / $19 – $30",
+      "keySpecs": [
+        "Zona de torsión estrechada para disipar picos de par",
+        "Cabeza mecanizada CNC de alta precisión en PH2, PZ2 y T20/T25",
+        "Compatible con manguito magnético 10x de DeWalt",
+        "Estuche ToughCase apilable y resistente a caídas"
+      ],
+      "pros": [
+        "Muy bajo índice de cam-out incluso trabajando con una sola mano",
+        "Precio muy competitivo por unidad en formatos de 32 o 40 piezas",
+        "Gran disponibilidad de puntas largas de 57 mm y 85 mm"
+      ],
+      "cons": [
+        "El manguito magnético adicional ocupa espacio en rincones estrechos",
+        "En tornillos oxidados de acero inoxidable conviene usar medida exacta T25/T30"
+      ],
+      "analysis": "Las DeWalt Impact Torsion (FlexTorq en su generación actual) atacan el problema de la rotura desde la geometría del cuello. Su sección estrechada en el vástago dirige la torsión fuera de la punta estriada, protegiendo las aristas que hacen contacto con el tornillo. Esto es clave porque la mayoría de las roturas empiezan con una microfisura provocada por un mal asentamiento (cam-out) cuando el usuario no presiona en línea recta. Con las FlexTorq de 57 mm, la longitud extra multiplica la capacidad de absorción elástica, convirtiéndolas en una apuesta muy fiable para atornilladores de impacto de entre 150 y 205 Nm.",
+      "queryES": "dewalt impact torsion estuche puntas",
+      "queryUS": "dewalt flextorq impact bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-impacto-tangencial",
+      "heading": "Qué ocurre dentro del atornillador y por qué estalla una punta normal",
+      "level": 2,
+      "paragraphs": [
+        "Un taladro convencional aplica un par continuo mediante un motor y un engranaje planetario. Cuando el tornillo se endurece, el embrague salta o el motor se detiene. Un atornillador de impacto funciona de forma distinta: cuando la resistencia supera un umbral, un resorte comprime un martillo rotativo que golpea tangencialmente contra el yunque entre 2,500 y 3,800 veces por minuto.",
+        "Cada golpe genera un pico instantáneo de par brutal (de 140 a más de 220 Nm) seguido de una milésima de segundo de relajación. Las puntas económicas de cromo-vanadio (Cr-V) están templadas para ser rígidas, no elásticas. Al recibir cientos de golpes por segundo, sufren fatiga metálica instantánea y se parten de cuajo justo donde terminan las estrías o en el cuello del portapuntas."
+      ],
+      "bullets": [
+        "Punta Cr-V estándar: alta rigidez, cero capacidad de torsión, se degolla por cizallamiento.",
+        "Punta de impacto S2 o Alloy76: núcleo tenaz con zona estrechada que flexa bajo carga.",
+        "Un martillo perforador SDS-Plus entrega julios de impacto axial (para romper hormigón), mientras el atornillador de impacto entrega Nm rotativos."
+      ],
+      "callout": {
+        "label": "Dato de Taller",
+        "text": "Una punta corta de 25 mm montada en un portapuntas rígido tiene casi cero margen para torcerse. Si usas puntas cortas en un atornillador de impacto, combina siempre con un portapuntas de torsión magnético; mejor aún, pasa directamente a puntas largas de 50 mm o 57 mm."
+      }
+    },
+    {
+      "id": "anatomia-punta-que-no-se-parte",
+      "heading": "Anatomía de una punta de impacto que sí aguanta",
+      "level": 2,
+      "paragraphs": [
+        "Para sobrevivir a un atornillador de 18V o 20V, una punta necesita dos propiedades opuestas: una cabeza suficientemente dura para no deformarse dentro del tornillo y un cuerpo lo bastante elástico para absorber la onda de choque. Los fabricantes resuelven esta paradoja mediante un doble tratamiento térmico y un mecanizado específico.",
+        "La zona de torsión se reconoce a simple vista porque el vástago hexagonal se estrecha en sección cilíndrica entre la base y la cabeza. Ese cuello actúa como fusible mecánico elástico. Si la punta no tiene ese estrechamiento y es de color plata brillante sin recubrimiento fosfatado o negro, casi con seguridad es una punta de taladro convencional."
+      ],
+      "bullets": [
+        "Acero S2 modificado o aleaciones propietarias (Alloy76): soportan mejor la fatiga cíclica que el Cr-V.",
+        "Recubrimiento fosfatado negro o nitrurado: protege contra la corrosión y mejora el agarre en la cabeza del tornillo.",
+        "Cabeza fresada CNC: reduce el juego lateral que provoca saltos y astillamiento de las aristas."
+      ]
+    },
+    {
+      "id": "errores-usuario-rompen-puntas",
+      "heading": "Cuatro errores de uso que parten incluso las mejores puntas",
+      "level": 2,
+      "paragraphs": [
+        "Incluso una Milwaukee Shockwave o una DeWalt FlexTorq se romperá prematuramente si se cometen fallos básicos de técnica. El primero es usar la huella equivocada: meter una punta PH2 (Phillips) en un tornillo PZ2 (Pozidriv) deja holgura en las cuatro aristas secundarias. Bajo impacto, la punta golpea contra las paredes del tornillo como un cincel y se parte una aleta.",
+        "El segundo error habitual es mantener el gatillo a fondo cuando el tornillo ya hizo tope contra una chapa metálica o una cabeza de taco. En ese instante toda la energía del yunque se disipa dentro de la punta porque el tornillo ya no gira. Además, trabajar desalineado (en ángulo) somete al cuello de la punta a flexión lateral además de torsión, multiplicando el riesgo de rotura."
+      ],
+      "bullets": [
+        "Confundir PH2 con PZ2: los tornillos PZ2 llevan cuatro pequeñas marcas radiales entre la cruz principal.",
+        "No usar la velocidad electrónica baja (Modo 1) en tornillos pequeños de M4 o chapa fina.",
+        "Despreciar el pretaladro en maderas duras (roble, ipe) o perfiles de acero de más de 2 mm.",
+        "Seguir martilleando un tirafondo cuando la cabeza ya ha hecho asiento firme."
+      ]
+    },
+    {
+      "id": "como-elegir-longitud-y-huella",
+      "heading": "Qué longitud y huella elegir según el trabajo",
+      "level": 2,
+      "paragraphs": [
+        "Siempre que el proyecto lo permita, prioriza tornillería Torx (T20, T25, T30) frente a Phillips o Pozidriv en trabajos de alta exigencia. La geometría en estrella de seis lóbulos transmite el par de forma perpendicular a las paredes, eliminando el efecto de expulsión axial (cam-out) y repartiendo la carga entre seis puntos en lugar de cuatro.",
+        "En cuanto a la longitud, reserva las puntas de 25 mm únicamente para espacios muy cerrados donde no cabe la máquina con punta larga, y úsalas siempre con un portapuntas con zona de torsión. Para montaje general de carpintería, estructuras metálicas o fijación de tacos de pared, las puntas de 50 mm a 89 mm ofrecen mayor vida útil y mejor visibilidad sobre la cabeza del tornillo."
+      ],
+      "bullets": [
+        "25 mm + portapuntas magnético de torsión: ideal para cambios rápidos entre PH2, PZ2 y T20.",
+        "50–57 mm: el estándar más equilibrado en resistencia y precio para impacto diario.",
+        "85–150 mm: imprescindibles en herrajes profundos, escuadras y carpintería de armar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave para comprar puntas que duren meses",
+    "paragraphs": [
+      "Antes de comprar un estuche grande de 100 piezas baratas, revisa tres detalles: que indique explícitamente 'Impact' o 'Torsion' en el blíster, que esté fabricado en acero S2 o aleación equivalente, y que incluya al menos cuatro o cinco unidades de las medidas que más gastas (normalmente PZ2, PH2, T20 y T25). Un juego de 32 piezas de marca reconocida cuesta poco más que dos cajas genéricas y rinde diez veces más.",
+      "Si tu atornillador de impacto tiene selector electrónico de 3 o 4 modos, acostúmbrate a bajar al nivel 1 o 2 para tornillos cortos en tacos de nylon de 6 mm y reserva la máxima potencia exclusivamente para tirafondos largos o tornillos autotaladrantes en viga metálica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar puntas de impacto en un taladro atornillador normal sin percusión?",
+      "answer": "Sí, sin ningún problema. Las puntas de impacto funcionan perfectamente en taladros convencionales de 12V o 18V y de hecho duran muchísimo más que las normales gracias a la calidad de su acero S2 y al ajuste CNC de la cabeza."
+    },
+    {
+      "question": "¿Por qué se parten antes las puntas PH2 que las Torx T25?",
+      "answer": "La huella Phillips tiene paredes inclinadas diseñadas originalmente para expulsar el destornillador al llegar a cierto par. Bajo golpes de impacto, esa inclinación obliga a la punta a resbalar y golpear los bordes, rompiendo las aletas mucho antes que un perfil Torx recto."
+    },
+    {
+      "question": "¿Sirve un adaptador magnético barato para absorber el impacto?",
+      "answer": "No. Un portapuntas magnético rígido transmite el 100% del golpe a la punta de 25 mm. Necesitas un portapuntas específico con anillo o vástago de torsión (como el Milwaukee Shockwave o DeWalt FlexTorq) para que absorba parte de la energía."
+    },
+    {
+      "question": "¿Cuántos julios tiene un atornillador de impacto frente a un rotomartillo SDS?",
+      "answer": "No se miden igual: un rotomartillo SDS-Plus entrega energía lineal en julios (1.5 a 3.2 J) para picar hormigón, mientras que un atornillador de impacto mide su fuerza en par rotativo (Nm, normalmente entre 130 y 220 Nm) mediante golpes tangenciales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rotomartillos-sds-plus",
+    "mejores-atornilladores-impacto",
+    "bosch-professional-gbh-2-26-f",
+    "makita-hr2470-martillo-ligero"
+  ]
+}

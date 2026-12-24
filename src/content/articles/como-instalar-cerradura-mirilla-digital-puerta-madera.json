@@ -1,0 +1,229 @@
+{
+  "id": 180,
+  "slug": "como-instalar-cerradura-mirilla-digital-puerta-madera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-madera-coronas",
+  "title": "Cómo Perforar una Puerta para Instalar Cerradura o Mirilla Digital",
+  "metaDescription": "Guía paso a paso para perforar una puerta de madera e instalar cerradura o mirilla digital: diámetro de broca o corona, RPM, corte sin astillas y errores a evitar.",
+  "primaryKeyword": "perforar puerta instalar cerradura mirilla",
+  "secondaryKeywords": [
+    "bosch expert tough material",
+    "bosch expert self cut speed",
+    "carpinteria bricolaje",
+    "corte limpio madera"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso perforar puerta instalar cerradura mirilla con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch Expert Tough Material",
+    "Bosch Expert Self Cut Speed"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Puerta de madera maciza, aglomerado o MDF",
+    "recommendedBit": "Corona bimetálica/carburo o broca de pala con punta roscada",
+    "rpmAndMode": "800–1.500 RPM · Modo rotación pura (sin percusión)",
+    "chuckOrShank": "Portabrocas 10–13 mm / Hex 1/4\" / Husillo Power Change",
+    "plugMatch": "No aplica (fijación pasante con tornillos M4/M5 y bocallave)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1837,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para perforar una puerta de madera al instalar una cerradura o mirilla digital debes usar una corona de carburo o broca de pala de 14 a 54 mm (según el fabricante), siempre en modo rotación pura entre 800 y 1.500 RPM. Marca el centro por ambas caras y perfora desde ambos lados hasta encontrarse en el núcleo para evitar astillar la chapa exterior.",
+  "comparisonTable": {
+    "caption": "Diámetros, herramientas y RPM recomendadas según el tipo de instalación en puerta",
+    "headers": [
+      "Aplicación",
+      "Diámetro habitual",
+      "Broca / Corona",
+      "Velocidad (RPM)"
+    ],
+    "rows": [
+      [
+        "Mirilla digital estándar",
+        "14 mm – 28 mm",
+        "Broca de pala o corona HSS",
+        "1.000 – 1.500 RPM"
+      ],
+      [
+        "Cuerpo de cerradura tubular (pomo)",
+        "54 mm (2-1/8\")",
+        "Corona bimetálica o carburo",
+        "600 – 900 RPM"
+      ],
+      [
+        "Pestillo lateral en canto",
+        "22 mm – 25 mm",
+        "Broca de pala Self Cut / Forstner",
+        "1.000 – 1.400 RPM"
+      ],
+      [
+        "Cilindro europeo / bombín",
+        "17 mm – 18 mm + 10 mm",
+        "Broca helicoidal madera brad-point",
+        "1.200 – 1.600 RPM"
+      ],
+      [
+        "Pasacables cerradura inteligente",
+        "10 mm – 12 mm",
+        "Broca espiral madera punta centradora",
+        "1.200 – 1.800 RPM"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Expert Tough Material Corona Perforadora",
+      "badge": "Mejor Corona para Puertas Blindadas o Macizas",
+      "bestFor": "Perforaciones grandes de cerraduras (22 a 68 mm) en madera maciza, chapa metálica fina y puertas técnicas",
+      "shankOrMount": "Sistema Bosch Power Change Plus / Hexagonal",
+      "materialScope": "Madera dura, aglomerado, PVC, chapa de acero fino y tableros laminados",
+      "powerOrSpec": "Dientes de carburo de tungsteno soldados individualmente",
+      "priceRange": "18 € – 32 € / $20 – $35",
+      "keySpecs": [
+        "Dientes de carburo Bosch Carbide Technology",
+        "Profundidad de corte útil de hasta 60 mm",
+        "Compatible con adaptador de cambio rápido Power Change",
+        "Ranuras laterales para extracción rápida del taco de madera"
+      ],
+      "pros": [
+        "Atraviesa sin perder filo puertas con refuerzo interno de acero o tornillos ocultos",
+        "Corte mucho más limpio y con menos vibración que una corona bimetálica barata",
+        "Permite expulsar el núcleo de madera cortado en segundos"
+      ],
+      "cons": [
+        "Requiere comprar el husillo Power Change Plus si no lo tienes",
+        "Precio superior a una corona HSS convencional"
+      ],
+      "analysis": "Cuando instalas una cerradura electrónica o un pomo nuevo sobre una puerta maciza o semi-blindada, una corona bimetálica económica suele calentarse y quemar la madera a mitad de camino. La Bosch Expert Tough Material monta dientes de carburo de tungsteno con gran evacuación de viruta. Trabaja con soltura en robles densos, tableros MDF lacados e incluso si te topas con un refuerzo metálico interior de la hoja. Si necesitas un agujero de 54 mm para el cuerpo de la cerradura o de 25 mm para el canto, mantiene la redondez exacta y reduce el riesgo de que la corona se trabe y dé un tirón en la muñeca.",
+      "queryES": "Bosch Expert Tough Material corona perforadora",
+      "queryUS": "Bosch Expert Tough Material hole saw"
+    },
+    {
+      "name": "Bosch Expert Self Cut Speed Broca de Pala",
+      "badge": "Mejor para Mirillas y Pestillos",
+      "bestFor": "Taladros rápidos de 14 a 28 mm en puertas de madera para mirillas digitales y alojamiento de pestillos",
+      "shankOrMount": "Vástago hexagonal 1/4\" anti-deslizante",
+      "materialScope": "Madera blanda, madera dura, aglomerado y tableros contrachapados",
+      "powerOrSpec": "Punta roscada autoalimentada con diseño de pala optimizado",
+      "priceRange": "6 € – 14 € / $8 – $16",
+      "keySpecs": [
+        "Punta roscada que tira de la broca sin apenas empuje manual",
+        "Vástago Hex 1/4\" apto para taladro y atornillador de impacto",
+        "Geometría de pala que evacua viruta gruesa sin atascarse",
+        "Disponible en diámetros exactos de 14, 16, 20, 22 y 25 mm"
+      ],
+      "pros": [
+        "Avance hasta 3 veces más rápido que una broca de pala plana estándar",
+        "La punta roscada impide que la broca patine sobre la madera barnizada",
+        "Económica y muy precisa si se ataca desde ambas caras"
+      ],
+      "cons": [
+        "Si atraviesas de golpe hasta el otro lado, astilla la salida",
+        "No apta si la puerta contiene lámina metálica interior"
+      ],
+      "analysis": "Para instalar una mirilla digital que sustituye a la mirilla óptica tradicional (normalmente pasando de 14 mm a 16, 22 o 26 mm) o para abrir el alojamiento del pestillo en el canto de la puerta, la Bosch Expert Self Cut Speed ofrece un equilibrio excelente entre precio y velocidad. Su punta roscada se clava en el centro marcado y guía el corte recto. El único requisito técnico es detener el avance en cuanto la punta roscada asoma por la cara opuesta y terminar el taladro desde ese lado para lograr un borde limpio.",
+      "queryES": "Bosch Expert Self Cut Speed broca pala",
+      "queryUS": "Bosch Daredevil spade bit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "antes-de-perforar-tipo-puerta",
+      "heading": "Identifica el tipo de puerta y el diámetro exacto antes de taladrar",
+      "level": 2,
+      "paragraphs": [
+        "No todas las puertas responden igual bajo la broca. Una puerta hueca de nido de abeja apenas opone resistencia más allá de sus dos chapas exteriores de MDF de 4 mm, mientras que una puerta maciza de haya o roble exige par elevado y evacuación constante de viruta. Si la puerta es blindada o acorazada, bajo la madera hay una o dos chapas de acero que destruirían al instante una broca de pala o una Forstner.",
+        "Antes de elegir el diámetro, mide con un pie de rey el cañón de la mirilla digital o usa la plantilla de papel que incluye la cerradura. Las mirillas digitales suelen pedir entre 14 y 28 mm de diámetro de paso para el cable plano y el cilindro roscado. Las cerraduras inteligentes con pomo o cerrojo americano exigen habitualmente 54 mm en el frente y 25 mm en el canto."
+      ],
+      "bullets": [
+        "Verifica el grosor total de la hoja (entre 35 y 45 mm en interior; 45 a 65 mm en entrada).",
+        "Comprueba si la puerta lleva chapa metálica oculta pasando un imán de neodimio por la zona de corte.",
+        "Mide el retroceso (backset) desde el canto hasta el centro de la cerradura: normalmente 60 mm o 70 mm."
+      ],
+      "callout": {
+        "label": "Regla de Oro en Mirillas",
+        "text": "Si ya existe una mirilla vieja de 14 mm y necesitas ampliarla a 22 mm, introduce un taco de madera ajustado en el agujero antiguo o usa una corona con guía centrada por otro listón atornillado provisionalmente; de lo contrario, la punta centradora no tendrá apoyo y la broca bailará."
+      }
+    },
+    {
+      "id": "preparacion-plantilla-cinta",
+      "heading": "Marcado en ambas caras y protección del acabado",
+      "level": 2,
+      "paragraphs": [
+        "El mayor riesgo estético al perforar una puerta lacada, barnizada o rechapada es el desgarro de la fibra superficial. Coloca cinta de pintor (cinta de carrocero) cubriendo la zona de entrada y la de salida en ambas caras de la puerta. Además de proteger el barniz frente al roce del portabrocas, la cinta te permite dibujar las líneas de eje con lápiz con total claridad.",
+        "Transfiere el centro exacto a las dos caras de la puerta midiendo desde el canto y desde el suelo o usando la plantilla doblada sobre el borde. Marca el punto central con un punzón o un clavo fino antes de apoyar la broca; ese pequeño hoyo evita que la punta se desplace durante las primeras vueltas."
+      ],
+      "bullets": [
+        "Asegura la puerta con dos cuñas de madera bajo la hoja para que no se mueva al empujar.",
+        "Para mirillas digitales, la altura ergonómica estándar oscila entre 150 y 155 cm desde el suelo.",
+        "Comprueba con escuadra que las marcas de ambas caras coinciden en altura y distancia al canto."
+      ]
+    },
+    {
+      "id": "tecnica-perforacion-sin-astillas",
+      "heading": "Técnica de perforación en dos tiempos para un corte sin astillas",
+      "level": 2,
+      "paragraphs": [
+        "Configura el taladro en modo rotación pura (icono de broca, nunca el martillo percutor) y selecciona la velocidad adecuada: velocidad 2 (1.000–1.500 RPM) para brocas de pala medianas y velocidad 1 (600–900 RPM) con mayor par para coronas de 54 mm. Mantén el taladro completamente perpendicular a la puerta; si tienes dudas, apoya una escuadra de carpintero junto al vástago como referencia visual.",
+        "Perfora desde la cara exterior hasta que únicamente la punta de la broca piloto o de la broca de pala asome por la cara interior. En ese instante preciso, detén el taladro, retira la broca, pasa al otro lado de la puerta y completa la perforación desde la cara interior apoyando la punta guía en el pequeño orificio que acaba de abrirse. Al encontrarse ambos cortes en el centro del grosor, las dos caras exteriores quedan limpias y sin un solo astillado."
+      ],
+      "bullets": [
+        "Saca la corona o broca cada 10 mm de avance para limpiar el serrín y enfriar el filo.",
+        "No fuerces el avance en el último milímetro; deja que los dientes corten por su propio filo.",
+        "Aspira el interior de la cavidad antes de pasar el cable plano de la mirilla digital para no pellizcarlo."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-instalar",
+      "heading": "Errores frecuentes que arruinan la puerta o la cerradura",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno es intentar atravesar la puerta de lado a lado desde una sola cara: la salida de la broca arranca astillas de varios centímetros que la placa de la cerradura o la pantalla de la mirilla no siempre logran tapar. El segundo error habitual es taladrar torcido el agujero del canto para el pestillo; si ese taladro se desvía 3 grados, el pestillo rozará con la caja central y el motor de la cerradura inteligente se bloqueará o consumirá las pilas en semanas.",
+        "Tampoco olvides comprobar el grosor mínimo y máximo que admite el cañón de la mirilla digital o el husillo de la cerradura. Si la puerta es muy fina (32 mm), puede requerir un aro espaciador; si supera los 55 mm, necesitarás el kit de tornillos largos."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "En puertas lacadas en blanco o colores oscuros, gira primero el taladro 2 o 3 vueltas en sentido inverso (reversa) apoyando suavemente los dientes de la corona o las espuelas de la broca: eso marca un círculo limpio en la laca antes de empezar a cortar en sentido horario."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué broca elegir según el trabajo en la puerta",
+    "paragraphs": [
+      "Si solo vas a instalar una mirilla digital de 14 a 26 mm en una puerta de madera convencional, una broca de pala con punta roscada como la Bosch Expert Self Cut Speed o una broca Forstner de precisión te dará el mejor resultado por menos de 15 euros.",
+      "En cambio, si vas a abrir el hueco completo de 54 mm para una cerradura inteligente o trabajas sobre una puerta maciza pesada con posibilidad de refuerzos metálicos, invierte en una corona con dientes de carburo como la Bosch Expert Tough Material y un husillo de cambio rápido: ganarás control, perpendicularidad y durabilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué diámetro de broca se necesita para una mirilla digital?",
+      "answer": "La mayoría de mirillas digitales comerciales requieren un orificio de entre 14 mm y 28 mm, aunque las medidas más frecuentes son 14 mm, 16 mm y 22 mm. Comprueba siempre el manual del modelo concreto antes de taladrar, ya que el tubo roscado y el conector del cable de la cámara determinan el paso mínimo."
+    },
+    {
+      "question": "¿Cómo agrandar el agujero de una mirilla antigua sin que la broca baile?",
+      "answer": "Introduce un tarugo o cilindro de madera maciza del diámetro del agujero antiguo encolado o a presión; así la broca piloto o la punta de la broca nueva tendrá material sólido donde centrarse. También puedes sujetar con sargentos un listón de madera previamente perforado al nuevo diámetro para usarlo como plantilla guía."
+    },
+    {
+      "question": "¿Puedo usar una broca normal de metal o pared en una puerta de madera?",
+      "answer": "Nunca uses brocas de pared (widia) en madera porque desgarran la fibra y queman el material. Una broca HSS de metal puede servir para agujeros pequeños de tornillos pasantes (4–8 mm), pero para diámetros grandes de cerradura o mirilla necesitas broca de pala, Forstner o corona específica para madera o multimaterial."
+    },
+    {
+      "question": "¿A qué velocidad se taladra una puerta con corona de 54 mm?",
+      "answer": "Trabaja en la velocidad 1 del taladro, entre 600 y 900 RPM, con rotación pura y sin percusión. Las coronas de gran diámetro generan mucha velocidad periférica; si las subes a 1.500 RPM o más, quemarán la madera, desafilarán los dientes y pueden provocar un contragolpe peligroso si se enganchan."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletines-brocas-puntas-completos",
+    "mejores-brocas-madera-carpinteria",
+    "mejores-coronas-perforadoras-bimetalicas-diamante",
+    "mejores-brocas-dewalt-extreme-toughcase"
+  ]
+}

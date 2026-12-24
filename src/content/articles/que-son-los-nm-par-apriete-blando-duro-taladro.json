@@ -1,0 +1,209 @@
+{
+  "id": 136,
+  "slug": "que-son-los-nm-par-apriete-blando-duro-taladro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "taladros-percutores",
+  "title": "Qué Son los Nm (Par de Apriete) Blando y Duro en un Taladro",
+  "metaDescription": "Qué son los Nm en un taladro, diferencia entre par blando y duro, relación con RPM, brocas y embrague de 15–25 posiciones para no pasar tornillos ni quemar el motor.",
+  "primaryKeyword": "que son los nm en un taladro",
+  "secondaryKeywords": [
+    "milwaukee m18 fuel 2904-20",
+    "dewalt dcd805",
+    "taladro bateria 18v",
+    "par apriete nm"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso que son los nm en un taladro con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Milwaukee M18 FUEL 2904-20",
+    "DeWalt DCD805"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Madera blanda, madera dura, acero estructural y tornillería de obra",
+    "recommendedBit": "Brocas de pala/Salomón, HSS metal y puntas PZ2 / TX25 de impacto",
+    "rpmAndMode": "Velocidad 1 (0–550 RPM) para máximo par; Velocidad 2 (0–2,000 RPM) para brocas finas",
+    "chuckOrShank": "Portabrocas metálico de 13 mm (1/2\") con bloqueo de husillo",
+    "plugMatch": "Tacos de 6–10 mm (par bajo en embrague) y tirafondos Ø 8–10 mm (par alto)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1422,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Nm (Newton-metro) miden la fuerza de giro o par de apriete que entrega el portabrocas de un taladro. El par blando indica la fuerza continua al atornillar en materiales elásticos como madera hasta que el tornillo hace tope, mientras que el par duro mide el pico máximo instantáneo al frenarse en seco contra metal o un tope rígido.",
+  "comparisonTable": {
+    "caption": "Guía práctica de par necesario (Nm), velocidad y broca según tarea",
+    "headers": [
+      "Aplicación habitual",
+      "Par necesario (Nm)",
+      "Velocidad (RPM)",
+      "Configuración recomendada"
+    ],
+    "rows": [
+      [
+        "Muebles melamina / tacos 6 mm",
+        "8 – 20 Nm (Blando)",
+        "400 – 550 RPM (Vel. 1)",
+        "Embrague posición 3 a 7, sin percusión"
+      ],
+      [
+        "Tirafondos 6x80 mm en pino",
+        "25 – 40 Nm (Blando)",
+        "350 – 500 RPM (Vel. 1)",
+        "Embrague posición 12–18 o modo atornillado"
+      ],
+      [
+        "Broca de pala Ø 25 mm en viga",
+        "45 – 65 Nm (Blando)",
+        "400 – 550 RPM (Vel. 1)",
+        "Modo taladro (icono broca) + empuñadura lateral"
+      ],
+      [
+        "Tirafondos 8x140 mm o corona Ø 68 mm",
+        "80 – 135+ Nm (Duro)",
+        "300 – 500 RPM (Vel. 1)",
+        "Modo taladro + sistema antirretroceso activo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Milwaukee M18 FUEL 2904-20",
+      "badge": "Referencia de Par Alto (158 Nm)",
+      "bestFor": "Carpintería pesada, brocas de pala grandes, coronas en madera y tirafondos estructurales",
+      "shankOrMount": "Portabrocas metálico de 13 mm (1/2\")",
+      "materialScope": "Madera estructural, acero, ladrillo y hormigón ligero con percusión",
+      "powerOrSpec": "158 Nm (1,400 in-lbs) | 0–550 / 0–2,100 RPM | AutoStop",
+      "priceRange": "175 € – 230 € (solo cuerpo) / $179 – $219",
+      "keySpecs": [
+        "Par máximo de 158 Nm líder en su categoría de 18V",
+        "Sistema electrónico AutoStop contra bloqueos de muñeca",
+        "Motor brushless POWERSTATE con cuerpo compacto de 175 mm",
+        "Caja de engranajes metálica de 2 velocidades"
+      ],
+      "pros": [
+        "Capacidad real para mover brocas helicoidales gruesas sin calarse",
+        "Protección electrónica eficaz si la broca se engancha en un nudo o chapa",
+        "Portabrocas de carburo con excelente retención de brocas cilíndricas"
+      ],
+      "cons": [
+        "Demasiado pesado y potente para montar muebles ligeros de forma cómoda",
+        "Precio elevado si ya tienes baterías de otra plataforma"
+      ],
+      "analysis": "El Milwaukee M18 FUEL 2904-20 (equivalente europeo al M18 FPD3) ejemplifica por qué el par duro importa cuando sales del bricolaje ligero. Sus 158 Nm no están pensados para meter tornillos de 4x40 mm en pladur, sino para evitar que el taladro se detenga al abrir pasos de tubería con brocas de pala o coronas bimetálicas de 68 mm. Incorpora embrague electrónico AutoStop para cortar el giro si la broca se traba, protegiendo la muñeca del operario.",
+      "queryES": "Milwaukee M18 FPD3 taladro percutor 158 Nm",
+      "queryUS": "Milwaukee M18 FUEL 2904-20 hammer drill"
+    },
+    {
+      "name": "DeWalt DCD805",
+      "badge": "Equilibrio Peso-Par (90 Nm)",
+      "bestFor": "Uso diario en obra e instalaciones: equilibrio perfecto entre compacidad y fuerza real",
+      "shankOrMount": "Portabrocas metálico de 13 mm",
+      "materialScope": "Madera, metal, ladrillo, bloque hueco y cerámica con broca adecuada",
+      "powerOrSpec": "90 Nm par duro | 0–650 / 0–2,000 RPM | 34,000 IPM",
+      "priceRange": "155 € – 210 € (solo cuerpo) / $159 – $199",
+      "keySpecs": [
+        "90 Nm de par máximo en un cuerpo de solo 177 mm de largo",
+        "Luz LED pivotante de 3 posiciones en la base",
+        "Embrague mecánico de 15 posiciones + taladro + percutor",
+        "Compatible con toda la gama de baterías 18V/20V MAX XR"
+      ],
+      "pros": [
+        "Embrague mecánico progresivo muy fácil de dosificar en tornillos pequeños",
+        "Mucho más ligero y manejable en altura que un taladro de 140+ Nm",
+        "Potencia de sobra para tacos de 10 mm y brocas de madera de 25–32 mm"
+      ],
+      "cons": [
+        "No incluye empuñadura lateral en todos los kits básicos",
+        "Con coronas muy grandes en madera dura exige bajar el ritmo de avance"
+      ],
+      "analysis": "El DeWalt DCD805 demuestra que 90 Nm bien aprovechados cubren el 95 % de las tareas de un profesional de instalaciones. Frente a modelos de 150 Nm, sacrifica algo de fuerza bruta en coronas gigantes a cambio de ahorrar peso en la muñeca durante toda la jornada. Su embrague mecánico de 15 pasos permite bajar con precisión hasta el apriete delicado de un taco de nailon de 6 mm en yeso sin trasroscarlo.",
+      "queryES": "DeWalt DCD805 taladro percutor 18V",
+      "queryUS": "DeWalt DCD805 20V MAX XR hammer drill"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-newton-metro-en-taladro",
+      "heading": "Qué Significa Realmente Newton-Metro (Nm) en un Taladro",
+      "level": 2,
+      "paragraphs": [
+        "Un Newton-metro (Nm) equivale a aplicar aproximadamente 100 gramos de fuerza en el extremo de una palanca de un metro de longitud. Llevado al taladro, un modelo de 60 Nm ejerce la misma fuerza de torsión que si colgaras unos 6 kilogramos de una llave fija de un metro acoplada al portabrocas.",
+        "Esa cifra no indica qué tan rápido gira la máquina, sino cuánta resistencia puede vencer antes de bloquearse. Por eso un taladro con 90 Nm mantiene el giro estable con una broca de pala de 25 mm en viga de abeto, mientras que uno básico de 30 Nm se frena y activa la protección térmica de la batería."
+      ],
+      "bullets": [
+        "A menor velocidad seleccionada (Marcha 1: 0–550 RPM), mayor es el par disponible gracias a la reducción planetaria.",
+        "En Marcha 2 (0–2,000 RPM) el portabrocas gira rápido para brocas finas en acero o pared, pero entrega mucho menos par útil."
+      ]
+    },
+    {
+      "id": "diferencia-par-blando-vs-par-duro",
+      "heading": "Par Blando vs Par Duro: Por Qué Aparecen Dos Cifras",
+      "level": 2,
+      "paragraphs": [
+        "Cuando lees una ficha técnica de Bosch, Makita o DeWalt y ves 'Par máx. (duro/blando): 90 / 45 Nm', el fabricante está midiendo dos escenarios físicos distintos según la norma ISO 5393.",
+        "El par blando (soft torque) simula el atornillado progresivo en un material elástico como la madera: la resistencia sube poco a poco durante varias vueltas completas hasta llegar al asiento final. El par duro (hard torque) mide el golpe de par máximo en apenas unos grados de giro cuando el tornillo choca contra una chapa metálica rígida y la inercia del rotor libera toda su energía de golpe."
+      ],
+      "callout": {
+        "label": "Regla de Oro de Taller",
+        "text": "Para saber qué fuerza real tendrá un taladro metiendo tirafondos largos o moviendo brocas gruesas en madera, fíjate siempre en la cifra de par blando, no en el número comercial grande del par duro."
+      }
+    },
+    {
+      "id": "como-usar-el-collarin-de-par-embrague",
+      "heading": "Cómo Ajustar el Embrague (Posiciones 1 a 20) Paso a Paso",
+      "level": 2,
+      "paragraphs": [
+        "El anillo numerado situado detrás del portabrocas limita mecánicamente los Nm que llegan al tornillo antes de que el embrague patine con ese característico 'clac-clac-clac'. Ajustarlo bien evita partir cabezas de tornillos, hundir el cartón del pladur o pasar de rosca tacos de plástico en pared hueca.",
+        "1. Selecciona siempre la Velocidad 1 en el selector superior para tener control milimétrico a bajas RPM. 2. Sitúa el anillo selector en el icono de tornillo y empieza en un número bajo (3 a 5 para muebles o tacos de 6 mm). 3. Haz una prueba en un retal o en el primer tornillo: si se detiene antes de quedar a ras, sube dos posiciones. 4. Para perforar con cualquier broca, gira el anillo hasta el icono de broca (sin límite de par) o el icono de martillo si vas a ladrillo."
+      ],
+      "bullets": [
+        "Posiciones 1–5: bisagras, melamina, tableros aglomerados y tacos de 5–6 mm.",
+        "Posiciones 6–12: ensamblaje de madera de pino y tacos de 8 mm en ladrillo.",
+        "Posiciones 13–20: tirafondos medianos de hasta 6 mm de grosor en madera maciza."
+      ]
+    },
+    {
+      "id": "errores-comunes-con-el-par-de-apriete",
+      "heading": "Errores Frecuentes por Elegir Mal los Nm o la Marcha",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual es intentar meter un tirafondo de 6x100 mm en Velocidad 2: el motor gira demasiado rápido, pierde par en la caja reductora, se calienta en exceso y la punta salta de la ranura destruyendo la cabeza del tornillo.",
+        "Otro fallo peligroso ocurre al usar taladros de más de 100 Nm sin empuñadura lateral ni control antirretroceso: si una broca de metal o madera se engancha en un nudo duro, el par duro de la máquina gira el cuerpo del taladro en sentido contrario y puede lesionarte la muñeca en décimas de segundo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuántos Nm Necesitas Según Tu Tipo de Trabajo",
+    "paragraphs": [
+      "Para bricolaje doméstico, colgar estanterías con tacos de 6 a 8 mm y montar muebles en kit, un taladro de 45 a 65 Nm de par duro (25–35 Nm blando) resulta más ligero, manejable y barato que un monstruo industrial.",
+      "Si vas a perforar vigas con brocas de pala de más de 22 mm, usar coronas de 68 mm en madera o atornillar tirafondos estructurales de 8–10 mm sin llave de impacto, busca máquinas de 85 a 150 Nm con empuñadura auxiliar metálica y sistema antirretroceso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Más Nm significa que el taladro perfora mejor el hormigón?",
+      "answer": "No directamente. Los Nm miden la fuerza de giro, pero el hormigón duro se perfora gracias a la energía de impacto medida en Julios (J) de un rotomartillo SDS-Plus. Un taladro de 130 Nm solo gira con más fuerza; en hormigón armado seguirá sufriendo si su percusión mecánica es débil."
+    },
+    {
+      "question": "¿Qué diferencia hay entre los Nm de un taladro y los de un atornillador de impacto?",
+      "answer": "Un taladro entrega par continuo (hasta 90–158 Nm) que exige sujetarlo con fuerza con la muñeca. Un atornillador de impacto de 180–200 Nm entrega microgolpes rotativos tangenciales sin transmitir torsión a tu brazo, siendo mucho más cómodo para tornillos largos."
+    },
+    {
+      "question": "¿Puedo dañar un tornillo si uso un taladro de 130 Nm?",
+      "answer": "Solo si lo pones en modo broca (sin embrague) o con un ajuste demasiado alto. Si utilizas el collarín del embrague en posiciones bajas (3 a 8) en Velocidad 1, un taladro de 130 Nm puede atornillar tornillos pequeños con total suavidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-taladros-percutores-bateria-18v",
+    "bosch-professional-gsb-18v-55",
+    "dewalt-dcd796-taladro-percutor-xr",
+    "dewalt-dcd796-vs-makita-dhp484"
+  ]
+}

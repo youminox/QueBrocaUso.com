@@ -1,0 +1,209 @@
+{
+  "id": 124,
+  "slug": "como-medir-diametro-broca-sin-calibre-pie-de-rey",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-detectores-accesorios",
+  "title": "Cómo Saber el Diámetro de una Broca Borrada sin Pie de Rey",
+  "metaDescription": "Aprende cómo medir el diámetro de una broca con el número borrado sin pie de rey: trucos con llaves fijas, taco de plástico, regla y galgas medidoras económicas.",
+  "primaryKeyword": "como medir diametro broca borrada",
+  "secondaryKeywords": [
+    "wolfcraft galga medidora",
+    "bosch x-line titanium",
+    "accesorios taladro",
+    "perforacion precisa"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como medir diametro broca borrada con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Wolfcraft Galga Medidora",
+    "Bosch X-Line Titanium"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Identificación de brocas HSS, madera y hormigón con vástago borrado",
+    "recommendedBit": "Medición sobre el vástago liso o las espiras exteriores",
+    "rpmAndMode": "No aplica (verificación previa antes de taladrar)",
+    "chuckOrShank": "Vástagos cilíndricos de 1 mm a 13 mm (o pulgadas)",
+    "plugMatch": "Emparejamiento exacto con tacos de 5, 6, 8, 10 y 12 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber el diámetro de una broca con la medida borrada sin pie de rey, utiliza las bocas de un juego de llaves fijas (6, 8, 10, 12 mm) como galga pasa/no pasa, compárala con el cuerpo de un taco de plástico o mide su diámetro envolviendo una tira de papel alrededor del vástago liso y dividiendo el perímetro entre 3.1416.",
+  "comparisonTable": {
+    "caption": "Métodos caseros y herramientas económicas para identificar el diámetro exacto de una broca",
+    "headers": [
+      "Método de medición",
+      "Precisión aproximada",
+      "Material necesario",
+      "Ideal para distinguir"
+    ],
+    "rows": [
+      [
+        "Juego de llaves fijas planas",
+        "± 0.2 mm (en enteros)",
+        "Llaves de 5, 6, 7, 8, 10, 12 mm",
+        "Brocas estándar de tacos (6 vs 8 vs 10 mm)"
+      ],
+      [
+        "Tira de papel + regla (perímetro)",
+        "± 0.25 mm",
+        "Tira de papel, lápiz y regla mm",
+        "Cualquier diámetro o medidas en pulgadas"
+      ],
+      [
+        "Taco de plástico como referencia",
+        "± 0.5 mm",
+        "Tacos marcados de 5, 6, 8, 10 mm",
+        "Comprobación rápida antes de pared"
+      ],
+      [
+        "Galga medidora de brocas (Wolfcraft)",
+        "± 0.05 mm",
+        "Plantilla metálica calibrada",
+        "Diferenciar 4.5 vs 5 mm o 6 vs 6.5 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft Galga Medidora de Brocas y Tornillos",
+      "badge": "Herramienta Definitiva de Taller",
+      "bestFor": "Ordenar cajas de brocas sueltas y distinguir décimas de milímetro al instante",
+      "shankOrMount": "Placa metálica/polímero con orificios calibrados de 1 a 13 mm",
+      "materialScope": "Brocas HSS, madera, widia y diámetro de tornillos",
+      "powerOrSpec": "Escala de 0.5 en 0.5 mm / Regla lateral incorporada",
+      "priceRange": "8 € – 14 € / $9 – $16",
+      "keySpecs": [
+        "Orificios calibrados desde 1 mm hasta 13 mm en pasos de 0.5 mm",
+        "Ranuras laterales para comprobar el diámetro y longitud de tornillos",
+        "Cuerpo compacto que cabe en cualquier maletín de taladro",
+        "Marcas grabadas resistentes al desgaste"
+      ],
+      "pros": [
+        "Mucho más rápida que abrir un pie de rey: pruebas el agujero y listo",
+        "Permite distinguir al instante una broca de 5.5 mm frente a una de 6 mm",
+        "Precio mínimo y cero mantenimiento"
+      ],
+      "cons": [
+        "No incluye medidas fraccionales en pulgadas en la versión métrica europea",
+        "No sirve para brocas de más de 13 mm"
+      ],
+      "analysis": "Cuando tienes un bote lleno de brocas mezcladas con el grabado del vástago borrado por el portabrocas, una galga medidora como la de Wolfcraft ahorra muchísimo tiempo. Basta con ir probando la broca en los orificios calibrados hasta encontrar el último agujero por el que pasa sin holgura. En dos segundos sabes si tienes entre manos una broca de 6 mm exacta para taco o una de 6.5 mm que dejaría el taco bailando en el ladrillo.",
+      "queryES": "Wolfcraft galga medidora brocas",
+      "queryUS": "drill bit gauge metric size"
+    },
+    {
+      "name": "Bosch Maletín X-Line Titanium (Set Organizado)",
+      "badge": "Solución para No Volver a Mezclarlas",
+      "bestFor": "Renovar brocas sueltas y tener cada diámetro identificado en su hueco",
+      "shankOrMount": "Vástago cilíndrico en maletín con medidas impresas",
+      "materialScope": "Metal (HSS-TiN), piedra/hormigón y madera",
+      "powerOrSpec": "Juego completo 30 a 70 piezas según versión",
+      "priceRange": "22 € – 38 € / $25 – $42",
+      "keySpecs": [
+        "Celdas individuales etiquetadas con el diámetro en milímetros",
+        "Incluye brocas de metal, madera y mampostería",
+        "Tapa transparente para ver qué medida falta de un vistazo",
+        "Recubrimiento de nitruro de titanio en las brocas de metal"
+      ],
+      "pros": [
+        "Cada broca vuelve a su ranura marcada aunque se borre el vástago",
+        "Excelente relación calidad-precio por unidad de broca",
+        "Incluye puntas de atornillar y avellanador"
+      ],
+      "cons": [
+        "Si pierdes una broca pequeña, el hueco queda vacío hasta reponerla",
+        "Las brocas de hormigón incluidas son básicas para uso ligero"
+      ],
+      "analysis": "Más allá de medir brocas viejas, la forma práctica de no perder veinte minutos buscando medidas en obra es trabajar con un maletín con ranuras marcadas. El set Bosch X-Line Titanium ordena las brocas por material y diámetro en su propio soporte plástico, de modo que aunque el mandril borre el número del vástago tras varios usos, siempre sabes exactamente qué medida estás cogiendo.",
+      "queryES": "Bosch X-Line Titanium maletin brocas",
+      "queryUS": "Bosch X-Line Titanium drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "donde-se-mide-realmente-una-broca",
+      "heading": "Dónde medir una broca para no equivocarte de tamaño",
+      "level": 2,
+      "paragraphs": [
+        "Antes de usar cualquier truco casero, ten en cuenta un detalle técnico clave: en las brocas de metal (HSS) y madera, el diámetro del vástago liso coincide exactamente con el diámetro de corte de la punta. Sin embargo, en las brocas de hormigón o mampostería (widia) y en brocas SDS-Plus, la plaquita de carburo soldada en la punta suele ser ligeramente más ancha que la espira o el vástago.",
+        "Si vas a medir una broca de metal, puedes medir directamente en la parte trasera lisa. Si se trata de una broca de pared/widia, debes medir siempre sobre las dos puntas exteriores de la cabeza de carburo para saber el tamaño real del agujero que abrirá en el ladrillo."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Una broca de hormigón marcada como '6 mm' suele tener una plaquita de carburo de 6.2 a 6.5 mm en la punta y un cuerpo espiral de unos 5.5 mm. Si mides solo el vástago de una broca de pared, creerás que es de 5.5 mm y harás un agujero demasiado grande para un taco de 5 mm."
+      }
+    },
+    {
+      "id": "metodo-1-llaves-fijas-como-galga",
+      "heading": "Método 1: Usar llaves fijas planas como calibrador pasa / no pasa",
+      "level": 2,
+      "paragraphs": [
+        "Es el sistema más rápido y fiable que ya tienes en tu caja de herramientas. Las llaves fijas planas (llaves españolas) tienen una abertura mecanizada con bastante precisión en medidas métricas enteras habituales: 5, 6, 7, 8, 9, 10, 11 y 12 mm.",
+        "Introduce la broca perpendicularmente entre las dos caras de la boca de la llave. Si la broca entra justa en la llave de 8 mm sin apenas baile lateral, tienes una broca de 8 mm. Si entra en la de 8 mm pero baila claramente y no entra en la de 7 mm, probablemente sea una medida intermedia de 7.5 mm o 5/16\" (7.94 mm)."
+      ],
+      "bullets": [
+        "Funciona de maravilla para separar rápidamente brocas de 6, 8 y 10 mm.",
+        "Si mides una broca de widia, apoya la plaquita de carburo de la punta en la boca de la llave, no el cuerpo."
+      ]
+    },
+    {
+      "id": "metodo-2-papel-y-regla-escolar",
+      "heading": "Método 2: El truco de la tira de papel y regla (precisión matemática)",
+      "level": 2,
+      "paragraphs": [
+        "Mirar una broca puesta encima de una regla escolar a ojo induce casi siempre a error por el efecto de paralaje: es muy fácil confundir 5 mm con 5.5 mm o 6 mm porque el cuerpo cilíndrico queda elevado respecto a las rayas de la regla. En su lugar, aplica geometría básica con una tira estrecha de papel.",
+        "Enrolla una tira de papel bien ajustada alrededor del vástago liso de la broca, haz una marca con lápiz fino justo donde el papel se superpone con el inicio, despliega la tira sobre una regla milimetrada y divide esa longitud en milímetros entre Pi (3.1416)."
+      ],
+      "bullets": [
+        "Ejemplo real: si el perímetro medido da 18.8 mm, 18.8 / 3.1416 = 5.98 mm → broca de 6 mm.",
+        "Si da 25.1 mm, 25.1 / 3.1416 = 7.99 mm → broca de 8 mm.",
+        "Si da 15.7 mm, 15.7 / 3.1416 = 4.99 mm → broca de 5 mm."
+      ]
+    },
+    {
+      "id": "metodo-3-comparacion-con-tacos-y-tuercas",
+      "heading": "Método 3: Comparar con tacos de plástico o un cartón de prueba",
+      "level": 2,
+      "paragraphs": [
+        "Si tu único objetivo es colgar un cuadro o estantería y no quieres hacer cálculos, coge un taco de plástico nuevo cuya medida conozcas (casi todos llevan el número grabado en el cuello: 5, 6, 8 o 10). Coloca la punta de la broca enfrentada al cuerpo del taco mirando a contraluz.",
+        "La broca correcta debe tener exactamente el mismo grosor que la zona cilíndrica central del taco (sin contar las aletas laterales abiertas). Para asegurarte al 100%, haz antes un taladro de prueba en un retal de madera o cartón grueso e intenta meter el taco: debe entrar ajustado con suaves golpecitos de mano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo evitar que se borre el diámetro de tus brocas en el futuro",
+    "paragraphs": [
+      "El número grabado con láser o estampado en el vástago se borra por una razón concreta: la broca patina dentro del portabrocas al taladrar un material duro y las tres mordazas metálicas pulen el acero como un torno.",
+      "Para evitarlo, limpia el vástago antes de apretar el mandril, utiliza un portabrocas en buen estado y guarda siempre cada broca en un estuche con ranuras marcadas o ten una galga medidora de 10 euros colgada en el taller. Te ahorrará tiempo y evitará abrir agujeros holgados en la pared."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo sé si una broca borrada está en milímetros o en pulgadas?",
+      "answer": "Si al medir con el truco del papel o una galga métrica obtienes decimales extraños como 6.35 mm (1/4\"), 4.76 mm (3/16\"), 7.94 mm (5/16\") o 9.52 mm (3/8\"), se trata de una broca en sistema imperial (pulgadas), habitual en juegos americanos o sets económicos."
+    },
+    {
+      "question": "¿Puedo usar una broca de 6.5 mm para un taco del 6?",
+      "answer": "No es recomendable, especialmente en ladrillo hueco o pladur. Ese medio milímetro adicional hace que el taco de 6 mm entre sin presión y gire loco cuando atornilles el tirafondo, perdiendo casi toda su capacidad de carga."
+    },
+    {
+      "question": "¿Por qué no funciona bien apoyar la broca directamente sobre una regla normal?",
+      "answer": "Porque la regla mide en plano y la broca es cilíndrica. Según el ángulo desde el que mires (error de paralaje), la sombra y la curvatura del acero te harán leer fácilmente 0.5 o 1 mm de más o de menos, suficiente para arruinar un anclaje."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-detectores-cables-tuberias-pared",
+    "mejores-guias-soportes-verticales-taladro",
+    "bosch-gms-120-27-detector-pared",
+    "mejores-accesorios-wolfcraft-perforacion"
+  ]
+}

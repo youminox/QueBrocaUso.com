@@ -1,0 +1,216 @@
+{
+  "id": 90,
+  "slug": "como-poner-quitar-broca-sds-plus-y-engrasar-vastago",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rotomartillos-impacto",
+  "title": "Cómo Colocar Brocas SDS-Plus y Por Qué Debes Engrasar el Vástago",
+  "metaDescription": "Aprende cómo poner y quitar brocas SDS-Plus sin atascos, qué grasa usar en el vástago, cuánta aplicar y qué errores dañan el portabrocas.",
+  "primaryKeyword": "como poner broca sds plus engrasar",
+  "secondaryKeywords": [
+    "bosch grasa sds",
+    "bosch gbh 2-26 f",
+    "martillo perforador sds",
+    "julios impacto"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como poner broca sds plus engrasar con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch Grasa SDS",
+    "Bosch GBH 2-26 F"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Portabrocas SDS-Plus (martillos de 1.7 J a 3.2 J)",
+    "recommendedBit": "Vástago SDS-Plus de 10 mm con 2 ranuras abiertas y 2 cerradas",
+    "rpmAndMode": "0 – 900 RPM en modo martillo perforador (solo giro para comprobar)",
+    "chuckOrShank": "Encastre rápido SDS-Plus con camisa retráctil",
+    "plugMatch": "Tacos de expansión o nylon de Ø 6 mm a Ø 16 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "9 min de lectura",
+  "wordCount": 1682,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar una broca SDS-Plus, limpia el vástago con un trapo seco, aplica una película fina de grasa específica en las estrías, insértala girando suavemente hasta oír el clic de bloqueo y tira de ella para comprobar que tiene un juego axial de 1 cm sin salirse. Para extraerla, retrae la camisa del portabrocas hacia atrás y saca la broca.",
+  "comparisonTable": {
+    "caption": "Guía rápida de mantenimiento, lubricación y errores en encastre SDS-Plus",
+    "headers": [
+      "Elemento / Parámetro",
+      "Práctica correcta",
+      "Error habitual",
+      "Consecuencia técnica"
+    ],
+    "rows": [
+      [
+        "Tipo de lubricante",
+        "Grasa específica SDS (litio/complejo cálcico resistente a presión)",
+        "Aceite multiusos líquido (3 en 1) o grasa de cadena",
+        "Se evapora o escurre y quema los retenes de goma"
+      ],
+      [
+        "Cantidad de grasa",
+        "Película fina del tamaño de un guisante repartida en las 4 ranuras",
+        "Llenar el fondo del portabrocas o cubrir toda la broca",
+        "Atrae polvo abrasivo de hormigón creando pasta esmeril"
+      ],
+      [
+        "Inserción de la broca",
+        "Girar suavemente mientras se empuja hasta el clic sin tocar la camisa",
+        "Forzar en seco o golpear la punta contra la pared",
+        "Mella los rodillos de bloqueo y deforma las bolas internas"
+      ],
+      [
+        "Extracción tras uso",
+        "Retraer camisa negra y sujetar con guante (punta caliente)",
+        "Tirar de la broca sin soltar la camisa o dejarla puesta semanas",
+        "Oxidación por humedad y gripado del vástago en el casquillo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Grasa para Portabrocas SDS (Tubo 100 ml)",
+      "badge": "Lubricante Oficial Recomendado",
+      "bestFor": "Engrase periódico de vástagos SDS-Plus y SDS-Max en martillos perforadores",
+      "shankOrMount": "Compatible con SDS-Plus, SDS-Max y hexágonos de demolición",
+      "materialScope": "Acero endurecido de vástagos y retenes internos de goma",
+      "powerOrSpec": "Tubo dosificador de 100 ml, resistente a alta temperatura de impacto",
+      "priceRange": "8 € – 13 € / $10 – $15",
+      "keySpecs": [
+        "Fórmula de alta viscosidad que no gotea en vertical",
+        "Reduce la fricción metal-metal durante 4.000+ golpes por minuto",
+        "Protege las juntas tóricas frente al polvo fino de sílice",
+        "Un tubo dura decenas de cargas en obra o bricolaje"
+      ],
+      "pros": [
+        "No reseca ni hincha los retenes del cabezal",
+        "Boquilla estrecha para dosificar la cantidad justa",
+        "Evita el desgaste prematuro del vástago y del casquillo"
+      ],
+      "cons": [
+        "Precio por mililitro superior a una grasa genérica",
+        "Requiere limpiar el vástago viejo antes de reaplicar"
+      ],
+      "analysis": "Muchos usuarios piensan que la grasa SDS es un simple argumento comercial, pero dentro de un portabrocas SDS-Plus el vástago se desliza axialmente entre 4.000 y 5.100 veces por minuto bajo impactos de 2 a 3.2 julios. La grasa original de Bosch mantiene su consistencia incluso cuando el cabezal supera los 70 °C tras perforar diez agujeros seguidos en hormigón armado. A diferencia de los aerosoles multiusos, no se centrifuga ni disuelve la grasa interna de la caja de engranajes.",
+      "queryES": "Bosch grasa portabrocas SDS 100ml",
+      "queryUS": "Bosch SDS chuck grease tube"
+    },
+    {
+      "name": "Bosch Professional GBH 2-26 F",
+      "badge": "Referencia con Portabrocas Intercambiable",
+      "bestFor": "Instaladores y usuarios que alternan brocas SDS-Plus con brocas cilíndricas",
+      "shankOrMount": "SDS-Plus + Portabrocas rápido automático incluido",
+      "materialScope": "Hormigón armado, ladrillo macizo, piedra, madera y acero",
+      "powerOrSpec": "830 W / 2.7 J / 0 – 900 RPM / 0 – 4.000 IPM",
+      "priceRange": "175 € – 215 € / $190 – $235",
+      "keySpecs": [
+        "Sistema de cambio rápido de portabrocas sin herramientas",
+        "Embrague de seguridad mecánico ante atascos en ferralla",
+        "Modo cincelado con bloqueo de giro (Vario-Lock)",
+        "Peso equilibrado de 2.9 kg con cable de 4 metros"
+      ],
+      "pros": [
+        "Mecanismo SDS-Plus suave que encastra con un solo empuje",
+        "Repuestos de casquillo y guardapolvo económicos",
+        "Excelente relación potencia-peso para tacos de 6 a 16 mm"
+      ],
+      "cons": [
+        "No incluye KickBack Control electrónico como el GBH 2-28 F",
+        "Con el portabrocas cilíndrico es más largo que un taladro convencional"
+      ],
+      "analysis": "El Bosch GBH 2-26 F ejemplifica cómo debe funcionar un encastre SDS-Plus bien diseñado: basta limpiar el vástago, engrasarlo ligeramente y empujar la broca hasta notar el clic mecánico sin necesidad de tirar hacia atrás de la camisa en la inserción. Su versión con la letra F añade un segundo portabrocas rápido para madera y metal, lo que exige mantener limpio el cuello del eje cada vez que se intercambia el cabezal.",
+      "queryES": "Bosch Professional GBH 2-26 F",
+      "queryUS": "Bosch GBH 2-26 F rotary hammer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-poner-broca-sds-plus-paso-a-paso",
+      "heading": "Cómo colocar una broca SDS-Plus paso a paso sin forzar el cabezal",
+      "level": 2,
+      "paragraphs": [
+        "El sistema SDS-Plus (Slotted Drive System) funciona por desplazamiento libre: a diferencia de un portabrocas tradicional de tres mordazas que aprieta la broca con fuerza, el cabezal SDS-Plus permite que la broca se mueva hacia delante y hacia atrás aproximadamente un centímetro mientras recibe los golpes del pistón neumático.",
+        "Para insertar correctamente cualquier broca o cincel SDS-Plus, desconecta primero la herramienta de la red o retira la batería. Limpia las cuatro ranuras del vástago (dos abiertas para el giro y dos cerradas para las bolas de retención) con un trapo seco para eliminar restos de polvo mineral de trabajos anteriores.",
+        "Aplica una gota del tamaño de un guisante de grasa SDS en las estrías cerradas y repártela ligeramente con el dedo o la boquilla. Introduce el vástago en el portabrocas girando la broca despacio hasta que las ranuras coincidan con las chavetas internas. Empuja firme hacia dentro hasta escuchar un clic seco. En la mayoría de martillos modernos no hace falta retraer la camisa para meterla; si el tuyo es antiguo y ofrece resistencia, tira de la camisa hacia atrás al empujar y suéltala al llegar al tope."
+      ],
+      "bullets": [
+        "Comprueba siempre tirando de la broca hacia fuera: debe tener holgura axial de 8 a 12 mm, pero quedar firmemente retenida.",
+        "Si la broca sale al tirar de ella, vuelve a insertarla girando un cuarto de vuelta hasta que la bola de acero encaje en el rebaje cerrado.",
+        "Para perforar hormigón con brocas de 6 mm a 12 mm, selecciona el modo taladro con martillo (símbolo de broca + martillo) y trabaja entre 650 y 900 RPM."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si vas a taladrar un techo en vertical, coloca un capuchón recogepolvo de goma en la broca antes de empezar: evitarás que la arenilla de hormigón caiga directamente dentro del guardapolvo del portabrocas."
+      }
+    },
+    {
+      "id": "como-quitar-broca-atascada-sds-plus",
+      "heading": "Cómo quitar una broca SDS-Plus (y qué hacer si se queda atascada)",
+      "level": 2,
+      "paragraphs": [
+        "Para extraer la broca al terminar una serie de taladros, sujeta el martillo con una mano y desliza hacia atrás la camisa de bloqueo del portabrocas con la otra. Con la camisa retraída, tira de la broca en línea recta. Ten precaución si acabas de perforar concreto duro o piedra: el vástago alcanza temperaturas altas por la fricción y el impacto, así que usa guantes de trabajo.",
+        "Cuando una broca se queda atascada y no sale al tirar de la camisa, casi siempre se debe a dos causas: una rebaba metálica formada en el vástago por trabajar en seco sin grasa, o polvo compactado que bloquea la bola de retención."
+      ],
+      "bullets": [
+        "Nunca golpees la carcasa del portabrocas con un martillo de acero para soltarla; podrías partir el anillo elástico interno.",
+        "Aplica un poco de spray penetrante alrededor del guardapolvo, espera dos minutos, retrae la camisa y gira la broca suavemente con unos alicates de presión protegidos con un trapo.",
+        "Si la broca se atascó dentro de la pared (por ejemplo, al enganchar una varilla de ferralla), suelta el portabrocas del martillo dejando la broca clavada en el muro, cambia a modo solo martillo o usa una llave inglesa sobre la espiga para desenroscarla hacia atrás."
+      ]
+    },
+    {
+      "id": "por-que-engrasar-vastago-sds-plus",
+      "heading": "Por qué es obligatorio engrasar el vástago y cuánta grasa aplicar",
+      "level": 2,
+      "paragraphs": [
+        "Trabajar en seco es la forma más rápida de destruir el portabrocas de un rotomartillo. Cada vez que el percutor neumático dispara sus 2.0 a 3.2 julios, el émbolo golpea la cola del vástago y este desliza dentro de unos casquillos de acero templado. Sin lubricación, ese roce continuo genera microsoldaduras, desgasta los bordes de las ranuras y acaba dejando las brocas con holgura lateral excesiva.",
+        "El error contrario es igual de dañino: embadurnar medio vástago con grasa abundante. El exceso de grasa sale expulsado por el guardapolvo en los primeros segundos de giro, se mezcla con el polvo abrasivo de sílice y ladrillo, y forma una pasta esmeril que lija los retenes y entra hacia el mecanismo de percusión."
+      ],
+      "bullets": [
+        "Aplica solo una fina película en el tercio final del vástago (donde están las ranuras), nunca en el cuerpo helicoidal.",
+        "Reaplica grasa cada 15 o 20 cambios de broca, o siempre que notes que el vástago sale completamente seco y brillante.",
+        "Si trabajas con cinceles planos o punteros SDS-Plus en demolición ligera, engrasa con mayor frecuencia porque la temperatura en el cabezal sube más rápido."
+      ]
+    },
+    {
+      "id": "que-grasa-usar-y-mantenimiento-guardapolvo",
+      "heading": "Qué grasa usar en brocas SDS-Plus y cuidado del guardapolvo",
+      "level": 2,
+      "paragraphs": [
+        "No todas las grasas valen para un martillo perforador. Las grasas de grafito o bisulfuro de molibdeno muy densas pueden apelmazarse con el polvo mineral, mientras que los aceites fluidos en aerosol se escurren hacia el suelo y dejan el vástago seco a los dos minutos de uso.",
+        "Lo ideal es utilizar grasa específica para portabrocas SDS (como la de Bosch, Makita o DeWalt) o, en su defecto, una grasa consistente de complejo de litio NLGI 2 resistente a extrema presión (EP). Además, revisa visualmente el capuchón de goma negro situado en la punta del portabrocas: si está rajado o duro, sustitúyelo cuanto antes, porque es la única barrera que impide la entrada de escombro al interior del cilindro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de comprar grasa o repuestos SDS-Plus",
+    "paragraphs": [
+      "Si utilizas tu rotomartillo de forma esporádica en casa para colgar muebles o montar tacos de expansión de 8 a 10 mm, un tubo pequeño de 30 ml a 100 ml de grasa oficial SDS te durará varios años y evitará averías costosas en el portabrocas.",
+      "Comprueba también el estado de tus brocas viejas antes de meterlas en un martillo nuevo: un vástago con las aristas machacadas o dobladas puede dañar las chavetas de una máquina recién estrenada en cuestión de minutos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es normal que la broca SDS-Plus se mueva hacia delante y atrás una vez puesta?",
+      "answer": "Sí, es totalmente normal e imprescindible. El sistema SDS-Plus deja una holgura axial de unos 8 a 12 mm para que el pistón neumático golpee la parte trasera del vástago sin transmitir todo el choque a la carcasa del portabrocas. Lo que no debe tener es juego lateral excesivo."
+    },
+    {
+      "question": "¿Puedo usar vaselina o aceite 3 en 1 para engrasar la broca SDS?",
+      "answer": "No es recomendable. El aceite multiusos líquido es demasiado fino, se escurre rápido con el calor de la percusión y puede degradar la grasa interna de los rodamientos. Usa grasa específica SDS o grasa de litio NLGI 2 de extrema presión en cantidad moderada."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que limpiar el interior del portabrocas SDS-Plus?",
+      "answer": "Cada 15 a 20 horas de perforación intensiva, especialmente si haces taladros en techo. Limpia el exceso de grasa vieja con un paño sin pelusa o papel absorbente y sopla suavemente con aire comprimido antes de volver a lubricar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rotomartillos-sds-plus",
+    "mejores-atornilladores-impacto",
+    "bosch-professional-gbh-2-26-f",
+    "makita-hr2470-martillo-ligero"
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "id": 202,
+  "slug": "que-cinceles-sds-plus-usar-puntero-plano-pala",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rotomartillos-impacto",
+  "title": "Cincel Puntero, Plano o Pala para Azulejos SDS-Plus: Guía de Uso",
+  "metaDescription": "Aprende qué cincel SDS-Plus usar en cada trabajo: puntero, plano o pala para azulejos. Ángulo de ataque, julios recomendados, modo Vario-Lock y errores a evitar.",
+  "primaryKeyword": "tipos de cinceles sds plus",
+  "secondaryKeywords": [
+    "bosch cincel pala azulejos sds-plus",
+    "makita hr2470",
+    "martillo perforador sds",
+    "julios impacto"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso tipos de cinceles sds plus con datos de energía de impacto (J), ángulo de trabajo y selección de herramienta.",
+  "amazonBrandsModels": [
+    "Bosch Cincel Pala Azulejos SDS-Plus",
+    "Makita HR2470"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón, ladrillo, mortero, revoques y azulejos cerámicos",
+    "recommendedBit": "Cincel SDS-Plus (Puntero / Plano 20 mm / Pala 40 mm)",
+    "rpmAndMode": "0 RPM (giro bloqueado) · Modo SOLO CINCELADO (martillo)",
+    "chuckOrShank": "Encastre SDS-Plus (10 mm con ranuras de bloqueo)",
+    "plugMatch": "Uso de demolición y rozas (requiere rotomartillo de 2,0 a 3,2 J)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1553,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un rotomartillo SDS-Plus con función de parada de giro, elige el cincel puntero para romper hormigón duro y abrir rozas profundas; el cincel plano (20 mm) para perfilar ladrillo, limpiar rebabas de mortero y demoler de forma controlada; y el cincel de pala ancha o acodado (40 mm) para levantar azulejos, baldosas y adhesivos sin dañar la pared base.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de selección: tipos de cinceles SDS-Plus según tarea y energía",
+    "headers": [
+      "Tipo de cincel",
+      "Ancho de boca",
+      "Aplicación principal",
+      "Ángulo de ataque",
+      "Energía ideal (J)"
+    ],
+    "rows": [
+      [
+        "Puntero (Puntiagudo)",
+        "Punta cónica",
+        "Romper hormigón, abrir huecos iniciales y demolición pesada",
+        "70° – 90° (casi perpendicular)",
+        "2,4 – 3,5 J"
+      ],
+      [
+        "Plano estándar",
+        "20 mm",
+        "Recortar rozas, perfilar ladrillo, quitar restos de mortero",
+        "45° – 60°",
+        "2,0 – 3,2 J"
+      ],
+      [
+        "Pala ancha / Acodado",
+        "40 mm (curvado)",
+        "Levantar azulejos, cerámica de suelo, yeso y cola cementosa",
+        "15° – 30° (rasante al muro)",
+        "2,0 – 2,8 J"
+      ],
+      [
+        "Acanalador / Gubia",
+        "22 – 26 mm en U",
+        "Abrir canales limpias para tubos corrugados en ladrillo/losa",
+        "30° – 45°",
+        "2,2 – 3,0 J"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional Cincel de Pala para Azulejos SDS-Plus (40 × 260 mm)",
+      "badge": "Imprescindible en Reformas",
+      "bestFor": "Despegar azulejos de cocina o baño y restos de cemento cola sin perforar el tabique",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Azulejos cerámicos, gres, mortero de agarre y revocos antiguos",
+      "powerOrSpec": "40 mm ancho de pala · 260 mm largo · Cabeza acodada autoafilable",
+      "priceRange": "12 € – 19 € / $14 – $22",
+      "keySpecs": [
+        "Diseño ligeramente acodado que permite trabajar paralelo a la pared",
+        "Pala ancha de 40 mm para abarcar más superficie por pasada",
+        "Acero templado de alta resistencia al desgaste por impacto",
+        "Compatible con cualquier martillo ligero SDS-Plus con parada de giro"
+      ],
+      "pros": [
+        "Levanta baldosas enteras o en trozos grandes sin destrozar el ladrillo de detrás",
+        "El ángulo acodado evita que los nudillos rocen contra la pared",
+        "Ahorra más de la mitad de tiempo frente a un cincel plano estrecho de 20 mm"
+      ],
+      "cons": [
+        "No sirve para picar hormigón armado ni abrir rozas estrechas",
+        "En adhesivos epoxi muy duros conviene ir por secciones pequeñas"
+      ],
+      "analysis": "El cincel de pala acodado Bosch SDS-Plus de 40 mm es la herramienta que marca la diferencia al picar un baño o una cocina. Mientras un cincel plano convencional de 20 mm tiende a clavarse en el ladrillo hueco o el pladur que hay detrás de la baldosa, la pala ancha y curvada se desliza justo por la capa de cemento cola. Al trabajar con un ángulo rasante de unos 20 grados, la propia geometría del cincel actúa como cuña y despega la cerámica con menos polvo y menor esfuerzo en las muñecas.",
+      "queryES": "bosch cincel pala azulejos sds-plus",
+      "queryUS": "bosch sds plus tile chisel 40mm"
+    },
+    {
+      "name": "Makita HR2470 Martillo Ligero Combinado SDS-Plus (780W / 2.4 J)",
+      "badge": "Martillo Equilibrado para Cincelado",
+      "bestFor": "Cincelado ligero de rozas, levantamiento de azulejos y perforación en hormigón hasta 24 mm",
+      "shankOrMount": "SDS-Plus (3 modos + 40 posiciones de ángulo)",
+      "materialScope": "Hormigón, mampostería, ladrillo, cerámica y yeso",
+      "powerOrSpec": "780 W · 2,4 Julios · 0–4.500 IPM · 2,9 kg",
+      "priceRange": "135 € – 170 € / $150 – $185",
+      "keySpecs": [
+        "Selector de 3 modos: rotación, rotación + percusión y solo percusión (cincelado)",
+        "40 posiciones de bloqueo de cincel para orientar la pala sin girar la máquina",
+        "Embrague de seguridad limitador de par y empuñadura antivibración",
+        "Peso contenido de 2,9 kg apto para trabajar en pared vertical"
+      ],
+      "pros": [
+        "Sus 2,4 julios son suficientes para levantar cerámica y picar ladrillo sin reventar el tabique",
+        "Muy fiable en uso continuo gracias a su sistema de ventilación y escobillas accesibles",
+        "Permite orientar el cincel plano o de pala en 40 ángulos distintos"
+      ],
+      "cons": [
+        "No está pensado para demoler soleras gruesas de hormigón armado (para eso hace falta SDS-Max)",
+        "Viene con cable, lo que exige alargador en obra sin corriente"
+      ],
+      "analysis": "Para usar cinceles SDS-Plus es imprescindible que el rotomartillo cuente con el modo específico de 'solo martillo' (icono del martillo sin broca) y selector de ángulo (Vario-Lock o equivalente). El Makita HR2470 cumple ambos requisitos con un peso muy manejable de 2,9 kg y 2,4 julios de energía de impacto. Esa cifra es el punto dulce para reformas: ofrece pegada de sobra para trabajar con un puntero en rozas de ladrillo o con una pala de 40 mm en azulejos, sin resultar incontrolable ni fatigar los brazos en vertical.",
+      "queryES": "makita hr2470",
+      "queryUS": "makita hr2470 rotary hammer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisito-rotomartillo-y-vario-lock",
+      "heading": "Requisito previo: parada de giro y posición Vario-Lock",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un juego de cinceles SDS-Plus, comprueba que tu máquina es un martillo combinado de tres modos y no un taladro percutor convencional ni un rotomartillo básico de dos modos. Los cinceles necesitan que el portaherramientas bloquee por completo la rotación y transmita únicamente el golpe axial del pistón neumático.",
+        "Además, busca la posición intermedia de giro libre (conocida como Vario-Lock en Bosch o ajuste de ángulo en Makita). Esta posición te permite girar el cincel plano o de pala con la mano hasta dejar la boca horizontal o vertical según la pared, y luego bloquearlo en el modo martillo."
+      ],
+      "bullets": [
+        "Nunca metas un cincel en un taladro percutor de portabrocas clásico: no tiene fuerza de impacto real ni encastre de seguridad.",
+        "Energía recomendada: entre 2,0 y 3,2 julios para trabajos domésticos y reformas ligeras con SDS-Plus.",
+        "Aplica una gota de grasa para brocas en el vástago SDS-Plus antes de insertarlo para proteger las juntas tóricas del portaherramientas."
+      ]
+    },
+    {
+      "id": "cuando-usar-cincel-puntero",
+      "heading": "Cuándo usar el cincel puntero (y cómo evitar que se atasque)",
+      "level": 2,
+      "paragraphs": [
+        "El cincel puntero concentra toda la energía de impacto del martillo en unos pocos milímetros cuadrados. Es la pieza indicada cuando necesitas fracturar hormigón endurecido, demoler un bordillo, abrir un pasatubos grueso o iniciar una roza en pared de cemento.",
+        "Trabaja siempre atacando desde un borde libre hacia dentro y avanzando por fragmentos pequeños de 3 a 5 cm. Si clavas el puntero directamente en el centro de una masa sólida de hormigón sin vía de escape, la punta actuará como una cuña y quedará atrapada dentro del bloque."
+      ],
+      "bullets": [
+        "Ángulo óptimo: entre 70° y 90° respecto a la superficie.",
+        "Movimiento: no hagas palanca lateral fuerte con el cuerpo del rotomartillo cuando el puntero esté clavado; puedes doblar el vástago o dañar el casquillo delantero.",
+        "Ideal para: soleras, pilares de hormigón, rebajes profundos y arranque de demolición."
+      ]
+    },
+    {
+      "id": "cuando-usar-cincel-plano",
+      "heading": "Cuándo elegir el cincel plano de 20 mm",
+      "level": 2,
+      "paragraphs": [
+        "El cincel plano estándar (habitualmente de 20 mm de ancho y 250 mm de largo) es el todoterreno de la albañilería ligera. Al repartir el golpe en una línea recta, ofrece mucho más control que el puntero para recortar ladrillo hueco, limpiar restos secos de mortero o perfilar los bordes de una roza después de pasar la amoladora.",
+        "Su ángulo de trabajo natural es más inclinado, en torno a 45° o 60°. Sirve también para desconchar pintura gruesa o yeso deteriorado, aunque en superficies amplias avanzarás mucho más lento que con una pala ancha."
+      ],
+      "bullets": [
+        "Perfecto para perfilar cajas de mecanismos eléctricos tras marcar con radial.",
+        "Útil para eliminar goterones de hormigón endurecido en suelos o pilares.",
+        "Evita usarlo sobre tabiques de pladur o ladrillo muy fino si buscas conservar la pared intacta."
+      ]
+    },
+    {
+      "id": "cuando-usar-cincel-pala-azulejos",
+      "heading": "Cincel de pala ancha o acodado: el especialista en azulejos",
+      "level": 2,
+      "paragraphs": [
+        "Si el proyecto consiste en levantar azulejos de pared o baldosas de suelo, el cincel de pala ancha (40 a 50 mm) —especialmente en versión acodada o curva— es insustituible. Su boca ancha distribuye los julios de impacto para que no atraviesen el ladrillo y su ligera curvatura permite colocar el cincel casi paralelo al muro (15° a 30°).",
+        "Empieza siempre por una junta superior o por un hueco ya abierto, introduce la pala justo por detrás de la pieza cerámica en la capa de cemento cola y deja que el martilleo la despegue sin presionar en exceso hacia la pared."
+      ],
+      "callout": {
+        "label": "Seguridad obligatoria",
+        "text": "Al cincelar cerámica o azulejos saltan esquirlas afiladas a gran velocidad. Usa siempre gafas de protección cerradas, guantes anticorte y protección auditiva."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir un buen juego de cinceles SDS-Plus",
+    "paragraphs": [
+      "Si estás empezando una reforma, un kit básico de 3 piezas (puntero, plano de 20 mm y pala ancha de 40 mm) cubre prácticamente cualquier necesidad en casa. Fíjate en que la pala para azulejos sea ligeramente acodada y que el acero indique tratamiento térmico o diseño autoafilable (como los Bosch Long Life o Makita Nemesis), ya que los cinceles muy baratos pierden el filo en menos de una hora sobre cemento cola.",
+      "Recuerda también adecuar el cincel a la potencia de tu máquina: un martillo ligero de 2,0 a 2,8 J como el Makita HR2470 rinde de maravilla con cinceles de 20 a 40 mm, mientras que las palas anchas de 75 mm requieren martillos SDS-Plus muy potentes (3,2+ J) o directamente un SDS-Max."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cincel SDS-Plus en un taladro percutor normal?",
+      "answer": "No. Un taladro percutor convencional usa portabrocas de tres mordazas y su mecanismo de percusión mecánica solo funciona mientras gira la broca. Los cinceles SDS-Plus requieren un rotomartillo neumático con encastre SDS-Plus y modo de parada de giro."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un cincel pala recto y uno acodado para azulejos?",
+      "answer": "El cincel acodado tiene una ligera inclinación en la cabeza que te permite apoyar la pala casi paralela a la pared mientras mantienes el cuerpo del rotomartillo separado del muro. Eso evita golpearte los nudillos y reduce el riesgo de agujerear el tabique."
+    },
+    {
+      "question": "¿Hay que engrasar los cinceles SDS-Plus?",
+      "answer": "Sí. Aplicar una pequeña cantidad de grasa específica para vástagos SDS en la zona de las ranuras evita el desgaste prematuro del portaherramientas, reduce el calentamiento y previene que el cincel quede gripado dentro del cabezal."
+    },
+    {
+      "question": "¿Cuántos julios necesito para levantar azulejos con un cincel SDS-Plus?",
+      "answer": "Con un rotomartillo ligero de entre 2,0 y 2,8 julios es más que suficiente para despegar azulejos y cemento cola con rapidez. Máquinas de mayor pegada (más de 3,5 J) aumentan el riesgo de romper el ladrillo hueco detrás de la cerámica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rotomartillos-sds-plus",
+    "mejores-atornilladores-impacto",
+    "bosch-professional-gbh-2-26-f",
+    "makita-hr2470-martillo-ligero"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": 246,
+  "slug": "diferencia-ceramica-pasta-roja-vs-porcelanato-rectificado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-porcelanato-vidrio",
+  "title": "Cerámica de Pasta Roja vs Porcelanato Rectificado: Qué Broca Pide",
+  "metaDescription": "Aprende a distinguir cerámica de pasta roja y porcelanato rectificado para elegir la broca exacta, RPM adecuadas, modo sin percusión y taco correcto.",
+  "primaryKeyword": "ceramica pasta roja vs porcelanato broca",
+  "secondaryKeywords": [
+    "bosch cyl-9 ceramic",
+    "bosch expert hex-9 hardceramic",
+    "perforar porcelanico",
+    "sin percusion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso ceramica pasta roja vs porcelanato broca con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch CYL-9 Ceramic",
+    "Bosch Expert HEX-9 HardCeramic"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Azulejo de pasta roja/blanca vs gres porcelánico rectificado (PEI 4–5)",
+    "recommendedBit": "Punta de lanza estándar (pasta roja) / Carburo multifilo o diamante (porcelanato)",
+    "rpmAndMode": "400–800 RPM en rotación pura, SIEMPRE sin percusión hasta atravesar la baldosa",
+    "chuckOrShank": "Portabrocas cilíndrico 10/13 mm o Hexagonal 1/4\" para evitar patinazos",
+    "plugMatch": "Taco de nailon bi-material (6x30 o 8x40 mm) apoyado en el soporte trasero, no en el esmalte"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1418,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La cerámica de pasta roja es porosa y blanda (dureza Mohs 3–5), por lo que se perfora con una broca punta de lanza económica a 500–800 RPM sin percusión. El porcelanato rectificado es vitrificado y ultraduro (Mohs 7–8): quema las brocas estándar en segundos y exige brocas de carburo multi-faceta como Bosch Expert HEX-9 HardCeramic o corona diamantada.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas de perforación entre cerámica de pasta roja y porcelanato rectificado",
+    "headers": [
+      "Parámetro técnico",
+      "Cerámica de pasta roja",
+      "Porcelanato rectificado",
+      "Configuración recomendada"
+    ],
+    "rows": [
+      [
+        "Absorción de agua y densidad",
+        "Alta porosidad (>10 %), bizcocho rojo",
+        "Vitrificado (<0,5 %), masa compacta",
+        "El porcelanato no disipa calor"
+      ],
+      [
+        "Broca mínima recomendada",
+        "Punta de lanza carburo (Bosch CYL-9)",
+        "Multifilo carburo o diamante (HEX-9)",
+        "No usar broca de pared/widia común"
+      ],
+      [
+        "Velocidad de giro (RPM)",
+        "600 – 900 RPM",
+        "300 – 600 RPM (baja velocidad)",
+        "Control progresivo en gatillo"
+      ],
+      [
+        "Modo de percusión",
+        "Desactivado (solo rotación)",
+        "Desactivado (solo rotación)",
+        "Activar solo al llegar al ladrillo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Expert HEX-9 HardCeramic",
+      "badge": "Recomendada para Porcelanato",
+      "bestFor": "Perforar en seco porcelanato rectificado duro y gres de baño o cocina sin corona de agua",
+      "shankOrMount": "Vástago hexagonal 1/4\" compatible con taladros y atornilladores",
+      "materialScope": "Porcelánico duro, gres esmaltado, cerámica y teja",
+      "powerOrSpec": "Punta multi-faceta de carburo Bosch Carbide Technology / Hasta 10x vida útil",
+      "priceRange": "18 € – 32 € (estuche) / $20 – $35",
+      "keySpecs": [
+        "Geometría asimétrica de múltiples caras que rompe el esmalte sin resbalar",
+        "Punta centradora precisa que evita marcas en baldosas rectificadas brillantes",
+        "Diseño optimizado para trabajar en seco a bajas revoluciones sin percusión",
+        "Vástago Hex 1/4\" que impide que la broca gire dentro del portabrocas"
+      ],
+      "pros": [
+        "Perfora porcelanato rectificado de 10 mm en seco sin quemarse al primer agujero",
+        "No requiere guía ni ventosa previa gracias a su punta de centrado",
+        "Sirve tanto en taladro percutor (sin impacto) como en atornillador de 18V"
+      ],
+      "cons": [
+        "Precio notablemente más alto que una broca cerámica convencional",
+        "En espesores de porcelánico superiores a 12 mm conviene hacer pausas para enfriar"
+      ],
+      "analysis": "La Bosch Expert HEX-9 HardCeramic resuelve el problema clásico del porcelanato rectificado moderno: las brocas de lanza simples pierden el filo tras atravesar apenas medio milímetro de esmalte vitrificado. Su punta multifilo trabaja por micro-astillado controlado en lugar de raspado plano, permitiendo avanzar en seco a unas 400–500 RPM sin que la placa de carburo se destemple por fricción. Si estás montando mamparas de ducha, accesorios de baño o soportes de TV sobre pared alicatada con porcelánico, esta broca te ahorra el engorro de montar guías con agua y te da margen para varios agujeros limpios con un solo diámetro.",
+      "queryES": "Bosch Expert HEX-9 HardCeramic broca porcelanato",
+      "queryUS": "Bosch Expert HEX-9 HardCeramic drill bit"
+    },
+    {
+      "name": "Bosch CYL-9 Ceramic",
+      "badge": "Estándar para Pasta Roja",
+      "bestFor": "Azulejos tradicionales de pasta roja, loza sanitaria y cerámica blanda de pared",
+      "shankOrMount": "Vástago cilíndrico estándar",
+      "materialScope": "Azulejo cerámico blando a medio y vidrio no templado",
+      "powerOrSpec": "Punta de lanza de carburo afilado en seco / 600–900 RPM",
+      "priceRange": "8 € – 15 € / $10 – $18",
+      "keySpecs": [
+        "Punta centradora tipo lanza para arrancar sin cinta de carrocero",
+        "Color blanco distintivo de la gama cerámica de Bosch",
+        "Corte limpio en esmaltes blandos sin desportillar los bordes"
+      ],
+      "pros": [
+        "Muy económica y fácil de encontrar en cualquier medida (4 a 12 mm)",
+        "Avance rápido y limpio en cerámica tradicional de pasta roja"
+      ],
+      "cons": [
+        "Se quema rápidamente si intentas perforar porcelanato rectificado duro",
+        "Solo permite rotación pura: un segundo de percusión la parte"
+      ],
+      "analysis": "La Bosch CYL-9 Ceramic es la herramienta lógica cuando ya has comprobado que tu pared tiene azulejo tradicional de pasta roja o blanca blanda. Atraviesa el esmalte superficial en dos o tres segundos y corta el bizcocho arcilloso sin esfuerzo, dejando un orificio circular limpio para meter el taco. Su límite está muy claro: en cuanto el material es gres porcelánico de baja absorción, su geometría de lanza simple acumula calor en la punta y pierde el filo.",
+      "queryES": "Bosch CYL-9 Ceramic broca azulejos",
+      "queryUS": "Bosch CYL-9 Ceramic tile drill bit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-identificar-pasta-roja-vs-porcelanato",
+      "heading": "Cómo saber si tu pared tiene pasta roja o porcelanato rectificado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de apoyar la broca sobre la baldosa, conviene identificar el material para no arruinar un juego de brocas nuevas ni rajar el azulejo. Si tienes una baldosa de repuesto, mira el canto trasero: la cerámica tradicional muestra un cuerpo de arcilla rojiza o blanca porosa que absorbe una gota de agua en pocos segundos.",
+        "El porcelanato rectificado presenta un canto liso, grisáceo, beige o del mismo tono que la cara vista (masa coloreada), con cortes a 90 grados muy vivos y juntas mínimas de 1 a 2 mm en la pared. Si no tienes sobrantes, observa las juntas y el sonido: el porcelánico suena más agudo y vítreo al golpear suavemente con los nudillos, y es habitual en suelos y baños reformados en los últimos diez años."
+      ],
+      "bullets": [
+        "Junta ancha (3–5 mm) y bordes ligeramente biselados: casi siempre cerámica de pasta roja o blanca.",
+        "Junta mínima (1–2 mm) y aristas perfectamente rectas: indicador claro de porcelanato rectificado.",
+        "Prueba del agua en el canto: si el agua desaparece rápido, es pasta porosa; si queda en gota, es porcelánico."
+      ]
+    },
+    {
+      "id": "tecnica-paso-a-paso-sin-romper-baldosa",
+      "heading": "Técnica paso a paso: RPM, presión y cambio a percusión",
+      "level": 2,
+      "paragraphs": [
+        "El 80 % de las roturas en alicatados ocurren por dos motivos: empezar con la percusión activada o apretar demasiado el taladro cuando la broca aún está mordiendo el esmalte. Coloca un trozo de cinta de carrocero en el punto exacto para evitar que la punta resbale, selecciona la velocidad 1 del taladro (bajas RPM) y asegúrate de que el selector esté en modo broca lisa (sin martillo).",
+        "Aplica una presión moderada y constante a 400–600 RPM. En porcelanato rectificado, notarás que sale un polvo blanquecino muy fino; si ves chispas o humo, estás girando demasiado rápido y quemando la punta. Puedes pulverizar un poco de agua con un spray cada 5 segundos para alargar la vida útil de la broca."
+      ],
+      "bullets": [
+        "Paso 1: Marca el punto sobre cinta de carrocero y arranca a bajas RPM (300–500 RPM).",
+        "Paso 2: Mantén el taladro perpendicular a la pared sin cabecear.",
+        "Paso 3: Cuando notes que la broca cae en vacío o cambia el polvo a rojo/gris de cemento, has pasado la baldosa.",
+        "Paso 4: Cambia a una broca de mampostería/widia para profundizar en el ladrillo o pladur trasero."
+      ],
+      "callout": {
+        "label": "Dato Clave de Taller",
+        "text": "Nunca sigas perforando el hormigón o ladrillo trasero con la broca de porcelanato o lanza: el cemento abrasivo destruye el afilado fino de cerámica en segundos. Cambia a broca de pared en cuanto atravieses la baldosa."
+      }
+    },
+    {
+      "id": "eleccion-taco-tras-baldosa",
+      "heading": "Qué taco usar tras perforar cerámica o porcelanato",
+      "level": 2,
+      "paragraphs": [
+        "El error más peligroso después de hacer un agujero perfecto es colocar un taco corto que expanda justo dentro del grosor de la baldosa. Si el taco expande a la altura del esmalte o del bizcocho cerámico, puede rajar la pieza en diagonal al apretar el tornillo.",
+        "El taco debe quedar embutido por completo detrás de la baldosa, trabajando dentro del ladrillo, bloque o tablero de yeso. Para diámetros habituales de baño (6 mm u 8 mm), utiliza tacos bi-materiales de calidad como Fischer DuoPower 6x30 o 8x40 introduciéndolos ligeramente más allá de la cara vista del azulejo."
+      ],
+      "bullets": [
+        "Diámetro habitual de toalleros y portarrollos: broca de 6 mm + taco 6x30 mm.",
+        "Mamparas de ducha y muebles suspendidos: broca de 8 mm + taco largo 8x40 o 8x50 mm.",
+        "Asegúrate de que el tornillo tenga longitud suficiente para atravesar la baldosa (10 mm) más todo el taco."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué broca tener en la caja según tu tipo de reforma",
+    "paragraphs": [
+      "Si solo cuelgas accesorios en un baño antiguo con azulejo brillante de pasta roja, una broca punta de lanza de 6 mm y 8 mm como la Bosch CYL-9 Ceramic cumple de sobra por muy poco dinero. Pero si tu vivienda tiene suelos o paredes de gres porcelánico rectificado, comprar una broca barata de lanza te hará perder tiempo y dinero.",
+      "Para porcelánico, invierte directamente en una broca multifilo de carburo de última generación como la Bosch Expert HEX-9 HardCeramic si vas a hacer entre 2 y 10 agujeros en seco, o pasa a una corona diamantada refrigerada con agua si tienes que instalar decenas de anclajes o diámetros grandes de 10 a 35 mm."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo perforar porcelanato rectificado con una broca normal de pared (widia)?",
+      "answer": "No. Las brocas de mampostería convencionales tienen la punta roma diseñada para golpear y triturar con percusión. En un porcelanato rectificado patinarán sobre el esmalte, calentarán la superficie y acabarán rajando la baldosa antes de perforar medio milímetro."
+    },
+    {
+      "question": "¿A cuántas RPM debo poner el taladro para no quemar la broca en porcelánico?",
+      "answer": "Lo ideal es trabajar en la marcha 1 del taladro entre 300 y 600 RPM, apretando el gatillo a media carga. En cerámica blanda de pasta roja puedes subir hasta 800 RPM sin problema, pero en porcelanato la velocidad excesiva destempla el carburo al instante."
+    },
+    {
+      "question": "¿Es obligatorio usar agua al perforar porcelanato con broca de carburo?",
+      "answer": "Brocas como la Bosch Expert HEX-9 HardCeramic están diseñadas para perforar en seco sin agua. Sin embargo, hacer pausas de 5 segundos o rociar un poco de agua sobre la punta reduce la temperatura y duplica el número de agujeros que aguanta la broca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-porcelanato",
+    "bosch-expert-hex-9-hardceramic",
+    "mejores-brocas-vidrio-espejos",
+    "mejores-brocas-alpen-catalogo"
+  ]
+}

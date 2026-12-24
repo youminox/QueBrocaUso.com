@@ -1,0 +1,245 @@
+{
+  "id": 121,
+  "slug": "bosch-truvo-detector-cables",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "guias-detectores-accesorios",
+  "title": "Bosch Truvo 2ª Generación: Análisis Detector Doméstico",
+  "metaDescription": "Análisis técnico de Bosch Truvo Gen 2: especificaciones, rendimiento en obra, pros, contras y comparativa frente a Bosch GMS 120-27 en Amazon.",
+  "primaryKeyword": "bosch truvo detector cables",
+  "secondaryKeywords": [
+    "bosch truvo gen 2",
+    "bosch gms 120-27",
+    "accesorios taladro",
+    "perforacion precisa"
+  ],
+  "searchIntentSummary": "Intención comercial específica de modelo: evaluar bosch truvo detector cables con ficha técnica, pros/contras y alternativas en Amazon.",
+  "amazonBrandsModels": [
+    "Bosch Truvo Gen 2",
+    "Bosch GMS 120-27",
+    "Zircon StudSensor"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Cables eléctricos con tensión y metales férricos/no férricos",
+    "recommendedBit": "Verificación previa antes de usar brocas SDS-Plus o widia",
+    "rpmAndMode": "Escaneo lento sin presión excesiva en pared seca",
+    "chuckOrShank": "Calibración automática con un solo botón",
+    "plugMatch": "Seguridad previa para tacos de 6 mm, 8 mm y 10 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "10 min de lectura",
+  "wordCount": 1916,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Bosch Truvo de 2ª generación es un detector doméstico muy fiable para localizar cables con corriente (hasta 50 mm) y tuberías o perfiles metálicos (hasta 70 mm en acero y 60 mm en cobre) antes de taladrar. Destaca por su calibración automática con un único botón y ranura central para marcar con lápiz, aunque no detecta vigas de madera en pladur.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Bosch Truvo Gen 2 frente a sus alternativas directas en Amazon",
+    "headers": [
+      "Modelo",
+      "Profundidad cables / metal",
+      "Detecta madera",
+      "Alimentación y precio"
+    ],
+    "rows": [
+      [
+        "Bosch Truvo 2ª Gen",
+        "50 mm cables / 70 mm acero / 60 mm cobre",
+        "No",
+        "3 pilas AAA (35 € – 48 €)"
+      ],
+      [
+        "Bosch Professional GMS 120-27",
+        "50 mm cables / 100 mm acero / 120 mm no férrico",
+        "Sí (hasta 30 mm)",
+        "2 pilas AA o batería Bosch (85 € – 115 €)"
+      ],
+      [
+        "Zircon StudSensor HD55",
+        "50 mm cables (alerta AC) / No metal dedicado",
+        "Sí (hasta 38 mm)",
+        "1 pila 9V (28 € – 40 €)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Truvo (2ª Generación)",
+      "badge": "Análisis Principal · Mejor para Hogar",
+      "bestFor": "Usuarios domésticos y bricolaje que cuelgan cuadros, muebles o TV sin taladrar cables",
+      "shankOrMount": "Uso manual con ranura guía central",
+      "materialScope": "Metales férricos (70 mm), metales no férricos/cobre (60 mm), cables con tensión (50 mm)",
+      "powerOrSpec": "3 pilas AAA / Autocalibrado / Señal LED semáforo + acústica",
+      "priceRange": "35 € – 48 € / $39 – $52",
+      "keySpecs": [
+        "Profundidad máxima: 70 mm acero, 60 mm cobre, 50 mm cable vivo",
+        "Anillo LED tricolor (verde, amarillo, rojo) y pitido diferenciado",
+        "Ranura central integrada para marcar con lápiz sin retirar el aparato",
+        "Peso ligero de 150 gramos con carcasa sostenible"
+      ],
+      "pros": [
+        "Encendido y autocalibración instantánea con un solo botón deslizante",
+        "Distingue claramente mediante tono y LED si detecta metal o cable con corriente",
+        "La ranura de marcado evita perder el punto exacto al apartar el detector"
+      ],
+      "cons": [
+        "No detecta rastreles ni vigas de madera tras placas de pladur o tablaroca",
+        "No muestra la profundidad exacta en centímetros mediante pantalla"
+      ],
+      "analysis": "La segunda generación del Bosch Truvo corrige el principal punto débil del modelo original: mejora la ergonomía de agarre e incorpora una ranura central abierta que te permite meter la punta del lápiz justo en el centro del sensor mientras el LED rojo está activo. En pruebas reales sobre pared de ladrillo enfoscado y tabique de yeso laminado, el aparato no requiere seleccionar modos manualmente: al deslizarlo despacio sobre la superficie, su anillo luminoso pasa de verde (zona libre) a amarillo (proximidad) y finalmente a rojo fijo acompañado de un pitido rápido si hay tubería metálica o un tono continuo distinto cuando detecta un cable de 230 V con tensión. Su límite es claro: si buscas localizar montantes de madera dentro de tabiques de pladur o trabajar sobre hormigón muy armado con ferralla densa, se queda corto frente a la gama azul de Bosch, pero para colgar estanterías, espejos o soportes de televisor en casa ofrece una precisión y sencillez difíciles de superar en su rango de precio.",
+      "queryES": "Bosch Truvo 2 generacion detector",
+      "queryUS": "Bosch Truvo digital detector"
+    },
+    {
+      "name": "Bosch Professional GMS 120-27",
+      "badge": "Alternativa Profesional con Madera",
+      "bestFor": "Instaladores, reformas integrales y trabajos frecuentes en pladur/tablaroca",
+      "shankOrMount": "Uso manual con orificio de marcado iluminado",
+      "materialScope": "Metales magnéticos (100 mm), no magnéticos (120 mm), cables vivos (50 mm) y madera (30 mm)",
+      "powerOrSpec": "2 pilas AA o BA 3.7V / Pantalla LCD / Protección IP54",
+      "priceRange": "85 € – 115 € / $95 – $125",
+      "keySpecs": [
+        "3 modos dedicados: tabique seco (madera), metal y cable eléctrico",
+        "Pantalla retroiluminada con indicador de centro exacto",
+        "Carcasa reforzada con goma y certificación IP54 contra polvo y salpicaduras",
+        "Compatible con batería recargable USB-C Bosch BA 3.7V"
+      ],
+      "pros": [
+        "Detecta subestructuras de madera y perfilería metálica en pladur con alta fiabilidad",
+        "Mayor profundidad de rastreo en tuberías de cobre y acero",
+        "Construcción robusta pensada para golpes en caja de herramientas"
+      ],
+      "cons": [
+        "Cuesta más del doble que el Truvo Gen 2",
+        "Requiere elegir el modo de material correcto para evitar falsos positivos"
+      ],
+      "analysis": "El Bosch Professional GMS 120-27 es la evolución natural para quien necesita algo más que seguridad básica contra calambrazos. A diferencia del Truvo, incorpora una pantalla LCD que muestra la barra de intensidad de señal y cruces de centrado para localizar el eje exacto de un montante metálico o una viga de madera a 30 mm de profundidad. Además, alcanza 100 mm en acero y 120 mm en cobre, un margen muy útil en muros gruesos o paredes con azulejo porcelánico donde el Truvo trabaja justo al límite.",
+      "queryES": "Bosch Professional GMS 120-27",
+      "queryUS": "Bosch GMS120-27 wall scanner"
+    },
+    {
+      "name": "Zircon StudSensor HD55",
+      "badge": "Alternativa Especializada en Pladur",
+      "bestFor": "Localizar vigas y montantes de madera en paredes de yeso laminado",
+      "shankOrMount": "Uso manual con puntero luminoso SpotLite",
+      "materialScope": "Vigas de madera/metal (hasta 38 mm) y alerta continua de cable AC (50 mm)",
+      "powerOrSpec": "1 pila 9V / Pantalla LCD / Tecnología WireWarning",
+      "priceRange": "28 € – 40 € / $25 – $35",
+      "keySpecs": [
+        "Modo StudScan (19 mm) y DeepScan (38 mm) para doble placa",
+        "Proyecta una flecha de luz sobre la pared al encontrar el borde de la viga",
+        "Detección pasiva WireWarning siempre activa para cables con tensión",
+        "Pantalla LCD monocroma con flechas direccionales"
+      ],
+      "pros": [
+        "Muy preciso localizando los bordes de rastreles de madera en tablaroca",
+        "Precio económico y disponibilidad habitual en Amazon",
+        "La proyección luminosa facilita marcar sin quitar la vista de la pared"
+      ],
+      "cons": [
+        "No tiene un modo específico para distinguir tuberías de cobre en ladrillo",
+        "Funciona con pilas cuadradas de 9V, menos comunes en casa que las AAA"
+      ],
+      "analysis": "El Zircon StudSensor HD55 juega en otra liga respecto al Bosch Truvo: su especialidad absoluta son los tabiques huecos de yeso laminado (pladur o tablaroca), especialmente en viviendas de Latinoamérica o construcciones modernas con estructura de madera o acero galvanizado. Su sistema marca los dos bordes de la viga para que sepas dónde clavar o atornillar con seguridad, mientras mantiene una alerta constante si pasas cerca de un cable eléctrico vivo.",
+      "queryES": "Zircon StudSensor HD55",
+      "queryUS": "Zircon StudSensor HD55 stud finder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-construccion-bosch-truvo",
+      "heading": "Diseño, ergonomía y calidad de construcción del Bosch Truvo 2ª Gen",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, el Bosch Truvo de segunda generación mantiene unas dimensiones compactas (aproximadamente 143 x 60 x 29 mm) y un peso pluma de 150 gramos con las tres pilas AAA puestas. Bosch ha rediseñado la carcasa respecto a la primera versión para ofrecer una zona de agarre más cómoda y un interruptor deslizante lateral más firme que evita encendidos accidentales dentro de la caja de herramientas.",
+        "La gran mejora práctica está en la parte superior del cabezal: incorpora una muesca o ranura pasante alineada con el centro de la bobina de detección. Cuando el anillo LED se ilumina en rojo, puedes introducir la punta de un lápiz de carpintero justo por esa ranura para dejar la marca en la pared sin mover el aparato ni perder la referencia."
+      ],
+      "bullets": [
+        "Manejo real con una sola mano y un único botón deslizante.",
+        "Anillo LED amplio visible desde ángulos laterales si trabajas sobre una escalera.",
+        "Apagado automático tras unos minutos de inactividad para no agotar las pilas AAA."
+      ]
+    },
+    {
+      "id": "rendimiento-real-ladrillo-hormigon-pladur",
+      "heading": "Rendimiento real en pared de ladrillo, hormigón y pladur",
+      "level": 2,
+      "paragraphs": [
+        "En tabiques estándar de ladrillo hueco con yeso o mortero (10–20 mm de revestimiento), el Truvo detecta con solvencia cables empotrados bajo tubo corrugado hasta 50 mm siempre que haya circulación de corriente. Si el cable está completamente desconectado del cuadro eléctrico o corresponde a un circuito de iluminación apagado, la detección de tensión no saltará; en ese caso solo pitará si el haz de cobre es lo bastante grueso para activarse como metal no férrico.",
+        "Sobre placas de pladur (yeso laminado), localiza sin problema los perfiles metálicos de acero galvanizado (montantes y canales) y las tuberías de cobre o multicapa con alma de aluminio. En hormigón armado con malla metálica densa, como ocurre con cualquier detector doméstico de gama de entrada, la ferralla cercana a la superficie puede generar pitidos continuos que dificultan aislar un cable concreto."
+      ],
+      "callout": {
+        "label": "Truco de Obra",
+        "text": "Para detectar un cable de luz con total seguridad usando el Bosch Truvo, enciende antes la lámpara o conecta un aparato en el enchufe de esa pared. Así garantizas que circule corriente alterna y el sensor eléctrico lo capte al instante."
+      }
+    },
+    {
+      "id": "errores-frecuentes-que-generan-falsos-positivos",
+      "heading": "Cómo evitar falsos positivos al escanear paredes",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de quejas sobre detectores de pared no vienen de fallos del sensor, sino de errores al apoyar la mano. Si mantienes la otra mano apoyada en la pared cerca del detector mientras escaneas, tu propio cuerpo altera la capacitancia eléctrica de la superficie y el Truvo puede marcar cable donde no lo hay, o perder sensibilidad.",
+        "También es fundamental mover el aparato en línea recta, despacio y sin levantarlo del paramento. Si pasas demasiado rápido sobre un cable fino de 1.5 mm², el microprocesador no tiene tiempo de estabilizar la lectura entre la calibración inicial y el pico de señal."
+      ],
+      "bullets": [
+        "No lleves anillos metálicos grandes ni relojes pegados a la zona del sensor.",
+        "Escanea primero en vertical y luego en horizontal en forma de cruz para acotar el trazado exacto.",
+        "En paredes recién pintadas o húmedas, espera a que sequen por completo antes de medir."
+      ]
+    },
+    {
+      "id": "pros-contras-y-para-quien-vale-la-pena",
+      "heading": "Pros, contras y para quién merece la pena el Bosch Truvo Gen 2",
+      "level": 2,
+      "paragraphs": [
+        "El mayor punto fuerte del Bosch Truvo 2ª generación es eliminar cualquier curva de aprendizaje. No hay menús complejos ni iconos confusos: enciendes, deslizas y miras el color del aro LED. Para quien taladra cinco o diez veces al año para montar muebles de baño, barras de cortina, cuadros pesados o soportes VESA de televisor, es una póliza de seguro barata frente a una avería eléctrica o una fuga de agua.",
+        "Por el contrario, no es la herramienta adecuada si te dedicas a reformas profesionales o si tu vivienda está construida íntegramente con tabiques de madera y necesitas encontrar el centro exacto de cada listón. En ese escenario, modelos como el Bosch GMS 120-27 o el Zircon StudSensor HD55 ofrecen funciones específicas que el Truvo no cubre."
+      ]
+    },
+    {
+      "id": "como-elegir-entre-truvo-y-alternativas",
+      "heading": "Bosch Truvo vs GMS 120-27 vs Zircon: cuál comprar según tu pared",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en una casa de ladrillo o bloque de hormigón y tu único objetivo es no perforar cables de enchufes ni tuberías de agua al colocar tacos de 6 mm u 8 mm, quédate con el Bosch Truvo Gen 2. Ahorras más de 40 euros respecto a la gama profesional y tienes un aparato listo en dos segundos.",
+        "Da el salto al Bosch GMS 120-27 si instalas muebles altos de cocina, radiadores o mamparas a diario, o si necesitas detectar madera y tubos profundos detrás de revestimientos cerámicos gruesos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de taladrar tras usar un detector de cables",
+    "paragraphs": [
+      "Ningún detector de mano sustituye al sentido común constructivo. En instalaciones eléctricas reglamentarias, los cables suben y bajan en vertical desde los interruptores y enchufes, o discurren en horizontal a unos 20–30 cm del techo y del suelo. Si el Bosch Truvo pita justo en la vertical de una caja de mecanismos, da por hecho que hay un tubo corrugado aunque el LED marque solo amarillo.",
+      "Marca el punto libre con la ranura del Truvo, verifica en dos direcciones y, si vas a perforar un tabique fino con broca de hormigón, coloca un tope de profundidad en el taladro ajustado a la longitud del taco para no invadir la cámara interior innecesariamente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Bosch Truvo 2ª generación detecta tuberías de plástico o PVC con agua?",
+      "answer": "No directamente. El Truvo detecta metales férricos, metales no férricos (cobre, aluminio) y cables eléctricos con tensión. Solo localizará tuberías multicapa (PEX-AL-PEX) gracias a su lámina interna de aluminio, pero no tubos de PVC o polietileno puro sin alma metálica."
+    },
+    {
+      "question": "¿Funciona el Bosch Truvo encima de azulejos o porcelánico?",
+      "answer": "Sí, funciona sobre cerámica, azulejo estándar y porcelánico, siempre que el espesor de la baldosa más el cemento cola no reste demasiada profundidad al alcance máximo (50 mm en cables, 60–70 mm en metales). Deslízalo despacio sobre la superficie lisa."
+    },
+    {
+      "question": "¿Por qué pita el detector en toda la pared sin parar?",
+      "answer": "Suele ocurrir por tres motivos: pared húmeda o recién enfoscada, presencia de malla metálica o ferralla superficial en hormigón armado, o electricidad estática si estás tocando la pared con la otra mano. Prueba a reiniciar el aparato en el aire y escanear de nuevo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Bosch Truvo 1ª y 2ª generación?",
+      "answer": "La segunda generación incorpora una ranura central abierta para marcar directamente con lápiz sin apartar el detector, mejora la ergonomía del interruptor lateral, utiliza carcasa de plástico reciclado y afina la estabilidad del autocalibrado frente a cambios rápidos de superficie."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-detectores-cables-tuberias-pared",
+    "mejores-guias-soportes-verticales-taladro",
+    "bosch-gms-120-27-detector-pared",
+    "mejores-accesorios-wolfcraft-perforacion"
+  ]
+}

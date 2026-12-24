@@ -1,0 +1,216 @@
+{
+  "id": 114,
+  "slug": "como-perforar-pvc-metacrilato-acrilico-sin-rajar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-madera-coronas",
+  "title": "Cómo Taladrar Metacrilato, Acrílico y Plástico PVC sin Rajarlo",
+  "metaDescription": "Guía paso a paso: cómo taladrar metacrilato, acrílico y plástico PVC sin rajarlo. Broca escalonada o HSS, RPM exactas, apoyo trasero y errores a evitar.",
+  "primaryKeyword": "como taladrar metacrilato acrilico pvc",
+  "secondaryKeywords": [
+    "bosch hss step drill",
+    "bosch pointteq hss-g",
+    "carpinteria bricolaje",
+    "corte limpio madera"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como taladrar metacrilato acrilico pvc con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch HSS Step Drill",
+    "Bosch PointTeQ HSS-G"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Metacrilato (PMMA), planchas acrílicas, policarbonato y tubería/perfil PVC",
+    "recommendedBit": "Broca escalonada HSS o broca HSS rectificada con ángulo plano/suave (sin agarre agresivo)",
+    "rpmAndMode": "500 – 900 RPM · SOLO ROTACIÓN (sin percusión) y avance muy suave",
+    "chuckOrShank": "Portabrocas cilíndrico 3 mordazas o Hex 1/4\"",
+    "plugMatch": "Tornillería con arandela de goma/nylon o casquillo espaciador (sin apretar en exceso)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1622,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para taladrar metacrilato, acrílico o plástico PVC sin que se raje ni se funda, apoya la plancha firmemente sobre un mártir de madera plana, coloca cinta de carrocero en el punto de corte, utiliza una broca escalonada HSS (o una broca HSS despuntada a bajas vueltas) entre 500 y 900 RPM sin percusión, y avanza muy despacio para que la broca raspe en lugar de engancharse al salir.",
+  "comparisonTable": {
+    "caption": "Guía técnica según el tipo de plástico y diámetro de perforación",
+    "headers": [
+      "Tipo de plástico",
+      "Broca recomendada",
+      "Velocidad (RPM) y refrigeración",
+      "Riesgo principal"
+    ],
+    "rows": [
+      [
+        "Metacrilato colado o extrusionado (PMMA)",
+        "Broca específica para acrílico (60°) o broca escalonada HSS",
+        "500 – 800 RPM · Agua jabonosa si es grueso (> 6 mm)",
+        "Astallamiento o grieta radial al salir la broca"
+      ],
+      [
+        "Policarbonato compacto",
+        "Broca HSS-G estándar o broca escalonada",
+        "700 – 1,100 RPM · En seco (avance suave)",
+        "Fusión del plástico si se gira muy rápido"
+      ],
+      [
+        "PVC rígido (tuberías, canaletas, placas)",
+        "Broca escalonada HSS (ej. Bosch Step Drill) o HSS-G",
+        "600 – 1,000 RPM · En seco",
+        "Enganchón violento de la hélice en paredes finas"
+      ],
+      [
+        "Orificios grandes (> 20 mm) en plástico",
+        "Corona bimetálica HSS dientes finos",
+        "300 – 500 RPM · Sacar viruta cada 2 segundos",
+        "Derretimiento del borde por fricción"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch HSS Step Drill (Broca escalonada de ranura recta/espiral)",
+      "badge": "La Más Segura",
+      "bestFor": "Perforar planchas de metacrilato fino, PVC y policarbonato sin enganchones",
+      "shankOrMount": "Vástago cilíndrico con 3 caras planas (o Hex según versión)",
+      "materialScope": "Planchas de plástico, PVC, acrílico hasta 4-5 mm, chapa fina y aluminio",
+      "powerOrSpec": "Acero rápido HSS rectificado · Escalones de 4 a 12 mm / 4 a 20 mm",
+      "priceRange": "20 € – 36 € / $22 – $40",
+      "keySpecs": [
+        "Geometría cónica escalonada que raspa el borde en lugar de morderlo de golpe",
+        "Evita que la broca tire hacia abajo al traspasar la cara inferior",
+        "Permite biselar ligeramente el borde del agujero para aliviar tensiones",
+        "Múltiples diámetros en una sola herramienta"
+      ],
+      "pros": [
+        "Prácticamente elimina las grietas por tirón en metacrilato y PVC fino",
+        "Deja bordes perfectamente redondos sin rebabas ni desgarros",
+        "No requiere cambiar de broca para ampliar un milímetro el orificio"
+      ],
+      "cons": [
+        "Limitada a espesores de placa de hasta 4–5 mm (según altura del escalón)",
+        "Precio superior al de una broca helicoidal suelta"
+      ],
+      "analysis": "El motivo número uno por el que el metacrilato se raja al taladrarlo con una broca helicoidal normal es el efecto tornillo: cuando la punta asoma por abajo, los filos helicoidales se clavan en el plástico y tiran de la plancha hacia arriba con violencia. La Bosch HSS Step Drill soluciona este problema de raíz porque su filo recto y cónico trabaja raspando progresivamente cada diámetro sin ángulo de ataque agresivo. En planchas de hasta 4 mm y tubos de PVC es la herramienta más limpia y predecible del taller.",
+      "queryES": "Bosch HSS broca escalonada",
+      "queryUS": "Bosch HSS step drill bit"
+    },
+    {
+      "name": "Bosch PointTeQ HSS-G (Brocas rectificadas para placas gruesas)",
+      "badge": "Para Placas Gruesas",
+      "bestFor": "Metacrilato grueso (> 6 mm) o agujeros pequeños de 3 a 5 mm",
+      "shankOrMount": "Vástago cilíndrico estándar",
+      "materialScope": "Acrílico grueso, PVC rígido, madera y metales ligeros",
+      "powerOrSpec": "HSS-G rectificada · Punta Split Point 135°",
+      "priceRange": "15 € – 26 € / $18 – $30",
+      "keySpecs": [
+        "Filo muy agudo que corta con mínima presión axial",
+        "Ranura pulida que evacua rápido las tiras de plástico antes de que se fundan",
+        "Ideal para realizar taladros previos con apoyo trasero de madera",
+        "Amplia gama de diámetros finos para tornillería pequeña"
+      ],
+      "pros": [
+        "Atraviesa placas acrílicas de 8 o 10 mm donde una escalonada no llega",
+        "Arranque limpio sin resbalar sobre la cinta de carrocero",
+        "Económica y polivalente para todo el taller"
+      ],
+      "cons": [
+        "Exige controlar muy bien la presión en el último milímetro para no rajar la salida",
+        "En RPM altas puede derretir el plástico alrededor del filo"
+      ],
+      "analysis": "Cuando trabajas con bloques o planchas de metacrilato de más de 6 mm de espesor, una broca escalonada no puede completar el agujero de un solo diámetro. Ahí es donde entra una buena broca HSS-G afilada como la Bosch PointTeQ, usada a bajas revoluciones y con evacuación frecuente. Si vas a hacer muchos taladros en acrílico grueso, un truco clásico de rotulista consiste en suavizar ligeramente el filo de ataque vertical con una piedra de afilar para que raspe sin enganchar.",
+      "queryES": "Bosch PointTeQ HSS-G juego brocas",
+      "queryUS": "Bosch PointTeQ HSS-G drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-raja-el-metacrilato",
+      "heading": "Por qué se raja o se derrite el plástico al taladrarlo",
+      "level": 2,
+      "paragraphs": [
+        "El metacrilato (PMMA) es un termoplástico rígido con muy poca elasticidad frente a impactos o tirones bruscos, especialmente en su versión extrusionada (más económica y quebradiza que el metacrilato colado). Cuando una broca estándar de metal o madera —cuyos filos tienen un ángulo diseñado para morder y tirar hacia abajo— atraviesa la cara trasera de la plancha, engancha el plástico y genera una tensión instantánea que se traduce en una grieta radial.",
+        "El segundo enemigo es el calor. El plástico no conduce bien la temperatura, así que toda la fricción de la broca se concentra en el borde del agujero. Si giras demasiado rápido (por encima de 1,200 RPM), el metacrilato o el PVC se ablandan, se pegan a la hélice de la broca y, al enfriarse de golpe, crean microfisuras internas alrededor del orificio."
+      ],
+      "bullets": [
+        "Nunca uses brocas de madera con espuelas laterales (punta brad-point): los picos exteriores desgarran el acrílico.",
+        "Jamás actives la percusión en ningún tipo de plástico.",
+        "No quites el film protector de plástico que traen las planchas nuevas hasta haber terminado todos los taladros."
+      ]
+    },
+    {
+      "id": "paso-a-paso-taladrar-sin-rajar",
+      "heading": "Paso a paso para taladrar metacrilato y PVC sin grietas",
+      "level": 2,
+      "paragraphs": [
+        "El secreto empieza antes de encender el taladro: coloca siempre una tabla de madera plana y recta (un retal de DM o pino) justo debajo de la zona que vas a perforar, y sujeta la plancha de plástico con sargentos o mordazas suaves para que no vibre ni se levante. Pega un trozo de cinta de carrocero sobre el punto exacto donde irá el agujero para marcar con lápiz y evitar que la punta patine.",
+        "Selecciona una broca escalonada HSS si la plancha mide hasta 4–5 mm, o una broca HSS-G a 500–800 RPM si es más gruesa. Empieza a girar suave, ejerciendo una presión muy ligera —deja que sea el filo quien corte a su ritmo— y levanta la broca cada 2 o 3 segundos para limpiar la viruta y dejar que el plástico respire y no se caliente."
+      ],
+      "bullets": [
+        "1. Mantén el film protector y añade cinta de carrocero en el punto de corte.",
+        "2. Apoya toda la pieza firmemente sobre una madera mártir plana (sin huecos debajo).",
+        "3. Taladra a 500 – 900 RPM sin percusión y con avance lento y constante.",
+        "4. En planchas gruesas (> 6 mm), pulveriza un poco de agua con una gota de jabón para refrigerar.",
+        "5. Al notar que estás a punto de traspasar la madera de apoyo, reduce la presión al mínimo."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "Si solo tienes una broca HSS normal y vas a taladrar metacrilato crítico, pasa el canto del filo cortante dos veces muy suavemente por una lija fina o piedra para quitarle la agresividad de mordida. Así raspará el plástico de forma controlada sin engancharse al salir."
+      }
+    },
+    {
+      "id": "agujeros-grandes-y-tubos-pvc",
+      "heading": "Cómo hacer agujeros grandes en placas y tuberías de PVC",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas pasar cables o tubos por un orificio de 20, 25 o 32 mm, una broca escalonada grande sigue siendo la opción más limpia hasta 32 mm en láminas finas. Para diámetros mayores (40 a 80 mm), utiliza una corona bimetálica HSS de dientes finos en lugar de una sierra de campana barata para madera de dientes gruesos.",
+        "En tubos redondos de PVC, sujeta el tubo en una mordaza o apóyalo en una cuna de madera en V para que no ruede. Empieza siempre con una broca fina de 3 mm o directamente con una broca escalonada pequeña para que no se desplace por la curvatura del tubo."
+      ]
+    },
+    {
+      "id": "como-atornillar-despues-sin-romper",
+      "heading": "Cómo atornillar el metacrilato después de taladrar",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve hacer un taladro impecable si luego partes la plancha al apretar el tornillo. El metacrilato se dilata y contrae con los cambios de temperatura mucho más que la madera o el metal. Por eso, haz siempre el agujero entre 1 y 1.5 mm más ancho que el diámetro del tornillo (por ejemplo, broca de 6 mm para tornillo de 4.5 mm) y utiliza arandelas de goma, EPDM o nylon bajo la cabeza metálica.",
+        "Nunca uses tornillos de cabeza avellanada cónica apretados a fondo directamente contra el acrílico: actúan como una cuña que acaba rajando el borde del agujero horas o días después del montaje."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué brocas tener en el taller para plásticos técnicos",
+    "paragraphs": [
+      "Si trabajas habitualmente con mamparas, cartelería, tapas de cuadros eléctricos en PVC o proyectos de bricolaje en acrílico, una broca escalonada HSS de 4 a 20 mm es la inversión más rentable que puedes hacer: te servirá también para chapa fina y cajas estancas sin cambiar de broca.",
+      "Combínala con un juego básico de brocas HSS-G rectificadas de 3 a 8 mm para placas gruesas y un rollo de cinta de carrocero. Con ese conjunto y un taladro con buen control electrónico en el gatillo tendrás resultados limpios desde el primer intento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una broca de pared o widia para taladrar PVC o metacrilato?",
+      "answer": "No. Las brocas de pared tienen punta roma de carburo diseñada para triturar piedra y hormigón por impacto o fricción. En plástico generarán un calor excesivo, derretirán los bordes y acabarán partiendo la pieza."
+    },
+    {
+      "question": "¿Por qué salen virutas blancas pegadas a la broca cuando taladro acrílico?",
+      "answer": "Es señal de que estás girando a demasiadas revoluciones o manteniendo la broca dentro del agujero demasiado tiempo seguido sin sacarla. Baja la velocidad a 500-700 RPM, retira la broca cada par de segundos para evacuar el material y, si es grueso, refrigera con agua."
+    },
+    {
+      "question": "¿Qué diferencia hay entre taladrar policarbonato y metacrilato?",
+      "answer": "El policarbonato es mucho más resistente al impacto y casi imposible de rajar con una broca estándar, por lo que perdona errores que el metacrilato no tolera. Aun así, conviene taladrarlo también a velocidad moderada (700–1,000 RPM) para no fundir los bordes."
+    },
+    {
+      "question": "¿Sirven las brocas de pala para madera en planchas de PVC?",
+      "answer": "No son recomendables. Las brocas de pala giran agresivamente y sus puntas exteriores suelen engancharse en el plástico fino, provocando sacudidas y roturas. Para diámetros grandes en PVC es mucho mejor una corona bimetálica de dientes finos o una broca escalonada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletines-brocas-puntas-completos",
+    "mejores-brocas-madera-carpinteria",
+    "mejores-coronas-perforadoras-bimetalicas-diamante",
+    "mejores-brocas-dewalt-extreme-toughcase"
+  ]
+}

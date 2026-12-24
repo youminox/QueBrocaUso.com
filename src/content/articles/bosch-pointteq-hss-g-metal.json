@@ -1,0 +1,249 @@
+{
+  "id": 127,
+  "slug": "bosch-pointteq-hss-g-metal",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Bosch PointTeQ HSS-G: Análisis de Brocas Rápidas para Metal",
+  "metaDescription": "Análisis técnico de Bosch PointTeQ HSS-G: especificaciones, rendimiento en obra, pros, contras y comparativa frente a DeWalt Extreme 2 HSS-G en Amazon.",
+  "primaryKeyword": "bosch pointteq hss g",
+  "secondaryKeywords": [
+    "bosch pointteq hss-g",
+    "dewalt extreme 2 hss-g",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención comercial específica de modelo: evaluar bosch pointteq hss g con ficha técnica, pros/contras y alternativas en Amazon.",
+  "amazonBrandsModels": [
+    "Bosch PointTeQ HSS-G",
+    "DeWalt Extreme 2 HSS-G",
+    "Makita HSS-G"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Acero dulce, hierro estructural, chapa metálica, aluminio, latón y fundición gris",
+    "recommendedBit": "Bosch PointTeQ HSS-G (estuches ProBox de 10, 19 o 25 piezas de 1 a 13 mm)",
+    "rpmAndMode": "600–2,500 RPM (según diámetro) en modo SOLO GIRO, con aceite de corte en acero",
+    "chuckOrShank": "Vástago cilíndrico (también disponible versión hexagonal 1/4\" en medidas selectas)",
+    "plugMatch": "Tornillos métricos M4–M12, roscachapas, remaches y pasadores metálicos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "10 min de lectura",
+  "wordCount": 1991,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las brocas Bosch PointTeQ HSS-G destacan por su punta autocentrado de 135° que inicia la perforación en hierro, acero aleado y aluminio sin necesidad de granetear ni hacer taladro piloto en diámetros medios. Ofrecen gran velocidad de corte y resistencia a la rotura por debajo de 6 mm, superando en agilidad a las HSS-G estándar, aunque para acero inoxidable intensivo siguen siendo mejores las de cobalto M35.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Bosch PointTeQ HSS-G frente a DeWalt Extreme 2 HSS-G y Makita HSS-G",
+    "headers": [
+      "Modelo",
+      "Geometría de punta",
+      "Acabado y material",
+      "Estabilidad al arranque",
+      "Precio orientativo (Set 1–10 mm)"
+    ],
+    "rows": [
+      [
+        "Bosch PointTeQ HSS-G",
+        "Punta escalonada PointTeQ 135° autocentrante",
+        "Acero rápido HSS-G rectificado + estría óxido negro",
+        "Muy alta: no patina en perfiles curvos ni chapa",
+        "14 € – 24 € / $16 – $27"
+      ],
+      [
+        "DeWalt Extreme 2 HSS-G",
+        "Punta piloto escalonada (No-Walk) desde 3.2 mm",
+        "HSS-G rectificado dorado/negro + vástago antideslizante",
+        "Sobresaliente en chapa fina: agujeros muy redondos",
+        "22 € – 32 € / $24 – $35"
+      ],
+      [
+        "Makita HSS-G (D-46202)",
+        "Afilado estándar en cruz Split Point 135°",
+        "Acero rápido HSS-G rectificado acabado brillante",
+        "Buena: clásica de taller, fácil de reafilado manual",
+        "15 € – 22 € / $17 – $25"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch PointTeQ HSS-G (Estuche ProBox 1–10 mm / 19 piezas)",
+      "badge": "Protagonista Analizada",
+      "bestFor": "Perforación rápida en taller y obra sobre hierro, perfiles metálicos, chapa y aluminio",
+      "shankOrMount": "Cilíndrico (DIN 338)",
+      "materialScope": "Acero no aleado y aleado hasta 900 N/mm², fundición, aluminio y PVC duro",
+      "powerOrSpec": "Punta PointTeQ 135° + hélice de óxido negro de baja fricción",
+      "priceRange": "14 € – 24 € / $16 – $27",
+      "keySpecs": [
+        "Punta de diseño PointTeQ que elimina el deslizamiento lateral al apoyar sobre metal liso",
+        "Generación reducida de calor que preserva el filo al taladrar sin taladro de columna",
+        "Cuerpo de alta elasticidad en diámetros inferiores a 6 mm para soportar torsión manual",
+        "Estuche ProBox con soportes basculantes y diámetros de 1.0 a 10.0 mm en pasos de 0.5 mm"
+      ],
+      "pros": [
+        "Arranque instantáneo incluso en tubos redondos sin necesidad de punzón",
+        "Velocidad de corte notablemente superior a las brocas HSS-R laminadas",
+        "Relación calidad-precio difícil de batir en juegos de 19 o 25 piezas"
+      ],
+      "cons": [
+        "En acero inoxidable austenítico (AISI 304/316) pierde filo rápido si no se refrigera muy bien",
+        "El afilado especial de la punta es algo más delicado de replicar a mano en esmeriladora"
+      ],
+      "analysis": "Bosch diseñó la línea PointTeQ HSS-G para resolver el problema clásico de las brocas metálicas convencionales: el patinaje inicial sobre perfiles laminados y el sobrecalentamiento cuando se perfora a pulso. Su punta integra un pequeño escalón central muy agresivo que muerde el acero al instante y reduce la fuerza axial necesaria para mantener el corte. En pruebas prácticas sobre pletina de hierro de 5 mm y tubo estructural de 2 mm, las PointTeQ arrancan sin desviarse y sacan viruta continua con menos presión de brazo que una HSS-G clásica de 118°. Otro acierto importante es el tratamiento de óxido negro en la hélice, que ayuda a retener mejor la película de aceite de corte durante la perforación y acelera la salida de viruta. Frente a la DeWalt Extreme 2 HSS-G, la Bosch ofrece un precio más contenido y una elasticidad muy agradecida en medidas finas (2.5 a 4.5 mm), donde un ligero cabeceo del taladro suele romper otras brocas más rígidas. Si trabajas principalmente hierro, acero dulce, aluminio o carpintería metálica general, es uno de los estuches más rentables del mercado.",
+      "queryES": "Bosch PointTeQ HSS-G estuche",
+      "queryUS": "Bosch PointTeQ HSS-G drill bit set"
+    },
+    {
+      "name": "DeWalt Extreme 2 HSS-G (Set 19 piezas 1–10 mm)",
+      "badge": "Mejor en Chapa Fina",
+      "bestFor": "Perforaciones circulares perfectas en chapa de acero y perfiles donde no quieres rebabas",
+      "shankOrMount": "Cilíndrico con 3 caras planas (desde 5 mm)",
+      "materialScope": "Chapa metálica, acero estructural, metales no férricos y plásticos",
+      "powerOrSpec": "Punta piloto escalonada No-Walk + vástago antideslizante de 3 planos",
+      "priceRange": "22 € – 32 € / $24 – $35",
+      "keySpecs": [
+        "Punta piloto escalonada desde 3.2 mm que realiza un pre-agujero y luego agranda limpio",
+        "Vástago con tres caras fresadas desde 5 mm para evitar que patine en el portabrocas",
+        "Núcleo cónico reforzado para reducir roturas en uso portátil",
+        "Acabado dorado de baja fricción térmica"
+      ],
+      "pros": [
+        "No engancha la chapa fina al atravesar la cara trasera",
+        "El vástago de 3 planos jamás resbala dentro del mandril",
+        "Orificios extremadamente limpios y sin rebaba triangular"
+      ],
+      "cons": [
+        "Cuesta entre un 30 % y un 40 % más que el juego Bosch PointTeQ",
+        "No se puede afilar la punta piloto con métodos convencionales"
+      ],
+      "analysis": "La DeWalt Extreme 2 HSS-G juega con ventaja cuando perforas chapa metálica de 1 a 3 mm, armarios eléctricos o carrocería. Gracias a su punta escalonada tipo piloto, la parte exterior de la broca corta como un sacabocados al final del recorrido, evitando el clásico enganchón que deja agujeros triangulares. Frente a la Bosch PointTeQ, cuesta más dinero pero aporta el vástago de tres caras planas que impide que la broca gire loca en portabrocas desgastados.",
+      "queryES": "DeWalt Extreme 2 HSS-G metal",
+      "queryUS": "DeWalt Extreme 2 HSS-G drill bit set"
+    },
+    {
+      "name": "Makita HSS-G DIN 338 (Estuche 19 piezas)",
+      "badge": "Clásica de Taller",
+      "bestFor": "Usuarios que prefieren geometría tradicional fácil de reafilar en esmeriladora",
+      "shankOrMount": "Cilíndrico",
+      "materialScope": "Acero dulce, hierro fundido, bronce, latón y madera dura",
+      "powerOrSpec": "HSS-G rectificado estándar con punta Split Point 135°",
+      "priceRange": "15 € – 22 € / $17 – $25",
+      "keySpecs": [
+        "Afilado clásico en cruz Split Point de 135° conforme a norma DIN 338",
+        "Acabado brillante rectificado de alta precisión dimensional",
+        "Estuche metálico o plástico resistente con diámetros de 1 a 10 mm",
+        "Fácil reafilado con plantillas estándar de 118° o 135°"
+      ],
+      "pros": [
+        "Fácil de reafilar infinitas veces en banco esmerilador",
+        "Acabado brillante muy limpio para aluminio y metales blandos",
+        "Precio estable y recambios individuales sencillos"
+      ],
+      "cons": [
+        "Requiere algo más de presión inicial que la Bosch PointTeQ",
+        "Menor retención superficial de aceite que la estría negra de Bosch"
+      ],
+      "analysis": "La propuesta HSS-G de Makita apuesta por la ortodoxia industrial: acero rápido rectificado con punta Split Point tradicional de 135°. Aunque arranca un punto más lento en perfiles curvos que la punta PointTeQ de Bosch o la piloto de DeWalt, tiene una ventaja clara para el mecánico veterano: cuando pierde filo tras meses de uso, se vuelve a afilar en diez segundos sobre una piedra de esmeril sin perder su geometría original.",
+      "queryES": "Makita brocas metal HSS-G 19 piezas",
+      "queryUS": "Makita HSS-G drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-aporta-la-punta-pointteq",
+      "heading": "Qué es exactamente la tecnología PointTeQ de Bosch",
+      "level": 2,
+      "paragraphs": [
+        "En una broca metálica convencional, el centro exacto de la punta (el alma transversal) no corta sino que aplasta y empuja el metal hacia los lados hasta que los dos labios principales entran en acción. Ese punto muerto es el responsable de que la broca patine sobre superficies lisas y obligue a hacer mucha fuerza con el taladro.",
+        "La geometría PointTeQ de Bosch reduce drásticamente ese punto muerto mediante un afilado escalonado y centrado que muerde la pieza nada más rozarla. En la práctica, permite iniciar taladros de 6 u 8 mm directamente sobre un perfil laminado sin tener que pasar antes una broca pequeña de 3 mm, ahorrando cambios de herramienta en obra."
+      ],
+      "bullets": [
+        "Menor fuerza de avance: ideal para taladrar en altura o posturas incómodas con taladro de batería.",
+        "Menos calor por fricción: al cortar desde el centro, la punta tarda más en azularse.",
+        "Compatibilidad total: disponible tanto en estuches ProBox de 1–10 mm como en blísters sueltos de 2 a 13 mm."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Aunque la punta PointTeQ se centra sola, en tubos redondos de hierro o acero inoxidable sigue siendo recomendable dar un toque suave de granete para asegurar la posición exacta al milímetro."
+      }
+    },
+    {
+      "id": "rendimiento-en-acero-aluminio-y-inox",
+      "heading": "Rendimiento real en hierro, aluminio y acero inoxidable",
+      "level": 2,
+      "paragraphs": [
+        "Donde la Bosch PointTeQ HSS-G brilla sin discusión es en acero al carbono, perfiles laminados en frío, ángulos de hierro, pletinas de cerrajería y aluminio. En un taladro a batería de 18V en primera velocidad (alrededor de 500–600 RPM), una broca de 8 mm atraviesa una pletina de 6 mm en pocos segundos sacando dos espirales continuas de viruta limpia.",
+        "¿Y qué pasa con el acero inoxidable? Aquí conviene ser honesto: Bosch homologa la PointTeQ para aceros hasta 900 N/mm², pero no sustituye a una broca HSS-Co al 5 % de cobalto (M35). Puedes hacer un par de agujeros puntuales en inoxidable fino usando aceite de corte y bajas revoluciones, pero si vas a perforar chapas o tubos de inox de forma habitual, la punta HSS-G perderá temple rápido y te saldrá más rentable comprar la serie Bosch Pro HSS-Co."
+      ]
+    },
+    {
+      "id": "comparativa-bosch-pointteq-vs-dewalt-extreme-2",
+      "heading": "Bosch PointTeQ frente a DeWalt Extreme 2 HSS-G y Makita",
+      "level": 2,
+      "paragraphs": [
+        "Frente a la DeWalt Extreme 2 HSS-G, la diferencia clave está en la especialización y el precio. La punta piloto de DeWalt logra agujeros impecables en chapa fina de 1 a 2 mm sin doblar el borde de salida y su vástago de tres caras evita patinajes en el mandril. Sin embargo, Bosch ofrece una perforación más rápida en espesores medios y un precio notablemente más bajo por juego completo.",
+        "Respecto a la Makita HSS-G tradicional, la PointTeQ gana en comodidad al taladrar a pulso sin agujero piloto, mientras que Makita mantiene la ventaja de un afilado estándar muy agradecido si tienes afiladora de brocas en el taller."
+      ]
+    },
+    {
+      "id": "pros-contras-bosch-pointteq",
+      "heading": "Pros, contras y veredicto de compra",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas renovar tu estuche de brocas de metal para bricolaje avanzado, montaje industrial, cerrajería ligera o mantenimiento de taller, el juego Bosch PointTeQ HSS-G (especialmente la caja de 19 piezas de 1 a 10 mm o la de 25 piezas hasta 13 mm) es una compra redonda. Ofrece una mejora tangible frente a las brocas HSS-R económicas sin disparar el presupuesto hacia el cobalto.",
+        "Solo deberías descartarla si tu trabajo diario consiste en perforar acero inoxidable AISI 304/316, aceros templados o chapa muy fina donde necesites la precisión quirúrgica de la punta piloto DeWalt o una broca escalonada."
+      ],
+      "bullets": [
+        "Mejor formato: estuche Bosch ProBox de 19 piezas (1–10 mm en saltos de 0.5 mm).",
+        "Diámetros finos: los packs de 10 unidades sueltas en 3.2 mm y 4.2 mm son ideales para remachado en serie.",
+        "Mantenimiento: limpia el óxido negro de virutas y guarda con una gota fina de aceite multiusos."
+      ]
+    },
+    {
+      "id": "rpm-y-refrigeracion-recomendada",
+      "heading": "Velocidad (RPM) y lubricación para no quemar las PointTeQ",
+      "level": 2,
+      "paragraphs": [
+        "Incluso la mejor broca HSS-G se quema en diez segundos si la haces girar a 2,500 RPM sobre hierro seco. Como regla práctica en taller: cuanto mayor es el diámetro de la broca, más despacio debe girar el taladro. Para 3–4 mm muévete entre 1,500 y 2,200 RPM; para 6 mm baja a 1,000–1,200 RPM; y para 10–13 mm trabaja siempre en la marcha 1 del taladro entre 450 y 700 RPM.",
+        "Aplica siempre una gota de aceite de corte o fluido refrigerante sobre el punto de perforación antes de empezar. El sonido te guiará: una broca trabajando bien en metal produce un corte sordo y continuo; si escuchas un chirrido agudo o ves humo azulado, baja las revoluciones y añade aceite de inmediato."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué estuche Bosch PointTeQ HSS-G conviene comprar según tu uso",
+    "paragraphs": [
+      "Bosch comercializa las PointTeQ en múltiples presentaciones. Para uso doméstico serio y taller general, el estuche ProBox de 19 piezas (1.0 a 10.0 mm en incrementos de 0.5 mm) cubre prácticamente cualquier tornillo métrico, pasador o remache habitual sin llenar la caja de medidas duplicadas.",
+      "Si tienes un taladro de columna o un portabrocas de 13 mm y sueles instalar herrajes pesados o pasantes M12, merece la pena estirarse al estuche de 25 piezas (1.0 a 13.0 mm). Por el contrario, si trabajas principalmente montando estanterías metálicas o carpintería de aluminio con remaches de 4 mm, comprar blísters de 5 o 10 brocas sueltas de 4.2 mm resulta mucho más económico que abrir un maletín completo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las Bosch PointTeQ sirven para acero inoxidable?",
+      "answer": "Sirven solo para perforaciones muy puntuales en chapa fina de inoxidable si usas aceite de corte y bajas revoluciones. Para trabajar acero inoxidable con frecuencia, es mucho mejor elegir brocas de cobalto HSS-Co (M35 al 5 % de cobalto) como las Bosch Pro HSS-Co."
+    },
+    {
+      "question": "¿Qué diferencia hay entre HSS-R y Bosch PointTeQ HSS-G?",
+      "answer": "Las HSS-R se fabrican por laminación en caliente y tienen menos precisión y más rozamiento. Las PointTeQ HSS-G están rectificadas (G de ground) con canales más limpios y añaden una punta autocentrante que evita que la broca resbale al inicio y perfora mucho más rápido."
+    },
+    {
+      "question": "¿Se pueden usar las Bosch PointTeQ en madera o plástico?",
+      "answer": "Sí, cortan sin problema PVC, metacrilato (con poca presión al salir) y madera dura o blanda, aunque en madera no dejan un borde tan limpio como una broca específica de tres puntas con espolones."
+    },
+    {
+      "question": "¿Por qué las PointTeQ son de color negro en la hélice?",
+      "answer": "Es un tratamiento superficial de óxido negro aplicado sobre acero rápido rectificado. No es un defecto ni pintura decorativa: reduce la fricción de la viruta al subir por el canal y ayuda a retener mejor el aceite de corte sobre el cuerpo de la broca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

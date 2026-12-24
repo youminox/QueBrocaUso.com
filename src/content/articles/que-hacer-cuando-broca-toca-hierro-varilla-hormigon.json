@@ -1,0 +1,211 @@
+{
+  "id": 38,
+  "slug": "que-hacer-cuando-broca-toca-hierro-varilla-hormigon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-hormigon-pared",
+  "title": "Qué Hacer si la Broca Toca Hierro o Varilla en el Hormigón",
+  "metaDescription": "Descubre qué hacer si tu broca toca hierro o varilla al taladrar hormigón armado: qué broca usar, RPM exactas, cuándo parar y cómo salvar el anclaje.",
+  "primaryKeyword": "broca toca hierro varilla hormigon",
+  "secondaryKeywords": [
+    "bosch expert sds-plus-7x",
+    "diablo rebar demon",
+    "broca concreto",
+    "taladrar pared"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso broca toca hierro varilla hormigon con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch Expert SDS-Plus-7X",
+    "Diablo Rebar Demon"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón armado con ferralla / varilla de acero",
+    "recommendedBit": "Broca 4 aristas de carburo macizo (SDS-Plus-7X) o cortavarillas",
+    "rpmAndMode": "800–1,100 RPM con percusión baja (o rotación pura con broca HSS-Co)",
+    "chuckOrShank": "SDS-Plus (rotomartillo) o cilíndrico en taladro percutor",
+    "plugMatch": "Taco de expansión metálico o anclaje de nylon corto (ej. 6x30 mm)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1470,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si la broca toca hierro o varilla en el hormigón, detén la percusión de inmediato para no partir la punta de carburo ni bloquear el rotomartillo. Evalúa desplazar el agujero 2 o 3 cm; si es imposible, cambia a una broca de 4 aristas de carburo integral o a una broca cortavarillas en rotación pura para atravesar el acero sin sobrecalentar.",
+  "comparisonTable": {
+    "caption": "Opciones técnicas al encontrar varilla de acero en hormigón armado",
+    "headers": [
+      "Escenario en obra",
+      "Broca recomendada",
+      "Modo y RPM",
+      "Solución de anclaje"
+    ],
+    "rows": [
+      [
+        "Varilla superficial (15-25 mm)",
+        "Desplazar punto 2-3 cm con broca SDS 4 filos",
+        "Percusión + 900 RPM",
+        "Taco estándar (ej. 6x40 o 8x50 mm)"
+      ],
+      [
+        "Tope en punto fijo no desplazable",
+        "Broca de carburo 4 aristas (Bosch 7X / Rebar Demon)",
+        "Percusión media + 850 RPM",
+        "Atravesar ferralla y limpiar polvo"
+      ],
+      [
+        "Varilla gruesa (>10 mm) estructural",
+        "Broca cortavarillas o HSS-Co 5% en rotación",
+        "Sin percusión + 500-700 RPM",
+        "Nunca cortar viga portante; usar taco corto"
+      ],
+      [
+        "Profundidad suficiente (35 mm ya hechos)",
+        "Mantener taladro hecho con tope",
+        "Limpieza con soplador",
+        "Anclaje corto o taco químico con tamiz"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Expert SDS-Plus-7X",
+      "badge": "Referencia en Hormigón Armado",
+      "bestFor": "Perforar hormigón con riesgo de encontrar ferralla sin atascos",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Hormigón armado, piedra natural, concreto vibrado",
+      "powerOrSpec": "Cabeza de 4 aristas de carburo macizo soldada por difusión",
+      "priceRange": "8 € – 24 € / $10 – $26 (unidad según diámetro)",
+      "keySpecs": [
+        "Cabezal macizo de 4 filos en carburo de tungsteno",
+        "Tecnología Bosch Carbide sin soldadura débil en la punta",
+        "Espiral de 4 canales para evacuación rápida de polvo",
+        "Apta para rotomartillos SDS-Plus de 2 a 4 J"
+      ],
+      "pros": [
+        "No se engancha ni bloquea al rozar varillas de acero",
+        "Mantiene el diámetro exacto tras decenas de perforaciones",
+        "Vida útil muy superior a las brocas de 2 filos estándar"
+      ],
+      "cons": [
+        "Cuesta casi el doble que una broca SDS-Plus básica",
+        "No sustituye a una broca HSS si necesitas perforar una placa gruesa de acero"
+      ],
+      "analysis": "Cuando una broca convencional de dos filos golpea una varilla corrugada, las esquinas de carburo suelen astillarse o quedarse clavadas provocando un latigazo en la muñeca. La Bosch Expert SDS-Plus-7X resuelve este fallo gracias a su cabeza maciza de cuatro aristas simétricas unida por soldadura de difusión. Al repartir el impacto en cuatro puntos de contacto, tritura el hormigón alrededor del acero y logra superar varillas finas sin descuadrar el orificio ni gripar la punta.",
+      "queryES": "Bosch Expert SDS-Plus-7X broca hormigon armado",
+      "queryUS": "Bosch Expert SDS Plus 7X masonry bit"
+    },
+    {
+      "name": "Diablo Rebar Demon SDS-Plus",
+      "badge": "Especialista Cortavarillas",
+      "bestFor": "Atravesar hormigón con varilla densa sin cambiar de broca",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Concreto reforzado, varilla corrugada, mampostería pesada",
+      "powerOrSpec": "Cabeza de carburo Dura-Carbide de 4 cortadores",
+      "priceRange": "12 € – 30 € / $12 – $29",
+      "keySpecs": [
+        "Punta Dura-Carbide resistente hasta 980 °C",
+        "Geometría Tri-Metal Fusion en la unión cabeza-cuerpo",
+        "4 filos de corte simétricos con punta centradora",
+        "Marcador de desgaste visible en el cabezal"
+      ],
+      "pros": [
+        "Soporta impactos directos contra varilla mejor que las de 2 filos",
+        "Disipa el calor evitando que se suelte la pastilla de carburo",
+        "Taladro limpio y redondo para anclajes químicos"
+      ],
+      "cons": [
+        "Menor disponibilidad de diámetros métricos raros en España",
+        "Requiere rotomartillo con embrague de seguridad por su agresividad"
+      ],
+      "analysis": "Diseñada específicamente para contratistas que trabajan en losas y pilares con alta densidad de ferralla, la Diablo Rebar Demon destaca por su resistencia térmica. Cuando la broca roza metal dentro del hormigón, la fricción dispara la temperatura en segundos y funde el latón de las brocas baratas. Su unión por fusión trimetálica mantiene intacta la cabeza de cuatro filos, permitiendo cruzar la varilla con percusión controlada y sin destrozar el portabrocas.",
+      "queryES": "Diablo Rebar Demon SDS-Plus broca",
+      "queryUS": "Diablo Rebar Demon SDS Plus hammer bit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-reconocer-varilla-hormigon",
+      "heading": "Cómo saber al instante que has chocado con hierro y no con grava",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios confunden el impacto contra un árido duro de granito o cuarzo con una varilla de acero corrugado. La diferencia se nota en tres señales físicas inmediatas: el avance cae a cero milímetros por segundo, el sonido del rotomartillo cambia de un golpeteo sordo a un tintineo metálico agudo, y el polvo gris del hormigón deja de salir por la espiral.",
+        "Si retiras la broca y observas la punta bajo buena luz, verás un brillo plateado en las aristas de carburo o pequeñas virutas oscuras mezcladas con el polvo. Insistir con el gatillo a fondo en ese punto solo consigue destemplar el carburo o doblar el vástago."
+      ],
+      "bullets": [
+        "Avance nulo acompañado de vibración seca en la empuñadura",
+        "Cambio acústico hacia un golpe metálico repetitivo",
+        "Aparición de polvo fino brillante o ausencia total de escombro gris"
+      ],
+      "callout": {
+        "label": "Regla de Seguridad Estructural",
+        "text": "Antes de intentar cortar cualquier acero en un techo, viga o pilar de carga, detente. Cortar una varilla principal debilita la armadura del edificio; siempre es preferible desplazar el punto de anclaje o usar un taco más corto."
+      }
+    },
+    {
+      "id": "paso-a-paso-cuando-broca-toca-hierro",
+      "heading": "Protocolo paso a paso cuando la broca toca una varilla",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero es soltar el gatillo en cuanto notes el frenazo metálico. Extrae la broca y mide con un lápiz o con el tope de profundidad cuántos milímetros reales llevas perforados. A veces ya dispones de 30 o 35 mm limpios, suficientes para alojar un taco corto de nylon como un Fischer DuoPower 6x30 o un anclaje metálico de expansión corta si la carga es ligera o media.",
+        "Si necesitas obligatoriamente más profundidad y puedes mover el soporte, desplaza el nuevo taladro al menos 2,5 cm en diagonal respecto al agujero fallido. Las mallas de ferralla suelen ir en cuadrículas ortogonales de 15x15 cm o 20x20 cm, por lo que un ligero desplazamiento en diagonal suele esquivar tanto barras horizontales como verticales."
+      ],
+      "bullets": [
+        "Paso 1: Suelta el gatillo y apaga la percusión si vas a trabajar sobre el metal.",
+        "Paso 2: Aspira o sopla el orificio para inspeccionar si el hierro está centrado o solo roza un borde.",
+        "Paso 3: Mide la profundidad lograda; si supera los 30 mm, valora cambiar el largo del taco.",
+        "Paso 4: Si el punto es inamovible (por ejemplo, una bisagra o pletina ya fijada), decide entre broca de 4 filos o cambio a broca de metal."
+      ]
+    },
+    {
+      "id": "tecnica-atravesar-varilla-sin-romper-broca",
+      "heading": "Cómo atravesar una varilla secundaria sin partir la punta",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no queda más remedio que pasar una varilla de reparto o un mallazo fino en una solera, el método depende del tipo de broca que estés usando. Con una broca SDS-Plus convencional de dos filos, nunca intentes atravesar el acero a base de golpes: la pastilla de carburo se partirá en cuestión de diez segundos y dejará restos incrustados en el fondo que impedirán cualquier taladro posterior.",
+        "En su lugar, cambia a una broca de 4 aristas de carburo integral (como la Bosch Expert SDS-Plus-7X o la Diablo Rebar Demon) y reduce las revoluciones a unas 800-900 RPM manteniendo presión constante pero sin forzar lateralmente. La alternativa profesional para taladros con portabrocas clásico es retirar la broca de hormigón, montar una broca HSS-Co 5% (cobalto) del mismo diámetro, desactivar por completo el percutor y taladrar el acero a 500-700 RPM lubricando la punta con unas gotas de aceite de corte antes de volver a la broca de concreto."
+      ]
+    },
+    {
+      "id": "errores-graves-que-destruyen-herramienta",
+      "heading": "Errores habituales que queman la broca o bloquean el rotomartillo",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente en obra doméstica es inclinar el taladro intentando 'esquivar' la varilla desde dentro del mismo agujero. Esto ovala el orificio, impide que el taco expanda de forma uniforme y somete el cuello de la broca a flexión, partiéndola dentro de la pared.",
+        "También es un error enfriar una broca SDS al rojo vivo metiéndola directamente en agua fría. El choque térmico microfisura el carburo de tungsteno; déjala enfriar al aire mientras trabajas con una segunda broca de repuesto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de perforar hormigón armado",
+    "paragraphs": [
+      "Si trabajas habitualmente en viviendas construidas con pilares y losas de hormigón armado, invertir en un detector de metales y cables eléctricos (como un escáner de pared básico) te ahorra el 90 % de los choques contra ferralla y te protege de perforar conductos bajo tensión.",
+      "Complementa tu equipo con al menos una broca SDS-Plus de cuatro filos en las medidas más comunes de montaje: 6 mm, 8 mm y 10 mm. Aunque su precio unitario sea mayor que el de un estuche genérico de ferretería, resisten encuentros accidentales con varilla sin perder el filo ni bloquear el embrague del rotomartillo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una broca de metal HSS normal para seguir taladrando dentro del hormigón?",
+      "answer": "Solo para atravesar exclusivamente la sección de la varilla de acero, siempre sin percusión y a bajas revoluciones (500-700 RPM). En cuanto notes que vuelves a tocar hormigón debajo del acero, debes retirar la broca HSS inmediatamente o el polvo abrasivo del cemento destruirá su filo en dos segundos."
+    },
+    {
+      "question": "¿Qué pasa si la broca se queda atascada en la varilla y no sale?",
+      "answer": "Desacopla el taladro del vástago si es SDS-Plus o abre el portabrocas manual. Golpea suavemente el lateral del vástago con un martillo pequeño para liberar la tensión, gira la broca en sentido antihorario con una llave inglesa o alicates de presión y tira hacia fuera sin doblarla."
+    },
+    {
+      "question": "¿Es peligroso cortar una varilla en el techo del baño o salón?",
+      "answer": "En un techo estructural (forjado unidireccional o losa armada), cortar una vigueta o armadura principal está totalmente desaconsejado. Desplaza el agujero 3 cm hacia un lado o emplea tacos cortos de 25-30 mm si ya tienes profundidad suficiente antes de llegar al hierro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-hormigon-armado-sds-plus",
+    "bosch-expert-cyl-9-multiconstruction",
+    "mejores-brocas-multimaterial-pared-madera-metal",
+    "bosch-expert-sds-plus-7x"
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "id": 112,
+  "slug": "como-perforar-hierro-grueso-viga-acero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Cómo Perforar Hierro Grueso, Perfiles y Vigas IPN con Agujero Guía",
+  "metaDescription": "Guía paso a paso: cómo perforar hierro grueso, perfiles y vigas IPN con agujero guía. Broca HSS-Co, RPM exactas, lubricación y errores a evitar.",
+  "primaryKeyword": "como perforar hierro grueso viga",
+  "secondaryKeywords": [
+    "dewalt hss-co dt4957",
+    "bosch pointteq hss-g",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como perforar hierro grueso viga con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "DeWalt HSS-Co DT4957",
+    "Bosch PointTeQ HSS-G"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hierro grueso, vigas IPN/IPE/HEB y perfiles de acero estructural (> 5 mm)",
+    "recommendedBit": "Broca HSS-Co (Cobalto 5% M35) o HSS-G rectificada con punta Split Point 135°",
+    "rpmAndMode": "300 – 750 RPM según diámetro · SOLO ROTACIÓN (sin percusión) + Aceite de corte",
+    "chuckOrShank": "Portabrocas metálico de apriete fuerte 3 mordazas (cilíndrico)",
+    "plugMatch": "Tornillo autotaladrante con arandela, perno pasante M8/M10 con tuerca o roscado con macho"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1654,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para perforar hierro grueso o una viga IPN de acero sin quemar la broca, realiza primero un agujero guía de 3 a 4 mm tras marcar con granete, baja la velocidad del taladro entre 300 y 750 RPM según el diámetro final, desconecta la percusión y lubrica continuamente con aceite de corte. En espesores superiores a 6 mm, las brocas HSS-Co con 5% de cobalto mantienen el filo mucho más tiempo.",
+  "comparisonTable": {
+    "caption": "Tabla de RPM, broca guía y lubricación recomendada en acero estructural",
+    "headers": [
+      "Diámetro final del taladro",
+      "Agujero guía previo",
+      "Velocidad recomendada (RPM)",
+      "Tipo de broca sugerida"
+    ],
+    "rows": [
+      [
+        "4 mm – 5 mm",
+        "No necesario (solo granete)",
+        "900 – 1,200 RPM",
+        "HSS-G rectificada (Bosch PointTeQ)"
+      ],
+      [
+        "6 mm – 8 mm",
+        "Sí: broca de 3 mm o 3.5 mm",
+        "550 – 800 RPM",
+        "HSS-G o HSS-Co 5% cobalto"
+      ],
+      [
+        "10 mm – 12 mm",
+        "Sí: broca de 4 mm o 5 mm",
+        "350 – 500 RPM",
+        "HSS-Co 5% Cobalto (DeWalt DT4957)"
+      ],
+      [
+        "13 mm – 16 mm (en viga)",
+        "Doble paso: 4 mm -> 8 mm -> final",
+        "200 – 350 RPM",
+        "HSS-Co 5% o broca escalonada / fresa hueca"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt Extreme Cobalt HSS-Co (Set DT4957 / DT7920)",
+      "badge": "Mejor para Acero Grueso",
+      "bestFor": "Perforar vigas IPN, pletinas gruesas y acero aleado sin perder el temple",
+      "shankOrMount": "Vástago cilíndrico con 3 caras planas antirresbalamiento (desde 5 mm)",
+      "materialScope": "Acero estructural, hierro fundido, perfiles gruesos y acero inoxidable",
+      "powerOrSpec": "Aleación HSS-Co M35 con 5% de cobalto · Punta Pilot Point",
+      "priceRange": "28 € – 48 € (estuche) / $32 – $55",
+      "keySpecs": [
+        "5% de cobalto para resistir temperaturas de corte superiores a 600 °C",
+        "Vástago con rebajes planos en diámetros >= 5 mm para que no patine el portabrocas",
+        "Punta de arranque rápido que reduce el desplazamiento inicial",
+        "Excelente resistencia al desgaste en espesores de 6 a 15 mm"
+      ],
+      "pros": [
+        "Aguanta perforaciones largas en viga sin destemplarse ni ponerse azul",
+        "No gira dentro del portabrocas gracias a su vástago mecanizado",
+        "Corta viruta continua limpia con muy poca presión"
+      ],
+      "cons": [
+        "Más frágil a golpes laterales que una HSS normal; exige taladrar recto",
+        "Precio superior a los juegos estándar de ferretería"
+      ],
+      "analysis": "Cuando pasas de chapa fina a perfiles estructurales (pletinas de 8 mm, tubos de pared gruesa o alas de vigas IPN), una broca HSS negra laminada se calienta en cuestión de segundos y pierde su dureza. La serie DeWalt HSS-Co con un 5% de cobalto (M35) conserva su filo en caliente, permitiendo mantener un ritmo de corte estable sin tener que parar cada diez segundos. El detalle del vástago con tres caras planas marca la diferencia en taladros de mano: evita que el par elevado de la marcha lenta haga patinar la broca dentro de las mordazas.",
+      "queryES": "DeWalt HSS-Co cobalto juego brocas",
+      "queryUS": "DeWalt Cobalt drill bit set"
+    },
+    {
+      "name": "Bosch PointTeQ HSS-G (Estuche de brocas rectificadas para metal)",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Agujeros guía rápidos y perforación general en hierro y perfiles medios",
+      "shankOrMount": "Vástago cilíndrico estándar",
+      "materialScope": "Hierro, acero dulce, aluminio, perfiles metálicos de hasta 6-8 mm",
+      "powerOrSpec": "Acero rápido rectificado HSS-G · Punta Split Point 135°",
+      "priceRange": "15 € – 26 € / $18 – $30",
+      "keySpecs": [
+        "Punta autocentrante PointTeQ que inicia el corte sin caminar sobre el hierro",
+        "Cuerpo muy elástico con menor riesgo de rotura en diámetros finos (3-4 mm)",
+        "Ranura recubierta de óxido negro para evacuación fluida de viruta",
+        "Norma DIN 338 de alta precisión"
+      ],
+      "pros": [
+        "Ideal para hacer los agujeros guía de 3 y 4 mm sin partir brocas",
+        "Precio muy contenido para su velocidad de corte en acero dulce",
+        "No requiere graneteado tan profundo para arrancar"
+      ],
+      "cons": [
+        "En aceros muy duros o inoxidable grueso dura menos que una HSS-Co",
+        "El vástago completamente redondo exige apretar bien el portabrocas"
+      ],
+      "analysis": "La Bosch PointTeQ HSS-G es la compañera perfecta para la fase de agujero guía y para perfiles de hierro habituales. En diámetros finos (3 mm a 4.5 mm), las brocas de cobalto puras pueden partirse si el pulso tiembla ligeramente con el taladro portátil; la PointTeQ combina un núcleo más elástico con una punta rectificada muy agresiva que muerde el ala de la viga al instante.",
+      "queryES": "Bosch PointTeQ HSS-G juego brocas",
+      "queryUS": "Bosch PointTeQ HSS-G drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-agujero-guia",
+      "heading": "Por qué el agujero guía es obligatorio en vigas y perfiles gruesos",
+      "level": 2,
+      "paragraphs": [
+        "En una broca helicoidal convencional de 10 o 12 mm, el centro exacto de la punta (el alma transversal) no corta: empuja y aplasta el metal por pura presión axial. Con un taladro de columna industrial eso se compensa con palanca, pero con un taladro de mano apoyado sobre una viga IPN en una obra o taller es casi imposible ejercer esa fuerza sin cansarte o quemar la punta.",
+        "Al perforar primero un agujero guía de 3.5 o 4 mm, eliminas ese punto muerto central. Cuando pasas después la broca grande de 10 mm, únicamente trabajan sus labios cortantes exteriores. El esfuerzo de empuje se reduce a la mitad, la broca no se desvía y el agujero queda exactamente donde lo marcaste."
+      ],
+      "bullets": [
+        "Regla de medida: el diámetro de la broca guía debe ser ligeramente mayor que el grosor del alma central de la broca final (normalmente entre 3 y 4.5 mm para brocas de 8 a 12 mm).",
+        "No hagas un agujero guía demasiado grande de golpe: si pasas de 8 mm directamente a 10 mm, los bordes exteriores de la broca de 10 mm muerden de golpe y pueden engancharse al salir por el otro lado."
+      ]
+    },
+    {
+      "id": "paso-a-paso-perforar-viga-ipn",
+      "heading": "Paso a paso para taladrar una viga IPN o pletina de acero",
+      "level": 2,
+      "paragraphs": [
+        "Empieza limpiando la cascarilla o pintura gruesa del punto exacto y marca una cruz con trazador. Apoya un granete (punzón de acero templado) en la intersección y dale un golpe seco de martillo para dejar una muesca visible. Esa hendidura evita que la broca guía baile sobre el acero duro al empezar a girar.",
+        "Coloca el taladro en la marcha mecánica 1 (la lenta, de mayor par), desactiva cualquier percusión y aplica unas gotas de aceite de corte o taladrina sobre la muesca. Empieza con la broca de 3.5 o 4 mm a unas 900 RPM manteniendo una presión firme y constante hasta que veas salir viruta en espiral continua. Si solo sale polvo fino o chispas diminutas, te falta presión o estás yendo demasiado rápido."
+      ],
+      "bullets": [
+        "1. Granetea el centro exacto para anclar la punta.",
+        "2. Taladra el agujero guía (3.5 - 4 mm) con marcha lenta y lubricante.",
+        "3. Cambia a la broca final (ej. 10 mm HSS-Co) y baja aún más las vueltas (350 - 500 RPM).",
+        "4. Mantén lubricada la zona y reduce ligeramente la presión justo antes de traspasar la cara trasera para evitar el enganchón de salida."
+      ],
+      "callout": {
+        "label": "Señal de Alerta",
+        "text": "Si escuchas un chirrido agudo y la viruta sale de color azul o violeta, estás quemando el filo de la broca por exceso de revoluciones o falta de lubricación. Para inmediatamente, deja enfriar, aplica aceite de corte y baja el régimen de RPM."
+      }
+    },
+    {
+      "id": "lubricacion-y-velocidad-metal",
+      "heading": "Velocidad (RPM) y lubricación: el secreto para no fundir el filo",
+      "level": 2,
+      "paragraphs": [
+        "El error más destructivo en metalurgia doméstica es taladrar hierro con el gatillo apretado a fondo en segunda velocidad (1,800 – 2,200 RPM). Cuanto mayor es el diámetro de la broca, mayor es la velocidad lineal en su borde exterior y mayor el calor generado por fricción. Una broca de 10 mm a 2,000 RPM alcanza temperaturas críticas en menos de cinco segundos y pierde el temple de forma irreversible.",
+        "Usa siempre aceite de corte específico en spray o bote, o taladrina soluble. En una emergencia puntual en obra puedes recurrir a aceite multiusos denso, pero evita el WD-40 estándar porque es demasiado volátil y se evapora rápido con el calor. El aceite no solo refrigera: reduce la fricción de la viruta al subir por la hélice y duplica la vida útil de la broca."
+      ]
+    },
+    {
+      "id": "seguridad-al-romper-salida",
+      "heading": "Cómo evitar el golpe de muñeca al traspasar la viga",
+      "level": 2,
+      "paragraphs": [
+        "El momento más peligroso al perforar hierro grueso con un taladro portátil ocurre en el último milímetro. Cuando la punta asoma por la parte inferior del ala de la viga, el labio de corte tiende a morder el borde fino restante y clavar la broca de golpe. Si el taladro tiene mucho par y no lleva embrague electrónico antirretorno, el cuerpo de la máquina girará violentamente hacia tu muñeca o partirá la broca.",
+        "Para evitarlo, sujeta el taladro con ambas manos usando siempre la empuñadura auxiliar lateral si la tiene, y en cuanto notes que la punta empieza a romper por detrás, alivia la presión de empuje manteniendo el giro suave hasta completar el diámetro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento mínimo para trabajar hierro estructural sin sufrir",
+    "paragraphs": [
+      "Si vas a hacer varios taladros de 10 o 12 mm en vigas, asegúrate de que tu taladro tenga caja de cambios de dos velocidades y un portabrocas metálico de 13 mm con buen bloqueo. Los portabrocas de plástico baratos acaban aflojándose cuando la broca muerde acero grueso.",
+      "Invierte en un bote pequeño de aceite de corte, un granete automático o manual y un juego de brocas HSS-Co al 5% de cobalto. Ahorrarás mucho tiempo y evitarás tener que comprar brocas nuevas a mitad de proyecto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar agua en lugar de aceite de corte para enfriar la broca en hierro?",
+      "answer": "No es recomendable usar agua sola porque no lubrica el corte, provoca choque térmico repentino en el filo caliente (microfisuras en el carburo o HSS) y oxida la viga y el portabrocas. Es mucho mejor usar aceite de corte o taladrina emulsionable."
+    },
+    {
+      "question": "¿Puedo perforar una viga IPN con una broca escalonada?",
+      "answer": "Solo si el espesor del ala de la viga es inferior al escalón de la broca (normalmente 4 a 5 mm). En vigas IPN medianas o grandes con alas de 7 a 12 mm de espesor, la broca escalonada no sirve porque el escalón siguiente empezará a cortar antes de que el primero haya salido."
+    },
+    {
+      "question": "¿En qué parte de una viga IPN es seguro hacer agujeros?",
+      "answer": "Como norma general en estructuras portantes, nunca se deben perforar las alas de una viga en el centro del vano ni cerca de los apoyos sin cálculo técnico. Si es para fijar instalaciones ligeras, consulta siempre con un técnico antes de perforar vigas estructurales principales."
+    },
+    {
+      "question": "¿Qué hago si la broca ya no corta y solo hace ruido sobre el acero?",
+      "answer": "Probablemente has quemado el filo o has endurecido localmente el acero por fricción (especialmente en aceros aleados). Cambia a una broca HSS-Co afilada nueva, baja a la marcha más lenta, aplica abundante aceite de corte y ejerce presión firme para que el filo muerda debajo de la capa endurecida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

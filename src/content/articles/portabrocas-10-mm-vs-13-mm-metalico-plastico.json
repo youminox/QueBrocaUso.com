@@ -1,0 +1,206 @@
+{
+  "id": 248,
+  "slug": "portabrocas-10-mm-vs-13-mm-metalico-plastico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "taladros-percutores",
+  "title": "Portabrocas de 10 mm vs 13 mm (Plástico vs Metálico): Qué Cambia",
+  "metaDescription": "Diferencias reales entre portabrocas de 10 mm y 13 mm, y entre cabezal plástico y metálico: capacidad de broca, par en Nm, precisión y durabilidad.",
+  "primaryKeyword": "portabrocas 10 mm vs 13 mm",
+  "secondaryKeywords": [
+    "bosch gsb 18v-55",
+    "dewalt dcd796",
+    "taladro bateria 18v",
+    "par apriete nm"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso portabrocas 10 mm vs 13 mm con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch GSB 18V-55",
+    "DeWalt DCD796"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Selección de taladro 12V/18V para madera, metal, pladur y ladrillo/hormigón ligero",
+    "recommendedBit": "Brocas cilíndricas hasta 10 mm (cabezal 10 mm) o hasta 13 mm (cabezal 13 mm)",
+    "rpmAndMode": "0–450 RPM (marcha 1 fuerza) / 0–1.800 RPM (marcha 2 velocidad y percusión ligera)",
+    "chuckOrShank": "Portabrocas automático 10 mm (3/8\") vs 13 mm (1/2\") metálico o polímero",
+    "plugMatch": "Tacos de 5–8 mm (cabezal 10 mm) y hasta 10–12 mm con broca de mampostería en cabezal 13 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1471,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un portabrocas de 10 mm limita el vástago máximo a 10 mm y suele montarse en taladros compactos de 12V o 18V básicos; uno de 13 mm admite brocas gruesas de hasta 13 mm y soporta mayor par de apriete (55–70 Nm). En cuanto al material, el cabezal metálico resiste mejor golpes, percusión y freno motor que el de plástico.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Portabrocas de 10 mm plástico vs 13 mm metálico",
+    "headers": [
+      "Característica",
+      "Portabrocas 10 mm (Plástico)",
+      "Portabrocas 13 mm (Metálico)",
+      "Impacto real en el trabajo"
+    ],
+    "rows": [
+      [
+        "Diámetro máximo de broca",
+        "1,0 – 10 mm",
+        "1,5 – 13 mm",
+        "Permite tacos de 12 mm y brocas HSS gruesas"
+      ],
+      [
+        "Par típico del taladro asociado",
+        "20 – 40 Nm (12V o 18V básico)",
+        "55 – 90 Nm (18V Brushless)",
+        "Evita bloqueos con coronas y brocas de pala"
+      ],
+      [
+        "Resistencia al roce y golpes",
+        "Baja (el manguito se marca y raja)",
+        "Alta (anillo y manguito de acero)",
+        "Vital al trabajar en esquinas o percusión"
+      ],
+      [
+        "Peso y longitud en punta",
+        "Más ligero y corto",
+        "+80 a 140 g extra en el morro",
+        "10 mm es más ágil en montaje de muebles"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GSB 18V-55 (Con portabrocas metálico Röhm 13 mm)",
+      "badge": "Referencia 13 mm Metálico",
+      "bestFor": "Bricolaje exigente y uso profesional en madera, metal y ladrillo con percusión",
+      "shankOrMount": "Portabrocas automático metálico Röhm de 13 mm (1,5–13 mm)",
+      "materialScope": "Acero (13 mm), madera (35 mm), mampostería (13 mm)",
+      "powerOrSpec": "55 Nm máx. / Motor Brushless / 0–460 / 0–1.800 RPM / 27.000 ipm",
+      "priceRange": "140 € – 210 € / $155 – $230",
+      "keySpecs": [
+        "Portabrocas metálico Röhm de 13 mm de serie con bloqueo seguro",
+        "Motor sin escobillas (Brushless) compacto de 18V",
+        "55 Nm de par duro suficientes para brocas de 10–13 mm y tornillería larga",
+        "Caja de engranajes totalmente metálica"
+      ],
+      "pros": [
+        "Cabezal metálico muy superior al plástico de modelos de entrada",
+        "Cuerpo corto y manejable pese a llevar portabrocas de 13 mm",
+        "No patina con brocas HSS de 10–12 mm en chapa de acero"
+      ],
+      "cons": [
+        "En hormigón armado duro sigue siendo preferible un rotomartillo SDS-Plus",
+        "Algo más pesado en el morro que un 12V de 10 mm para trabajar en altura"
+      ],
+      "analysis": "El Bosch GSB 18V-55 ejemplifica por qué el salto al portabrocas metálico de 13 mm marca una diferencia real frente a los kits domésticos económicos. Monta de serie un cabezal metálico Röhm capaz de sujetar brocas de hasta 13 mm y aguantar el traqueteo de sus 27.000 impactos por minuto en ladrillo sin coger holgura en el manguito. Si vas a perforar con cierta frecuencia en metal o instalar tacos de 10 mm, esta combinación de 55 Nm y cabezal de acero evita que la broca patine.",
+      "queryES": "Bosch Professional GSB 18V-55 portabrocas metalico",
+      "queryUS": "Bosch GSB 18V-55 brushless hammer drill"
+    },
+    {
+      "name": "DeWalt DCD796 (Taladro percutor 18V XR 13 mm metálico)",
+      "badge": "Alto Par 70 Nm",
+      "bestFor": "Perforaciones pesadas en madera, coronas de sierra y anclajes frecuentes",
+      "shankOrMount": "Portabrocas metálico de 13 mm de una sola mano",
+      "materialScope": "Acero (13 mm), madera (40 mm), mampostería (13 mm)",
+      "powerOrSpec": "70 Nm par máx. / Motor Brushless / 0–550 / 0–2.000 RPM / 34.000 ipm",
+      "priceRange": "155 € – 230 € / $170 – $250",
+      "keySpecs": [
+        "Portabrocas metálico de 13 mm con mordazas de alta retención",
+        "70 Nm de par máximo para brocas gruesas y tirafondos largos",
+        "2 velocidades mecánicas y 15 posiciones de par",
+        "Luz LED de 3 modos en la base"
+      ],
+      "pros": [
+        "Reserva de potencia notable para mover brocas de 12–13 mm sin calentarse",
+        "Cabezal metálico muy resistente a roces contra paredes o perfiles",
+        "Excelente ergonomía de empuñadura"
+      ],
+      "cons": [
+        "Con batería de 5,0 Ah se nota pesado para atornillar muebles todo el día",
+        "Más caro que modelos 18V con cabezal de polímero"
+      ],
+      "analysis": "El DeWalt DCD796 demuestra que un portabrocas de 13 mm cobra todo su sentido cuando viene respaldado por un motor con par real (70 Nm). De poco sirve tener mordazas de 13 mm si el taladro se clava al meter una broca helicoidal de 12 mm en madera maciza o una corona de 50 mm en pladur. El cabezal metálico del DCD796 transmite toda esa fuerza con firmeza y resiste el uso rudo de obra sin partir el casquillo exterior.",
+      "queryES": "DeWalt DCD796 taladro percutor 18V",
+      "queryUS": "DeWalt DCD796 XR hammer drill"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-capacidad-10-vs-13-mm",
+      "heading": "Qué limita realmente un portabrocas de 10 mm frente a uno de 13 mm",
+      "level": 2,
+      "paragraphs": [
+        "La medida de 10 mm o 13 mm indica el diámetro máximo del vástago cilíndrico que pueden abrazar las tres mordazas del cabezal. Con un portabrocas de 10 mm estás limitado a brocas de hasta 10 mm de grosor; eso cubre la mayoría de tacos domésticos (6 mm y 8 mm, e incluso 10 mm), pero te deja fuera en cuanto necesitas una broca de mampostería de 12 mm para un taco de carga pesada o una broca HSS de 12 mm para pasar tornillería M12 en una pletina.",
+        "Aunque existen brocas de vástago rebajado (por ejemplo, una broca de 12 mm con cola torneada a 10 mm), suelen tener menor rigidez y no siempre se encuentran en ferreterías de barrio. Además, los taladros con portabrocas de 10 mm suelen montar ejes más finos (3/8\") y cajas de engranajes pensadas para pares bajos (20–40 Nm)."
+      ],
+      "bullets": [
+        "Con 10 mm cubres: montaje de muebles, bricolaje ligero, tacos de 5–8 mm y chapa fina.",
+        "Con 13 mm cubres: tacos de 10–12 mm, brocas gruesas de acero, coronas de sierra y brocas de pala.",
+        "En brocas muy finas (1,0–1,5 mm), algunos cabezales de 13 mm tienen una apertura mínima de 1,5 o 2 mm y no las sujetan."
+      ]
+    },
+    {
+      "id": "portabrocas-plastico-vs-metalico",
+      "heading": "Portabrocas de plástico vs metálico: no es solo estética",
+      "level": 2,
+      "paragraphs": [
+        "En muchos taladros de 18V de gama media-baja verás portabrocas de 13 mm con el manguito exterior de plástico (poliamida reforzada). Por dentro las mordazas siempre son metálicas, pero la carcasa que gira y transmite tu fuerza de apriete es de plástico. Cuando rozas una esquina de hormigón o apoyas el morro del taladro al perforar en un hueco estrecho, el manguito plástico se desgasta, se agrieta o pierde el estriado.",
+        "El portabrocas metálico aporta dos ventajas mecánicas claras: resiste los golpes e impactos de obra sin deformarse y permite un apriete manual más firme sobre la broca. También disipa mejor el calor cuando trabajas de forma continua con coronas o en modo percutor."
+      ],
+      "bullets": [
+        "Plástico: más ligero en la punta y suficiente para atornillar madera o montar estanterías.",
+        "Metálico: imprescindible si usas percusión, perforas acero con brocas de 8–13 mm o trabajas en obra.",
+        "Fíjate en el bloqueo radial (clic interno): evita que el freno motor afloje la broca al soltar el gatillo."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "Si tu taladro tiene portabrocas de plástico y ya patina o se ha rajado, puedes sustituirlo por un portabrocas metálico de 13 mm siempre que el eje tenga rosca 1/2\"-20 UNF y el motor tenga par suficiente."
+      }
+    },
+    {
+      "id": "rpm-y-par-segun-diametro",
+      "heading": "Cómo ajustar RPM y marcha mecánica según el tamaño de broca",
+      "level": 2,
+      "paragraphs": [
+        "Tener un portabrocas de 13 mm y 70 Nm no significa que debas perforar siempre a tope de velocidad. Cuanto mayor es el diámetro de la broca, menor debe ser la velocidad de giro (RPM) y mayor el par necesario. Por eso todos los taladros modernos incorporan un selector mecánico de dos velocidades arriba.",
+        "La marcha 1 (400–550 RPM) multiplica el par de apriete y es obligatoria para brocas de 10 a 13 mm en metal, brocas de pala en madera y coronas. La marcha 2 (1.500–2.000 RPM) reduce el par pero aumenta la velocidad, siendo la correcta para brocas finas de 2 a 6 mm y para activar la percusión en ladrillo."
+      ],
+      "bullets": [
+        "Broca de 3–5 mm en metal: marcha 2 (1.200–1.500 RPM) con aceite de corte.",
+        "Broca de 10–13 mm en metal: marcha 1 (350–500 RPM) para no quemar el filo.",
+        "Tornillería larga de 6x100 mm en madera: marcha 1 para proteger el motor y tus muñecas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir según tu perfil de uso",
+    "paragraphs": [
+      "Si buscas un segundo taladro muy ligero y manejable para montar muebles, instalar bisagras o hacer agujeros puntuales de 6 mm en pladur y madera, un taladro compacto de 12V con portabrocas de 10 mm te resultará más cómodo y menos fatigoso en la muñeca.",
+      "Pero si vas a tener un único taladro principal para toda la casa o el taller, elige sin dudar un modelo de 18V con portabrocas metálico de 13 mm y al menos 55 Nm de par (como el Bosch GSB 18V-55 o el DeWalt DCD796). Ganarás durabilidad, cero holguras y compatibilidad total con cualquier broca o taco de carga media-alta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un portabrocas de 13 mm puede agarrar brocas muy finas de 1 mm?",
+      "answer": "La mayoría de portabrocas de 13 mm tienen un rango certificado de 1,5 mm a 13 mm (o 2,0 a 13 mm en modelos robustos). Si intentas sujetar una broca de 1 mm, es probable que las tres mordazas se toquen entre sí antes de apretar el vástago."
+    },
+    {
+      "question": "¿Es normal que el portabrocas tenga un ligero juego lateral?",
+      "answer": "En un taladro percutor es normal notar una mínima holgura axial (hacia dentro y fuera) necesaria para el mecanismo de impacto mecánico, pero no debe existir cabeceo radial notable. Si la punta de una broca nueva dibuja un círculo al girar en vacío, el portabrocas o el eje están doblados."
+    },
+    {
+      "question": "¿Puedo montar un portabrocas metálico de 13 mm en un taladro de 12V?",
+      "answer": "Técnicamente puedes si coincide la rosca (muchos 12V usan 3/8\"-24 UNF, no 1/2\"-20 UNF), pero no es recomendable. El cabezal metálico de 13 mm añade mucho peso delante y puede forzar el freno motor y los engranajes de un 12V."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-taladros-percutores-bateria-18v",
+    "bosch-professional-gsb-18v-55",
+    "dewalt-dcd796-taladro-percutor-xr",
+    "dewalt-dcd796-vs-makita-dhp484"
+  ]
+}

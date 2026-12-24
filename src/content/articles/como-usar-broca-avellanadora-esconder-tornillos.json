@@ -1,0 +1,217 @@
+{
+  "id": 130,
+  "slug": "como-usar-broca-avellanadora-esconder-tornillos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-madera-coronas",
+  "title": "Cómo Avellanar Madera para Ocultar Tornillos con Tapones al Ras",
+  "metaDescription": "Guía paso a paso: cómo avellanar madera para ocultar tornillos con tapones al ras. Broca exacta, diámetro, RPM, modo sin percusión y errores que debes evitar.",
+  "primaryKeyword": "como avellanar madera ocultar tornillos",
+  "secondaryKeywords": [
+    "wolfcraft 2540000",
+    "dewalt flip drive",
+    "carpinteria bricolaje",
+    "corte limpio madera"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como avellanar madera ocultar tornillos con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Wolfcraft 2540000",
+    "DeWalt Flip Drive"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Madera maciza, pino, roble, contrachapado y MDF",
+    "recommendedBit": "Broca con avellanador 90° + broca sacabocados (plug cutter)",
+    "rpmAndMode": "1,200 – 1,800 RPM en rotación pura (SIN percusión)",
+    "chuckOrShank": "Portabrocas estándar o vástago hexagonal 1/4\"",
+    "plugMatch": "Tornillo 4.0–5.0 mm + tapón cilíndrico 8–10 mm con cola PVA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "9 min de lectura",
+  "wordCount": 1718,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ocultar tornillos en madera con tapones al ras debes realizar primero un taladro piloto con escariado cilíndrico (caja para el tapón de 8 a 10 mm) usando una broca avellanadora de fondo plano o tope de profundidad a 1,200–1,800 RPM sin percusión. Luego atornillas, pegas el tapón cortado a la veta con cola blanca PVA y enrasas con sierra japonesa y lija.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos para avellanar y tapar tornillos según diámetro y madera",
+    "headers": [
+      "Tornillo (mm)",
+      "Broca piloto (mm)",
+      "Avellanado / Tapón (mm)",
+      "RPM recomendadas",
+      "Profundidad caja tapón"
+    ],
+    "rows": [
+      [
+        "3.5 mm (pino / abeto)",
+        "2.5 mm",
+        "8 mm (fondo plano)",
+        "1,500 – 1,800 RPM",
+        "6 – 8 mm"
+      ],
+      [
+        "4.0 mm (roble / haya)",
+        "3.0 mm",
+        "8 o 10 mm",
+        "1,100 – 1,400 RPM",
+        "8 – 10 mm"
+      ],
+      [
+        "4.5 mm (contrachapado)",
+        "3.2 mm",
+        "10 mm",
+        "1,200 – 1,500 RPM",
+        "8 – 10 mm"
+      ],
+      [
+        "5.0 mm (tarima / exterior)",
+        "3.5 mm",
+        "10 o 12 mm",
+        "900 – 1,200 RPM",
+        "10 – 12 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 2540000 Avellanador con Tope de Profundidad",
+      "badge": "Precisión en Serie",
+      "bestFor": "Perforar piloto y avellanado en una sola pasada con profundidad repetible",
+      "shankOrMount": "Hexagonal 1/4\" (6.35 mm)",
+      "materialScope": "Maderas blandas, duras, MDF y tableros laminados",
+      "powerOrSpec": "Broca HSS 3.2 mm + avellanador 12 mm con tope regulable",
+      "priceRange": "18 € – 24 € / $20 – $28",
+      "keySpecs": [
+        "Tope de profundidad giratorio con anillo plástico anti-marcas",
+        "Broca piloto HSS intercambiable fijada con prisionero Allen",
+        "Vástago hexagonal 1/4\" apto para portabrocas y atornilladores",
+        "Ángulo de avellanado cónico a 45° / 90° total"
+      ],
+      "pros": [
+        "Evita pasarte de profundidad en maderas blandas como pino o abeto",
+        "El collarín libre deja de girar al tocar la madera sin quemar la fibra",
+        "Sustituir la broca piloto rota toma menos de un minuto"
+      ],
+      "cons": [
+        "El perfil cónico está pensado para rasar tornillos, no para tapones cilíndricos gruesos",
+        "En maderas tropicales muy densas conviene evacuar viruta a media carrera"
+      ],
+      "analysis": "El Wolfcraft 2540000 resuelve el problema más habitual al avellanar en carpintería doméstica: hundir demasiado la cabeza del tornillo o dejar marcas circulares del portabrocas sobre el tablero. Su anillo tope gira de forma independiente, de modo que al hacer contacto con la superficie frena el rozamiento y protege barnices o chapas delicadas. Si vas a dejar la cabeza del tornillo vista al ras o tapada con masilla, es una herramienta rapidísima porque taladra el agujero guía y abre el asiento cónico en un único movimiento. Para tapones de madera cilíndricos, puedes aprovechar su broca piloto y combinarla después con una broca Forstner de 8 o 10 mm.",
+      "queryES": "wolfcraft 2540000 avellanador tope profundidad",
+      "queryUS": "wolfcraft 2540000 countersink depth stop"
+    },
+    {
+      "name": "DeWalt Flip Drive DT7612-XJ Juego Avellanado y Atornillado Rápido",
+      "badge": "Cambio Rápido en Obra",
+      "bestFor": "Montaje de muebles y tarimas alternando taladro y punta en segundos",
+      "shankOrMount": "Hexagonal 1/4\" con cabezal reversible",
+      "materialScope": "Madera maciza, tableros aglomerados, melamina y plásticos",
+      "powerOrSpec": "Sistema Flip-Drive con brocas piloto #6, #8, #10, #12 y puntas PH/PZ",
+      "priceRange": "28 € – 38 € / $30 – $42",
+      "keySpecs": [
+        "Mecanismo abatible que gira 180° entre avellanador y punta de atornillar",
+        "Bloqueo mecánico de un solo clic sin soltar el portabrocas",
+        "Incluye brocas cónicas integradas y puntas Phillips y Pozidriv",
+        "Estuche compacto resistente a golpes"
+      ],
+      "pros": [
+        "Trabajas con un solo taladro sin cambiar broca y punta en cada tornillo",
+        "Mecanismo metálico robusto que soporta jornadas largas de montaje",
+        "Ahorra muchísimo tiempo en cubiertas, pérgolas y estanterías"
+      ],
+      "cons": [
+        "El cabezal abatible añade longitud y pesa algo más en punta",
+        "Las brocas piloto propias requieren recambio específico si se parten"
+      ],
+      "analysis": "El DeWalt Flip Drive está diseñado para quienes montan estructuras con un único taladro atornillador y no quieren perder el ritmo cambiando accesorios cada treinta segundos. Su manguito deslizante libera el portaherramientas interior para darle la vuelta al instante: pasas de hacer el agujero piloto con avellanado a meter el tornillo con la punta Pozidriv o Phillips en dos segundos. En maderas duras como roble o fresno conviene usar velocidad baja al atornillar para no partir la cabeza ni forzar el cuello del tornillo.",
+      "queryES": "dewalt flip drive dt7612 juego avellanado",
+      "queryUS": "dewalt flip drive countersink set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-avellanado-conico-y-caja-cilindrica",
+      "heading": "Avellanado cónico frente a caja cilíndrica para tapones",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar el gatillo del taladro debes distinguir dos operaciones que suelen confundirse bajo el mismo nombre. El avellanado cónico a 90° talla un embudo para que la cabeza de un tornillo tirafondo quede exactamente al ras de la madera o un milímetro por debajo si vas a cubrirlo con masilla. En cambio, cuando buscas ocultar el tornillo de forma invisible con un tapón de madera real, necesitas una caja cilíndrica de fondo plano (escariado) de entre 8 y 12 mm de diámetro y unos 8 mm de profundidad.",
+        "Si intentas meter un tapón cilíndrico dentro de un avellanado cónico, el tapón solo apoyará en el borde superior y dejará un hueco oscuro alrededor en cuanto lijes. Por eso en ebanistería se perfora primero el hueco del tapón con una broca Forstner o de espiga de fondo plano —o con avellanadores específicos de fondo recto— y después se realiza el agujero piloto centrado en el fondo de esa caja."
+      ],
+      "bullets": [
+        "Avellanado cónico 90°: ideal para tornillos vistos al ras o cubiertos con cera y masilla.",
+        "Caja cilíndrica de fondo plano: obligatoria para tapones de madera cortados al hilo de la veta.",
+        "Nunca uses percusión ni impacto en modo broca: astillarías las fibras superficiales al instante."
+      ]
+    },
+    {
+      "id": "paso-a-paso-como-avellanar-y-ocultar-tornillos",
+      "heading": "Paso a paso para ocultar tornillos con tapones al ras",
+      "level": 2,
+      "paragraphs": [
+        "1. Marca el centro con un punzón de carpintero. En maderas con veta marcada como el pino o el alerce, la broca tiende a desviarse hacia la fibra más blanda si no tiene una muesca previa. Apoya la punta centradora justo en la cruz de lápiz.",
+        "2. Taladra la caja del tapón primero. Sujeta la pieza con sargentos sobre un mártir de madera y perfora entre 6 y 10 mm de profundidad con una broca de 8 o 10 mm (según el diámetro de tu tapón) a unas 1,200–1,500 RPM. Si haces primero el agujero pasante del tornillo y luego intentas agrandar con Forstner, la punta centradora no tendrá material donde apoyarse y la broca bailará rayando la superficie.",
+        "3. Realiza el agujero piloto del tornillo. Con la caja hecha, cambia a una broca helicoidal para madera de diámetro igual al núcleo del tornillo (por ejemplo, 3 mm para un tirafondo de 4 mm). Perforar el piloto evita que la madera se raje cerca de los bordes y reduce el esfuerzo del atornillador.",
+        "4. Atornilla controlando el embrague. Ajusta el par de apriete del taladro para que la cabeza del tornillo asiente firme en el fondo de la caja sin aplastar la fibra. Comprueba que queden al menos 5 mm libres por encima de la cabeza para que el tapón tenga buen agarre."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si trabajas con tableros de roble o haya y quieres que el tapón desaparezca a la vista, corta tus propios tapones con una broca sacabocados (plug cutter) de un retal de la misma tabla. Así igualarás tono, veta y dirección de fibra."
+      }
+    },
+    {
+      "id": "pegado-y-enrasado-del-tapon-sin-marcar-la-madera",
+      "heading": "Cómo pegar y enrasar el tapón sin rayar la superficie",
+      "level": 2,
+      "paragraphs": [
+        "Aplica una gota pequeña de cola blanca PVA en las paredes de la caja —no llenes el fondo en exceso o el efecto hidráulico impedirá que el tapón baje hasta el tope—. Orienta la veta del tapón en la misma dirección que la veta de la tabla principal; este detalle marca la diferencia entre un parche discreto y una unión casi invisible.",
+        "Golpea suavemente el tapón con un mazo de goma hasta notar que hace tope sólido y deja curar la cola al menos dos horas. Para cortar el sobrante al ras, utiliza una sierra japonesa flexible (ryoba o kugihiki sin triscado en los dientes) apoyando un trozo de cartón fino o cinta de carrocero alrededor del tapón para proteger el tablero. Termina pasando un taco de lija de grano 180 seguido de 240 siempre en el sentido de la veta."
+      ]
+    },
+    {
+      "id": "errores-habituales-que-arruinan-el-acabado",
+      "heading": "Errores comunes al avellanar madera y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente es trabajar con revoluciones demasiado bajas y mucha presión en maderas blandas, lo que desgarra las fibras del borde creando pelusa imposible de disimular. Por el contrario, girar por encima de 2,200 RPM con una broca desafilada quema la madera y deja un cerco negro alrededor del agujero.",
+        "También es un error grave usar brocas de metal HSS estándar con punta a 118° sin punto de centrado para abrir el hueco del tapón: no dejan fondo plano, astillan la entrada y tienden a patinar. Invierte en un avellanador con tope si trabajas con tornillos al ras o en una pareja de broca Forstner + sacabocados del mismo fabricante para que el ajuste del tapón sea por fricción suave."
+      ],
+      "bullets": [
+        "No atornilles cerca de la testa sin agujero piloto: la cuña de la rosca abrirá una grieta.",
+        "Comprueba la longitud útil del tornillo restando la profundidad de la caja del tapón.",
+        "Limpia el serrín del fondo antes de encolar para que el tapón asiente plano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el avellanador adecuado para tu proyecto",
+    "paragraphs": [
+      "Si tu objetivo es acelerar el montaje de muebles, estanterías o tarimas dejando los tornillos enrasados o tapados con masilla, un avellanador combinado con tope de profundidad como el Wolfcraft 2540000 o un sistema reversible como el DeWalt Flip Drive te ahorrará la mitad del tiempo y garantizará profundidades idénticas en cada unión.",
+      "Cuando buscas acabados de ebanistería con tapones de madera vista al ras, asegúrate de elegir brocas de espiga o Forstner con corte periférico afilado y un juego de sacabocados emparejado (8 mm o 10 mm). Verifica siempre que el vástago sea compatible con tu taladro —el hexagonal de 1/4\" evita que la broca patine en el portabrocas— y mantén los filos limpios de resina."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar una broca avellanadora de metal para avellanar madera?",
+      "answer": "Sí, un avellanador cónico HSS de 90° corta madera sin problema, aunque en maderas blandas como el pino tiende a dejar más rebaba que uno específico de carburo o de un solo filo para madera. Úsalo a unas 1,200–1,500 RPM con avance suave y sin presionar de golpe al final del recorrido."
+    },
+    {
+      "question": "¿Qué diámetro de tapón necesito para un tornillo de 4 mm?",
+      "answer": "Para un tirafondo estándar de 4.0 mm, cuya cabeza suele medir entre 7.5 y 8.0 mm de diámetro, el tamaño ideal de caja y tapón es de 8 mm si buscas discreción o de 10 mm si quieres margen cómodo para la arandela de la cabeza sin rozar las paredes al atornillar."
+    },
+    {
+      "question": "¿Es mejor usar masilla para madera o tapones cilíndricos para ocultar tornillos?",
+      "answer": "Si vas a pintar la pieza con laca o esmalte opaco, la masilla de dos componentes o acrílica sobre avellanado cónico es más rápida y queda perfecta. Si vas a barnizar, aceitar o teñir dejando la madera vista, la masilla siempre cambia de tono y delata el agujero; ahí los tapones de la misma madera ofrecen un acabado muy superior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletines-brocas-puntas-completos",
+    "mejores-brocas-madera-carpinteria",
+    "mejores-coronas-perforadoras-bimetalicas-diamante",
+    "mejores-brocas-dewalt-extreme-toughcase"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": 268,
+  "slug": "como-quitar-oxido-mandril-brocas-antiguas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-detectores-accesorios",
+  "title": "Cómo Recuperar Brocas y Portabrocas Oxidados sin Dañar el Filo",
+  "metaDescription": "Guía paso a paso: cómo recuperar brocas y portabrocas oxidados sin dañar el filo. Broca exacta, diámetro, RPM, modo de percusión, errores a evitar y.",
+  "primaryKeyword": "como quitar oxido brocas y portabrocas",
+  "secondaryKeywords": [
+    "wd-40 specialist",
+    "drill doctor 500x",
+    "accesorios taladro",
+    "perforacion precisa"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como quitar oxido brocas y portabrocas con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "WD-40 Specialist",
+    "Drill Doctor 500X"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Brocas HSS, cobalto, madera, widia y mandriles/portabrocas de acero",
+    "recommendedBit": "Mantenimiento con desoxidante penetrante, cepillo de latón y afilador mecánico",
+    "rpmAndMode": "Limpieza manual en reposo o giro suave a 150-300 RPM con paño; nunca esmeril agresivo",
+    "chuckOrShank": "Portabrocas automáticos (sin llave), con llave dentada y cabezales SDS-Plus",
+    "plugMatch": "No aplica; mantenimiento preventivo para conservar diámetros exactos de perforación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1539,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar el óxido de brocas y portabrocas sin arruinar el temple ni las aristas de corte, aplica un aflojatodo penetrante o desoxidante neutro, frota con lana de acero fina (0000) o cepillo de latón, y evita sumergir los mandriles en ácidos fuertes como vinagre o salfumán que corroen los muelles internos.",
+  "comparisonTable": {
+    "caption": "Métodos de desoxidación según el tipo de herramienta y nivel de corrosión",
+    "headers": [
+      "Componente",
+      "Método seguro recomendado",
+      "Qué evitar",
+      "Tiempo de acción"
+    ],
+    "rows": [
+      [
+        "Brocas HSS / Cobalto (óxido superficial)",
+        "WD-40 Specialist + lana de acero 0000 o estropajo verde",
+        "Cepillo de alambre de acero duro sobre el filo",
+        "10 – 15 minutos"
+      ],
+      [
+        "Brocas de widia / SDS-Plus oxidadas",
+        "Cepillo de latón + baño breve en desoxidante pH neutro",
+        "Ácido muriático o golpes para soltar costra",
+        "15 – 30 minutos"
+      ],
+      [
+        "Portabrocas automático (mordazas trabadas)",
+        "Spray penetrante en las 3 garras + apertura/cierre repetido",
+        "Sumergir en vinagre (ataca los rodamientos)",
+        "20 – 40 minutos"
+      ],
+      [
+        "Brocas antiguas con filo mellado",
+        "Afilador guiado (Drill Doctor 500X) tras limpiar el óxido",
+        "Amoladora angular a mano alzada (destempla el acero)",
+        "2 minutos por broca"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD-40 Specialist Penetrante de Acción Rápida (400 ml)",
+      "badge": "Mejor para Desbloquear Mandriles",
+      "bestFor": "Soltar mordazas de portabrocas agarrotadas por óxido y limpiar canales helicoidales de brocas antiguas",
+      "shankOrMount": "Spray con cánula de doble acción",
+      "materialScope": "Acero HSS, portabrocas metálicos, rodamientos, vástagos SDS y herramientas de mano",
+      "powerOrSpec": "Baja tensión superficial | Seguro en metales y plásticos del taladro",
+      "priceRange": "9 € – 14 € / $10 – $16",
+      "keySpecs": [
+        "Penetra por capilaridad en roscas internas y guías de las mordazas del portabrocas",
+        "Desplaza la humedad residual evitando que el óxido regrese tras la limpieza",
+        "No ataca juntas tóricas ni carcasas de poliamida del taladro",
+        "Cánula precisa para dirigir el producto dentro del mandril abierto"
+      ],
+      "pros": [
+        "Desatasca portabrocas que llevaban años bloqueados sin necesidad de desmontarlos",
+        "Afloja el óxido superficial sin corroer el acero ni alterar tolerancias",
+        "Sirve como lubricante ligero tras el secado parcial"
+      ],
+      "cons": [
+        "No elimina capas gruesas de óxido rojo por sí solo: requiere frotado mecánico suave",
+        "Hay que desengrasar el vástago de las brocas antes de usarlas para que no patinen"
+      ],
+      "analysis": "A diferencia del WD-40 multiusos clásico, la versión WD-40 Specialist Penetrante está formulada específicamente para romper la unión microscópica del óxido en piezas mecánicas ajustadas, como las tres garras deslizantes de un portabrocas automático o el mecanismo de bolas de un mandril SDS-Plus. Al aplicarlo dentro del portabrocas boca abajo y dejarlo actuar 20 minutos, disuelve el residuo ferruginoso sin dañar los retenes ni secar los muelles internos, algo que sí ocurre cuando la gente sumerge el mandril entero en vinagre o disolventes ácidos.",
+      "queryES": "wd-40 specialist penetrante oxido",
+      "queryUS": "wd-40 specialist penetrant spray"
+    },
+    {
+      "name": "Drill Doctor 500X (Afilador Eléctrico de Brocas 2,5 - 13 mm)",
+      "badge": "Recuperación Profesional de Filo",
+      "bestFor": "Talleres y aficionados con decenas de brocas HSS o cobalto antiguas que perdieron el filo tras oxidarse",
+      "shankOrMount": "Mandril de alineación automática 2.5 a 13 mm (3/32\" a 1/2\")",
+      "materialScope": "Brocas HSS, TiN, óxido negro, cobalto M35/M42 y carburo de mampostería",
+      "powerOrSpec": "Muela diamantada sustituible | Ángulo de punta 118° y 135° (Split Point)",
+      "priceRange": "140 € – 185 € / $130 – $170",
+      "keySpecs": [
+        "Permite afilar ángulos estándar de 118° y puntas autocentrantes de 135°",
+        "Muela de diamante que no quema ni destempla el filo de la broca",
+        "Guía de alineación por levas que iguala exactamente ambos labios de corte",
+        "Recupera brocas oxidadas o partidas en menos de 60 segundos"
+      ],
+      "pros": [
+        "Devuelve un filo simétrico de fábrica imposible de lograr a mano alzada en una piedra",
+        "Evita tirar juegos enteros de brocas buenas de cobalto o HSS de marca",
+        "Capaz de crear afilado Split Point para que la broca no camine sobre metal"
+      ],
+      "cons": [
+        "Inversión solo rentable si acumulas muchas brocas de calidad (desde 4-5 mm)",
+        "No afila brocas de madera de punta brad-point ni brocas de porcelánico multifilo"
+      ],
+      "analysis": "Cuando una broca de acero rápido (HSS) o cobalto ha sufrido corrosión durante años en un trastero, el óxido suele picar microscópicamente la arista de corte. Aunque limpies la superficie y brille como nueva, al intentar perforar acero notarás que chirría, se calienta y no saca viruta. El Drill Doctor 500X soluciona exactamente esa segunda parte del problema: en lugar de intentar afilar a ojo en una esmeriladora de banco —donde casi siempre queda un labio más largo que el otro y la broca hace agujeros ovalados—, su portabrocas indexado talla ambos filos con simetría exacta y ángulo de 118° o 135° sin destemplar el acero.",
+      "queryES": "drill doctor 500x afilador brocas",
+      "queryUS": "drill doctor 500x drill bit sharpener"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-acidos-en-mandriles",
+      "heading": "Por qué nunca debes sumergir un portabrocas en vinagre o salfumán",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los consejos más repetidos en internet es meter las herramientas oxidadas en vinagre blanco o ácido cítrico durante toda la noche. Aunque en una llave fija maciza funciona sin problemas, en un portabrocas (mandril) o en brocas de precisión resulta destructivo.",
+        "Un portabrocas contiene en su interior roscas helicoidales muy ajustadas, rodamientos de bolas o agujas y grasa consistente. El ácido se filtra por las ranuras, ataca la superficie pulida de los rodamientos generando micro-picaduras y disuelve la lubricación de fábrica. Si además olvidas neutralizarlo con bicarbonato y secarlo al completo, el óxido regresará multiplicado en cuestión de días y el mandril quedará agarrotado para siempre."
+      ],
+      "bullets": [
+        "Ácidos fuertes (salfumán/muriático): destruyen el temple superficial del acero rápido.",
+        "Vinagre en mandriles: oxida el interior tras evaporarse si no se desmonta pieza por pieza."
+      ]
+    },
+    {
+      "id": "paso-a-paso-limpiar-brocas-oxidadas",
+      "heading": "Paso a paso para recuperar brocas antiguas sin dañar el filo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar la punta de corte, distingue si el óxido es superficial (mancha anaranjada suave) o corrosión profunda con cráteres. En el primer caso recuperarás la broca al 100% en pocos minutos siguiendo este orden."
+      ],
+      "bullets": [
+        "1. Rocía las brocas con WD-40 Specialist Penetrante o un desoxidante neutro sobre un cartón y deja actuar 15 minutos.",
+        "2. Frota los canales helicoidales en el sentido de la espiral usando lana de acero extrafina (grado 0000) o un cepillo de latón blando. El latón es más blando que el acero HSS, así que arranca el óxido sin rayar el metal ni redondear las aristas.",
+        "3. Pasa un trapo limpio con alcohol isopropílico por el vástago para eliminar restos aceitosos (si el vástago tiene aceite, patinará en el portabrocas).",
+        "4. Revisa la punta con buena luz: si las dos aristas de corte muestran mellas o brillo plano por desgaste, reafilalas a 118° o 135° con un afilador guiado como el Drill Doctor 500X.",
+        "5. Aplica una película microscópica de aceite seco o protector antes de guardarlas en un estuche cerrado."
+      ],
+      "callout": {
+        "label": "Regla de Taller",
+        "text": "Nunca limpies una broca sujetándola con el taladro en marcha a 1,500 RPM y apretando un estropajo con la mano: el estropajo puede engancharse en la hélice y provocarte un corte grave en los dedos."
+      }
+    },
+    {
+      "id": "desbloquear-portabrocas-oxidado",
+      "heading": "Cómo desatascar y limpiar un portabrocas o mandril oxidado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el mandril de un taladro antiguo no abre o las mordazas se quedan pegadas a distinta altura, el problema casi siempre está en la rosca cónica interna que empuja las tres garras.",
+        "Coloca el taladro verticalmente con el portabrocas mirando hacia arriba, abre las mordazas todo lo que permita el giro y aplica spray penetrante directamente entre las guías internas. Deja reposar 20 minutos para que baje por gravedad. Después, gira el collarín en ambos sentidos con golpes secos de muñeca —si es de llave, ayúdate de su llave dentada sin forzar con tubos extensores— hasta liberar el recorrido completo. Finalmente, sopla con aire comprimido y aplica una mínima cantidad de grasa de litio o PTFE en las guías."
+      ]
+    },
+    {
+      "id": "como-evitar-que-vuelvan-a-oxidarse",
+      "heading": "Cómo evitar que brocas y portabrocas vuelvan a oxidarse",
+      "level": 2,
+      "paragraphs": [
+        "El óxido aparece casi siempre por dos motivos: guardar los maletines en garajes o sótanos húmedos con cambios bruscos de temperatura, y taladrar materiales húmedos (como ladrillo recién mojado o refrigerar con agua sobre metal) sin secar la broca al terminar.",
+        "Un truco económico y altamente eficaz consiste en colocar dos o tres bolsitas de gel de sílice (las mismas que vienen en cajas de electrónica o calzado) dentro del estuche de brocas y rociar ligeramente una vez al año el exterior del mandril con un paño humedecido en aceite protector."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo vale la pena recuperar brocas viejas y cuándo desecharlas",
+    "paragraphs": [
+      "No todas las brocas antiguas merecen el esfuerzo de restauración. Si tienes brocas de acero al carbono económicas (las que suelen venir de regalo en maletines genéricos) con picaduras profundas de óxido negro en el filo, el acero ya perdió su integridad y se doblará o partirá en el primer esfuerzo.",
+      "En cambio, las brocas antiguas de HSS rectificado, HSS-Co (cobalto), brocas Forstner de calidad o brocas de pared de carburo alemán/austriaco tienen un acero base excelente. Limpiarlas con método neutro y rectificar su punta las deja rindiendo igual que el primer día por una fracción mínima del costo de reponer el juego."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cepillo de alambre en el taladro o amoladora para quitar el óxido de las brocas?",
+      "answer": "Solo en el vástago y las flautas, y preferiblemente usando un cepillo de latón suave. Si pasas un cepillo de acero trenzado duro a altas revoluciones directamente sobre los labios de corte de la punta, redondearás el filo y la broca dejará de cortar metal."
+    },
+    {
+      "question": "¿Qué hago si el portabrocas tiene óxido por fuera pero gira bien?",
+      "answer": "Frota la carcasa exterior con un estropajo tipo Scotch-Brite o lana de acero fina humedecida en WD-40, limpia con un trapo seco y deja una capa finísima de aceite protector. Evita que entre exceso de aceite en las garras de sujeción para que no resbalen las brocas."
+    },
+    {
+      "question": "¿El afilado de una broca HSS oxidada cambia si es para metal o para madera?",
+      "answer": "Sí. Las brocas de metal estándar llevan un ángulo de punta de 118° o 135° y se pueden reafilar fácilmente con un afilador como el Drill Doctor 500X. Las brocas de madera de tres puntas (brad-point) tienen espuelas laterales muy delicadas que requieren limas finas manuales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-detectores-cables-tuberias-pared",
+    "mejores-guias-soportes-verticales-taladro",
+    "bosch-gms-120-27-detector-pared",
+    "mejores-accesorios-wolfcraft-perforacion"
+  ]
+}

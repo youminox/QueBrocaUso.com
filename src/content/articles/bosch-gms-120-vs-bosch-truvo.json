@@ -1,0 +1,214 @@
+{
+  "id": 279,
+  "slug": "bosch-gms-120-vs-bosch-truvo",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "guias-detectores-accesorios",
+  "title": "Bosch GMS 120-27 vs Bosch Truvo: Qué Detector Comprar",
+  "metaDescription": "Comparativa directa Bosch GMS 120-27 vs Bosch Truvo Gen 2: profundidad de detección, precisión en cables, madera y metal y veredicto claro para comprar en Amazon.",
+  "primaryKeyword": "bosch gms 120 vs bosch truvo",
+  "secondaryKeywords": [
+    "bosch gms 120-27",
+    "bosch truvo gen 2",
+    "accesorios taladro",
+    "perforacion precisa"
+  ],
+  "searchIntentSummary": "Intención comercial de decisión cara a cara: elegir entre los dos modelos de bosch gms 120 vs bosch truvo.",
+  "amazonBrandsModels": [
+    "Bosch GMS 120-27",
+    "Bosch Truvo Gen 2"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Cables bajo tensión, metales férreos/no férreos y subestructuras de madera",
+    "recommendedBit": "Previo a broca widia, SDS-Plus o madera según muro",
+    "rpmAndMode": "Escaneo lento en línea recta antes de perforar",
+    "chuckOrShank": "Accesorio de medición previo a la perforación",
+    "plugMatch": "Seguridad previa para cualquier taco en pared o techo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1444,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Compra el Bosch GMS 120-27 si necesitas detectar subestructuras de madera detrás de pladur, distinguir metales magnéticos de no magnéticos y alcanzar hasta 100-120 mm de profundidad con pantalla LCD. Quédate con el Bosch Truvo Gen 2 si solo buscas un detector básico, económico y de un solo botón para localizar cables eléctricos y tuberías metálicas antes de colgar cuadros o estanterías.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica Bosch GMS 120-27 vs Bosch Truvo Gen 2",
+    "headers": [
+      "Especificación",
+      "Bosch Professional GMS 120-27",
+      "Bosch Home & Garden Truvo (Gen 2)"
+    ],
+    "rows": [
+      [
+        "Gama",
+        "Profesional (Azul) - IP54",
+        "Bricolaje / Doméstica (Verde)"
+      ],
+      [
+        "Detección metal férreo (acero)",
+        "Hasta 100 mm (GMS 120 clásico hasta 120 mm)",
+        "Hasta 70 mm"
+      ],
+      [
+        "Detección metal no férreo (cobre)",
+        "Hasta 120 mm",
+        "Hasta 60 mm"
+      ],
+      [
+        "Detección cables bajo tensión",
+        "Hasta 50 mm",
+        "Hasta 50 mm"
+      ],
+      [
+        "Detección madera (montantes)",
+        "Sí, hasta 30 mm",
+        "No"
+      ],
+      [
+        "Pantalla y marcado",
+        "LCD retroiluminada + anillo LED + orificio de marcado",
+        "Anillo LED semáforo + señal acústica + guías laterales"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GMS 120-27 Detector Digital de Pared",
+      "badge": "Ganador en Precisión y Funciones",
+      "bestFor": "Instaladores, reformas y usuarios que trabajan en pladur, hormigón y ladrillo",
+      "shankOrMount": "Alimentación 2x pilas AA (compatible con batería Bosch BA 3.7V Li-Ion)",
+      "materialScope": "Metales férreos, cobre, cables con tensión y vigas/montantes de madera",
+      "powerOrSpec": "Profundidad máx. 120 mm (cobre) / 100 mm (acero) | Protección IP54",
+      "priceRange": "85 € – 115 € / $95 – $130",
+      "keySpecs": [
+        "Orificio central iluminado para marcar el punto exacto con lápiz",
+        "Distingue entre metal magnético, no magnético, cable vivo y madera",
+        "Carcasa engomada IP54 resistente al polvo de obra y salpicaduras",
+        "Indicador de centro en pantalla LCD para localizar el eje de la tubería o montante"
+      ],
+      "pros": [
+        "Detecta listones y montantes de madera tras pladur (hasta 30 mm)",
+        "El orificio central de marcado agiliza muchísimo el trabajo",
+        "Construcción robusta de gama azul pensada para durar años"
+      ],
+      "cons": [
+        "Cuesta más del doble que el Truvo",
+        "No detecta tuberías de PVC o PEX vacías (ningún detector básico lo hace)"
+      ],
+      "analysis": "El Bosch Professional GMS 120-27 es la evolución directa del mítico GMS 120, adaptado con un cuerpo más resistente (certificación IP54 contra polvo y agua) y una ergonomía mejorada para obra. Su gran diferencia práctica frente a detectores domésticos es la capacidad de leer tres mundos distintos: cables bajo tensión, metales (separando hierro de cobre) y subestructuras de madera detrás de tablaroca o yeso. En pantalla muestra una escala de proximidad y una cruz central que indica cuándo estás justo encima del eje de una viga o tubería, mientras el anillo LED cambia de verde a amarillo o rojo. Además, el hueco central permite meter la punta del lápiz directamente sin apartar el aparato de la pared. Para quien instala muebles pesados, pantallas o hace reformas con frecuencia, la diferencia de precio se amortiza en el primer susto evitado.",
+      "queryES": "Bosch Professional GMS 120-27",
+      "queryUS": "Bosch GMS120-27 wall scanner"
+    },
+    {
+      "name": "Bosch Truvo (2.ª Generación) Detector Digital Doméstico",
+      "badge": "Mejor Opción Económica",
+      "bestFor": "Uso doméstico puntual: colgar cuadros, espejos, cortinas y baldas",
+      "shankOrMount": "Alimentación 3x pilas AAA",
+      "materialScope": "Cables eléctricos bajo tensión y objetos metálicos (acero y cobre)",
+      "powerOrSpec": "Profundidad máx. 70 mm (acero) / 60 mm (cobre) / 50 mm (cables)",
+      "priceRange": "32 € – 45 € / $38 – $52",
+      "keySpecs": [
+        "Funcionamiento de un solo botón con autocalibración continua",
+        "Anillo LED tipo semáforo (verde, amarillo, rojo) y pitido de aviso",
+        "Guías de marcado integradas en la parte superior y laterales",
+        "Peso ligero de unos 150 gramos, cabe en cualquier caja de herramientas"
+      ],
+      "pros": [
+        "Muy fácil de usar sin leer manuales ni cambiar modos",
+        "Precio accesible para cualquier hogar",
+        "Detecta cables vivos hasta 50 mm igual que modelos más caros"
+      ],
+      "cons": [
+        "No detecta madera ni montantes tras pladur",
+        "Sin pantalla LCD para ver el centro exacto del objeto"
+      ],
+      "analysis": "El Bosch Truvo de segunda generación está pensado para el usuario que solo quiere responder una pregunta rápida antes de encender el taladro: ¿puedo perforar aquí sin tocar un cable o una tubería de cobre? Su mayor virtud es la simplicidad absoluta. Tiene un único botón de encendido, se calibra solo al apoyarlo en la pared y te avisa mediante un anillo luminoso verde, amarillo o rojo acompañado de distintos tonos acústicos. En pruebas domésticas sobre tabiques de ladrillo y yeso alcanza 50 mm en cables con corriente y hasta 70 mm en acero, cifras más que suficientes para saber dónde van las rozas eléctricas estándar. Sus dos renuncias claras frente al GMS 120-27 son la ausencia de modo madera y la falta de pantalla LCD, por lo que no te dirá si el objeto detectado es un perfil metálico de pladur o una tubería.",
+      "queryES": "Bosch Truvo segunda generacion",
+      "queryUS": "Bosch Truvo stud cable detector"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-gama-azul-vs-verde",
+      "heading": "Diferencias reales de detección: qué ve el GMS 120-27 que el Truvo ignora",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos detectores comparten la misma profundidad máxima de 50 mm para cables eléctricos bajo tensión, la forma en que interpretan la pared es muy distinta. El Truvo Gen 2 solo distingue entre 'libre', 'metal cercano' o 'cable con tensión', sin darte pistas sobre el ancho del objeto ni su naturaleza exacta.",
+        "El GMS 120-27 añade un tercer modo específico para madera (Drywall/Madera), indispensable si tienes tabiques de pladur con estructura de listones o buscas viguetas bajo un techo de yeso. Además, su pantalla LCD muestra si el metal detectado es magnético (como una varilla de ferralla o perfil de acero) o no magnético (como una tubería de cobre)."
+      ]
+    },
+    {
+      "id": "precision-y-marcado-en-pared",
+      "heading": "Ergonomía, pantalla y precisión al marcar el taladro",
+      "level": 2,
+      "paragraphs": [
+        "Al usar el Bosch Truvo, marcas el borde de la zona de peligro apoyando un lápiz en las muescas laterales del chasis cuando el LED pasa a rojo. Es válido para esquivar un cable, pero menos exacto cuando quieres clavar un tornillo justo en el centro de un montante metálico de 45 mm de ancho.",
+        "El GMS 120-27 incorpora un orificio central iluminado en mitad del sensor. Cuando la barra de señal en la pantalla LCD llega al máximo y aparece la cruz de centrado, introduces el lápiz por ese agujero y marcas exactamente el eje del perfil. Esto reduce errores en instalaciones de muebles pesados o televisores."
+      ]
+    },
+    {
+      "id": "como-evitar-falsos-positivos",
+      "heading": "Cómo usar ambos detectores para evitar falsos positivos",
+      "level": 2,
+      "paragraphs": [
+        "Incluso los mejores detectores de pared fallan si se usan rápido o con electricidad estática acumulada. Mueve siempre el aparato despacio, en línea recta, manteniendo toda la base plana contra la pared sin despegarlo ni girarlo.",
+        "Si pasas el detector por una pared recién pintada o húmeda, la humedad puede disparar alertas falsas de cableado. Para mejorar la lectura en cables eléctricos, enciende las luces y enchufa algún aparato en la habitación: los detectores encuentran mucho mejor los conductores cuando circula corriente real por ellos."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Apoya la mano libre sobre la pared a unos 20-30 cm del detector mientras escaneas. Ese contacto a tierra descarga la estática del yeso o del papel pintado y mejora la precisión de lectura en cables con tensión."
+      }
+    },
+    {
+      "id": "limitaciones-tuberias-pvc",
+      "heading": "Qué no detecta ninguno de los dos modelos",
+      "level": 2,
+      "paragraphs": [
+        "Conviene ser transparente antes de comprar: ni el Bosch GMS 120-27 ni el Bosch Truvo detectan tuberías de plástico (PVC, multicapa sin aluminio o PEX) cuando están vacías o empotradas profundamente tras ladrillo grueso. Para localizar tuberías plásticas se requieren escáneres de radar de ultra banda ancha (UWB) de gama profesional que superan los 500 euros.",
+        "Tampoco detectan cables sin tensión eléctrica si no están blindados con metal, salvo que el modo metal capte el cobre a muy poca profundidad. Por eso, en zonas cercanas a llaves de paso, radiadores o cajas de registro, perfora siempre con cautela y sin forzar."
+      ]
+    },
+    {
+      "id": "veredicto-gms-vs-truvo",
+      "heading": "Veredicto final: cuál merece tu dinero",
+      "level": 2,
+      "paragraphs": [
+        "El Bosch Truvo Gen 2 cumple con nota su papel de seguro anti-accidentes barato para cualquier casa: evita taladrar cables eléctricos y tuberías metálicas sin complicaciones ni ajustes.",
+        "Sin embargo, si haces bricolaje con regularidad, tienes paredes de pladur/tablaroca o quieres saber exactamente qué hay detrás del muro y dónde está el centro de un perfil, el Bosch GMS 120-27 es una herramienta infinitamente más capaz y duradera."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Detalles a comprobar antes de comprar",
+    "paragraphs": [
+      "Fíjate bien en que el modelo profesional sea la versión actual GMS 120-27 (con protección IP54 y puerto para batería Bosch de 3,7V o 2 pilas AA) y no stock antiguo más caro del GMS 120 clásico, aunque ambos ofrecen prestaciones muy cercanas.",
+      "En el caso del Bosch Truvo, comprueba que se trata de la segunda generación (cuerpo más estilizado con el botón único y anillo LED frontal bien visible), que mejora la sensibilidad frente a la primera versión."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Bosch GMS 120-27 detecta tuberías de agua de plástico o multicapa?",
+      "answer": "No detecta tuberías de PVC o plástico puro. Solo puede localizar tuberías multicapa si llevan una lámina interna de aluminio lo bastante gruesa y superficial como para ser leída en modo metal no férreo."
+    },
+    {
+      "question": "¿Detecta el Bosch Truvo los perfiles metálicos del pladur?",
+      "answer": "Sí, en su modo automático detecta perfiles de acero galvanizado como metal (LED amarillo o rojo), aunque al no tener pantalla no te muestra el ancho del perfil ni su centro exacto como hace el GMS 120-27."
+    },
+    {
+      "question": "¿Por qué mi detector pita en toda la pared?",
+      "answer": "Suele ocurrir por humedad residual en el yeso, mallas metálicas de refuerzo bajo el revoque o electricidad estática. Prueba a apoyar la palma de tu otra mano sobre la pared mientras deslizas el detector para descargar la estática."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-detectores-cables-tuberias-pared",
+    "mejores-guias-soportes-verticales-taladro",
+    "bosch-gms-120-27-detector-pared",
+    "mejores-accesorios-wolfcraft-perforacion"
+  ]
+}

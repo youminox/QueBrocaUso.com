@@ -1,0 +1,210 @@
+{
+  "id": 178,
+  "slug": "como-colgar-barras-cortina-estores-techo-pared",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tacos-fijaciones-pared",
+  "title": "Qué Broca y Taco Usar para Barras de Cortina y Estores en Yeso",
+  "metaDescription": "Guía paso a paso: qué broca y taco usar para barras de cortina y estores en yeso. Broca exacta, diámetro, RPM, modo de percusión, errores a evitar y.",
+  "primaryKeyword": "broca y taco para barras de cortina",
+  "secondaryKeywords": [
+    "fischer duopower 6x30",
+    "fischer duoblade",
+    "tacos taquetes tarugos",
+    "tabla broca taco"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso broca y taco para barras de cortina con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Fischer DuoPower 6x30",
+    "Fischer DuoBlade"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Pared o techo de pladur/tablaroca, yeso proyectado, ladrillo hueco y hormigón",
+    "recommendedBit": "Broca widia Ø 6 mm (ladrillo/hormigón) o Ø 6 mm madera/HSS para pladur",
+    "rpmAndMode": "800–1,200 RPM sin percusión en yeso/ladrillo hueco | Con percusión solo en hormigón",
+    "chuckOrShank": "Portabrocas cilíndrico estándar o punta PZ2 (para Fischer DuoBlade autoperforante)",
+    "plugMatch": "Fischer DuoPower 6x30 (soporte mixto) o Fischer DuoBlade (placa yeso)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1442,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colgar barras de cortina y estores en pared o techo, utiliza una broca de 6 mm sin percusión en yeso, pladur o ladrillo hueco y un taco bimaterial Fischer DuoPower 6x30. Si instalas sobre placa de cartón-yeso (tablaroca) hueca con cargas ligeras o medias, el taco autoperforante Fischer DuoBlade se instala directo sin taladro previo.",
+  "comparisonTable": {
+    "caption": "Tabla rápida de broca, taco/taquete y modo de taladro según el tipo de pared o techo",
+    "headers": [
+      "Tipo de soporte",
+      "Broca y diámetro",
+      "Taco / Tarugo ideal",
+      "Modo del taladro y RPM"
+    ],
+    "rows": [
+      [
+        "Pladur / Tablaroca (placa yeso 12.5 mm)",
+        "No requiere broca (o Ø 6 mm guía)",
+        "Fischer DuoBlade o DuoPower 6x30",
+        "Atornillado suave 400 RPM (sin percusión)"
+      ],
+      [
+        "Ladrillo hueco con enlucido de yeso",
+        "Widia/Multimaterial Ø 6 mm",
+        "Fischer DuoPower 6x30 (o 6x50 si hay mucho yeso)",
+        "Rotación pura 800–1,000 RPM (sin percusión)"
+      ],
+      [
+        "Hormigón / Concreto o viga maciza",
+        "Carburo SDS o widia Ø 6 mm",
+        "Fischer DuoPower 6x30",
+        "Con percusión 1,200–1,500 RPM"
+      ],
+      [
+        "Techo de escayola o bovedilla hueca",
+        "Multimaterial Ø 8 mm",
+        "Taco basculante metálico / paraguas",
+        "Rotación pura muy suave 600 RPM"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fischer DuoPower 6x30 Taco Universal Bimaterial (Caja 100 uds)",
+      "badge": "Comodín Universal",
+      "bestFor": "Soportes de barras de cortina en ladrillo hueco, hormigón o pladur cuando no sabes qué hay detrás",
+      "shankOrMount": "Broca Ø 6 mm | Profundidad mínima 40 mm",
+      "materialScope": "Hormigón, ladrillo macizo, ladrillo hueco, bloque, piedra y placa de yeso",
+      "powerOrSpec": "6 x 30 mm | Tornillo recomendado Ø 4.0–5.0 mm x 40 mm",
+      "priceRange": "7 € – 12 € / $9 – $14",
+      "keySpecs": [
+        "Cuerpo bimaterial gris/rojo que expande, pliega o anuda según el hueco",
+        "Aletas antirrotación que impiden que gire dentro del agujero al atornillar",
+        "Borde estrecho que evita que el taco se cuele hacia el fondo de la cámara",
+        "Apto para cargas de 15 kg en pladur hasta 95 kg en hormigón (por punto)"
+      ],
+      "pros": [
+        "Resuelve el problema típico del dintel de ventana donde cambian yeso, ladrillo y hormigón",
+        "Muerde con firmeza sin agrandar el agujero en yeso blando"
+      ],
+      "cons": [
+        "En capa de yeso muy gruesa (>20 mm) conviene pasar al modelo largo 6x50"
+      ],
+      "analysis": "El Fischer DuoPower 6x30 es el taco (o taquete/tarugo) más seguro para colgar barras de cortina sobre ventanas, una zona donde casi nunca sabes si vas a topar con viga de hormigón, ladrillo hueco o cámara de pladur. En pared maciza expande sus dos componentes, mientras que en placa hueca se repliega formando un nudo detrás del cartón-yeso. Su collarín frontal evita que se hunda al empujar el tornillo.",
+      "queryES": "Fischer DuoPower 6x30 caja",
+      "queryUS": "Fischer DuoPower 6x30 wall plugs"
+    },
+    {
+      "name": "Fischer DuoBlade Taco Autoperforante para Pladur (Con Tornillos)",
+      "badge": "Más Rápido en Tablaroca",
+      "bestFor": "Estores ligeros y barras de cortina en paredes de pladur/tablaroca sin perfil metálico detrás",
+      "shankOrMount": "Punta PZ2 directa (sin broca previa)",
+      "materialScope": "Placa de cartón-yeso simple o doble y paneles de fibra de yeso",
+      "powerOrSpec": "Longitud 44 mm | Tornillo Ø 4.0–5.0 mm",
+      "priceRange": "12 € – 18 € / $14 – $20",
+      "keySpecs": [
+        "Punta metálica negra autoperforante que corta el cartón-yeso sin desmigajarlo",
+        "Cuerpo de nailon con rosca helicoidal de gran agarre lateral",
+        "Admisión estándar PZ2 tanto para el taco como para el tornillo incluido",
+        "Instalación limpia sin polvo de yeso por el suelo"
+      ],
+      "pros": [
+        "No necesitas taladro ni broca: se mete con atornillador eléctrico o destornillador",
+        "La punta metálica perfora incluso si encuentras la lámina de cartón dura"
+      ],
+      "cons": [
+        "No sirve para ladrillo ni hormigón; si topas con pared maciza tras el pladur debes cambiar a DuoPower"
+      ],
+      "analysis": "Si tienes claro que la pared es pladur (tablaroca) hueco, el Fischer DuoBlade ahorra la mitad del tiempo de montaje. Su punta metálica central corta el yeso con precisión quirúrgica y el cuerpo de nailon se rosca a ras de pared con una simple punta PZ2. Soporta sin problemas estores enrollables y barras de cortina convencionales siempre que el tornillo sea lo bastante largo para abrir el núcleo.",
+      "queryES": "Fischer DuoBlade taco pladur",
+      "queryUS": "Fischer DuoBlade drywall anchor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identificar-material-sobre-ventana",
+      "heading": "Paso 1: Identifica qué hay encima de tu ventana antes de taladrar",
+      "level": 2,
+      "paragraphs": [
+        "La franja situada justo encima del cajón de la persiana o del marco de la ventana suele ser la más traicionera de la casa. En edificios antiguos puede haber un dintel de hormigón armado duro seguido de dos centímetros de yeso blando; en viviendas modernas es habitual encontrar trasdosado de pladur con cámara de aire o perfil de acero galvanizado.",
+        "Da unos golpes suaves con los nudillos: si suena a tambor hueco, estás ante placa de yeso o escayola; si suena seco y sólido, probablemente haya ladrillo o hormigón. Haz siempre un primer taladro piloto suave sin percusión para sentir qué sale en la punta de la broca."
+      ],
+      "bullets": [
+        "Polvo blanco fino: yeso proyectado o placa de cartón-yeso (tablaroca).",
+        "Polvo rojizo o naranja: ladrillo hueco o macizo cerámico.",
+        "Polvo gris arenoso y gran resistencia: hormigón o viga estructural."
+      ]
+    },
+    {
+      "id": "eleccion-broca-y-taco",
+      "heading": "Paso 2: Broca exacta y taco adecuado para barras de cortina y estores",
+      "level": 2,
+      "paragraphs": [
+        "La medida estándar para el 90% de los soportes de barras de cortina y mecanismos de estor es el diámetro de 6 mm, ya que los agujeros de las pletinas metálicas suelen medir entre 4.5 y 5.5 mm y admiten tornillos de 4.0 o 4.5 mm.",
+        "Utiliza una broca multimaterial o de widia afilada de Ø 6 mm. Si el taco es Fischer DuoPower 6x30, la broca debe ser exactamente de 6 mm (nunca de 6.5 ni de 7 mm) para que las aletas queden apretadas. En techos de escayola o bovedilla muy fina donde las cortinas pesen mucho, cambia a un taco de paraguas o basculante metálico de Ø 8 mm."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si al taladrar en yeso notas que hay 2 cm de capa blanda antes de tocar el ladrillo duro, usa el taco largo Fischer DuoPower 6x50 con tornillo de 60 mm para anclar dentro del ladrillo y no en el yeso."
+      }
+    },
+    {
+      "id": "como-taladrar-sin-romper-yeso",
+      "heading": "Paso 3: Técnica de taladrado (RPM y cuándo quitar la percusión)",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al colgar estores es dejar activado el martillo percutor en paredes de yeso o ladrillo hueco. La percusión revienta la cara interior del tabique y deja un cráter de 10 mm donde el taco de 6 mm bailará sin sujeción.",
+        "Empieza siempre en modo rotación pura (símbolo de broca, sin martillo) a unas 800–1,000 RPM. Solo si la broca se frena por completo y notas polvo gris de hormigón, activa la percusión suavemente. Aspira o sopla el polvo del agujero antes de meter el taco con unos golpes ligeros de martillo."
+      ],
+      "bullets": [
+        "Marca los centros con nivel láser o metro desde el techo, no desde el marco (a menudo está desnivelado).",
+        "Enrolla cinta de carrocero en la broca a 35–40 mm para controlar la profundidad.",
+        "Si topas con chapa metálica tras el pladur, cambia un segundo a broca HSS de metal Ø 4 mm y usa tornillo autotaladrante."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-cortinas",
+      "heading": "Errores típicos que hacen caer las barras de cortina con el tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Una barra de cortina ejerce fuerza de palanca (arranque) hacia afuera cada vez que tiras de la tela, especialmente en los soportes laterales. Usar tacos de plástico barato sin collarín o tornillos demasiado cortos que no llegan a abrir la punta del taco acaba arrancando el yeso en pocos meses.",
+        "Recuerda que la longitud del tornillo debe ser igual a la longitud del taco más el grosor del soporte metálico de la barra más al menos 5 mm extra para que la punta salga y expanda correctamente el extremo del taquete."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido de compra para tu instalación",
+    "paragraphs": [
+      "Si quieres tener solución para cualquier pared o techo de la vivienda sin comprar cuatro cajas distintas, una caja de Fischer DuoPower 6x30 acompañada de un pack de tornillos de 4.5x40 mm y una buena broca multimaterial de 6 mm cubre prácticamente todas las situaciones habituales.",
+      "Para viviendas construidas íntegramente con tabiquería seca de pladur/tablaroca y estores enrollables ligeros, añadir un blíster de Fischer DuoBlade te permitirá completar todo el montaje en minutos sin ensuciar con polvo de yeso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué tamaño de broca necesito para tacos del 6?",
+      "answer": "Necesitas exactamente una broca de 6 mm de diámetro. Usar una broca de 7 mm hará que el taco gire loco al atornillar, y usar una de 5 mm impedirá que entre sin doblarse. Respeta siempre la coincidencia exacta entre diámetro de broca y taco."
+    },
+    {
+      "question": "¿Se pone el taladro con percusión para colgar cortinas en yeso?",
+      "answer": "No. En yeso, pladur, escayola y ladrillo hueco debes taladrar sin percusión (modo rotación pura) entre 800 y 1,000 RPM. La percusión solo se activa si encuentras hormigón armado o piedra muy dura detrás del enlucido."
+    },
+    {
+      "question": "¿Cuántos kilos aguanta una barra de cortina con tacos Fischer DuoPower 6x30?",
+      "answer": "Cada punto de fijación con DuoPower 6x30 soporta alrededor de 15 kg en placa de yeso de 12.5 mm, unos 35–40 kg en ladrillo hueco y hasta 95 kg en hormigón, por lo que una barra con dos o tres soportes aguanta cortinas pesadas con amplio margen."
+    },
+    {
+      "question": "¿Qué hago si al taladrar el agujero en yeso se ha hecho demasiado grande?",
+      "answer": "Si el agujero ha cedido hasta 7 u 8 mm, no intentes rellenarlo con palillos ni papel. Sube a un taco Fischer DuoPower de 8x40 mm (o 8x50 mm) con tornillo de 5 mm, o repara el hueco con masilla epoxi de dos componentes antes de volver a perforar."
+    }
+  ],
+  "relatedSlugs": [
+    "fischer-duopower-tacos-bimaterial",
+    "mejores-tacos-pared-cargas-pesadas",
+    "mejores-tacos-pladur-tablaroca",
+    "mejores-tacos-fischer-guia-completa"
+  ]
+}

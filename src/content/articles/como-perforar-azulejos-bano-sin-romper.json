@@ -1,0 +1,211 @@
+{
+  "id": 41,
+  "slug": "como-perforar-azulejos-bano-sin-romper",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-porcelanato-vidrio",
+  "title": "Cómo Taladrar Azulejos de Baño y Cocina sin Que Resbale la Broca",
+  "metaDescription": "Guía definitiva para taladrar azulejos de baño y cocina sin romper el esmalte ni que resbale la broca: RPM bajas, sin percusión y brocas de punta de flecha.",
+  "primaryKeyword": "como taladrar azulejos bano sin romper",
+  "secondaryKeywords": [
+    "bosch cyl-9 ceramic",
+    "alpen keramik & glass",
+    "perforar porcelanico",
+    "sin percusion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como taladrar azulejos bano sin romper con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch CYL-9 Ceramic",
+    "Alpen Keramik & Glass"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Azulejo cerámico esmaltado, gres pasta roja y porcelánico blando",
+    "recommendedBit": "Broca punta de lanza/flecha de carburo o broca cerámica (CYL-9 Ceramic)",
+    "rpmAndMode": "300–500 RPM en rotación pura (CERO percusión)",
+    "chuckOrShank": "Portabrocas estándar cilíndrico o Hex 1/4\"",
+    "plugMatch": "Taco universal (ej. 6x30 mm) empujado más allá del espesor del azulejo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1375,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para taladrar azulejos de baño sin que resbale la broca ni se raje la baldosa, pega cinta de carrocero sobre el punto de marca, apaga la percusión y usa una broca específica para cerámica (como la Bosch CYL-9 Ceramic o Alpen Keramik) a 300-500 RPM. Una vez atravesado el esmalte y la cerámica, cambia a una broca de pared para perforar el tabique posterior.",
+  "comparisonTable": {
+    "caption": "Broca, velocidad y refrigeración según el tipo de baldosa en baño o cocina",
+    "headers": [
+      "Tipo de revestimiento",
+      "Broca recomendada",
+      "RPM y modo",
+      "Refrigeración"
+    ],
+    "rows": [
+      [
+        "Azulejo cerámico estándar (pasta blanca/roja)",
+        "Punta de flecha carburo (Bosch CYL-9 / Alpen)",
+        "400-500 RPM sin percutor",
+        "En seco (pausas cortas si calienta)"
+      ],
+      [
+        "Gres porcelánico duro (PEI 4-5)",
+        "Corona de diamante con cera o refrigeración",
+        "400-600 RPM sin percutor",
+        "Agua obligatoria o cera interna"
+      ],
+      [
+        "Junta de cemento entre azulejos",
+        "Broca multimaterial o widia sin percutor",
+        "600-800 RPM sin percutor",
+        "En seco (cuidado de no rozar bordes)"
+      ],
+      [
+        "Tabique detrás del azulejo (ladrillo/hormigón)",
+        "Cambiar a broca multimaterial o pared",
+        "800-1,000 RPM (percutor solo en hormigón)",
+        "En seco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch CYL-9 Ceramic",
+      "badge": "Estándar en Azulejo de Baño",
+      "bestFor": "Perforar azulejos de baño y cocina de dureza baja-media sin agua",
+      "shankOrMount": "Cilíndrico",
+      "materialScope": "Azulejo cerámico esmaltado, gres blando, vidrio no templado",
+      "powerOrSpec": "Punta centradora de carburo sin percusión",
+      "priceRange": "12 € – 22 € / $14 – $24 (set 5 piezas 4 a 10 mm)",
+      "keySpecs": [
+        "Diseño de dos aristas de carburo rectificadas con precisión",
+        "Punta de centrado aguda para evitar patinazos iniciales",
+        "Trabajo en seco sin necesidad de agua en azulejo tradicional",
+        "Apta para taladros con cable o batería en modo rotación"
+      ],
+      "pros": [
+        "Excelente precisión de arranque sobre esmaltes brillantes",
+        "Económica y muy fácil de encontrar en juegos de 5-6-8-10 mm",
+        "No astilla el borde exterior del esmalte"
+      ],
+      "cons": [
+        "Se quema rápido si intentas usarla en gres porcelánico muy duro",
+        "No sirve para continuar taladrando el ladrillo u hormigón del fondo"
+      ],
+      "analysis": "La Bosch CYL-9 Ceramic es la herramienta clásica para colocar accesorios de baño, mamparas y toalleros sobre azulejo convencional. Su punta afilada rompe la capa vitrificada superficial sin necesitar plantillas complejas, siempre que respetes el límite de revoluciones bajas. Es fundamental entender su límite: cuando notes que la broca ya ha pasado los 8-10 mm de la baldosa y toca el cemento cola o ladrillo, debes cambiarla por una broca de pared para no quemar su filo.",
+      "queryES": "Bosch CYL-9 Ceramic juego brocas azulejos",
+      "queryUS": "Bosch CYL-9 Ceramic tile drill bit set"
+    },
+    {
+      "name": "Alpen Keramik & Glass",
+      "badge": "Máxima Precisión Austríaca",
+      "bestFor": "Azulejos duros, gres y cerámica delicada con mínimo riesgo de fisura",
+      "shankOrMount": "Cilíndrico con punta de lanza de carburo de tungsteno",
+      "materialScope": "Cerámica hasta dureza Mohs 8, azulejo esmaltado, espejos y vidrio",
+      "powerOrSpec": "Punta de lanza con rectificado diamante y ángulo optimizado",
+      "priceRange": "10 € – 20 € / $12 – $22 (estuche o unidad)",
+      "keySpecs": [
+        "Cabezal en punta de lanza de carburo de tungsteno de alta tenacidad",
+        "Fabricación austríaca con tolerancia mínima de excentricidad",
+        "Corte suave por raspado controlado sin vibraciones",
+        "Compatible con refrigeración por agua o trementina en vidrio"
+      ],
+      "pros": [
+        "Permite iniciar el taladro con control milimétrico sin desvío",
+        "Soporta azulejos esmaltados más duros que las brocas de flecha genéricas",
+        "Acabado de agujero limpio sin microdesconchados"
+      ],
+      "cons": [
+        "Requiere trabajar a velocidades muy bajas (300-400 RPM)",
+        "Tampoco sustituye a una broca diamantada en porcelánico extrafuerte"
+      ],
+      "analysis": "Frente a las puntas de flecha económicas que vibran al girar porque vienen mal centradas, las brocas Alpen Keramik & Glass destacan por su rectificado concéntrico. En azulejos de cocina con esmalte grueso o baldosas rectificadas, esa ausencia de cabeceo evita que la punta golpee los bordes del orificio y genere grietas en estrella desde el centro del taladro.",
+      "queryES": "Alpen Keramik Glass broca azulejos",
+      "queryUS": "Alpen Keramik Glass tile drill bit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-resbala-y-se-raja-el-azulejo",
+      "heading": "Por qué resbala la broca y qué provoca que la baldosa se raje",
+      "level": 2,
+      "paragraphs": [
+        "La superficie de un azulejo está cubierta por una capa de esmalte vítreo extremadamente lisa y dura. Si apoyas directamente la punta de una broca normal y aprietas el gatillo a altas revoluciones, la punta patina sobre el cristal dejando un arañazo irreversible de varios centímetros.",
+        "La rotura o fisura completa de la pieza ocurre por dos motivos: activar el modo percutor del taladro (un solo golpe basta para partir un azulejo hueco por detrás debido a una mala aplicación de cemento cola) o generar demasiado calor por fricción girando a más de 1,000 RPM sin pausas."
+      ],
+      "bullets": [
+        "El esmalte vitrificado repele las puntas romas a altas RPM.",
+        "Las bolsas de aire detrás de la baldosa hacen que ceda si recibe golpes.",
+        "El sobrecalentamiento dilata el esmalte y lo agrieta desde el borde del agujero."
+      ],
+      "callout": {
+        "label": "Truco de Instalador Profesional",
+        "text": "Antes de empezar, pega dos tiras cruzadas de cinta de carrocero (cinta de pintor) sobre la marca. La textura rugosa de la cinta atrapa la punta de la broca durante los primeros segundos para que no patine ni un milímetro."
+      }
+    },
+    {
+      "id": "paso-a-paso-taladrar-azulejo-bano",
+      "heading": "Paso a paso para perforar azulejos sin astillar el esmalte",
+      "level": 2,
+      "paragraphs": [
+        "Una vez pegada la cinta de carrocero y marcada la cruz con rotulador fino, verifica que el taladro esté en modo rotación pura (icono de broca, nunca icono de martillo) y selecciona la marcha lenta (velocidad 1). Si es una pieza de porcelánico muy duro, usa una broca de diamante en lugar de punta de flecha e inclínala unos 45 grados al iniciar el contacto para tallar una pequeña muesca antes de poner el taladro recto.",
+        "Con brocas de punta de flecha como la Bosch CYL-9 Ceramic o Alpen Keramik, apoya la punta perpendicularmente a 90 grados, inicia a unas 300-400 RPM con presión suave y deja que la broca vaya raspando el esmalte como polvo blanco fino. Cuando sientas que la resistencia cambia bruscamente al pasar la baldosa (unos 7-10 mm), detente, cambia a una broca multimaterial del mismo diámetro y termina de perforar el tabique interior."
+      ],
+      "bullets": [
+        "Paso 1: Pega cinta de carrocero sobre el azulejo y marca el centro exacto.",
+        "Paso 2: Comprueba que la percusión está desactivada y pon velocidad lenta (300-500 RPM).",
+        "Paso 3: Perfora solo el espesor del azulejo con la broca cerámica.",
+        "Paso 4: Cambia a broca multimaterial o de pared para hacer el fondo del taco."
+      ]
+    },
+    {
+      "id": "diferencia-azulejo-ceramico-vs-porcelanico",
+      "heading": "Cómo distinguir un azulejo normal de un gres porcelánico duro",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno en reformas modernas es intentar taladrar gres porcelánico con una broca de carburo barata para azulejo blando. Si tras 20 segundos girando a baja velocidad ves que la broca no profundiza ni suelta polvo blanco, sino que solo saca chispas o brilla el punto de contacto, estás ante porcelánico de alta densidad.",
+        "En ese caso, detente de inmediato o quemarás la punta de carburo. Deberás pasar a una broca de diamante (de corona hueca con cera refrigerante o punta diamantada húmeda) diseñada específicamente para porcelánico."
+      ]
+    },
+    {
+      "id": "colocacion-correcta-del-taco-en-azulejo",
+      "heading": "Cómo colocar el taco para no partir la baldosa al apretar el tornillo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos azulejos no se rompen al taladrar, sino al meter el tornillo. Si la cabeza de expansión del taco queda justo a la altura de la cerámica, al atornillar ejercerá una fuerza radial enorme hacia afuera y rajarán la baldosa.",
+        "Asegúrate de usar un taco sin reborde o empuja el taco con un punzón o tornillo sin apretar unos 10 mm hacia adentro hasta que supere por completo el espesor del azulejo y quede alojado dentro del ladrillo o tabique."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué broca tener en casa según el revestimiento de tu baño",
+    "paragraphs": [
+      "Para pisos con azulejo cerámico tradicional, un juego económico de brocas de carburo en punta de flecha (medidas 5, 6 y 8 mm) cubre el 95 % de las instalaciones de toalleros, portarrollos y espejos.",
+      "Si tu baño es de obra nueva con baldosas rectificadas de gran formato, lo más probable es que sea porcelánico. Invierte directamente en una o dos coronas de diamante Hex 1/4\" de 6 mm y 8 mm con cera interna: evitarás frustraciones y piezas rotas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor taladrar en el centro del azulejo o en la junta entre dos baldosas?",
+      "answer": "Si el diseño lo permite, taladrar en la junta evita atravesar el esmalte duro, pero tiene un riesgo: si la junta es muy estrecha (1,5 o 2 mm), una broca de 6 u 8 mm morderá los bordes de ambas baldosas y puede astillarlas. En juntas estrechas es preferible taladrar en el centro del azulejo."
+    },
+    {
+      "question": "¿Sirve la cinta aislante en lugar de la cinta de carrocero?",
+      "answer": "La cinta aislante de PVC es lisa y resbaladiza, por lo que no frena bien la punta de la broca. Usa siempre cinta de carrocero (papel crepado) o esparadrapo de tela, cuya superficie rugosa sujeta la punta en el arranque."
+    },
+    {
+      "question": "¿Puedo usar agua con un pulverizador si la broca se calienta?",
+      "answer": "Sí, pulverizar un poco de agua cada 10 segundos sobre la punta ayuda mucho a disipar calor y alarga la vida de la broca cerámica. Eso sí, si usas taladro con cable conectado a 230V, extrema la precaución o trabaja preferiblemente con un taladro a batería."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-porcelanato",
+    "bosch-expert-hex-9-hardceramic",
+    "mejores-brocas-vidrio-espejos",
+    "mejores-brocas-alpen-catalogo"
+  ]
+}

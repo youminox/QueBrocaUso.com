@@ -1,0 +1,217 @@
+{
+  "id": 108,
+  "slug": "que-hacer-si-perforas-tuberia-agua-o-cable-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-detectores-accesorios",
+  "title": "Qué Hacer al Instante si Perforas una Tubería de Agua o un Cable",
+  "metaDescription": "Guía paso a paso: qué hacer al instante si perforas una tubería de agua o un cable eléctrico. Primeros auxilios, reparación, detección y errores a evitar.",
+  "primaryKeyword": "que hacer si perforas tuberia o cable",
+  "secondaryKeywords": [
+    "bosch gms 120-27",
+    "bosch d-tect 120",
+    "accesorios taladro",
+    "perforacion precisa"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso que hacer si perforas tuberia o cable con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch GMS 120-27",
+    "Bosch D-tect 120"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Paredes de ladrillo, pladur/tablaroca, hormigón y tabiques húmedos",
+    "recommendedBit": "Prevención: detector mural calibrado + tope de profundidad en broca de 5–8 mm",
+    "rpmAndMode": "Velocidad baja (400–600 RPM) al atravesar revestimientos antes de tocar instalaciones",
+    "chuckOrShank": "Detección previa hasta 50–120 mm de profundidad según material",
+    "plugMatch": "Retirar taco si hubo contacto y sanear zona antes de volver a fijar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1610,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si perforas una tubería de agua, suelta el taladro sin tocar el chorro si hay enchufes cerca, cierra de inmediato la llave de paso general y abre un grifo bajo para vaciar la presión. Si tocas un cable eléctrico, no toques la broca ni el portabrocas, desconecta el interruptor general (ICP) en el cuadro eléctrico y pica alrededor para empalmar o sustituir el tramo en caja de registro.",
+  "comparisonTable": {
+    "caption": "Protocolo de emergencia inmediata y solución técnica según la instalación dañada",
+    "headers": [
+      "Instalación perforada",
+      "Señal de alerta al taladrar",
+      "Acción en los primeros 10 seg.",
+      "Reparación definitiva"
+    ],
+    "rows": [
+      [
+        "Tubería de agua (cobre, PEX, multicapa)",
+        "Resistencia elástica o metálica seguida de humedad o chorro",
+        "Cerrar llave de paso general y abrir grifo más bajo",
+        "Picar 15x15 cm y montar manguito reparador o prensado"
+      ],
+      [
+        "Cable eléctrico bajo tensión",
+        "Chispazo, salto del diferencial o magnetotérmico",
+        "No tocar la broca; bajar interruptor general del cuadro",
+        "Picar acceso y sustituir cable desde registro o caja estanca"
+      ],
+      [
+        "Tubería de PVC (desagüe / bajante)",
+        "Viruta plástica gris/blanca y pérdida repentina de resistencia",
+        "No usar ese desagüe (lavabo, WC, ducha) hasta sellar",
+        "Descubrir tramo y colocar teja/manguito de reparación PVC"
+      ],
+      [
+        "Tubería de gas (cobre / acero)",
+        "Olor característico o siseo de presión",
+        "Apagar todo, no accionar interruptores, ventilar y cerrar llave",
+        "Avisar de inmediato a instalador autorizado o distribuidora"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GMS 120-27",
+      "badge": "Mejor detector calidad-precio",
+      "bestFor": "Detectar cables con tensión, tuberías metálicas y perfiles antes de taladrar",
+      "shankOrMount": "Escáner mural electrónico (2 pilas AA o batería Li-Ion 3.7V)",
+      "materialScope": "Metales férricos (100 mm), cobre (120 mm), cables con tensión (50 mm), madera (30 mm)",
+      "powerOrSpec": "Autocalibración continua · Anillo LED tricolor · IP54",
+      "priceRange": "95 € – 125 € / $105 – $135",
+      "keySpecs": [
+        "Localiza metales no férricos (cobre) hasta 120 mm y hierro hasta 100 mm",
+        "Detecta cables eléctricos bajo tensión hasta 50 mm de profundidad",
+        "Anillo luminoso LED verde/amarillo/rojo con orificio central de marcado",
+        "Protección IP54 contra polvo y salpicaduras en obra"
+      ],
+      "pros": [
+        "Muy sencillo de interpretar gracias al código de colores y señal acústica",
+        "No requiere calibración manual en la mayoría de tabiques",
+        "Incluye orificio central para marcar justo donde no hay peligro"
+      ],
+      "cons": [
+        "No detecta tuberías de plástico PEX o PVC vacías",
+        "La humedad alta en paredes recién pintadas puede dar falsos positivos"
+      ],
+      "analysis": "El Bosch GMS 120-27 (evolución del clásico GMS 120) es la herramienta preventiva más rentable para cualquier instalador o usuario de bricolaje. Su lectura por anillo LED indica de forma intuitiva si el paso está libre o si hay un metal o cable con corriente debajo del yeso. Aunque por tecnología inductiva/capacitiva no ve tuberías plásticas puras, detecta con precisión cobre, hierro, perfiles de pladur y cableado activo.",
+      "queryES": "Bosch GMS 120-27 detector pared",
+      "queryUS": "Bosch GMS 120 wall scanner"
+    },
+    {
+      "name": "Bosch Professional D-tect 120",
+      "badge": "Tecnología radar para tuberías de plástico",
+      "bestFor": "Localizar tuberías de agua PEX, multicapa y PVC llenas de agua en reformas exigentes",
+      "shankOrMount": "Escáner radar de banda ultraancha (12V o 4 pilas AA)",
+      "materialScope": "Tuberías plásticas con agua, cables con/sin tensión, metales y madera hasta 120 mm",
+      "powerOrSpec": "Sensor radar UWB · Medición puntual sin deslizar",
+      "priceRange": "240 € – 310 € / $260 – $330",
+      "keySpecs": [
+        "Detecta tuberías de plástico llenas de agua (PEX, multicapa, PVC)",
+        "Tecnología de medición puntual: funciona apoyando sin necesidad de arrastrar",
+        "Tres modos seleccionables: Tabique seco, Hormigón y Universal",
+        "Alarma acústica y visual clara en pantalla"
+      ],
+      "pros": [
+        "Capaz de detectar tuberías no metálicas donde fallan los detectores básicos",
+        "Excelente precisión en hormigón armado y suelos radiantes",
+        "Interfaz muy directa sin configuraciones complejas"
+      ],
+      "cons": [
+        "Precio elevado para uso doméstico esporádico",
+        "Si una tubería de PVC está completamente seca y vacía cuesta más distinguirla"
+      ],
+      "analysis": "En viviendas modernas donde casi toda la fontanería se instala en multicapa o PEX, un detector magnético convencional no basta. El Bosch D-tect 120 utiliza tecnología radar para localizar conducciones de plástico llenas de agua hasta 12 cm de profundidad, además de cables y ferralla. Es una inversión seria que se amortiza con solo evitar una rotura de suelo radiante o bajante.",
+      "queryES": "Bosch D-tect 120 detector radar",
+      "queryUS": "Bosch D-tect 120 wall scanner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-hacer-si-perforas-tuberia-agua",
+      "heading": "1. Protocolo Inmediato si Perforas una Tubería de Agua",
+      "level": 2,
+      "paragraphs": [
+        "En el segundo en que notas agua rezumando por la broca o sale un chorro a presión, mantén la calma y no intentes tapar el agujero metiendo un taco o silicona: la presión de red (entre 3 y 5 bares) expulsará cualquier parche provisional en minutos o filtrará agua hacia el interior del tabique causando humedades ocultas.",
+        "Si el taladro es de cable y el agua moja la pared cerca de mecanismos eléctricos, suelta la herramienta sin pisar el charco y baja primero el diferencial del cuadro eléctrico. Acto seguido, corre a cerrar la llave de paso general de la vivienda (suele estar en la entrada, cocina o galería) y abre el grifo más bajo de la casa —por ejemplo, el de la bañera o bidé— para aliviar la presión residual de la columna."
+      ],
+      "bullets": [
+        "Si dejaste la broca clavada, NO la saques hasta tener cerrada la llave de paso: actúa como tapón parcial.",
+        "Coloca toallas o cubos pegados a la pared para desviar el goteo fuera de rodapiés y tarima."
+      ]
+    },
+    {
+      "id": "como-reparar-tuberia-perforada",
+      "heading": "2. Cómo Descubrir y Reparar el Pinchazo en Cobre, Multicapa o PVC",
+      "level": 2,
+      "paragraphs": [
+        "Una vez vacía la tubería, no queda más remedio que picar con cuidado un registro de unos 15x15 cm alrededor del orificio usando un cincel manual y martillo suave para no dañar más el tubo. Limpia bien el perímetro del tubo afectado hasta dejar vista la zona sana.",
+        "En tubería de cobre de 15 o 18 mm, la reparación más rápida sin soldar es cortar justo por el agujero e intercalar un manguito deslizante de latón de compresión o un racor rápido tipo Tectite. En multicapa o PEX se corta el tramo dañado y se inserta un manguito de unión prensado o a rosca. Si perforaste una bajante de PVC, existen tejas de reparación de PVC que se pegan sobre el orificio con adhesivo específico tras lijar y limpiar con disolvente."
+      ]
+    },
+    {
+      "id": "que-hacer-si-tocas-cable-electrico",
+      "heading": "3. Protocolo Inmediato si Perforas un Cable Eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "Si al taladrar salta el interruptor diferencial o magnetotérmico, o escuchas un chasquido seco dentro de la pared, suelta el taladro sin tocar el portabrocas ni la broca metálica (aunque los taladros modernos tienen doble aislamiento, la broca puede quedar haciendo puente con una fase activa). Ve al cuadro eléctrico y baja el Interruptor General (IGA) antes de revisar nada.",
+        "Comprueba con un buscapolos sin contacto o multímetro que no haya tensión en la zona. Pica cuidadosamente el yeso alrededor del taladro para ver el alcance del daño: nunca tapes el agujero con masilla si el aislamiento del cable está rasgado, porque a medio plazo provocará derivaciones, cortocircuitos o riesgo de incendio dentro del tabique."
+      ],
+      "callout": {
+        "label": "Normativa y Seguridad",
+        "text": "Un cable cortado o pelado dentro de una pared nunca se repara con cinta aislante enterrada bajo yeso. Si no puedes sustituir el hilo completo desde la caja de registro más cercana usando una guía pasacables, deberás empotrar una caja de derivación accesible en ese punto."
+      }
+    },
+    {
+      "id": "senales-previas-antes-de-romper",
+      "heading": "4. Señales que Avisa el Taladro Antes de Perforar una Conducción",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los accidentes ocurren porque apretamos el gatillo a fondo con el percutor activado atravesando el yeso en menos de un segundo. Si perforas en velocidad lenta los primeros 30 mm, la broca te avisará al instante si cambia de material.",
+        "Si notas que la broca deja de avanzar y patina con un ruido agudo metálico, probablemente estés tocando un tubo de acero, cobre o el protector metálico de un canal eléctrico. Si sale polvo plástico blanco o gris enrollado en la hélice, acabas de rozar un tubo corrugado eléctrico o una tubería de PVC/PEX. Detente en seco antes de seguir empujando."
+      ]
+    },
+    {
+      "id": "como-prevenir-roturas-en-el-futuro",
+      "heading": "5. Cómo Prevenir Accidentes en Futuros Taladros",
+      "level": 2,
+      "paragraphs": [
+        "Memoriza las zonas de paso reglamentarias: los cables eléctricos suelen discurrir en vertical u horizontal a 15–30 cm del techo, del suelo o de esquinas, y alineados verticalmente sobre enchufes e interruptores. En baños y cocinas, evita taladrar justo en la vertical de grifos, llaves de escuadra y termos.",
+        "Utiliza siempre un tope de profundidad en la broca (o cinta aislante marcando los 35–40 mm del taco) para no entrar 70 mm sin necesidad, y pasa un detector mural como el Bosch GMS 120-27 o el D-tect 120 antes de marcar los puntos definitivos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué Tener en Casa para Reaccionar y Prevenir",
+    "paragraphs": [
+      "Además de un detector mural fiable acorde al tipo de tuberías de tu vivienda, conviene tener localizado dónde está la llave de paso general (y verificar cada año que gira sin atascarse) y saber qué magnetotérmico controla cada zona en el cuadro eléctrico.",
+      "Para pequeñas reparaciones de emergencia en tubería rígida de cobre o multicapa mientras llega el fontanero, un manguito reparador de compresión del diámetro común en tu casa (15 mm o 16 mm) y un rollo de cinta vulcanizada autosoldable pueden sacarte de un apuro serio en fin de semana."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo arreglar un agujero pequeño en una tubería de cobre con masilla epoxi?",
+      "answer": "La masilla epoxi solo sirve como parche de emergencia temporal con la tubería seca y sin presión durante unas horas. A medio plazo, las dilataciones térmicas del agua caliente y fría acaban despegando la masilla y provocando una fuga oculta dentro del tabique."
+    },
+    {
+      "question": "¿Qué pasa si perforé el tubo corrugado pero el cable interior parece intacto?",
+      "answer": "Si has abierto una pequeña ventana para comprobarlo con luz y el aislamiento plástico de los cables internos no tiene ni un rasguño ni cobre a la vista, puedes sellar el tubo corrugado con cinta aislante de calidad o un trozo de tubo abierto y cerrar con yeso."
+    },
+    {
+      "question": "¿Cubre el seguro del hogar la rotura accidental de una tubería al taladrar?",
+      "answer": "La mayoría de pólizas multirriesgo de hogar cubren los daños por agua ocasionados a terceros y la reparación de la tubería dañada si tienes incluida la cobertura de daños por agua y búsqueda/reparación de fugas. Documenta el incidente con fotos antes de cerrar la pared."
+    },
+    {
+      "question": "¿Por qué mi detector pita en toda la pared de pladur o ladrillo húmedo?",
+      "answer": "Los detectores inductivos y capacitivos básicos se ven afectados por la humedad residual de paredes recién enlucidas, la conductividad de mallas metálicas de refuerzo o el aluminio de algunos aislantes térmicos. Apoya la otra mano libre en la pared para descargar electricidad estática y pasa el escáner lentamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-detectores-cables-tuberias-pared",
+    "mejores-guias-soportes-verticales-taladro",
+    "bosch-gms-120-27-detector-pared",
+    "mejores-accesorios-wolfcraft-perforacion"
+  ]
+}

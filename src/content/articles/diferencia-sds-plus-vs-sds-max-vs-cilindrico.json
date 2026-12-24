@@ -1,0 +1,207 @@
+{
+  "id": 53,
+  "slug": "diferencia-sds-plus-vs-sds-max-vs-cilindrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rotomartillos-impacto",
+  "title": "SDS-Plus vs SDS-Max vs Vástago Cilíndrico: Medidas y Compatibilidad",
+  "metaDescription": "Guía técnica de vástagos de broca: SDS-Plus (10 mm), SDS-Max (18 mm) y cilíndrico/hexagonal. Medidas exactas, compatibilidad, adaptadores y usos en obra.",
+  "primaryKeyword": "diferencia sds plus vs sds max",
+  "secondaryKeywords": [
+    "bosch expert sds-plus-7x",
+    "bosch expert sds-max-8x",
+    "martillo perforador sds",
+    "julios impacto"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso diferencia sds plus vs sds max con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch Expert SDS-Plus-7X",
+    "Bosch Expert SDS-Max-8X"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Madera/ladrillo (Cilíndrico) vs hormigón Ø 4–28 mm (SDS-Plus) vs Ø 12–52 mm (SDS-Max)",
+    "recommendedBit": "Brocas HSS/Widia cilíndricas vs SDS-Plus 4 filos vs SDS-Max 4 filos",
+    "rpmAndMode": "Rotación / Percusión ligera vs 2–3,5 Julios vs 5–20+ Julios",
+    "chuckOrShank": "Cilíndrico 1–13 mm vs SDS-Plus 10 mm vs SDS-Max 18 mm",
+    "plugMatch": "Tacos Ø 5–10 mm (Cilíndrico/SDS-Plus) / Anclajes pesados Ø 12–24 mm (SDS-Max)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1353,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El vástago cilíndrico liso se sujeta por fricción en portabrocas de 10–13 mm para taladros convencionales. El SDS-Plus mide 10 mm de diámetro con cuatro ranuras y trabaja en martillos ligeros de 1,7 a 4 julios (brocas de 4 a 28 mm). El SDS-Max mide 18 mm, tiene cinco ranuras y es exclusivo de martillos pesados de demolición y perforación de 5 a 25 julios.",
+  "comparisonTable": {
+    "caption": "Tabla comparativa de medidas, ranuras y aplicaciones por tipo de vástago",
+    "headers": [
+      "Sistema de vástago",
+      "Diámetro del vástago",
+      "Ranuras y sujeción",
+      "Rango de broca y máquina"
+    ],
+    "rows": [
+      [
+        "Cilíndrico liso",
+        "1 mm – 13 mm (variable)",
+        "Sin ranuras (apriete por mordazas)",
+        "Taladro / Percutor; brocas Ø 1–13 mm (madera, metal, ladrillo)"
+      ],
+      [
+        "Hexagonal 1/4\"",
+        "6,35 mm (1/4\")",
+        "Muesca trasera de bola",
+        "Atornillador de impacto y taladro; puntas y brocas rápidas"
+      ],
+      [
+        "SDS-Plus",
+        "10 mm fijos",
+        "4 ranuras (2 abiertas + 2 cerradas)",
+        "Rotomartillo 2–5 kg (1,7–4 J); brocas hormigón Ø 4–28 mm"
+      ],
+      [
+        "SDS-Max",
+        "18 mm fijos",
+        "5 ranuras (3 abiertas + 2 cerradas)",
+        "Martillo combinado 5–12 kg (5–20 J); brocas Ø 12–52 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Expert SDS-Plus-7X (Brocas de Carburo Integral 4 Filos)",
+      "badge": "Referencia en Hormigón Armado",
+      "bestFor": "Perforaciones rápidas de 5 a 20 mm en hormigón armado sin atascos al tocar varilla",
+      "shankOrMount": "SDS-Plus (10 mm, 4 ranuras)",
+      "materialScope": "Hormigón armado, hormigón estructural, piedra natural y ladrillo macizo",
+      "powerOrSpec": "Cabeza maciza de carburo de tungsteno de 4 aristas",
+      "priceRange": "18 € – 38 € (set) / $22 – $45",
+      "keySpecs": [
+        "Vástago SDS-Plus de 10 mm compatible con todos los martillos ligeros",
+        "Punta de carburo sólido de 4 filos que no se traba en ferralla",
+        "Canales de evacuación profundos para evitar recalentamiento",
+        "Certificación PGM para tolerancias exactas de taco/anclaje"
+      ],
+      "pros": [
+        "Perfora varillas de acero corrugado sin romper las aristas laterales",
+        "Agujeros perfectamente circulares para tacos metálicos y químicos",
+        "Dura hasta 3 veces más que una broca SDS-Plus estándar de 2 filos"
+      ],
+      "cons": [
+        "Precio superior por unidad frente a brocas básicas de 2 filos",
+        "No sirve para portabrocas cilíndrico de taladro percutor normal"
+      ],
+      "analysis": "La serie Bosch Expert SDS-Plus-7X demuestra la ventaja real del anclaje SDS-Plus frente al cilíndrico cuando se combina con una geometría moderna de cuatro filos. En lugar de una simple plaquita soldada en la punta, toda la cabeza es una pieza única de carburo de tungsteno diseñada para soportar impactos de 2 a 4 julios. Si alguna vez has topado con una varilla de hierro dentro de un pilar usando una broca normal de 2 filos, sabes que el taladro da un latigazo peligroso; la 7X corta o desvía progresivamente la ferralla manteniendo el diámetro exacto del taco.",
+      "queryES": "Bosch Expert SDS-Plus-7X set brocas",
+      "queryUS": "Bosch SDS-Plus Bulldog Tough 4-cutter"
+    },
+    {
+      "name": "Bosch Expert SDS-Max-8X (Brocas Pesadas de Carburo)",
+      "badge": "Uso Estructural y Obra Pesada",
+      "bestFor": "Pasamuros gruesos, anclajes químicos de gran diámetro y cimentaciones",
+      "shankOrMount": "SDS-Max (18 mm, 5 ranuras)",
+      "materialScope": "Hormigón armado pesado, granito y mampostería gruesa",
+      "powerOrSpec": "Cabeza soldada por difusión de 4 filos para martillos de 5 a 20+ Julios",
+      "priceRange": "25 € – 85 € (unidad) / $29 – $95",
+      "keySpecs": [
+        "Vástago SDS-Max de 18 mm preparado para energía extrema",
+        "Disponible en diámetros de 12 mm a 52 mm y largos de hasta 1.320 mm",
+        "Resistencia térmica extrema bajo trabajo continuo de demolición/taladrado",
+        "Evacuación rápida de viruta gruesa de hormigón"
+      ],
+      "pros": [
+        "Transmite más de 10 julios sin deformar la cola de la broca",
+        "Atraviesa muros de hormigón de 40–60 cm en minutos",
+        "No se parte ante encuentros severos con armaduras de obra"
+      ],
+      "cons": [
+        "Incompatible con martillos SDS-Plus domésticos",
+        "Requiere martillos pesados (5 a 11 kg) de alto coste"
+      ],
+      "analysis": "Las brocas Bosch Expert SDS-Max-8X están concebidas para un entorno completamente distinto al bricolaje doméstico: pasamuros de fontanería o climatización, varillas roscadas de M16–M24 con taco químico y obra civil. Su vástago de 18 mm soporta torsiones y golpes que partirían al instante un vástago SDS-Plus de 10 mm.",
+      "queryES": "Bosch Expert SDS-Max-8X broca",
+      "queryUS": "Bosch SDS-Max 4-cutter carbide bit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-sds-y-como-sujeta",
+      "heading": "Qué significa SDS y por qué no usa mordazas de apriete",
+      "level": 2,
+      "paragraphs": [
+        "Las siglas SDS proceden originalmente del alemán 'Steck – Dreh – Sitzt' (inserta, gira y fija) y posteriormente de 'Special Direct System', patentado por Bosch en 1975. A diferencia de un portabrocas tradicional de tres mordazas que aprieta un vástago cilíndrico liso por pura fricción, el sistema SDS encaja la broca mediante bolas de acero que entran en unas ranuras fresadas en el metal.",
+        "Este diseño cumple dos funciones vitales: primero, las ranuras cerradas impiden que la broca salga disparada; segundo, las ranuras abiertas permiten que la broca se desplace unos milímetros hacia delante y atrás dentro del cabezal. Así, el pistón neumático golpea directamente la cola de la broca sin perder energía moviendo todo el portabrocas."
+      ],
+      "bullets": [
+        "Para colocar una broca SDS basta empujarla hasta oír el clic (con un poco de grasa en el vástago).",
+        "Para sacarla solo hay que tirar hacia atrás del collarín del martillo.",
+        "Nunca olvides aplicar grasa para brocas SDS en la cola antes de insertarla para proteger los retenes."
+      ]
+    },
+    {
+      "id": "diferencias-fisicas-sds-plus-vs-sds-max",
+      "heading": "Diferencias exactas entre SDS-Plus y SDS-Max",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista pueden parecer iguales, pero es imposible confundirlos si miras sus dimensiones y ranuras. El vástago SDS-Plus mide siempre 10 mm de grosor y tiene 4 ranuras (dos pasantes abiertas en los laterales y dos hendiduras cerradas para el bloqueo). Es el estándar universal en rotomartillos de 2 a 4 kg.",
+        "El vástago SDS-Max mide exactamente 18 mm de diámetro —casi el doble de sección— y cuenta con 5 ranuras (tres guías abiertas para transmitir un par brutal y dos cerradas para retención). Está reservado a martillos combinados y demoledores de 5 a 12 kg que entregan desde 5 hasta más de 20 julios."
+      ],
+      "callout": {
+        "label": "Regla de Compatibilidad",
+        "text": "Una broca SDS-Plus NO entra en un martillo SDS-Max de forma directa (bailaría dentro), y una broca SDS-Max NO cabe físicamente en un martillo SDS-Plus."
+      }
+    },
+    {
+      "id": "cuando-usar-vastago-cilindrico-y-hexagonal",
+      "heading": "Dónde encajan el vástago cilíndrico y el hexagonal de 1/4\"",
+      "level": 2,
+      "paragraphs": [
+        "El vástago cilíndrico liso sigue siendo el rey para madera, metales, plásticos y percusión ligera en ladrillo con taladros convencionales. Su ventaja es la concentricidad absoluta: no tiene juego longitudinal ni lateral, lo que permite taladrar acero con una broca de 2 mm sin que se parta.",
+        "Por su parte, el vástago hexagonal de 1/4\" (6,35 mm) es el estándar de los atornilladores de impacto y portapuntas rápidos. Permite cambiar entre punta PH2, broca avellanadora o vaso hexagonal en un segundo, y evita que la broca resbale dentro del mandril bajo alto par de torsión."
+      ]
+    },
+    {
+      "id": "adaptadores-entre-sistemas-que-es-seguro",
+      "heading": "Adaptadores entre SDS-Max, SDS-Plus y cilíndrico: qué conviene y qué no",
+      "level": 2,
+      "paragraphs": [
+        "Existen adaptadores en el mercado para casi cualquier cruce, pero no todos son seguros ni eficientes:",
+        "1) Adaptador de SDS-Max a SDS-Plus: sirve para usar puntualmente brocas finas SDS-Plus (por ejemplo de 8 o 10 mm) en un martillo pesado SDS-Max. Úsalo con mucho tacto porque los 8–12 julios de un martillo Max pueden doblar o partir una broca fina de 6 mm.",
+        "2) Adaptador de SDS-Plus a portabrocas cilíndrico: práctico únicamente para taladrar madera o metal en modo rotación pura (sin martillo). Si activas el golpeo neumático sobre un portabrocas de mordazas adaptado, lo destrozarás rápido.",
+        "3) Adaptador de portabrocas cilíndrico a SDS-Plus: NO existe funcionalmente ni tendría sentido, porque un taladro normal no tiene pistón neumático."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué sistema elegir antes de comprar brocas o máquina",
+    "paragraphs": [
+      "Para el 95% de reformas domésticas, instalaciones eléctricas, fontanería, colocación de muebles, toldos y anclajes de hasta 20 mm en hormigón, el estándar correcto es SDS-Plus (con brocas de 4 filos para hormigón armado) combinado con un taladro de batería para brocas cilíndricas de madera y metal.",
+      "Solo necesitarás saltar al ecosistema SDS-Max si vas a abrir pasamuros de gran diámetro (32 a 50 mm) para tuberías y aire acondicionado en muros de hormigón gruesos, o si vas a picar soleras y derribar tabiques con cincel de forma intensiva."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una broca SDS-Plus en un taladro percutor normal de 13 mm?",
+      "answer": "Técnicamente las mordazas del portabrocas pueden cerrar sobre las aristas del vástago de 10 mm, pero es una mala práctica: al tener ranuras, la broca queda descentrada, cabecea al girar y no aprovechas el sistema SDS. Compra brocas de widia con vástago cilíndrico para taladros normales."
+    },
+    {
+      "question": "¿Qué diferencia hay entre SDS-Plus y el antiguo SDS-Top?",
+      "answer": "SDS-Top fue un formato intermedio de 14 mm creado por Bosch para martillos de 4 a 5 kg, pero quedó prácticamente descatalogado hace años. Hoy el mercado se divide limpiamente entre SDS-Plus (10 mm) y SDS-Max (18 mm)."
+    },
+    {
+      "question": "¿Por qué hay que engrasar el vástago de las brocas SDS-Plus y SDS-Max?",
+      "answer": "Una pequeña gota de grasa específica en las ranuras del vástago reduce el desgaste metálico entre las bolas de sujeción y la broca, facilita que el polvo abrasivo no gripe el retén de goma del martillo y alarga la vida útil del portaherramientas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rotomartillos-sds-plus",
+    "mejores-atornilladores-impacto",
+    "bosch-professional-gbh-2-26-f",
+    "makita-hr2470-martillo-ligero"
+  ]
+}

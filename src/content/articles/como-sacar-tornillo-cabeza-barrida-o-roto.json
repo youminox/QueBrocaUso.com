@@ -1,0 +1,211 @@
+{
+  "id": 64,
+  "slug": "como-sacar-tornillo-cabeza-barrida-o-roto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Cómo Sacar un Tornillo con la Cabeza Barrida, Pasada o Partida",
+  "metaDescription": "Aprende cómo sacar un tornillo con la cabeza barrida, pasada o partida paso a paso. Métodos caseros, brocas extractoras de rosca inversa, RPM ideales y herramientas reales.",
+  "primaryKeyword": "como sacar tornillo cabeza barrida",
+  "secondaryKeywords": [
+    "alden grabit pro",
+    "irwin hanson ex-5",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como sacar tornillo cabeza barrida con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Alden Grabit Pro",
+    "Irwin Hanson EX-5"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Tornillos de hierro, acero inoxidable, latón y madera con cabeza dañada",
+    "recommendedBit": "Extractor cónico de rosca inversa o broca HSS-Co M35 izquierda",
+    "rpmAndMode": "150 – 400 RPM en giro inverso (antihorario), sin percusión",
+    "chuckOrShank": "Portabrocas 10–13 mm o adaptador rápido Hex 1/4\"",
+    "plugMatch": "No aplica (extracción de tornillería dañada)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "9 min de lectura",
+  "wordCount": 1714,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sacar un tornillo con la cabeza barrida, intenta primero aumentar la fricción con una goma elástica plana bajo la punta o corta una ranura recta con una multiherramienta para usar un destornillador plano. Si la cabeza está destruida o partida al ras, perfora el centro a 300 RPM con una broca de cobalto y utiliza un extractor de rosca inversa girando en sentido antihorario.",
+  "comparisonTable": {
+    "caption": "Qué método elegir según el estado de la cabeza del tornillo",
+    "headers": [
+      "Estado del Tornillo",
+      "Método Recomendado",
+      "RPM / Sentido",
+      "Probabilidad de Éxito"
+    ],
+    "rows": [
+      [
+        "Cabeza ligeramente redondeada",
+        "Goma elástica ancha + punta Torx o PZ exacta",
+        "Muy lento / Antihorario",
+        "Media-Alta en madera"
+      ],
+      [
+        "Cabeza accesible pero pasada",
+        "Ranura con Dremel/radial + destornillador plano",
+        "Manual o impacto suave",
+        "Muy Alta"
+      ],
+      [
+        "Cabeza completamente barrida",
+        "Extractor doble punta (Alden Grabit Pro)",
+        "200–400 RPM / Antihorario",
+        "Alta en tornillos medianos"
+      ],
+      [
+        "Espárrago partido al ras",
+        "Broca cobalto izquierda + extractor cónico (Irwin)",
+        "150–300 RPM / Antihorario",
+        "Muy Alta en metal y motor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Alden Grabit Pro",
+      "badge": "Más Rápido Para Cabezas Barridas",
+      "bestFor": "Extraer tornillos de cabeza Phillips, Pozidriv o Allen barrida en madera, muebles, chapa y plástico",
+      "shankOrMount": "Vástago hexagonal rápido Hex 1/4\"",
+      "materialScope": "Tornillos y pernos de M4 a M12 (acero, latón, inoxidable)",
+      "powerOrSpec": "Acero M2 HSS templado | Puntas dobles (bruñidor + extractor)",
+      "priceRange": "18 € – 26 € / $16 – $24",
+      "keySpecs": [
+        "Juego de 4 piezas de doble punta (nº 1, 2, 3 y 4)",
+        "Un extremo rebaja el cono de la cabeza y el otro extrae girando al revés",
+        "Fabricado en acero rápido M2 endurecido en EE. UU.",
+        "Compatible con cualquier atornillador de 12V o 18V con Hex 1/4\""
+      ],
+      "pros": [
+        "Acero M2 mucho más duro que los extractores baratos que se parten al primer intento",
+        "No requiere cambiar a brocas separadas: ambas operaciones van en la misma pieza",
+        "Muy efectivo incluso en tornillos de acero inoxidable si se trabaja despacio"
+      ],
+      "cons": [
+        "No sirve si el tornillo está partido por debajo del ras de la superficie y no hay pared donde apoyar",
+        "Si se usa a más de 500 RPM se quema el filo de las estrías extractoras"
+      ],
+      "analysis": "El Alden Grabit Pro es el estándar original frente a las decenas de copias económicas que suelen romperse dentro del tornillo. Su diseño de doble punta resuelve el problema en dos pasos ejecutados siempre en sentido inverso (izquierda): primero usas el extremo cónico bruñidor a unas 300–400 RPM para limpiar y crear un asiento limpio en la cabeza destrozada; después das la vuelta a la pieza en el portabrocas y presionas con fuerza el extremo extractor girando muy despacio en sentido antihorario. Al estar fabricado en acero M2 HSS templado, muerde con seguridad tornillos de carpintería, tirafondos clavados en madera dura y pernos pequeños de electrodomésticos sin deshacerse.",
+      "queryES": "Alden Grabit Pro extractor tornillos",
+      "queryUS": "Alden Grabit Pro broken bolt extractor"
+    },
+    {
+      "name": "Irwin Hanson EX-5",
+      "badge": "Mejor Para Espárragos Partidos",
+      "bestFor": "Pernos y espárragos partidos al ras en bloques metálicos, bisagras, bicicletas o mecánica",
+      "shankOrMount": "Cuadradillo para giramachos o llave inglesa (uso manual)",
+      "materialScope": "Pernos y tornillos roscados de M3 a M18 según tamaño de espiral",
+      "powerOrSpec": "5 extractores cónicos en espiral izquierda (#1 a #5) + brocas opcionales",
+      "priceRange": "15 € – 24 € / $14 – $22",
+      "keySpecs": [
+        "Cinco medidas cónicas de rosca inversa (#1 a #5)",
+        "Estrías agresivas en espiral izquierda que se clavan al desenroscar",
+        "Tamaño grabado con láser en cada extractor con la broca recomendada",
+        "Caja metálica o estuche organizador compacto"
+      ],
+      "pros": [
+        "Se acciona a mano con un giramachos, dando control total del par para no partirlo",
+        "Llega mucho más profundo en espárragos partidos que los extractores cortos Hex",
+        "Acero al carbono tratado térmicamente con alta resistencia a la torsión"
+      ],
+      "cons": [
+        "Requiere perforar primero un agujero piloto centrado en el tornillo con una broca de cobalto",
+        "Si el tornillo está soldado por óxido extremo, conviene aplicar aflojatodo antes"
+      ],
+      "analysis": "Cuando un perno se ha partido por el cuello y queda a ras de una pieza metálica, los extractores cortos de atornillador ya no alcanzan ni muerden bien. Ahí es donde entra el juego Irwin Hanson EX-5. Se trata de cinco extractores cónicos tradicionales con espiral en sentido inverso que se utilizan tras perforar un pequeño taladro guía en el núcleo del tornillo roto. La gran ventaja de trabajarlos a mano con un giramachos o una llave fija en lugar de con el taladro es que sientes exactamente cuánta resistencia ofrece el tornillo antes de forzar el extractor. Combínalo con unas brocas de cobalto HSS-Co (mejor si son de corte a izquierdas) y podrás rescatar piezas mecánicas o soportes de pared sin dañar la rosca original.",
+      "queryES": "Irwin Hanson EX-5 extractor tornillos",
+      "queryUS": "Irwin Hanson EX-5 screw extractor set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metodos-sin-herramientas-especiales",
+      "heading": "3 trucos rápidos antes de taladrar el tornillo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de recurrir a brocas o extractores, comprueba si el tornillo todavía permite agarre mecánico. Muchos fallos ocurren simplemente por usar una punta Phillips (PH2) cuando el tornillo era Pozidriv (PZ2) o viceversa; cambiar a la punta exacta junto con un poco de fricción extra resuelve la mitad de los casos.",
+        "Si la cabeza sobresale aunque sea un milímetro por encima de la superficie, sujétala lateralmente con unos alicates de presión (mordaza grip) apretados al máximo y gira poco a poco. Si está embutida en madera o metal, prueba estos recursos:"
+      ],
+      "bullets": [
+        "Banda elástica o estropajo metálico: coloca una goma elástica plana y ancha sobre el hueco barrido, presiona con fuerza el destornillador hacia abajo y gira muy despacio.",
+        "Ranura recta con Dremel o sierra: si hay espacio alrededor de la cabeza, haz un corte recto de lado a lado con un disco fino de corte para convertirla en un tornillo plano y sácalo con un destornillador ancho.",
+        "Punta Torx clavada a golpe: en tornillos Allen redondeados, busca una punta Torx ligeramente mayor, golpéala suavemente con un martillo para que se clave en el hexágono deformado y desenrosca con carraca."
+      ]
+    },
+    {
+      "id": "como-usar-extractor-paso-a-paso",
+      "heading": "Cómo sacar un tornillo roto paso a paso con extractor",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ninguno de los trucos anteriores funciona o la cabeza se ha partido por completo, el método definitivo es perforar el núcleo del tornillo y usar un extractor de rosca inversa. El secreto para que el extractor no se parta dentro (lo cual empeoraría muchísimo la avería) es respetar el centrado y las revoluciones bajas.",
+        "Si el tornillo está clavado en metal y presenta óxido, aplica aceite penetrante aflojatodo (tipo WD-40 Specialist o 3-en-Uno profesional) y déjalo actuar al menos 15 minutos antes de empezar."
+      ],
+      "bullets": [
+        "Paso 1 — Marca el centro exacto: da un golpe firme con un granete o punzón justo en el medio de la cabeza o del espárrago partido para que la broca no patine hacia la rosca.",
+        "Paso 2 — Perfora con broca de cobalto a 300 RPM: usa una broca HSS-Co M35 de diámetro inferior al cuerpo del tornillo (por ejemplo, broca de 3 mm para un tornillo de 6 mm) aplicando una gota de aceite de corte. Si tienes brocas de corte a izquierdas, úsalas en giro antihorario: muchas veces el propio calor y vibración desenroscan el tornillo mientras taladras.",
+        "Paso 3 — Inserta el extractor adecuado: elige el extractor cónico que entre en el agujero sin tocar la rosca exterior y dale un par de golpecitos suaves con el martillo para que asiente.",
+        "Paso 4 — Gira en sentido antihorario con presión axial: con un giramachos (o el taladro a 150–250 RPM en velocidad 1 si usas un Grabit Pro), gira hacia la izquierda manteniendo el eje totalmente recto a 90 grados hasta que el tornillo ceda."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Nunca uses un extractor de tornillos con un atornillador de impacto a golpes. La percusión tangencial parte instantáneamente el acero templado del extractor dentro del agujero, dejando un tapón imposible de taladrar con brocas normales."
+      }
+    },
+    {
+      "id": "errores-que-empeoran-el-problema",
+      "heading": "Errores que debes evitar para no destrozar la pieza",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es acelerar demasiado el taladro al usar un extractor doble o al perforar acero inoxidable. Los tornillos de inoxidable se endurecen por trabajo en frío si los calientas con la broca girando a 1,500 RPM; en segundos la superficie queda cristalizada y ni una broca de cobalto nueva conseguirá entrar.",
+        "El segundo error es elegir un extractor demasiado fino para un tornillo grande y agarrotado. Un extractor nº 1 tiene la punta muy delgada y se retorcerá si intentas sacar con él un perno M8 oxidado. Usa siempre el extractor de mayor diámetro que admita el cuerpo del tornillo sin debilitar sus paredes hasta el punto de expandirlas contra la rosca."
+      ]
+    },
+    {
+      "id": "alternativa-taladrar-cabeza-muebles",
+      "heading": "Qué hacer si solo quieres desmontar una bisagra o pieza",
+      "level": 2,
+      "paragraphs": [
+        "En carpintería o montaje metálico, muchas veces no necesitas recuperar el tornillo por su rosca, sino simplemente liberar una bisagra, una cerradura o una pletina retenida por un tornillo con la cabeza pasada. En ese caso, el camino más rápido es usar una broca HSS-Co del mismo diámetro que el cuello del tornillo (por ejemplo 4 o 5 mm) y taladrar directamente el centro de la cabeza hasta que esta salte por completo.",
+        "Al desaparecer la cabeza, podrás retirar la pieza metálica y quedará al descubierto el vástago roscado sobresaliendo unos milímetros, que luego desenroscarás fácilmente sujetándolo con unos alicates de presión o con el propio portabrocas del taladro apretado directamente sobre el vástago."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit de extracción conviene tener en la caja de herramientas",
+    "paragraphs": [
+      "Si tus reparaciones habituales son en casa (muebles, enchufes, electrodomésticos, tirafondos en madera y pequeños tornillos de chapa), un juego rápido de doble punta como el Alden Grabit Pro resuelve el 90% de las cabezas barridas en menos de dos minutos usando tu atornillador habitual.",
+      "En cambio, si trabajas con coches, motos, bicicletas o maquinaria metálica donde los tornillos se parten al ras dentro de bloques de aluminio o hierro, invierte en un juego de extractores cónicos manuales como el Irwin Hanson EX-5 acompañado de un pequeño estuche de brocas de cobalto M35."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no entra la broca cuando intento perforar el tornillo barrido?",
+      "answer": "La causa más habitual es usar una broca HSS negra laminada básica sobre un tornillo templado o de acero inoxidable, o bien girar demasiado rápido quemando la punta. Usa una broca de cobalto M35 (5% cobalto) o M42, baja a 300–400 RPM, aplica presión firme y añade una gota de aceite de corte."
+    },
+    {
+      "question": "¿Qué hago si se me ha partido el extractor dentro del tornillo?",
+      "answer": "Es la situación más delicada porque el extractor es más duro que una broca HSS. Si sobresale algo, intenta cogerlo con alicates de presión o hacerle una muesca con disco fino de diamante. Si quedó dentro, necesitarás fresas rotativas de carburo de tungsteno en una Dremel para comerlo poco a poco."
+    },
+    {
+      "question": "¿Funcionan los extractores en tornillos de madera muy largos?",
+      "answer": "Funcionan bien si el tornillo no está partido por debajo de la mitad. En madera, si el tirafondo es largo y solo se barrió la cabeza, suele ser más rápido hacer dos cortes con sierra o taladrar la cabeza para liberar la pieza y sacar el resto con una mordaza grip girando despacio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

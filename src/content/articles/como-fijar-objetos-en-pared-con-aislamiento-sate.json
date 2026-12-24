@@ -1,0 +1,227 @@
+{
+  "id": 290,
+  "slug": "como-fijar-objetos-en-pared-con-aislamiento-sate",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tacos-fijaciones-pared",
+  "title": "Cómo Taladrar y Colgar Peso en Fachada con Aislamiento SATE",
+  "metaDescription": "Guía paso a paso para taladrar y colgar peso en fachada con aislamiento SATE: tacos espirales vs varillas térmicas, broca, RPM y carga máxima.",
+  "primaryKeyword": "como colgar peso en fachada sate",
+  "secondaryKeywords": [
+    "fischer fid / thermax",
+    "fischer duopower",
+    "tacos taquetes tarugos",
+    "tabla broca taco"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como colgar peso en fachada sate con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Fischer FID / Thermax",
+    "Fischer DuoPower"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Fachada SATE (mortero armado + EPS/XPS/lana mineral + muro portante)",
+    "recommendedBit": "Broca multimaterial / SDS-Plus larga (solo para cargas pesadas al muro)",
+    "rpmAndMode": "SIN percusión en el aislante; percusión suave solo al llegar al ladrillo/hormigón",
+    "chuckOrShank": "Portabrocas estándar o SDS-Plus para brocas de 200–300 mm",
+    "plugMatch": "Fischer FID 50/90 (cargas ligeras) o Fischer Thermax 8/10/12 (cargas pesadas)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "10 min de lectura",
+  "wordCount": 1910,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colgar objetos en una fachada con aislamiento SATE sin romper el revestimiento ni crear puentes térmicos, debes elegir la fijación según el peso: usa tacos espirales para aislante (como Fischer FID 50 o FID 90) para cargas ligeras de hasta 5–15 kg directamente en el poliestireno, y varillas con cono térmico (como Fischer Thermax) ancladas al muro portante interior para toldos, faroles pesados o aparatos de aire.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de fijaciones para fachada SATE según peso, espesor de aislamiento y broca",
+    "headers": [
+      "Tipo de objeto y peso",
+      "Fijación recomendada",
+      "Broca y diámetro",
+      "Modo de taladro y sellado"
+    ],
+    "rows": [
+      [
+        "Ligeros (1 – 5 kg): buzón, placas, cámaras ligeras, focos LED",
+        "Fischer FID 50 (espiral directo al aislante)",
+        "No requiere (autorroscante) o broca 6 mm solo en revoco duro",
+        "Atornillado directo sin percusión; sellar borde con polímero MS"
+      ],
+      [
+        "Medios (5 – 15 kg): lámparas medianas, bajantes ligeras, cajas estancas",
+        "Fischer FID 90 o FID II Plus",
+        "Broca de madera/multimaterial 6–8 mm solo para romper malla",
+        "Rotación pura (600 RPM); nunca percusión; sellado perimetral"
+      ],
+      [
+        "Pesados (20 – 80 kg): faroles forja, pérgolas ligeras, barandillas",
+        "Fischer Thermax 8 o 10 (con taco DuoPower/UX o químico al muro)",
+        "Broca larga multimaterial/SDS 10–14 mm + fresa de cono",
+        "Sin percusión en SATE; percusión al tocar muro; sellar con silicona neutra"
+      ],
+      [
+        "Muy pesados (>80 kg): toldos brazo extensible, compresor A/C",
+        "Fischer Thermax 12 o 16 + taco químico FIS V Plus + tamiz",
+        "Broca SDS-Plus 16–20 mm de 300–400 mm de largo",
+        "Mínima percusión en ladrillo hueco; respetar curado de resina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fischer FID 90 (Tacos Espirales para Paneles Aislantes SATE)",
+      "badge": "Estándar para Cargas Ligeras",
+      "bestFor": "Fijar buzones, números de casa, apliques LED, sensores y cámaras en EPS o XPS",
+      "shankOrMount": "Huella Torx TX40 para atornillar directo en el aislante",
+      "materialScope": "Poliestireno expandido (EPS), poliestireno extruido (XPS) y paneles SATE revocados",
+      "powerOrSpec": "Nylon reforzado con fibra de vidrio, longitud 90 mm, carga aprox. 5–15 kg",
+      "priceRange": "14 € – 24 € / $16 – $28 (caja de 25 o 50 uds.)",
+      "keySpecs": [
+        "Rosca espiral de paso ancho que comprime el aislante sin deshacerlo",
+        "Punta fresadora que perfora el revoco y la malla de fibra sin taladro previo en capas finas",
+        "Admite tornillos de 4,5 mm a 6 mm de diámetro",
+        "Evita cualquier puente térmico al no llegar al muro estructural"
+      ],
+      "pros": [
+        "Instalación en menos de 30 segundos con un simple atornillador",
+        "Cero perforación del muro interior y cero puentes térmicos",
+        "El cuello estanco facilita el sellado posterior contra agua de lluvia"
+      ],
+      "cons": [
+        "No sirve para objetos sometidos a viento fuerte o tirones (toldos, persianas)",
+        "En SATE de lana de roca blanda pierde bastante capacidad de agarre frente al EPS/XPS"
+      ],
+      "analysis": "El Fischer FID 90 es la solución limpia y profesional cuando necesitas colgar elementos de poco peso en una fachada revestida con SATE y no quieres atravesar diez centímetros de aislamiento hasta el ladrillo. Su cuerpo de nylon con fibra de vidrio incorpora una rosca helicoidal muy ancha que se talla su propio alojamiento dentro del poliestireno expandido o extruido. La gran ventaja del FID 90 frente al FID 50 más corto es su profundidad de anclaje: al penetrar 90 mm en el panel, reparte el esfuerzo de palanca en una superficie mayor, evitando que el mortero superficial de 4 o 5 mm se agriete bajo el peso de un aplique o una cámara de vigilancia. Recuerda aplicar siempre un cordón de masilla de poliuretano o polímero MS en el cuello antes de apretar el tornillo final.",
+      "queryES": "Fischer FID 90 tacos SATE aislante",
+      "queryUS": "Fischer FID 90 insulation anchor"
+    },
+    {
+      "name": "Fischer Thermax 8/10 (Sistema de Fijación Distanciada sin Puente Térmico)",
+      "badge": "Obligatorio para Peso Real",
+      "bestFor": "Anclar cargas medias y pesadas atravesando el SATE hasta el muro portante",
+      "shankOrMount": "Varilla roscada acero inoxidable + cono antifrío de nylon reforzado",
+      "materialScope": "Hormigón, ladrillo macizo, ladrillo hueco (con tamiz) y bloque detrás de SATE",
+      "powerOrSpec": "Salva espesores de aislante de 60 a 200 mm sin aplastar la fachada",
+      "priceRange": "18 € – 32 € / $22 – $38 (blíster 2 uds. o caja profesional)",
+      "keySpecs": [
+        "Cono de poliamida reforzada que corta la transferencia de frío/calor hacia el interior",
+        "La varilla se apoya en el muro interior, evitando que el apretón aplaste el poliestireno",
+        "Compatible con tacos mecánicos Fischer DuoPower / UX o resina química FIS",
+        "Fresa integrada en el cono que avellana el revoco al enroscarse"
+      ],
+      "pros": [
+        "Soporta cargas reales de fachada sin hundir ni agrietar el revestimiento SATE",
+        "Elimina la condensación interna en el muro gracias a la rotura de puente térmico",
+        "Acero inoxidable A4 resistente a la corrosión exterior de por vida"
+      ],
+      "cons": [
+        "Precio por unidad elevado comparado con tacos convencionales",
+        "Requiere brocas largas (250–350 mm) y medición exacta del espesor del aislante"
+      ],
+      "analysis": "El error más caro al colgar un farol pesado, una barandilla o un soporte en fachada SATE es meter un taco largo corriente (como un DuoPower estándar con tornillo largo) y apretar hasta que hace tope. Al apretar, el soporte metálico aplasta el poliestireno blando, rompe la capa de mortero armado y deja una grieta por donde entra agua de lluvia que arruina todo el aislamiento. El Fischer Thermax resuelve este problema de raíz: su varilla metálica ancla en el muro portante mediante un taco de expansión o químico, pero termina en un cono de nylon reforzado que se fresa dentro del aislante y soporta la compresión contra el muro interior. Así, la carga se transmite directamente al ladrillo u hormigón sin deformar un milímetro la piel exterior del SATE ni generar un puente térmico.",
+      "queryES": "Fischer Thermax 10 fijacion SATE",
+      "queryUS": "Fischer Thermax standoff installation system"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-sirve-un-taco-normal-en-sate",
+      "heading": "Por qué un taco tradicional destruye una fachada SATE",
+      "level": 2,
+      "paragraphs": [
+        "Un sistema SATE (Sistema de Aislamiento Térmico por el Exterior) está formado por una capa fina de mortero acrílico o mineral con malla de fibra de vidrio (apenas 4 a 6 mm de grosor) pegada sobre planchas de EPS, XPS o lana mineral de entre 60 y 160 mm de espesor. Detrás de todo eso es donde está el muro portante real de ladrillo u hormigón.",
+        "Si colocas un taco convencional de pared (incluso un excelente Fischer DuoPower) solo en los primeros milímetros del revoco, la carga arrancará el mortero en cuestión de días. Y si metes un tornillo largo hasta el muro sin un casquillo distanciador térmico, al apretar hundirás el aislante como un acordeón, provocando fisuras circulares y filtraciones de humedad."
+      ],
+      "bullets": [
+        "Nunca uses tacos de expansión normales apoyando el peso sobre la capa de mortero exterior.",
+        "Evita varillas roscadas metálicas continuas sin rotura térmica: crean puntos fríos con riesgo de moho en la pared interior de la vivienda."
+      ],
+      "callout": {
+        "label": "Regla de Oro en SATE",
+        "text": "Todo agujero en fachada SATE debe sellarse alrededor del taco o cono con silicona neutra exterior o polímero MS resistente a los rayos UV; si entra agua entre el mortero y el poliestireno, las heladas terminarán abombando la fachada."
+      }
+    },
+    {
+      "id": "como-colgar-cargas-ligeras-paso-a-paso",
+      "heading": "Cómo colgar cargas ligeras (hasta 15 kg) con tacos espirales",
+      "level": 2,
+      "paragraphs": [
+        "Para buzones, placas de numeración, sensores de alarma, cámaras IP ligeras o apliques LED pequeños, no hace falta taladrar hasta el ladrillo. Los tacos espirales específicos para aislante (como el Fischer FID 50 o FID 90) trabajan directamente sobre el espesor del EPS/XPS.",
+        "Si el revoco exterior es duro o tiene doble malla antivandálica, realiza primero un pequeño orificio piloto de 6 mm con broca de madera o multimaterial en rotación pura (sin percusión) para no astillar la pintura."
+      ],
+      "bullets": [
+        "1. Marca el punto y taladra solo los primeros 5–6 mm de mortero con broca de 6 mm sin percusión.",
+        "2. Coloca una punta Torx TX40 en el atornillador a baja velocidad y enrosca el taco FID hasta que la cabeza quede a ras del revoco (sin pasarte de rosca).",
+        "3. Aplica un anillo de polímero MS o silicona neutra en el cuello del taco.",
+        "4. Fija el objeto con un tirafondo inoxidable de 4,5 x 40 mm o 5 x 50 mm."
+      ],
+      "callout": null
+    },
+    {
+      "id": "como-anclar-cargas-pesadas-al-muro-interior",
+      "heading": "Cómo fijar cargas pesadas (>20 kg) atravesando el aislamiento",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el objeto supera los 15–20 kg o está expuesto a viento y palanca (toldos, soportes de aire acondicionado, tendederos abatibles, faroles de hierro), es obligatorio anclar al muro estructural interior mediante sistemas distanciados como Fischer Thermax o barras roscadas con casquillos térmicos.",
+        "El mayor reto técnico está en perforar dos materiales opuestos en un mismo agujero: un aislante blando que se desgarra con percusión y un ladrillo u hormigón que sí exige percusión o broca de widia."
+      ],
+      "bullets": [
+        "1. Mide el espesor del SATE: perfora en rotación pura (600 RPM, SIN percusión) hasta que la punta de la broca choque con el muro duro interior y anota la medida.",
+        "2. Perfora el muro interior: si es hormigón o ladrillo macizo, activa percusión suave; si es ladrillo hueco/termoarcilla, sigue SIN percusión usando broca afilada para evitar reventar los tabiquillos.",
+        "3. Limpia el fondo del taladro con un soplador de mano y cepillo largo; en ladrillo hueco inserta un tamiz perforado y rellena con taco químico (resina viniléster), o inserta el taco largo correspondiente.",
+        "4. Enrosca el conjunto varilla + cono térmico hasta que frese el mortero exterior y quede enrasado. Sella todo el perímetro del cono con sellador elástico."
+      ],
+      "callout": null
+    },
+    {
+      "id": "que-broca-usar-y-errores-a-evitar",
+      "heading": "Qué broca elegir y errores típicos al taladrar SATE",
+      "level": 2,
+      "paragraphs": [
+        "Para travesías largas de 200 a 350 mm, una broca de mampostería estándar corta no llega al muro portante. Necesitarás una broca larga SDS-Plus (si usas rotomartillo) o una broca cilíndrica larga multimaterial de carburo afilado (como Bosch CYL-9 MultiConstruction en medidas largas).",
+        "Evita activar la percusión mientras la broca está atravesando el poliestireno o la lana mineral: la vibración lateral ensanchará el agujero en el aislante, romperá la malla de fibra de vidrio alrededor del cuello y dejará el taco suelto."
+      ],
+      "bullets": [
+        "En SATE con lana de roca (fibra mineral): la fibra tiende a enrollarse en la hélice de la broca; taladra despacio y limpia la broca cada pocos centímetros.",
+        "No uses tacos de golpeo rápido ni tacos metálicos expansivos cerca de esquinas de fachada: pueden reventar el borde del ladrillo oculto."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo calcular el material exacto antes de comprar",
+    "paragraphs": [
+      "Antes de pedir fijaciones en Amazon o ferretería, averigua dos datos de tu vivienda: el espesor aproximado del aislamiento SATE (suele oscilar entre 60 mm en reformas antiguas y 120–160 mm en obra nueva) y el tipo de muro que hay debajo (hormigón armado, ladrillo macizo o bloque hueco). Si no tienes el proyecto de obra, un taladro exploratorio fino con broca de 5 mm en una zona discreta te dará la profundidad exacta al milímetro.",
+      "Para cargas ligeras compra una caja de tacos espirales FID 90 con tornillería inoxidable A2 incluida. Para cargas pesadas, calcula exactamente el largo útil del Thermax sumando el grosor del SATE, la profundidad del taco en el muro (60–80 mm) y el grosor del soporte metálico que vas a colgar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un taco Fischer DuoPower normal en una fachada SATE?",
+      "answer": "No directamente sobre el revoco exterior, porque el revestimiento tiene solo unos 5 mm y se arrancará. El Fischer DuoPower sí se utiliza en SATE cuando va montado en el muro portante interior al fondo de la perforación, combinado con un sistema de varilla y cono distanciador térmico como el Thermax."
+    },
+    {
+      "question": "¿Cuánto peso aguanta un taco espiral Fischer FID en aislante?",
+      "answer": "En poliestireno expandido (EPS) o extruido (XPS) de buena densidad, un taco FID 50 soporta en torno a 5 kg y un FID 90 entre 8 y 15 kg por punto de fijación (dependiendo del espesor del mortero exterior). Si el aislante es lana mineral blanda, la capacidad de carga cae a la mitad y conviene ir al muro interior."
+    },
+    {
+      "question": "¿Se puede colgar un toldo en una fachada con SATE?",
+      "answer": "Sí, pero únicamente anclando al muro portante o al forjado de hormigón interior mediante varillas roscadas de acero inoxidable M10 o M12 con taco químico (resina) y casquillos de rotura térmica (como Fischer Thermax 12 o 16). Nunca intentes fijar un toldo sobre el aislante porque el viento arrancará la fachada."
+    },
+    {
+      "question": "¿Cómo tapo un agujero antiguo en fachada SATE si quito un soporte?",
+      "answer": "Rellena el hueco interior del aislante con espuma de poliuretano de baja expansión (específica para SATE o paneles), recorta el sobrante un par de milímetros por debajo de la línea exterior cuando seque y remata enrasando con masilla acrílica exterior o mortero de reparación pintable."
+    }
+  ],
+  "relatedSlugs": [
+    "fischer-duopower-tacos-bimaterial",
+    "mejores-tacos-pared-cargas-pesadas",
+    "mejores-tacos-pladur-tablaroca",
+    "mejores-tacos-fischer-guia-completa"
+  ]
+}

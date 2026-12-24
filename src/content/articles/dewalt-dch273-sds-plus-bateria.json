@@ -1,0 +1,244 @@
+{
+  "id": 115,
+  "slug": "dewalt-dch273-sds-plus-bateria",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "rotomartillos-impacto",
+  "title": "DeWalt DCH273 18V/20V XR: Análisis del Rotomartillo a Batería",
+  "metaDescription": "Análisis técnico del DeWalt DCH273: especificaciones reales, rendimiento en hormigón, pros, contras y comparativa frente al Bosch GBH 18V-26 F.",
+  "primaryKeyword": "dewalt dch273 rotomartillo",
+  "secondaryKeywords": [
+    "dewalt dch273",
+    "bosch gbh 18v-26 f",
+    "martillo perforador sds",
+    "julios impacto"
+  ],
+  "searchIntentSummary": "Intención comercial específica de modelo: evaluar dewalt dch273 rotomartillo con ficha técnica, pros/contras y alternativas en Amazon.",
+  "amazonBrandsModels": [
+    "DeWalt DCH273",
+    "Bosch GBH 18V-26 F",
+    "Makita DHR243"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón armado, concreto, ladrillo macizo y piedra",
+    "recommendedBit": "Brocas SDS-Plus de 4 aristas de carburo (6 a 24 mm)",
+    "rpmAndMode": "0–1,100 RPM / 0–4,600 IPM · Percusión electroneumática",
+    "chuckOrShank": "Portabrocas SDS-Plus fijo (sin cambio rápido en versión N)",
+    "plugMatch": "Tacos metálicos de expansión, anclajes de golpe y pernos M6–M16"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1842,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DeWalt DCH273 (18V XR / 20V MAX en América) es un martillo perforador SDS-Plus sin escobillas que entrega 2.1 julios de energía de impacto con solo 2.5 kg sin batería. Destaca por su sistema antivibración Perform & Protect (6.6 m/s²) y su rapidez en brocas de 6 a 14 mm sobre hormigón armado.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: DeWalt DCH273 frente a sus rivales directos 18V SDS-Plus",
+    "headers": [
+      "Modelo",
+      "Energía de impacto",
+      "Capacidad máx. hormigón",
+      "Vibración triaxial",
+      "Peso (sin batería)"
+    ],
+    "rows": [
+      [
+        "DeWalt DCH273N",
+        "2.1 J (EPTA)",
+        "24 mm (óptimo 6–14 mm)",
+        "6.6 m/s²",
+        "2.5 kg"
+      ],
+      [
+        "Bosch GBH 18V-26 F",
+        "2.6 J (EPTA)",
+        "26 mm (óptimo 8–16 mm)",
+        "8.9 m/s²",
+        "2.9 kg"
+      ],
+      [
+        "Makita DHR243Z",
+        "2.0 J (EPTA)",
+        "24 mm (óptimo 6–14 mm)",
+        "13.5 m/s²",
+        "2.7 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt DCH273N-XJ (18V XR Brushless SDS-Plus)",
+      "badge": "Modelo Analizado · Mejor Ergonomía",
+      "bestFor": "Instaladores, electricistas y montadores que perforan en altura o en serie entre 6 y 14 mm",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Hormigón armado, ladrillo macizo, bloque de concreto y cincelado ligero en yeso o cerámica",
+      "powerOrSpec": "2.1 J · 0–1,100 RPM · 4,600 IPM · Brushless",
+      "priceRange": "195 € – 245 € (solo cuerpo) / $219 – $269",
+      "keySpecs": [
+        "Energía de impacto de 2.1 julios bajo norma EPTA 05",
+        "Embrague electrónico antirrotación para evitar tirones si la broca muerde ferralla",
+        "Vibración reducida de 6.6 m/s² gracias a la empuñadura flotante",
+        "Compatible con sistema de aspiración integrado D25303DH"
+      ],
+      "pros": [
+        "Relación peso-potencia sobresaliente para trabajar sobre escalera o techo",
+        "Nivel de vibración muy bajo frente a competidores de su misma categoría",
+        "Gran autonomía: supera los 80 taladros de 10x80 mm con batería de 5.0 Ah"
+      ],
+      "cons": [
+        "El portabrocas SDS-Plus no es intercambiable rápido (requiere versión DCH274)",
+        "En brocas de 20–24 mm se queda corto frente a martillos de 2.6–3.0 J"
+      ],
+      "analysis": "El DeWalt DCH273 se ha ganado un sitio fijo en las furgonetas de obra por un motivo muy concreto: ofrece la cadencia de golpeo de un martillo de 24 mm sin castigar las muñecas ni los hombros. Con 4,600 impactos por minuto y 2.1 julios reales, avanza con soltura en hormigón vibrado usando brocas de 6, 8, 10 y 12 mm, que representan el 90% de los anclajes diarios para tacos, bandejas eléctricas o barandillas. Frente al Bosch GBH 18V-26 F, cede medio julio de pegada bruta en diámetros grandes, pero lo compensa pesando 400 gramos menos y recortando la vibración triaxial a 6.6 m/s². Su motor sin escobillas gestiona muy bien el consumo con baterías 18V XR de 5.0 Ah o Powerstack, manteniendo la velocidad constante incluso cuando la carga cae por debajo del 30%. Además, incorpora tres modos reales (rotación simple, rotación con percusión y cincelado ligero) junto a un gatillo progresivo preciso para iniciar el taladro sin que la broca patine. Si necesitas alternar brocas cilíndricas para metal o madera con frecuencia, tendrás que mirar el DCH274 o usar un adaptador SDS-Plus con portabrocas convencional.",
+      "queryES": "DeWalt DCH273N rotomartillo 18V XR",
+      "queryUS": "DEWALT 20V MAX XR Rotary Hammer DCH273B"
+    },
+    {
+      "name": "Bosch Professional GBH 18V-26 F",
+      "badge": "Alternativa Más Potente",
+      "bestFor": "Perforación continua de 12 a 20 mm en hormigón duro y uso frecuente con portabrocas rápido",
+      "shankOrMount": "SDS-Plus + Portabrocas automático intercambiable",
+      "materialScope": "Hormigón armado, piedra natural, mampostería, metal y madera (con cabezal rápido)",
+      "powerOrSpec": "2.6 J · 0–980 RPM · 4,350 IPM · KickBack Control",
+      "priceRange": "240 € – 295 € (solo cuerpo) / $260 – $320",
+      "keySpecs": [
+        "2.6 julios de impacto para brocas gruesas y varilla roscada",
+        "Sistema KickBack Control con sensor giroscópico de parada",
+        "Cabezal intercambiable SDS-Plus / mordaza de 13 mm sin herramientas",
+        "Luz LED de trabajo y freno electrónico EPC para arranque suave"
+      ],
+      "pros": [
+        "Mayor pegada en hormigón antiguo o árido duro de 14–22 mm",
+        "Incluye cambio rápido de portabrocas de serie en la variante F",
+        "Control de contragolpe más refinado al topar con acero de refuerzo"
+      ],
+      "cons": [
+        "Más pesado y cabezón al trabajar con una sola mano en techos",
+        "Precio ligeramente superior al DeWalt en versión solo cuerpo"
+      ],
+      "analysis": "El Bosch GBH 18V-26 F es el rival natural del DeWalt DCH273 cuando el trabajo exige más músculo en diámetros medios-altos. Sus 2.6 julios marcan diferencia a partir de brocas de 14 mm o cuando se instalan anclajes químicos M12–M16 en losas de concreto exigentes. La letra F del nombre indica que incluye el portabrocas rápido intercambiable para pasar de SDS-Plus a broca cilíndrica en segundos, algo que el DCH273 estándar no ofrece. A cambio, exige cargar con casi 3 kg sin batería y transmite algo más de vibración en jornadas largas.",
+      "queryES": "Bosch Professional GBH 18V-26 F",
+      "queryUS": "Bosch GBH18V-26 rotary hammer"
+    },
+    {
+      "name": "Makita DHR243Z (18V LXT Brushless)",
+      "badge": "Alternativa Plataforma LXT",
+      "bestFor": "Usuarios ya invertidos en baterías Makita 18V LXT que buscan portabrocas rápido",
+      "shankOrMount": "SDS-Plus + Portabrocas rápido incluido",
+      "materialScope": "Hormigón, ladrillo, acero (hasta 13 mm) y madera (hasta 27 mm)",
+      "powerOrSpec": "2.0 J · 0–950 RPM · 4,700 IPM · Brushless",
+      "priceRange": "210 € – 260 € (solo cuerpo) / $235 – $285",
+      "keySpecs": [
+        "Diseño en L compacto con motor sin escobillas de alto rendimiento",
+        "Portabrocas intercambiable SDS-Plus y automático de 13 mm",
+        "Compatible con módulo extractor de polvo DX02",
+        "40 posiciones de bloqueo para cincel plano o puntero"
+      ],
+      "pros": [
+        "Muy equilibrado y rápido en brocas pequeñas de 5 a 10 mm",
+        "Incluye cabezal rápido para madera y acero en el paquete estándar",
+        "Amplísima disponibilidad de repuestos y baterías LXT económicas"
+      ],
+      "cons": [
+        "Vibración declarada de 13.5 m/s², claramente superior al DeWalt",
+        "Con sus 2.0 J va más justo en cincelado ligero o brocas de 18–20 mm"
+      ],
+      "analysis": "El Makita DHR243Z comparte formato en L y enfoque con el DCH273, sumando el atractivo del portabrocas rápido de serie para quienes usan el martillo como herramienta única en obra. Su motor brushless responde con agilidad en perforaciones de tacos estándar de 6 y 8 mm. Sin embargo, su sistema antivibración está un paso por detrás del Perform & Protect de DeWalt: en series largas sobre hormigón duro la fatiga en la mano aparece antes.",
+      "queryES": "Makita DHR243Z 18V LXT",
+      "queryUS": "Makita XRH01Z 18V LXT rotary hammer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-ergonomia-construccion",
+      "heading": "Diseño, ergonomía y calidad de construcción en obra",
+      "level": 2,
+      "paragraphs": [
+        "El DeWalt DCH273 adopta una arquitectura en L compacta con el motor brushless dispuesto en vertical, lo que acerca el centro de gravedad a la mano del operario. Con una longitud total de apenas 301 mm y 2.5 kg en vacío (unos 3.1 kg con batería de 5.0 Ah), permite colgarse del arnés o trabajar en pasillos estrechos sin cabecear hacia delante.",
+        "El selector lateral de tres posiciones (taladro sin percusión, taladro con percusión y cincelado) tiene un tacto firme con bloqueo mecánico que evita cambios accidentales con guantes gruesos. En la parte inferior frontal integra un LED blanco bien orientado hacia la punta de la broca, útil en falsos techos o cuartos de contadores sin iluminación."
+      ],
+      "bullets": [
+        "Empuñadura principal desacoplada mediante muelles internos para absorber el retroceso del pistón.",
+        "Gancho retráctil metálico para colgar la máquina en escaleras o cinturón de obra.",
+        "Tope de profundidad metálico graduado incluido en la empuñadura auxiliar de 360°."
+      ]
+    },
+    {
+      "id": "rendimiento-real-hormigon",
+      "heading": "Rendimiento real: velocidad de perforación y autonomía",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un taladro percutor convencional de mordaza, el DCH273 utiliza un mecanismo electroneumático donde un pistón comprime aire para lanzar el percutor contra el culote SDS-Plus. Esto significa que no necesitas empujar con todo tu peso contra la pared: basta con guiar la máquina con presión moderada para que los 2.1 julios rompan el árido.",
+        "En pruebas habituales con broca de 4 aristas de 8 mm sobre hormigón estructural, cada taladro de 60 mm de profundidad se completa en unos 4 a 5 segundos. Al subir a 12 o 14 mm la velocidad sigue siendo muy competitiva; solo a partir de 18–20 mm o al usar coronas de carburo de gran diámetro se nota que su rango óptimo está pensado para anclaje ligero y medio."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Para aprovechar los 2.1 J del DCH273 sin atascos en hormigón armado, utiliza brocas SDS-Plus de 4 filos en lugar de 2 filos. Cuando tocan una varilla de acero, las 4 aristas reparten el impacto y evitan que el embrague salte de golpe."
+      }
+    },
+    {
+      "id": "pros-contras-honestos",
+      "heading": "Lo mejor y lo peor del DeWalt DCH273 frente a sus rivales",
+      "level": 2,
+      "paragraphs": [
+        "Su punto fuerte indiscutible es el confort. La cifra de 6.6 m/s² de vibración triaxial no es solo un dato de catálogo: tras 40 o 50 perforaciones seguidas en techo para fijar tuberías o bandejas, la diferencia frente a martillos de más de 12 m/s² se nota directamente en los dedos y la muñeca.",
+        "En el apartado mejorable, la versión DCH273N lleva portabrocas SDS-Plus fijo. Si necesitas alternar en la misma jornada entre taladrar ladrillo y hacer agujeros limpios en chapa metálica con broca cilíndrica, tendrás que comprar un adaptador (que añade longitud y algo de holgura) o ir directamente al modelo hermano DCH274."
+      ]
+    },
+    {
+      "id": "para-quien-vale-la-pena",
+      "heading": "¿Para quién vale realmente la pena este rotomartillo?",
+      "level": 2,
+      "paragraphs": [
+        "El DCH273 es una compra redonda para electricistas, fontaneros, instaladores de climatización, carpinteros metálicos y usuarios avanzados de bricolaje que ya tengan baterías DeWalt 18V XR o 20V MAX. Cubre con solvencia desde la colocación de tacos de 6 mm en vivienda hasta anclajes mecánicos de 12 mm en garajes o naves.",
+        "No es la herramienta adecuada si tu trabajo diario consiste en demoler tabiques completos, picar soleras de hormigón durante horas o perforar pasamuros constantes de 25 a 32 mm. Para esas tareas conviene dar el salto a un martillo de 3.5 a 5 julios o a un SDS-Max."
+      ]
+    },
+    {
+      "id": "diferencias-versiones-alternativas",
+      "heading": "Versiones disponibles en Amazon y qué batería elegir",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon encontrarás el DCH273 bajo distintas terminaciones: DCH273N (en Europa) o DCH273B (en EE. UU.) corresponden al cuerpo solo en caja de cartón sin baterías ni cargador. La variante DCH273NT añade maletín TSTAK apilable, mientras que los kits P2 incluyen dos baterías de 5.0 Ah y cargador rápido.",
+        "Aunque admite baterías compactas de 2.0 Ah para un par de taladros puntuales, el equilibrio ideal se logra con baterías de 5.0 Ah XR o 5.0 Ah Powerstack. Una batería demasiado pequeña reduce ligeramente la entrega de corriente bajo carga continua y obliga a recargar a mitad de jornada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar el DeWalt DCH273",
+    "paragraphs": [
+      "Antes de decidir entre el DeWalt DCH273 y alternativas como el Bosch GBH 18V-26 F, revisa qué diámetro de broca utilizas con mayor frecuencia. Si el 85% de tus fijaciones son de 6 a 12 mm, priorizar el bajo peso (2.5 kg) y la baja vibración del DeWalt te hará trabajar más rápido y con menos fatiga que cargar con un martillo más pesado.",
+      "Comprueba también si necesitas aspiración de polvo en obra. El DCH273 cuenta con los raíles preparados para acoplar el extractor autónomo DeWalt D25303DH, convirtiendo el conjunto en una estación limpia ideal para trabajar en interiores habitados, oficinas u hospitales sin levantar nube de sílice."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el DeWalt DCH273N y el DCH273B?",
+      "answer": "Son exactamente la misma máquina internamente. La terminación DCH273N corresponde a la denominación comercial en Europa (18V XR) y la DCH273B al mercado americano (20V MAX). En ambos casos se vende solo el cuerpo sin batería ni cargador, y las baterías son compatibles entre sí mediante la misma plataforma de deslizamiento."
+    },
+    {
+      "question": "¿Sirve el DeWalt DCH273 para picar azulejos o hacer rozas?",
+      "answer": "Sí, dispone de modo de rotación bloqueada para cincelado ligero. Es perfecto para levantar azulejos de baño, quitar pegotes de mortero o perfilar pequeñas cajetillas eléctricas en ladrillo hueco. No obstante, al ser un martillo de 2.1 J, no está pensado para demolición pesada ni rozas largas en hormigón armado."
+    },
+    {
+      "question": "¿Qué batería necesito para sacar el máximo partido al DCH273?",
+      "answer": "La batería recomendada es la de 18V/20V de 5.0 Ah (DCB184 o DCBP518 Powerstack). Ofrece suficiente densidad de corriente para mantener los 4,600 IPM constantes y permite realizar entre 75 y 90 perforaciones de 10 mm en hormigón con una sola carga."
+    },
+    {
+      "question": "¿Puedo usar brocas normales de hierro o madera con el DCH273?",
+      "answer": "De serie solo admite brocas con inserción SDS-Plus. Para usar brocas cilíndricas de metal o madera necesitas acoplar un portabrocas adaptador SDS-Plus a mordaza de 13 mm y seleccionar siempre el modo de rotación sin percusión para no dañar la broca ni el adaptador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rotomartillos-sds-plus",
+    "mejores-atornilladores-impacto",
+    "bosch-professional-gbh-2-26-f",
+    "makita-hr2470-martillo-ligero"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": 238,
+  "slug": "como-perforar-tejas-pizarra-sin-romperlas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-hormigon-pared",
+  "title": "Cómo Perforar Tejas de Barro y Pizarra sin Quebrarlas",
+  "metaDescription": "Guía paso a paso: cómo perforar tejas de barro y pizarra sin quebrarlas. Broca exacta, diámetro, RPM, modo de percusión, errores a evitar y fijación segura.",
+  "primaryKeyword": "como perforar tejas y pizarra",
+  "secondaryKeywords": [
+    "bosch expert hex-9 hardceramic",
+    "alpen profi multicut",
+    "broca concreto",
+    "taladrar pared"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como perforar tejas y pizarra con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch Expert HEX-9 HardCeramic",
+    "Alpen Profi Multicut"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Teja cerámica de barro cocido, teja de hormigón y laja de pizarra natural",
+    "recommendedBit": "Broca multimaterial afilada (Alpen Profi Multicut) o carburo HardCeramic",
+    "rpmAndMode": "500–900 RPM · SIEMPRE sin percusión (modo rotación pura)",
+    "chuckOrShank": "Cilíndrico de 3 planos o Hex 1/4\"",
+    "plugMatch": "Tornillo con arandela EPDM estanca sobre rastrel de madera o taco en soporte"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1337,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para perforar tejas de barro cocido o pizarra sin quebrarlas, desactiva por completo la percusión del taladro, utiliza una broca multimaterial con punta de carburo afilada (como Alpen Profi Multicut o Bosch HEX-9 HardCeramic) entre 500 y 800 RPM, apoya la teja firmemente por debajo si está suelta y sella el tornillo con arandela de goma EPDM.",
+  "comparisonTable": {
+    "caption": "Parámetros recomendados según el tipo de cubierta",
+    "headers": [
+      "Material de cubierta",
+      "Broca recomendada",
+      "RPM y modo",
+      "Precaución crítica"
+    ],
+    "rows": [
+      [
+        "Teja árabe o mixta de barro",
+        "Alpen Profi Multicut Ø 5–8 mm",
+        "600–900 RPM · SIN percusión",
+        "Evitar perforar en el valle si hay hueco debajo sin apoyo"
+      ],
+      [
+        "Teja esmaltada o gresificada",
+        "Bosch Expert HEX-9 HardCeramic",
+        "400–700 RPM · SIN percusión",
+        "Cinta de carrocero para que no patine el esmalte"
+      ],
+      [
+        "Pizarra natural laminada",
+        "Alpen Profi Multicut o HSS afilada",
+        "500–800 RPM · SIN percusión",
+        "No apretar al final para no exfoliar las capas inferiores"
+      ],
+      [
+        "Teja de hormigón (cemento)",
+        "CYL-9 / Multicut (paso suave)",
+        "700–1,000 RPM · Sin percusión inicial",
+        "Peso muy ligero; solo percusión suave si es pieza gruesa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Expert HEX-9 HardCeramic",
+      "badge": "Máxima Precisión en Esmalte",
+      "bestFor": "Tejas cerámicas esmaltadas, teja plana vitrificada y pizarra densa",
+      "shankOrMount": "Hexagonal 1/4\" para taladro atornillador",
+      "materialScope": "Cerámica esmaltada, barro cocido duro, pizarra y piedra caliza",
+      "powerOrSpec": "Punta centradora de carburo multiarista",
+      "priceRange": "18 € – 32 € / $20 – $35",
+      "keySpecs": [
+        "Arranque exacto sin patinazos sobre superficies curvas o esmaltadas",
+        "Reduce la presión axial necesaria, evitando flexar tejas apoyadas en falso",
+        "Diseñada para trabajar sin percusión"
+      ],
+      "pros": [
+        "No lasca el esmalte ni la cara superior de la teja",
+        "Excelente control en cubiertas inclinadas usando taladro a batería"
+      ],
+      "cons": [
+        "Algo más lenta que una broca helicoidal en barro cocido muy blando"
+      ],
+      "analysis": "Cuando trabajas sobre una teja curva esmaltada en un tejado inclinado, el mayor riesgo no es solo romperla, sino que la broca resbale por la pendiente y raye la pieza. La punta centradora de la Bosch Expert HEX-9 HardCeramic muerde al instante con muy poca presión de la mano, algo decisivo cuando la teja descansa sobre rastreles y tiene un hueco debajo.",
+      "queryES": "Bosch Expert HEX-9 HardCeramic brocas",
+      "queryUS": "Bosch Expert HEX-9 HardCeramic drill bit"
+    },
+    {
+      "name": "Alpen Profi Multicut",
+      "badge": "Todo Terreno en Tejados",
+      "bestFor": "Perforar teja de barro cocido y atravesar de una vez hasta el rastrel de madera",
+      "shankOrMount": "Cilíndrico (3 planos en diámetros grandes)",
+      "materialScope": "Barro cocido, pizarra, madera, ladrillo, chapa fina y PVC",
+      "powerOrSpec": "Punta de carburo de tungsteno rectificada con filo cortante tipo navaja",
+      "priceRange": "10 € – 22 € / $12 – $25",
+      "keySpecs": [
+        "Corta por cizallamiento limpio sin efecto martillo",
+        "Atraviesa la teja y continúa perforando el rastrel de madera inferior sin cambiar de broca",
+        "Espiral optimizada para evacuar polvo cerámico y viruta de madera"
+      ],
+      "pros": [
+        "Permite hacer el taladro pasante en teja + madera en una sola operación",
+        "Deja bordes traseros muy limpios en pizarra laminada"
+      ],
+      "cons": [
+        "Si tocas un clavo de acero grueso bajo la teja, el filo de carburo puede mellarse"
+      ],
+      "analysis": "La Alpen Profi Multicut es una de las brocas más queridas por los instaladores de cubiertas y placas solares. A diferencia de una broca de pared con punta roma, su pastilla de carburo viene afilada con diamante para cortar de verdad. Esto te permite taladrar la teja cerámica o la pizarra sin vibración y seguir bajando hasta el rastrel de madera con la misma broca.",
+      "queryES": "Alpen Profi Multicut juego brocas",
+      "queryUS": "Alpen Profi Multicut drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-rompen-tejas-pizarra",
+      "heading": "Por qué se quiebran las tejas y la pizarra al taladrar",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la teja de barro cocido como la pizarra natural comparten una característica crítica: son materiales rígidos con muy poca resistencia a la flexión cuando están apoyados sobre rastreles con cámara de aire debajo. Si activas el modo percutor del taladro, cada impacto actúa como un pequeño martillazo que hace vibrar la placa hasta partirla por la mitad.",
+        "En el caso de la pizarra, se suma su estructura en láminas superpuestas. Si presionas con fuerza al final del recorrido o usas una broca despuntada de pared, al salir por la cara inferior arrancarás una lasca grande que debilita todo el entorno del agujero."
+      ],
+      "bullets": [
+        "Desactiva siempre el percutor: usa exclusivamente el símbolo de broca (rotación pura).",
+        "Nunca uses brocas SDS-Plus de rotomartillo sobre tejas o lajas sueltas."
+      ]
+    },
+    {
+      "id": "preparacion-y-apoyo-previo",
+      "heading": "Paso 1: Preparación, marcado y apoyo de la pieza",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a perforar una teja o pizarra antes de colocarla en el tejado, apóyala siempre sobre una superficie plana y firme, como un tablero de madera sacrificial o un saco de arena que absorba la forma curva de la teja árabe. Si está apoyada en falso por los extremos, se partirá en cuanto apoyes el taladro.",
+        "Cuando la teja ya está instalada en la cubierta, procura taladrar en la zona más cercana al apoyo sobre el rastrel o la cumbrera, evitando el centro de los vanos huecos. Pega un trozo de cinta de carrocero en el punto exacto para evitar que la punta resbale por la pendiente."
+      ],
+      "callout": {
+        "label": "Regla de Estanqueidad",
+        "text": "En tejados ya montados, perfora siempre sobre la parte alta (lomo o cresta) de la teja curva, nunca en el canal inferior por donde discurre el agua de lluvia."
+      }
+    },
+    {
+      "id": "tecnica-perforacion-paso-a-paso",
+      "heading": "Paso 2: Técnica de perforación paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Coloca el taladro perpendicular a la superficie de la teja, no vertical respecto al suelo si el tejado tiene inclinación. Arranca despacio (unas 300 RPM) hasta que la punta muerda los primeros milímetros y luego sube a unas 600–800 RPM constantes.",
+        "En los últimos milímetros antes de traspasar la teja o la pizarra, reduce la presión de tu mano casi a cero y deja que la broca avance por su propio filo. Si notas que la pizarra empieza a ceder, termina el paso muy suave para no exfoliar las capas inferiores."
+      ],
+      "bullets": [
+        "Si necesitas un agujero de 10 o 12 mm para un soporte solar, haz primero un taladro piloto de 5 mm y luego amplía al diámetro final.",
+        "Sopla o barre el polvo cerámico antes de colocar la fijación."
+      ]
+    },
+    {
+      "id": "fijacion-y-sellado-impermeable",
+      "heading": "Paso 3: Fijación sin apretar en exceso y sellado",
+      "level": 2,
+      "paragraphs": [
+        "Un error tan frecuente como romper la teja taladrando es partirla después al apretar el tornillo. Las tejas y la pizarra no toleran la compresión fuerte de una arandela metálica directa contra la cerámica.",
+        "Utiliza tornillería específica para cubierta con arandela metálica y junta de goma EPDM (neopreno resistente a los rayos UV). Aprieta solo hasta que la goma EPDM se asiente y haga contacto firme sin aplastarse por completo, y refuerza el perímetro con masilla de poliuretano o sellador MS para cubiertas si la zona queda muy expuesta al viento y la lluvia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué diámetro de broca usar según la fijación",
+    "paragraphs": [
+      "Para clavar o atornillar tejas y lajas de pizarra directamente sobre rastreles de madera (evitando que se levanten con el viento), basta con una broca de 4 a 5 mm que permita pasar libremente el vástago del tornillo de acero inoxidable sin roscar sobre la propia teja.",
+      "Si vas a pasar varillas roscadas de M8 o M10 para anclajes de placas solares hasta el forjado inferior, perfora la teja con un diámetro 2 mm mayor que la varilla (por ejemplo, broca de 10 mm para varilla de 8 mm) para que la dilatación térmica del metal nunca presione los bordes cerámicos y raje la pieza."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede perforar una teja con una broca normal de madera o hierro?",
+      "answer": "En pizarra blanda una broca de metal HSS nueva puede llegar a pasar, pero perderá el filo muy rápido. En teja de barro cocido o cerámica esmaltada, una broca de madera o hierro se quemará al instante sin apenas arañar la superficie. Necesitas punta de carburo de tungsteno afilada o diamante."
+    },
+    {
+      "question": "¿Por qué debo dejar holgura en el agujero de la teja si paso un tornillo?",
+      "answer": "El tornillo debe roscar en el rastrel de madera o en el taco del forjado inferior, nunca quedar apretado dentro de la teja. Si el agujero es justo del mismo diámetro que la rosca, al girar o con los cambios de temperatura de verano e invierno la teja se partirá por tensión."
+    },
+    {
+      "question": "¿Puedo usar un taladro percutor si desactivo el martillo?",
+      "answer": "Sí, perfectamente. Cualquier taladro percutor o rotomartillo tiene un selector para ponerlo en modo rotación pura (símbolo de broca). Asegúrate de que el selector ha hecho clic por completo en esa posición antes de apoyar la punta sobre la pizarra o la teja."
+    },
+    {
+      "question": "¿Cómo se corta o perfora un agujero grande de chimenea en tejas?",
+      "answer": "Para pasos grandes de tubos de ventilación o chimeneas no uses brocas convencionales. Marca el contorno y utiliza una amoladora angular con disco de diamante continuo (para cerámica/porcelánico), realizando pasadas suaves y progresivas sin forzar la pieza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-hormigon-armado-sds-plus",
+    "bosch-expert-cyl-9-multiconstruction",
+    "mejores-brocas-multimaterial-pared-madera-metal",
+    "bosch-expert-sds-plus-7x"
+  ]
+}

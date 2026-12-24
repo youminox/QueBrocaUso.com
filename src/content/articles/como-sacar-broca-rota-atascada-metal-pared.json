@@ -1,0 +1,212 @@
+{
+  "id": 45,
+  "slug": "como-sacar-broca-rota-atascada-metal-pared",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Cómo Sacar una Broca Rota Atascada en Metal, Madera o Pared",
+  "metaDescription": "Métodos efectivos para extraer una broca rota o atascada en metal, madera o pared de hormigón sin dañar la pieza: alicates, brocas inversas y extractores.",
+  "primaryKeyword": "como sacar broca rota atascada",
+  "secondaryKeywords": [
+    "alden grabit pro",
+    "irwin hanson ex-5",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como sacar broca rota atascada con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Alden Grabit Pro",
+    "Irwin Hanson EX-5"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Metal (acero/aluminio), madera maciza y muro de ladrillo u hormigón",
+    "recommendedBit": "Broca de corte a izquierdas HSS-Co, extractor cónico o fresa de carburo",
+    "rpmAndMode": "150–350 RPM en sentido inverso (CCW) · SIN percusión",
+    "chuckOrShank": "Vástago Hex 1/4\" o cuadrado para giramachos en portabrocas de 3 garras",
+    "plugMatch": "Si dañas el agujero en pared, repara con masilla química o sube a taco Fischer DuoPower 8x40 mm"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1528,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si sobresale al menos 3 mm de la broca rota, sujétala con un alicate de presión (mordaza) y gira en sentido antihorario aplicando aceite penetrante. Si quedó a ras o enterrada en metal, usa una broca de corte a izquierdas o un extractor tipo Alden Grabit a 200 RPM; en hormigón o madera, libera el lateral con una broca fina o punzón y extrae con pinzas.",
+  "comparisonTable": {
+    "caption": "Método de extracción recomendado según el material y la profundidad de rotura",
+    "headers": [
+      "Escenario de rotura",
+      "Material base",
+      "Herramienta recomendada",
+      "Modo y RPM"
+    ],
+    "rows": [
+      [
+        "Sobresale >= 3 mm del borde",
+        "Metal, madera o pared",
+        "Alicate de presión (Grip) + aceite penetrante",
+        "Manual, giro antihorario (CCW) con pequeños vaivenes"
+      ],
+      [
+        "A ras y atascada por torsión",
+        "Metal blando o aluminio",
+        "Broca de corte a izquierdas HSS-Co",
+        "Taladro en reversa a 200–350 RPM, sin percusión"
+      ],
+      [
+        "A ras en bloque o chasis duro",
+        "Acero / hierro fundido",
+        "Botador fino + fresa de carburo de tungsteno",
+        "Dremel/amoladora recta a 15.000 RPM para fragmentar"
+      ],
+      [
+        "Enterrada en muro de carga",
+        "Ladrillo u hormigón",
+        "Broca fina auxiliar + imán de neodimio",
+        "Perforación paralela lateral para quitar presión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Alden 8440P Grabit Pro (Juego de 4 extractores)",
+      "badge": "Más Versátil en Taller",
+      "bestFor": "Extraer tornillos descabezados y restos de brocas en materiales blandos o madera",
+      "shankOrMount": "Hexagonal 1/4\" de cambio rápido",
+      "materialScope": "Acero dulce, aluminio, latón, madera y tornillería de grado estándar",
+      "powerOrSpec": "Acero M2 HSS templado de doble punta (bruñidor + extractor inverso)",
+      "priceRange": "20 € – 32 € / $18 – $29",
+      "keySpecs": [
+        "Diseño 2 en 1: un extremo prepara el asiento y el otro extrae en reversa",
+        "Fabricados en acero rápido M2 de alta dureza",
+        "Válido para diámetros de 3 mm a 12 mm",
+        "Funciona con taladro atornillador a batería sin herramientas extra"
+      ],
+      "pros": [
+        "Muy rápido cuando el fragmento atascado no es de acero templado extremo",
+        "Vástago hexagonal que no resbala dentro del portabrocas al hacer fuerza en reversa",
+        "Resuelve también tornillos barridos en muebles y motores"
+      ],
+      "cons": [
+        "No puede perforar el núcleo de una broca HSS-Co rota porque la broca rota es igual de dura",
+        "Exige mantener el taladro perfectamente perpendicular a bajas RPM"
+      ],
+      "analysis": "El juego Alden Grabit Pro es el recurso más práctico cuando una broca económica o un tornillo queda atascado en aluminio, hierro blando o madera. Su ventaja frente a los extractores cónicos clásicos es que no necesitas buscar un giramachos ni cambiar de broca: el propio extremo bruñidor centra el ataque en giro antihorario antes de morder y desenroscar la pieza.",
+      "queryES": "Alden Grabit Pro extractor tornillos brocas",
+      "queryUS": "Alden 8440P Grabit Pro broken bolt extractor"
+    },
+    {
+      "name": "Irwin Hanson EX-5 (Extractor de estrías en espiral)",
+      "badge": "Máximo Agarre Mecánico",
+      "bestFor": "Extraer piezas muy agarradas cuando ya existe un hueco o entalla central",
+      "shankOrMount": "Vástago cuadrado para llave o giramachos manual",
+      "materialScope": "Hierro fundido, acero estructural, tuberías y bloques roscados",
+      "powerOrSpec": "Acero al carbono tratado con estrías inversas agresivas",
+      "priceRange": "9 € – 15 € / $10 – $16",
+      "keySpecs": [
+        "Estría helicoidal izquierda que se clava cuanto más giras en contra",
+        "Requiere taladro guía previo antes de insertar",
+        "Vástago cuadrado para aplicar par controlado a mano con giramachos",
+        "Diámetro útil para roscas y pernos de 11 a 14 mm (1/2\" – 9/16\")"
+      ],
+      "pros": [
+        "El control manual con giramachos evita partir el propio extractor dentro del agujero",
+        "Mordida progresiva muy superior a un destornillador o alicate",
+        "Precio muy económico por unidad o en blíster"
+      ],
+      "cons": [
+        "Si el extractor se parte dentro por exceso de par, es más duro que el acero normal y cuesta muchísimo sacarlo",
+        "No sirve directamente sobre una broca rota maciza sin antes hacerle hueco"
+      ],
+      "analysis": "El Irwin Hanson EX-5 representa el estándar clásico de taller mecánico. A diferencia de los extractores para taladro, trabajarlo a mano con un giramachos permite sentir la resistencia exacta del metal y detenerte antes de partir la herramienta. Funciona de maravilla si logras crear una cavidad alrededor o en el borde de la pieza atascada.",
+      "queryES": "Irwin Hanson extractor tornillos espiral",
+      "queryUS": "Irwin Hanson EX-5 spiral screw extractor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "primer-paso-evaluar-y-liberar-tension",
+      "heading": "Paso 1: Detén el taladro, lubrica y evalúa cuánto sobresale",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una broca se parte, el instinto suele ser volver a encajar el portabrocas sobre el trozo restante o tirar con unos alicates universales. Eso casi siempre redondea las estrías y deja el fragmento aún más encajado en el fondo.",
+        "Lo primero es limpiar las virutas con aire o brocha y aplicar un lubricante penetrante real (tipo WD-40 Penetrante o aflojatodo con grafito), dejando actuar 10 minutos. Si la broca sobresale al menos 3 milímetros, usa un alicate de presión (mordaza grip) bien apretado y realiza pequeños giros de vaivén —un milímetro en sentido horario y dos en sentido antihorario— para despegar las flautas."
+      ],
+      "bullets": [
+        "En taladro con portabrocas: nunca intentes apretar el portabrocas sobre menos de 4 mm de broca rota, podrías dañar las garras.",
+        "En aluminio atascado: unas gotas de alcohol isopropílico o queroseno reducen la fricción mucho mejor que el aceite espeso."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si estás sacando una broca de madera o metal con alicate de presión, golpea suavemente la cabeza del alicate con un martillo de nailon hacia atrás mientras giras en sentido contrario a las agujas del reloj."
+      }
+    },
+    {
+      "id": "sacar-broca-rota-en-metal-a-ras",
+      "heading": "Cómo sacar una broca rota en metal cuando quedó a ras",
+      "level": 2,
+      "paragraphs": [
+        "Una broca HSS rota a ras dentro de acero supone un reto serio porque la broca suele ser más dura que la pieza donde está metida. Nunca intentes taladrar encima con otra broca HSS normal: resbalará, destrozará el borde del agujero y romperás la segunda broca.",
+        "Si la broca rota tiene estrías abiertas (diámetro de 5 mm o más), intenta girar el fragmento golpeando lateralmente una de las flautas con un botador fino de acero y martillo en sentido antihorario. Si está soldada por fricción, necesitarás una fresa rotativa de carburo de tungsteno en una miniamoladora (tipo Dremel) a altas revoluciones para desbastar el centro de la broca poco a poco hasta que las paredes colapsen."
+      ],
+      "bullets": [
+        "En metales blandos (aluminio, latón): una broca de corte a izquierdas HSS-Co a 250 RPM puede enganchar las flautas y desenroscar el trozo.",
+        "Si atraviesas una pletina por completo, da la vuelta a la pieza y golpea la punta de la broca rota con un botador desde la cara opuesta."
+      ]
+    },
+    {
+      "id": "sacar-broca-atascada-en-pared-u-hormigon",
+      "heading": "Cómo liberar una broca SDS o de widia atascada en la pared",
+      "level": 2,
+      "paragraphs": [
+        "En ladrillo hueco, hormigón o piedra, las brocas se atascan casi siempre al engancharse la cabeza de carburo con una varilla de ferralla o por acumulación de polvo húmedo en las estrías. Si el trozo sigue unido al taladro y el motor se bloquea, desconecta el taladro del portabrocas (en SDS-Plus basta tirar del collarín hacia atrás).",
+        "Para sacar la broca atascada sin partirla, golpea suavemente el vástago hacia los lados con un martillo pequeño para crear una mínima holgura en el yeso o ladrillo, y luego tira hacia fuera girando en sentido antihorario con una llave inglesa o mordaza. Si ya se partió dentro, perfora un agujero paralelo pegado a ella con una broca fina de 4 mm para quitarle la presión lateral y sácala con unos alicates de punta larga o un imán de neodimio."
+      ],
+      "bullets": [
+        "Nunca actives el modo solo percusión si la broca está trabada contra hierro de armado: partirás el vástago SDS.",
+        "Si queda un trozo irrecuperable a 4 cm de profundidad y no molesta estructuralmente, séllalo con masilla epoxi y desplaza el nuevo taco 3 cm al lado."
+      ]
+    },
+    {
+      "id": "sacar-broca-rota-en-madera",
+      "heading": "Cómo extraer una broca rota en madera sin arruinar el mueble",
+      "level": 2,
+      "paragraphs": [
+        "En madera maciza, la resina y la humedad hinchan las fibras alrededor de la broca cuando esta se calienta. Si quedó al ras, el método más limpio es usar una broca hueca (sacabocados) de diámetro ligeramente superior —por ejemplo, una broca tubular de 8 mm para rodear una broca rota de 4 mm— y taladrar alrededor del fragmento.",
+        "Una vez extraído el cilindro de madera junto con la broca rota, encola un tubillón (espiga) de madera del mismo diámetro en el agujero resultante, deja secar 2 horas, enrasa con formón o lija y vuelve a perforar en el punto exacto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo evitar que vuelva a partirse una broca dentro del material",
+    "paragraphs": [
+      "El 90% de las roturas ocurren justo en el instante en que la punta atraviesa la cara trasera de la pieza y las estrías muerden de golpe, o por inclinar el taladro mientras giras. Reduce la presión de empuje cuando notes que estás a punto de salir y sujeta el taladro con ambas manos usando la empuñadura auxiliar en diámetros superiores a 8 mm.",
+      "Invertir en brocas HSS-G o HSS-Co de marca reconocida en lugar de juegos económicos sin temple marca la diferencia: una broca de calidad avisa flexionando ligeramente antes de romper, mientras que una barata estalla sin previo aviso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar ácido o alumbre para disolver una broca rota en aluminio?",
+      "answer": "Sí, en talleres de mecanizado se usa una solución saturada de alumbre potásico en agua caliente para disolver brocas o machos de acero roto dentro de piezas de aluminio o latón, ya que el alumbre ataca al acero sin dañar el aluminio. Requiere sumergir la pieza varias horas y solo sirve en piezas desmontables."
+    },
+    {
+      "question": "¿Sirve un extractor de tornillos para sacar una broca rota?",
+      "answer": "Solo si la broca rota es de acero blando o si logras hacerle un agujero guía en el centro, algo casi imposible en una broca HSS templada con herramientas domésticas. En brocas rotas es mucho más efectivo usar alicates de presión, broca de corte a izquierdas o fresa de carburo."
+    },
+    {
+      "question": "¿Qué hago si se me rompe el extractor dentro del agujero?",
+      "answer": "Un extractor partido es mucho más duro que un tornillo normal. No intentes taladrarlo con brocas HSS; necesitarás una fresa de carburo sólido en miniamoladora para ir comiendo el núcleo poco a poco o soldar una tuerca encima mediante soldadura TIG/MIG si la pieza es metálica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

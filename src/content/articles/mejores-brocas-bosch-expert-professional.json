@@ -1,0 +1,266 @@
+{
+  "id": 30,
+  "slug": "mejores-brocas-bosch-expert-professional",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "brocas-hormigon-pared",
+  "title": "Mejores Brocas Bosch Expert y Professional: Guía de Gamas",
+  "metaDescription": "Guía del catálogo real: comparamos Bosch Expert HEX-9, Bosch CYL-9, Bosch SDS-Plus-7X por gama, usos y relación calidad-precio para comprar en Amazon.",
+  "primaryKeyword": "mejores brocas bosch",
+  "secondaryKeywords": [
+    "bosch expert hex-9",
+    "bosch cyl-9",
+    "broca concreto",
+    "taladrar pared"
+  ],
+  "searchIntentSummary": "Intención comercial de marca: diferenciar gamas y modelos actuales de mejores brocas bosch en Amazon.",
+  "amazonBrandsModels": [
+    "Bosch Expert HEX-9",
+    "Bosch CYL-9",
+    "Bosch SDS-Plus-7X",
+    "Bosch Pro HSS-Co"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón armado, ladrillo, porcelánico, madera y metal según gama",
+    "recommendedBit": "Bosch Expert (HEX-9, CYL-9, SDS-Plus-7X) y Bosch Pro HSS-Co",
+    "rpmAndMode": "Rotación pura en porcelánico/metal; percusión en hormigón/mampostería",
+    "chuckOrShank": "Vástago HEX 1/4\", Cilíndrico CYL-9 o SDS-Plus según máquina",
+    "plugMatch": "Compatible con tacos de nylon 5–10 mm y anclajes metálicos M8–M12"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1708,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo Bosch, la gama Expert representa el tope técnico con plaquitas de carburo integrales para los trabajos más duros (SDS-Plus-7X en hormigón armado, HEX-9 HardCeramic en porcelánico y CYL-9 MultiConstruction en pared mixta), mientras que la línea Professional (Pro) cubre con excelente relación calidad-precio las brocas de metal HSS-Co y madera.",
+  "comparisonTable": {
+    "caption": "Mapa rápido de las mejores brocas Bosch Expert y Professional por material y anclaje",
+    "headers": [
+      "Modelo Bosch",
+      "Gama",
+      "Vástago",
+      "Material principal",
+      "Ventaja diferencial"
+    ],
+    "rows": [
+      [
+        "Bosch Expert SDS-Plus-7X",
+        "Expert (Tope de gama)",
+        "SDS-Plus",
+        "Hormigón armado y piedra",
+        "Cabeza maciza de 4 aristas de carburo; no se traba en ferralla"
+      ],
+      [
+        "Bosch Expert CYL-9 MultiConstruction",
+        "Expert",
+        "Cilíndrico",
+        "Pared mixta, ladrillo, madera, chapa y cerámica",
+        "Una sola broca para atravesar varios materiales seguidos"
+      ],
+      [
+        "Bosch Expert HEX-9 HardCeramic",
+        "Expert",
+        "Hexagonal 1/4\"",
+        "Gres porcelánico duro y azulejo",
+        "Punta multicorte de carburo sin necesidad de refrigeración por agua"
+      ],
+      [
+        "Bosch Pro HSS-Co 5% (M35)",
+        "Professional",
+        "Cilíndrico",
+        "Acero inoxidable y hierro aleado",
+        "5% de cobalto en toda la masa y punta en cruz de 135°"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Expert SDS-Plus-7X Broca para Hormigón Armado",
+      "badge": "Mejor para Hormigón Armado",
+      "bestFor": "Taladrar hormigón con ferralla usando martillo perforador SDS-Plus",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Hormigón armado, hormigón vibrado, piedra natural y mampostería dura",
+      "powerOrSpec": "Cabeza maciza de 4 aristas Full Carbide (Carbide Technology)",
+      "priceRange": "18 € – 38 € (sets y medidas sueltas) / $20 – $42",
+      "keySpecs": [
+        "Cabeza 100% carburo de tungsteno soldada por difusión",
+        "Diseño de 4 aristas de corte simétricas",
+        "4 canales de evacuación rápida para reducir fricción",
+        "Compatible con todos los rotomartillos SDS-Plus"
+      ],
+      "pros": [
+        "Atraviesa varillas de ferralla sin partir la plaquita ni bloquear el martillo",
+        "Mantiene el diámetro exacto del agujero para tacos de carga pesada"
+      ],
+      "cons": [
+        "Más cara que una SDS-Plus-3 o SDS-Plus-5X convencional",
+        "Excesiva si solo perforas ladrillo hueco o yeso"
+      ],
+      "analysis": "La Bosch Expert SDS-Plus-7X es el buque insignia de Bosch para perforación estructural con rotomartillo. Su secreto está en sustituir la clásica pastilla soldada de dos labios por una cabeza maciza íntegramente de carburo con cuatro aristas de corte. Cuando una broca de dos filos choca contra una varilla de acero en hormigón armado, suele engancharse y transmitir un golpe seco a la muñeca o partir la punta; la 7X reparte el impacto en cuatro puntos y tritura la zona de contacto sin perder la concentricidad del taladro. Para instaladores de toldos, aires acondicionados o barandillas con anclajes mecánicos y químicos, su durabilidad multiplica por tres a una broca SDS estándar.",
+      "queryES": "Bosch Expert SDS-Plus-7X",
+      "queryUS": "Bosch Expert SDS-Plus-7X drill bit"
+    },
+    {
+      "name": "Bosch Expert CYL-9 MultiConstruction (Juego de brocas multimaterial)",
+      "badge": "Más Versátil en Pared",
+      "bestFor": "Perforar paredes donde se combinan azulejo, yeso, ladrillo, madera o chapa fina",
+      "shankOrMount": "Cilíndrico (portabrocas convencional)",
+      "materialScope": "Ladrillo, hormigón ligero, cerámica blanda, madera, plástico y chapa metálica",
+      "powerOrSpec": "Punta centradora de carburo de grano fino rectificada con diamante",
+      "priceRange": "16 € – 28 € / $18 – $32",
+      "keySpecs": [
+        "Punta afilada tipo lanza con aristas diamantadas",
+        "Canal en U con 2 espirales para buena extracción de polvo",
+        "Funciona en rotación pura y en percusión ligera según el material",
+        "Sets habituales de 4, 5, 7 o 8 piezas (4 a 12 mm)"
+      ],
+      "pros": [
+        "Evita cambiar de broca al atravesar un revestimiento de madera o chapa sobre ladrillo",
+        "No patina al iniciar el agujero sobre azulejo de baño o cocina"
+      ],
+      "cons": [
+        "En porcelánico extrafuerte (PEI 5) pierde filo rápido frente a la HEX-9 HardCeramic",
+        "En hormigón vibrado duro es mucho más lenta que una SDS-Plus"
+      ],
+      "analysis": "La serie CYL-9 MultiConstruction (reconocible por su color azul eléctrico en la espiral) es la broca multiusos mejor resuelta para el taladro convencional con portabrocas. Su punta de carburo de grano fino afilada con diamante le permite cortar primero un azulejo o un perfil de aluminio sin percusión y, acto seguido, activar la percusión suave para penetrar en el ladrillo o bloque que hay detrás. Es la solución práctica para montadores de muebles, electricistas y bricolaje doméstico que no quieren cargar con tres estuches distintos para colgar un mueble o pasar un cable por un tabique mixto.",
+      "queryES": "Bosch Expert CYL-9 MultiConstruction",
+      "queryUS": "Bosch Expert CYL-9 MultiConstruction set"
+    },
+    {
+      "name": "Bosch Expert HEX-9 HardCeramic",
+      "badge": "Especialista en Porcelánico",
+      "bestFor": "Perforar gres porcelánico duro y baldosa vitrificada en seco sin percusión",
+      "shankOrMount": "Vástago hexagonal de 1/4\" (apto para portabrocas y atornilladores de impacto)",
+      "materialScope": "Gres porcelánico duro, cerámica vitrificada, teja y vidrio no templado",
+      "powerOrSpec": "Punta multicorte asimétrica de carburo de alta dureza",
+      "priceRange": "19 € – 32 € / $22 – $35",
+      "keySpecs": [
+        "Diseño de múltiples facetas que reduce el calentamiento en seco",
+        "Vástago HEX 1/4\" antideslizante de cambio rápido",
+        "No requiere refrigeración con agua durante el corte",
+        "Uso obligatorio en rotación pura (sin percutor) a 400–800 RPM"
+      ],
+      "pros": [
+        "Mucho más rápida y limpia en porcelánico duro que la CYL-9",
+        "Se inicia sin guía de ventosa gracias a su punta centradora"
+      ],
+      "cons": [
+        "Menor vida útil que una corona de diamante en porcelánico de más de 10 mm de espesor",
+        "No debe usarse para perforar el ladrillo que hay detrás del azulejo"
+      ],
+      "analysis": "Cuando el revestimiento es gres porcelánico rectificado de alta dureza, la broca multiusos CYL-9 patina y se quema. Para ese escenario Bosch desarrolló la Expert HEX-9 HardCeramic. Su cabeza de carburo incorpora múltiples aristas escalonadas que van microfracturando el esmalte vítreo sin astillar los bordes del orificio y sin exigir guía con agua. El vástago hexagonal de 1/4\" evita que la broca gire dentro del portabrocas cuando aprietas sobre la baldosa. Eso sí, en cuanto notes que atraviesas la pieza cerámica, debes cambiar a una broca de pared para continuar en el ladrillo u hormigón posterior y no desgastar el filo cerámico.",
+      "queryES": "Bosch Expert HEX-9 HardCeramic",
+      "queryUS": "Bosch Expert HEX-9 HardCeramic drill bit"
+    },
+    {
+      "name": "Bosch Professional HSS-Co 5% (Estuche 19 piezas)",
+      "badge": "Mejor para Inox y Metal",
+      "bestFor": "Taladrar acero inoxidable, hierro estructural y metales duros",
+      "shankOrMount": "Vástago cilíndrico DIN 338",
+      "materialScope": "Acero inoxidable, acero aleado, hierro fundido y metales no férreos",
+      "powerOrSpec": "Aleación HSS-Co M35 con 5% de cobalto y punta 135° Split Point",
+      "priceRange": "32 € – 44 € / $35 – $48",
+      "keySpecs": [
+        "19 brocas de 1 a 10 mm en saltos de 0,5 mm",
+        "Punta autocentrante en cruz DIN 1412 C",
+        "Resistencia térmica superior frente a HSS-G y HSS-TiN",
+        "Estuche metálico industrial"
+      ],
+      "pros": [
+        "El 5% de cobalto está en toda la aleación y permite reafilarla",
+        "Arranque limpio sin granete en pletinas de inoxidable"
+      ],
+      "cons": [
+        "Exige bajas RPM y aceite de corte en inoxidable",
+        "Rango limitado a 10 mm en el estuche estándar"
+      ],
+      "analysis": "Dentro de la línea Professional azul, el juego HSS-Co 5% es la referencia obligada para metalistería. Frente a las brocas recubiertas de titanio que pierden su capa al primer recalentamiento, la aleación M35 con cobalto aguanta temperaturas de corte elevadas y mantiene el filo en acero inoxidable AISI 304, perfiles de hierro y tornillería rota. Su estuche metálico de 19 piezas es uno de los más equilibrados del mercado por precisión de rectificado y durabilidad.",
+      "queryES": "Bosch Professional HSS-Co 19 piezas",
+      "queryUS": "Bosch HSS-Co cobalt 19 piece drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-divide-el-catalogo-bosch",
+      "heading": "Cómo entender las gamas de brocas Bosch: DIY, Pro y Expert",
+      "level": 2,
+      "paragraphs": [
+        "Bosch estructura sus accesorios de perforación en tres escalones claros para evitar pagar de más o quedarse corto de resistencia. La gama básica (embalaje verde o estuches promocionales X-Line) está orientada a bricolaje ligero y montaje ocasional; cumple en madera blanda, plástico y ladrillo hueco, pero sufre en materiales duros.",
+        "Por encima se sitúa Bosch Professional (línea Pro, embalaje azul), diseñada para uso diario en obra con buena relación precio-rendimiento, como ocurre con las brocas de metal HSS-Co o las SDS-Plus-5X. En la cúspide técnica está Bosch Expert (identificada con etiqueta negra y azul), que agrupa las tecnologías de carburo integral más avanzadas de la marca: SDS-Plus-7X, HEX-9 HardCeramic y CYL-9 MultiConstruction."
+      ],
+      "bullets": [
+        "X-Line (Básico): maletines económicos para tareas esporádicas en casa.",
+        "Professional / Pro (Azul): estándar de obra para metal, madera y mampostería.",
+        "Expert (Negro/Azul): máximo rendimiento en porcelánico, hormigón armado y multimaterial."
+      ],
+      "callout": {
+        "label": "Regla de Compra",
+        "text": "No compres un maletín gigante de 100 piezas si vas a taladrar hormigón duro o porcelánico. Invierte ese mismo presupuesto en un set corto de gama Expert específico para tu material."
+      }
+    },
+    {
+      "id": "que-broca-bosch-elegir-segun-tu-taladro",
+      "heading": "Qué broca Bosch elegir según el tipo de taladro",
+      "level": 2,
+      "paragraphs": [
+        "La elección de la broca depende tanto del material como de la máquina que tienes en la mano. Si utilizas un taladro atornillador de batería con portabrocas de mordazas (sin SDS), tus mejores bazas son la CYL-9 MultiConstruction para ladrillo y pared mixta, la HEX-9 HardCeramic para azulejo duro y las HSS-Co para acero y metal.",
+        "En cambio, si trabajas con un martillo perforador (rotomartillo) electroneumático con anclaje SDS-Plus, necesitas brocas diseñadas para absorber impactos de 2 a 4 julios. Aquí la Bosch Expert SDS-Plus-7X marca la diferencia frente a cualquier broca cilíndrica, reduciendo vibraciones y duplicando la velocidad de avance en hormigón."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-con-brocas-bosch",
+      "heading": "Errores que acortan la vida útil de las brocas Bosch Expert",
+      "level": 2,
+      "paragraphs": [
+        "Incluso una broca de gama Expert se destruye en segundos si se utiliza con el modo incorrecto del taladro. El fallo más habitual es dejar activada la percusión al usar la HEX-9 HardCeramic sobre porcelánico: el golpeteo fractura la baldosa y desportilla la punta de carburo.",
+        "El segundo error clásico es taladrar acero inoxidable con la HSS-Co a máxima velocidad en segunda marcha. Bajar a 400–600 RPM y aplicar una gota de aceite de corte multiplica por cinco el número de perforaciones por broca."
+      ]
+    },
+    {
+      "id": "relacion-calidad-precio-por-sets",
+      "heading": "¿Conviene comprar brocas sueltas o en estuche?",
+      "level": 2,
+      "paragraphs": [
+        "En la gama Expert (especialmente SDS-Plus-7X y HEX-9 HardCeramic), los estuches de 4 o 5 piezas en medidas comerciales (5, 6, 8 y 10 mm) suelen resultar entre un 25% y un 35% más económicos por unidad que comprar las brocas en blíster individual.",
+        "En metal (HSS-Co) también compensa el estuche de 19 piezas si realizas roscados o trabajos mecánicos variados; si solo necesitas un diámetro fijo para remaches de 4 mm, comprar un pack de 5 brocas sueltas de 4,1 mm es más rentable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para acertar en tu compra de brocas Bosch",
+    "paragraphs": [
+      "Antes de añadir un juego Bosch al carrito, comprueba siempre la nomenclatura del vástago en el título del producto: CYL indica vástago cilíndrico universal, HEX significa vástago hexagonal de 1/4 de pulgada y SDS-Plus es exclusivo para rotomartillos con ese encastre.",
+      "Si buscas un kit todo-en-uno para reformas en casa o montaje general, la combinación ganadora en calidad-precio es un estuche Bosch Expert CYL-9 MultiConstruction junto con un juego pequeño Bosch Pro HSS-Co para metales, dejando la SDS-Plus-7X para cuando uses martillo perforador en hormigón."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre Bosch CYL-9 y Bosch HEX-9 HardCeramic?",
+      "answer": "La CYL-9 MultiConstruction es una broca multiusos para ladrillo, madera, metal fino y cerámica blanda, con vástago cilíndrico. La HEX-9 HardCeramic tiene vástago hexagonal y una punta multicorte especializada exclusivamente en gres porcelánico duro y baldosa vitrificada."
+    },
+    {
+      "question": "¿Puedo usar una broca Bosch Expert SDS-Plus-7X en un taladro normal?",
+      "answer": "No. Las brocas SDS-Plus tienen ranuras de encastre diseñadas para martillos perforadores electroneumáticos y no quedan centradas ni seguras en un portabrocas de tres mordazas convencional."
+    },
+    {
+      "question": "¿Merece la pena pagar más por Bosch Expert frente a los maletines X-Line?",
+      "answer": "Sí, siempre que perfores hormigón armado, porcelánico o metal duro. Los maletines X-Line sirven para madera blanda y ladrillo ligero, pero en materiales exigentes sus brocas pierden el filo tras pocos agujeros, mientras que la gama Expert multiplica su vida útil."
+    },
+    {
+      "question": "¿Las brocas Bosch HEX-9 HardCeramic se pueden usar en atornillador de impacto?",
+      "answer": "Aunque su vástago hexagonal de 1/4\" encaja en el porta-puntas de un atornillador de impacto, para perforar porcelánico es obligatorio usarlas en un taladro en modo rotación pura sin golpes de impacto tangencial ni percusión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-hormigon-armado-sds-plus",
+    "bosch-expert-cyl-9-multiconstruction",
+    "mejores-brocas-multimaterial-pared-madera-metal",
+    "bosch-expert-sds-plus-7x"
+  ]
+}

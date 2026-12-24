@@ -1,0 +1,266 @@
+{
+  "id": 33,
+  "slug": "mejores-brocas-milwaukee-shockwave-mx4",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Mejores Brocas Milwaukee: Shockwave Impact y MX4 SDS-Plus",
+  "metaDescription": "Guía del catálogo real: comparamos Milwaukee Shockwave HSS-G TiN, Milwaukee MX4, Milwaukee Diamond Max y Hole Dozer por gama, usos y relación calidad-precio.",
+  "primaryKeyword": "mejores brocas milwaukee",
+  "secondaryKeywords": [
+    "milwaukee shockwave hss-g tin",
+    "milwaukee mx4",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención comercial de marca: diferenciar gamas y modelos actuales de mejores brocas milwaukee en Amazon.",
+  "amazonBrandsModels": [
+    "Milwaukee Shockwave HSS-G TiN",
+    "Milwaukee MX4",
+    "Milwaukee Diamond Max",
+    "Milwaukee Hole Dozer"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Acero, hormigón armado, porcelánico y chapa",
+    "recommendedBit": "Shockwave HSS-G TiN / MX4 4 filos / Diamond Max",
+    "rpmAndMode": "Metal 800-1.500 RPM sin percusión | Hormigón con martillo SDS-Plus",
+    "chuckOrShank": "Hex 1/4\" Impact Duty / SDS-Plus / Mandril estándar",
+    "plugMatch": "Tacos 6-10 mm en obra o remaches y tornillería métrica"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1882,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores brocas Milwaukee dependen de la superficie y la máquina: para metal con atornillador de impacto elige la gama Shockwave HSS-G TiN (Hex 1/4\"); para hormigón armado con rotomartillo, la serie MX4 SDS-Plus de 4 filos de carburo; para gres porcelánico duro, Diamond Max; y para pasos limpios en chapa o madera, las coronas bimetálicas Hole Dozer.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de las gamas de brocas y coronas Milwaukee",
+    "headers": [
+      "Modelo / Gama",
+      "Anclaje",
+      "Material principal",
+      "Ventaja clave"
+    ],
+    "rows": [
+      [
+        "Milwaukee Shockwave HSS-G TiN",
+        "Hex 1/4\" Impact",
+        "Acero dulce, hierro, aluminio, PVC",
+        "Punta Quad-Edge 135° sin deslizamiento"
+      ],
+      [
+        "Milwaukee MX4 SDS-Plus",
+        "SDS-Plus",
+        "Hormigón armado, ladrillo, piedra",
+        "Cabezal macizo de 4 cortes anti-bloqueo"
+      ],
+      [
+        "Milwaukee Diamond Max",
+        "Hex 1/4\" / M14",
+        "Porcelánico, gres, mármol, granito",
+        "Corte en seco con cera refrigerante interna"
+      ],
+      [
+        "Milwaukee Hole Dozer",
+        "Eje con broca piloto",
+        "Acero inoxidable, chapa, madera, pladur",
+        "Dientes Rip Guard bimetálicos 8% cobalto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Milwaukee Shockwave HSS-G TiN (Estuche 10 uds)",
+      "badge": "Mejor para Atornillador de Impacto",
+      "bestFor": "Perforar chapa, perfiles de acero y aluminio con atornillador de impacto 1/4\" o taladro convencional",
+      "shankOrMount": "Hexagonal 1/4\" DIN 3126 E 6.3",
+      "materialScope": "Acero aleado y sin alear hasta 900 N/mm², hierro fundido, aluminio, plásticos",
+      "powerOrSpec": "Acero rápido rectificado HSS-G con recubrimiento Nitruro de Titanio (TiN)",
+      "priceRange": "22 € – 32 € / $25 – $35",
+      "keySpecs": [
+        "Punta Split Point Quad-Edge de 135° autocentrante",
+        "Recubrimiento TiN para menor fricción y disipación térmica",
+        "Espiral variable para evacuación rápida de viruta",
+        "Cuerpo reforzado en el cuello para soportar par de impacto"
+      ],
+      "pros": [
+        "No patina sobre tubos redondos ni chapa galvanizada",
+        "Cambio instantáneo en portabrocas de impacto de 1/4\"",
+        "Doble vida útil frente a brocas HSS-R laminadas sin recubrimiento"
+      ],
+      "cons": [
+        "No es adecuada para acero inoxidable grueso (mejor HSS-Co 5%)",
+        "El vástago hexagonal añade ligera excentricidad en diámetros finos de 2 mm"
+      ],
+      "analysis": "La serie Milwaukee Shockwave HSS-G TiN resuelve el punto débil clásico de las brocas de metal cuando se montan en un atornillador de impacto: la rotura del cuello por torsión brusca. Su núcleo cónico engrosado y el vástago hexagonal de una pieza absorben los golpes tangenciales sin partirse, mientras que la geometría Quad-Edge de 135 grados muerde el metal al primer giro sin necesidad de granetear previamente. En acero estructural S235 y perfiles de aluminio ofrece un avance limpio y mantiene el filo siempre que se respeten las RPM moderadas y se añada aceite de corte en espesores superiores a 4 mm. Es el estuche rojo de referencia para montadores de carpintería metálica y electricistas que no quieren cargar con dos máquinas.",
+      "queryES": "Milwaukee Shockwave HSS-G TiN estuche brocas metal",
+      "queryUS": "Milwaukee Shockwave Red Helix Titanium drill bit set"
+    },
+    {
+      "name": "Milwaukee MX4 SDS-Plus 4 Filos",
+      "badge": "Ganador en Hormigón Armado",
+      "bestFor": "Perforación intensiva en hormigón armado, vigas estructurales y piedra natural con martillo SDS-Plus",
+      "shankOrMount": "SDS-Plus estándar",
+      "materialScope": "Hormigón armado con varilla corrugada, bloque macizo, piedra caliza y ladrillo",
+      "powerOrSpec": "Cabezal macizo de carburo de tungsteno de 4 aristas de corte simétricas",
+      "priceRange": "18 € – 45 € (suelta o juego 5-7 uds) / $20 – $48",
+      "keySpecs": [
+        "Punta monobloque de carburo en diámetros de 5 a 10 mm",
+        "Geometría de 4 filos a 90° que evita atascos al tocar ferralla",
+        "Espiral de 4 canales de gran volumen para expulsar polvo al instante",
+        "Marcas de desgaste PGM para garantizar diámetro exacto de tacos"
+      ],
+      "pros": [
+        "Taladros perfectamente cilíndricos para anclajes mecánicos y químicos",
+        "No se clava ni da latigazos si roza una varilla de acero",
+        "Vibración reducida frente a brocas económicas de 2 filos"
+      ],
+      "cons": [
+        "Precio unitario superior a las brocas SDS-Plus de 2 aristas",
+        "En ladrillo hueco muy frágil conviene desactivar la percusión al inicio"
+      ],
+      "analysis": "Cuando un martillo perforador de 2 a 3 julios se enfrenta a hormigón armado, una broca convencional de 2 filos tiende a trabarse en cuanto encuentra ferralla, bloqueando el embrague de seguridad de la máquina. La Milwaukee MX4 elimina ese problema con una cabeza sólida de carburo soldada de cuatro aristas simétricas que distribuye el impacto y perfora agujeros redondos, no ovalados. Además, su hélice cuádruple evacua el polvo mineral casi al instante, evitando que el roce recaliente la punta y debilite la soldadura. Para instaladores de aires acondicionados, barandillas o pérgolas que exigen fiabilidad en tacos de 8, 10 y 12 mm, la MX4 rinde hasta un 25% más de agujeros que gamas básicas.",
+      "queryES": "Milwaukee MX4 SDS Plus broca hormigon armado",
+      "queryUS": "Milwaukee MX4 4-cutter SDS Plus drill bit"
+    },
+    {
+      "name": "Milwaukee Diamond Max (Juego o Corona Hex)",
+      "badge": "Especialista en Porcelánico",
+      "bestFor": "Perforar en seco gres porcelánico PEI 5, mármol, granito y vidrio duro sin agua",
+      "shankOrMount": "Hex 1/4\" (brocas pequeñas) o rosca M14 para amoladora",
+      "materialScope": "Gres porcelánico rectificado, cerámica dura, piedra natural, pizarra",
+      "powerOrSpec": "Diamante soldado al vacío con núcleo de cera refrigerante integrada",
+      "priceRange": "28 € – 55 € / $30 – $60",
+      "keySpecs": [
+        "Diamante de alto grado fijado mediante soldadura al vacío",
+        "Cera sólida interna en diámetros de 5 a 12 mm que lubrica al fundirse",
+        "Ranuras laterales anchas para expulsar el núcleo cerámico",
+        "Apta para trabajo en seco sin manguera ni esponja"
+      ],
+      "pros": [
+        "Corte limpio sin desportillar el esmalte del porcelánico",
+        "Permite fijar mamparas y accesorios de baño en minutos sin agua",
+        "Excelente retención del grano de diamante en los primeros 15-20 taladros"
+      ],
+      "cons": [
+        "Requiere técnica de entrada inclinada a 45° para no resbalar",
+        "Si se sobrecalienta por exceso de presión pierde el diamante rápido"
+      ],
+      "analysis": "Perforar azulejos porcelánicos modernos con brocas de carburo convencionales suele terminar en cristales quemados o baldosas rajadas. Milwaukee diseñó la gama Diamond Max con diamante soldado al vacío para trabajar en seco sobre cerámica de máxima dureza. Las medidas pequeñas de 6, 8 y 10 mm incorporan un núcleo interno de cera que se derrite por fricción durante el corte, enfriando la corona y alargando la vida útil del grano abrasivo. Su formato Hex 1/4\" encaja directamente en el taladro de batería (siempre sin percusión), aunque en diámetros mayores para cajas de mecanismos o desagües la versión M14 sobre amoladora angular ofrece una velocidad de corte muy superior.",
+      "queryES": "Milwaukee Diamond Max broca porcelanico hex",
+      "queryUS": "Milwaukee Diamond Max hole saw bit"
+    },
+    {
+      "name": "Milwaukee Hole Dozer Bimetálica",
+      "badge": "Referencia en Coronas",
+      "bestFor": "Abrir pasos de gran diámetro en chapa metálica, acero inoxidable, madera con clavos y pladur",
+      "shankOrMount": "Eje hexagonal con broca piloto HSS-Co",
+      "materialScope": "Acero, inoxidable, hierro fundido, aluminio, madera, tablaroca y PVC",
+      "powerOrSpec": "Bimetal Matrix II con 8% de cobalto y geometría Rip Guard 3.5 TPI",
+      "priceRange": "15 € – 35 € por corona (sets desde 65 €) / $16 – $75",
+      "keySpecs": [
+        "Dientes endurecidos con 8% de cobalto para resistir temperatura",
+        "Ranuras Plug Jack en diagonal para sacar el disco cortado con destornillador",
+        "Profundidad de corte útil de 41 mm",
+        "Recubrimiento térmico de baja fricción"
+      ],
+      "pros": [
+        "No pierde dientes al morder chapa fina o madera con clavos ocultos",
+        "Extracción rápida del tapón de material gracias a las ventanas escalonadas",
+        "Compatible con ejes estándar y sistemas de cambio rápido"
+      ],
+      "cons": [
+        "No sirve para hormigón, ladrillo ni azulejo (requiere carburo o diamante)",
+        "El eje y la broca piloto suelen venderse aparte en medidas sueltas"
+      ],
+      "analysis": "La corona bimetálica Milwaukee Hole Dozer destaca donde otras coronas económicas se quedan sin dientes a la segunda pasada: en chapa galvanizada, cuadros eléctricos e incluso acero inoxidable fino. Su dentado Rip Guard con 8% de cobalto ofrece un ángulo de ataque positivo que arranca viruta de forma continua sin vibrar en exceso. Un detalle de taller muy agradecido es la ventana lateral Plug Jack en escalera, pensada para hacer palanca con cualquier destornillador plano cuando el disco de madera o metal se queda atrapado dentro de la copa. Es una compra obligada para fontaneros, electricistas e instaladores de HVAC.",
+      "queryES": "Milwaukee Hole Dozer corona bimetalica",
+      "queryUS": "Milwaukee Hole Dozer bi-metal hole saw"
+    }
+  ],
+  "sections": [
+    {
+      "id": "gamas-milwaukee-como-diferenciarlas",
+      "heading": "Cómo identificar cada gama de brocas Milwaukee según el color y anclaje",
+      "level": 2,
+      "paragraphs": [
+        "El catálogo de Milwaukee puede resultar confuso si solo te fijas en los estuches rojos Packout. La marca separa sus consumibles de perforación en cuatro grandes familias según la máquina que vayas a utilizar y la dureza del material.",
+        "La etiqueta Shockwave Impact Duty agrupa las brocas con vástago hexagonal de 1/4\" preparadas para soportar los golpes rotativos de un atornillador de impacto. En cambio, si buscas máxima precisión concéntrica en acero inoxidable con un taladro convencional de mordaza, deberás saltar a las gamas cilíndricas HSS-G Red Cobalt (5% cobalto) o Thunderweb."
+      ],
+      "bullets": [
+        "Shockwave HSS-G TiN: hexágono 1/4\", acero normal, aluminio y madera.",
+        "MX4 SDS-Plus / SDS-Max: rotomartillos en hormigón armado con ferralla.",
+        "Diamond Max: porcelánico, piedra natural y vidrio en seco.",
+        "Hole Dozer: coronas bimetálicas 8% cobalto para metal y carpintería."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Nunca montes una broca Milwaukee MX4 en un taladro percutor normal con portabrocas de mordaza; las ranuras SDS-Plus requieren un mandril SDS para transmitir el golpe axial y evitar que patine."
+      }
+    },
+    {
+      "id": "rpm-y-refrigeracion-metal-porcelanico",
+      "heading": "Velocidad recomendada (RPM) y refrigeración para no quemar el filo",
+      "level": 2,
+      "paragraphs": [
+        "Incluso las mejores brocas Milwaukee pierden el temple en segundos si se trabajan a revoluciones equivocadas. En metal, el recubrimiento TiN de las Shockwave soporta mayor temperatura que el acero negro laminado, pero si giras a 2.500 RPM sobre una pletina de acero de 5 mm, la punta se volverá azul y perderá dureza.",
+        "Para acero dulce con brocas de 6 mm, mantén el gatillo entre 1.000 y 1.400 RPM con presión firme y constante para que salga viruta continua. Con las Diamond Max en porcelánico, arranca inclinando la broca a 45 grados a velocidad media hasta crear una muesca guía, endereza a 90 grados y realiza un ligero movimiento circular para que el polvo salga y la cera refrigere el diamante."
+      ]
+    },
+    {
+      "id": "mx4-vs-brocas-dos-filos",
+      "heading": "Por qué las Milwaukee MX4 marcan diferencia frente a brocas de 2 filos",
+      "level": 2,
+      "paragraphs": [
+        "En ladrillo hueco o yeso, cualquier broca de widia de dos labios cumple sin problemas. La diferencia real aparece cuando perforas pilares, viguetas o losas de hormigón armado donde la probabilidad de rozar una varilla de acero es altísima.",
+        "Al tener cuatro aristas de corte en cruz, la Milwaukee MX4 mantiene tres puntos de apoyo incluso si uno de los filos toca un árido duro o el borde de una ferralla. Eso reduce drásticamente el riesgo de que la broca se enganche y parta la punta de carburo."
+      ]
+    },
+    {
+      "id": "packout-y-mantenimiento-estuches",
+      "heading": "Estuches Packout y reposición de medidas sueltas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos juegos actuales de Shockwave y MX4 se comercializan en cajas modulares compatibles con el sistema Packout de Milwaukee. Son estuches con bisagras metálicas y soportes inclinables que facilitan extraer brocas de 3 o 4 mm sin romperte las uñas ni doblar el plástico.",
+        "Si ya tienes un maletín completo, ten en cuenta que las medidas más castigadas en obra (5, 6 y 8 mm en hormigón; 3, 4 y 5 mm en metal) se venden sueltas en blíster, por lo que no necesitas comprar el juego entero cada vez que desgastas una medida."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar brocas Milwaukee",
+    "paragraphs": [
+      "Antes de añadir un juego a la cesta, verifica el tipo de portabrocas de tu máquina. Si trabajas principalmente con un atornillador de impacto de 1/4\", los sets Shockwave HSS-G TiN o multimaterial Hex son la opción más cómoda porque encajan con un clic y no se aflojan. Si usas un taladro combinando atornillado y perforación de metal grueso o acero inoxidable, busca la gama Thunderweb o HSS-Co cilíndrica para sujetarla en mandril de tres mordazas.",
+      "Para obra y mampostería pesada, no escatimes entre una broca básica de dos cortes y la serie MX4 SDS-Plus: la diferencia de precio en medidas de 6, 8 y 10 mm es de apenas unos euros, pero el ahorro en tiempo, batería del rotomartillo y fijaciones limpias compensa desde el primer día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las brocas Milwaukee Shockwave HSS-G TiN sirven para acero inoxidable?",
+      "answer": "Sirven para perforaciones puntuales en chapa fina de inoxidable usando lubricante y bajas RPM, pero si vas a hacer muchos taladros en acero inoxidable te conviene elegir brocas Milwaukee HSS-Co con 5% de cobalto, que resisten mucho mejor el endurecimiento por fricción del inoxidable."
+    },
+    {
+      "question": "¿Puedo usar las brocas Milwaukee MX4 en ladrillo hueco o pladur?",
+      "answer": "En ladrillo hueco sí pueden usarse, aunque conviene empezar sin percusión para no reventar los tabiquillos internos del ladrillo. Para pladur o tablaroca no tienen sentido: es mejor usar una broca de madera o metal a baja velocidad para un corte limpio."
+    },
+    {
+      "question": "¿Cómo evitar que se queme una corona Milwaukee Diamond Max?",
+      "answer": "Trabaja siempre sin percusión, no aprietes en exceso contra el azulejo y haz pausas de 2 segundos cada 5 segundos de corte en espesores gruesos. En diámetros pequeños, el movimiento circular suave permite que la cera interna lubrique todo el perímetro."
+    },
+    {
+      "question": "¿Qué broca Milwaukee necesito para hormigón armado de 8 mm?",
+      "answer": "La referencia exacta es la Milwaukee MX4 SDS-Plus de 8 mm de diámetro (disponible en largos útiles de 100 mm o 150 mm para tacos estándar de 8x40 o 8x50 mm). Necesitarás un martillo perforador con anclaje SDS-Plus."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

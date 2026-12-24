@@ -1,0 +1,227 @@
+{
+  "id": 174,
+  "slug": "como-hacer-agujero-pasamuros-tubo-aire-acondicionado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-hormigon-pared",
+  "title": "Cómo Hacer un Agujero Pasamuros para Aire Acondicionado o Cables",
+  "metaDescription": "Guía paso a paso: cómo hacer un agujero pasamuros en pared para aire acondicionado split o cables. Diámetro de corona, RPM, inclinación y errores a evitar.",
+  "primaryKeyword": "como hacer agujero pasamuros pared",
+  "secondaryKeywords": [
+    "bosch sds-plus core 68 mm",
+    "bosch gbh 2-28 f",
+    "broca concreto",
+    "taladrar pared"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como hacer agujero pasamuros pared con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch SDS-Plus Core 68 mm",
+    "Bosch GBH 2-28 F"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Pared exterior de ladrillo, bloque de hormigón o muro revocado",
+    "recommendedBit": "Corona SDS-Plus de carburo (55 a 68 mm) con broca centradora",
+    "rpmAndMode": "450–750 RPM en rotación + percusión ligera (sin bloquear embrague)",
+    "chuckOrShank": "Husillo SDS-Plus con alargador de 300 a 450 mm según espesor",
+    "plugMatch": "Tubo pasamuros PVC 50–65 mm + espuma de poliuretano y sellador"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "9 min de lectura",
+  "wordCount": 1761,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un agujero pasamuros de aire acondicionado split sin destrozar la fachada, utiliza una corona SDS-Plus de carburo de 60 a 68 mm conectada a un rotomartillo de al menos 2,7 julios. Taladra con una ligera inclinación descendente de 3 a 5 grados hacia el exterior para facilitar el drenaje de condensados y evita que el revoque de la fachada salte perforando primero el punto piloto.",
+  "comparisonTable": {
+    "caption": "Diámetros recomendados de pasamuros y herramientas según tipo de instalación",
+    "headers": [
+      "Aplicación",
+      "Diámetro de corona",
+      "Incluye / pasa por dentro",
+      "Modo de trabajo"
+    ],
+    "rows": [
+      [
+        "Aire acondicionado Split 1x1 (hasta 3.500 fg)",
+        "55 mm – 65 mm",
+        "2 tubos de cobre aislados + manguera desagüe + manguera eléctrica",
+        "Rotación + percusión suave (ladrillo/bloque)"
+      ],
+      [
+        "Split grande o Multisplit 2x1",
+        "68 mm – 80 mm",
+        "4 tubos aislados + desagüe + cableado de comunicación",
+        "Corona SDS-Plus o corona de diamante en seco"
+      ],
+      [
+        "Mazo de cables Ethernet / Fibra / Coaxial",
+        "25 mm – 35 mm",
+        "Tubo corrugado o PVC rígido de 20 a 25 mm",
+        "Broca pasamuros larga SDS-Plus o corona 35 mm"
+      ],
+      [
+        "Muro de hormigón armado estructural",
+        "65 mm – 68 mm",
+        "Requiere corona de diamante (no carburo si hay varilla)",
+        "Solo rotación (sin percusión en diamante)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch SDS-Plus Core 68 mm (Corona de Carburo)",
+      "badge": "Medida Estándar para Aire Acondicionado",
+      "bestFor": "Instalación de equipos split domésticos y paso de tubos corrugados de gran sección en ladrillo, termoarcilla y bloque de hormigón.",
+      "shankOrMount": "SDS-Plus con rosca M16 y broca centradora de 8 mm",
+      "materialScope": "Ladrillo hueco, ladrillo macizo, bloque de hormigón, piedra arenisca y mortero.",
+      "powerOrSpec": "Diámetro 68 mm / Dientes de carburo de tungsteno soldados",
+      "priceRange": "32 € – 48 € / $36 – $55",
+      "keySpecs": [
+        "Cuerpo de 68 mm compatible con tubos pasamuros estándar de 60 a 65 mm",
+        "Incluye broca centradora de carburo y husillo adaptador SDS-Plus",
+        "Ranuras laterales de descarga para evacuar el polvo sin atascarse",
+        "Compatible con alargadores M16 para muros de más de 25 cm"
+      ],
+      "pros": [
+        "Avance muy rápido en ladrillo y bloque de cemento",
+        "Deja un orificio limpio listo para enfundar con tubo de PVC",
+        "Precio accesible frente a coronas de diamante profesionales"
+      ],
+      "cons": [
+        "No está diseñada para cortar varillas de acero en hormigón armado",
+        "El polvo acumulado obliga a retirar la corona cada 3–4 cm para vaciar el vaso"
+      ],
+      "analysis": "La corona Bosch SDS-Plus Core de 68 mm ofrece el diámetro exacto que utilizan la mayoría de instaladores de climatización para pasar sin apreturas el haz completo de un split (dos tuberías de cobre con coquilla aislante, tubo de desagüe y manguera eléctrica) dentro de un embellecedor pasamuros de PVC. Sus dientes asimétricos de metal duro trituran el ladrillo y el enfoscado con rapidez si no se fuerza el avance. Cuando el muro supera los 20 cm de grosor, conviene retirar el núcleo de ladrillo del interior de la corona con un cincel plano a mitad del trayecto para seguir avanzando sin esfuerzo.",
+      "queryES": "Bosch corona SDS Plus 68 mm hormigon",
+      "queryUS": "Bosch SDS Plus core bit 2-5/8 masonry"
+    },
+    {
+      "name": "Bosch Professional GBH 2-28 F",
+      "badge": "Rotomartillo con Fuerza para Coronas de 68 mm",
+      "bestFor": "Técnicos e instaladores que necesitan mover coronas de hasta 68 mm en mampostería sin recalentar el motor ni quemar el embrague.",
+      "shankOrMount": "SDS-Plus + Portabrocas rápido",
+      "materialScope": "Coronas de hasta 68 mm en mampostería, hormigón hasta 28 mm con broca maciza.",
+      "powerOrSpec": "880 W / 3,2 Julios / Control KickBack Control",
+      "priceRange": "210 € – 255 € / $235 – $280",
+      "keySpecs": [
+        "Motor de 880 W con 3,2 julios reales de impacto",
+        "Sistema KickBack Control que detiene el giro ante un bloqueo brusco de la corona",
+        "Amortiguación activa de vibraciones Vibration Control",
+        "Capacidad oficial para coronas huecas de hasta 68 mm en mampostería"
+      ],
+      "pros": [
+        "Potencia sobrada para coronas de 68 mm sin forzar el inducido",
+        "El sensor de giro evita lesiones en la muñeca si la corona se traba en un ladrillo suelto",
+        "Excelente equilibrio para trabajar sobre escalera"
+      ],
+      "cons": [
+        "Más pesado (3,1 kg) que un martillo básico de 2 julios",
+        "Requiere trabajar a dos manos por seguridad"
+      ],
+      "analysis": "Intentar mover una corona de 68 mm con un taladro percutor doméstico de carraca o un rotomartillo pequeño de 1,7 julios suele acabar en el motor quemado o el embrague patinando. El Bosch GBH 2-28 F alcanza los 3,2 julios de impacto y 880 W, que es justo el umbral recomendado por los fabricantes para trabajar con coronas huecas de hasta 68 mm en ladrillo y bloque. Su función KickBack Control resulta especialmente valiosa al usar coronas sobre una escalera, ya que desconecta la máquina en milisegundos si los dientes muerden una piedra o un trozo de ferralla.",
+      "queryES": "Bosch GBH 2-28 F rotomartillo SDS Plus",
+      "queryUS": "Bosch GBH2-28 rotary hammer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-1-ubicacion-y-deteccion-previa",
+      "heading": "Paso 1: Comprobar instalaciones ocultas y marcar la inclinación",
+      "level": 2,
+      "paragraphs": [
+        "Antes de acercar la corona al tabique, pasa un detector de pared por toda la zona de trabajo y 20 centímetros alrededor. En fachadas exteriores suelen bajar bajantes pluviales, acometidas eléctricas de persianas o tubos de calefacción ocultos bajo el yeso. Además, verifica dónde saldrá el agujero en el exterior para no perforar justo encima de una viga de carga, un cajón de persiana o una tubería vista.",
+        "En instalaciones de aire acondicionado split, el agujero pasamuros nunca debe quedar completamente horizontal ni inclinado hacia dentro. Dale una pendiente descendente de entre 3 y 5 grados hacia el exterior: de este modo el agua de condensación de la bandeja interior evacuará siempre por gravedad y nunca regresará hacia la pared de la habitación."
+      ],
+      "bullets": [
+        "Usa un nivel de burbuja o marca la diferencia de altura: en un muro de 30 cm, la salida exterior debe quedar unos 1,5 a 2 cm más baja que la entrada.",
+        "Si vas a instalar la placa metálica del split primero, respeta la cota exacta de salida de tubos que indica la plantilla del fabricante.",
+        "Ten a mano una bolsa pegada con cinta de carrocero justo debajo del agujero o un aspirador de obra para recoger el polvo."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Para no reventar el monocapa o el ladrillo visto de la fachada exterior al salir la corona, perfora primero de lado a lado solo con una broca larga de 8 o 10 mm y luego entra con la corona desde ambos lados si tienes acceso."
+      }
+    },
+    {
+      "id": "paso-2-taladro-guia-y-corte-corona",
+      "heading": "Paso 2: Taladro piloto pasante y corte con la corona",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes acceso seguro al exterior (balcón, terraza o planta baja), el método más limpio consiste en atravesar primero el muro entero con una broca SDS-Plus de 8 o 10 mm por 400 mm de largo manteniendo la inclinación de 3 a 5 grados. Una vez que la punta asoma por fuera, introduces la corona de 68 mm desde el interior hasta la mitad del muro, y rematas los últimos centímetros desde el exterior siguiendo el mismo orificio guía.",
+        "Si no puedes acceder al exterior desde fuera (por ejemplo en un cuarto piso sin balcón), avanza con la corona desde el interior. Cuando notes que ya has perforado unos 5 centímetros, detén el martillo, rompe el cilindro interior de ladrillo con un cincel plano y vuelve a entrar. Al acercarte a los últimos 3 centímetros de la cara exterior, desactiva la percusión o empuja con mucha suavidad para no arrancar un trozo grande de revestimiento."
+      ],
+      "bullets": [
+        "Trabaja a velocidad media-baja (450–750 RPM) y deja que el peso del martillo avance sin forzar.",
+        "Sujeta el rotomartillo firmemente con ambas manos y la empuñadura auxiliar bien apretada.",
+        "Si encuentras una varilla metálica en el camino, detente de inmediato: una corona de carburo se destrozará contra el hierro."
+      ],
+      "callout": null
+    },
+    {
+      "id": "paso-3-que-hacer-si-hay-hormigon-armado",
+      "heading": "Paso 3: Qué hacer si el muro es de hormigón armado",
+      "level": 2,
+      "paragraphs": [
+        "Las coronas SDS-Plus de dientes de carburo funcionan muy bien en ladrillo hueco, termoarcilla y bloque de mortero, pero sufren mucho en hormigón armado vibrado y no cortan varillas de acero. Si la fachada es un muro de hormigón estructural, sustituye la corona de carburo por una corona de diamante segmentada para taladro en seco (M16 o SDS-Plus).",
+        "Recuerda la regla fundamental del diamante: se utiliza siempre en modo SOLO ROTACIÓN, nunca con percusión. El golpe rompe los segmentos diamantados, mientras que el giro continuo a unas 800–1.200 RPM va esmerilando el hormigón y las posibles varillas sin reventar la fachada."
+      ],
+      "bullets": [
+        "Corona de carburo: rotación + percusión suave en ladrillo y bloque.",
+        "Corona de diamante: exclusivamente rotación sin percusión en hormigón duro o piedra.",
+        "Ventila o aspira el polvo cada pocos centímetros para refrigerar los segmentos."
+      ],
+      "callout": null
+    },
+    {
+      "id": "paso-4-entubar-sellar-pasamuros",
+      "heading": "Paso 4: Colocar el tubo pasamuros y sellar contra humedad y plagas",
+      "level": 2,
+      "paragraphs": [
+        "Nunca pases los tubos de cobre aislados ni los cables eléctricos directamente rozando contra las aristas cortantes del ladrillo o el hormigón. Introduce un tubo pasamuros de PVC rígido (de 50 a 63 mm para una corona de 68 mm) cortado a ras de ambas caras o con su embellecedor exterior.",
+        "Una vez pasadas todas las líneas, sella el espacio libre entre los tubos y el pasamuros con masilla selladora elástica o espuma de poliuretano de baja expansión. En la cara exterior aplica silicona neutra o sellador de poliuretano resistente a los rayos UV para impedir filtraciones de agua de lluvia, corrientes de aire o entrada de insectos."
+      ],
+      "bullets": [
+        "Usa espuma de baja expansión para no aplastar el tubo flexible de desagüe.",
+        "Cubre el tramo exterior de las coquillas con cinta protectora UV blanca o canaleta.",
+        "Comprueba echando un vaso de agua en la bandeja del split que el desagüe fluye hacia fuera sin goteos."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave para elegir tu corona pasamuros y máquina",
+    "paragraphs": [
+      "Para un único aire acondicionado split doméstico en pared de ladrillo, una corona SDS-Plus de 65 o 68 mm con alargador de 300 mm es la opción más económica y rápida. Asegúrate de que el diámetro interior del embellecedor pasamuros que compres coincida con el diámetro de tu corona.",
+      "No intentes hacer un pasamuros de 68 mm con un taladro atornillador de batería convencional aunque tenga función percutora: carece de mecanismo neumático y quemarás el motor o romperás la caja reductora. Si no dispones de un rotomartillo SDS-Plus de 2,7 a 3,5 julios, considera alquilar uno por un día o pedirlo prestado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿De qué diámetro debe ser el agujero pasamuros para un aire acondicionado split?",
+      "answer": "La medida estándar para un equipo split doméstico 1x1 es de 60 a 68 mm de diámetro. Permite pasar holgadamente las dos tuberías de cobre con su aislamiento, la manguera eléctrica de interconexión y el tubo de desagüe dentro de un pasamuros de PVC."
+    },
+    {
+      "question": "¿Se puede hacer un agujero pasamuros sin corona grande?",
+      "answer": "Sí, en una emergencia puedes marcar el círculo de 65 mm, realizar una corona de agujeros perimetrales muy juntos con una broca larga SDS-Plus de 10 o 12 mm y vaciar el centro con cincel. Es más lento y ruidoso, pero funciona en ladrillo si no tienes corona."
+    },
+    {
+      "question": "¿Qué pasa si no le doy pendiente hacia el exterior al pasamuros?",
+      "answer": "El tubo de desagüe por gravedad quedará nivelado o con contrapendiente, acumulando agua en la salida del split hasta rebosar por la pared interior de la habitación y provocar humedades."
+    },
+    {
+      "question": "¿Puedo usar una corona de pared con un taladro normal sin SDS-Plus?",
+      "answer": "En ladrillo hueco muy blando o pladur podrías usar una corona bimetal o de carburo con vástago hexagonal en solo rotación, pero en ladrillo macizo, bloque o muros gruesos de fachada necesitarás un rotomartillo SDS-Plus para avanzar con seguridad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-hormigon-armado-sds-plus",
+    "bosch-expert-cyl-9-multiconstruction",
+    "mejores-brocas-multimaterial-pared-madera-metal",
+    "bosch-expert-sds-plus-7x"
+  ]
+}

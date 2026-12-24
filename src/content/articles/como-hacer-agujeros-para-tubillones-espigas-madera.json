@@ -1,0 +1,231 @@
+{
+  "id": 164,
+  "slug": "como-hacer-agujeros-para-tubillones-espigas-madera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-madera-coronas",
+  "title": "Cómo Hacer Uniones con Tubillones y Espigas de Madera Exactas",
+  "metaDescription": "Guía paso a paso para hacer agujeros de tubillones y espigas en madera sin desalineaciones: diámetro según tablero, broca Brad-Point, tope de profundidad y RPM.",
+  "primaryKeyword": "agujeros tubillones espigas madera",
+  "secondaryKeywords": [
+    "wolfcraft guía tubillones",
+    "bosch brad-point",
+    "carpinteria bricolaje",
+    "corte limpio madera"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso agujeros tubillones espigas madera con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Wolfcraft Guía Tubillones",
+    "Bosch Brad-Point"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Madera maciza, contrachapado, MDF y tablero aglomerado/melamina",
+    "recommendedBit": "Broca de madera Brad-Point (3 puntas) de 6, 8 o 10 mm con tope",
+    "rpmAndMode": "1.200 - 2.200 RPM en madera; rotación pura SIN percusión",
+    "chuckOrShank": "Vástago cilíndrico o Hex 1/4\" en taladro atornillador / de columna",
+    "plugMatch": "Espigas/tubillones estriados de haya de 6x30, 8x40 o 10x40 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "9 min de lectura",
+  "wordCount": 1811,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer agujeros de tubillones (espigas o tarugos de madera) sin desalinear las piezas necesitas brocas Brad-Point de 3 puntas del diámetro exacto de la espiga (6, 8 o 10 mm), un tope de profundidad para no atravesar el tablero y una guía autocentrante o marcadores metálicos para transferir los centros con precisión milimétrica.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de tubillones: relación entre grosor de tablero, broca Brad-Point y profundidad",
+    "headers": [
+      "Grosor del tablero",
+      "Diámetro tubillón y broca",
+      "Longitud espiga estándar",
+      "Profundidad canto / cara",
+      "RPM recomendadas"
+    ],
+    "rows": [
+      [
+        "12 – 15 mm (tableros finos)",
+        "Ø 6 mm (Brad-Point)",
+        "30 mm",
+        "20 mm en canto / 11 mm en cara",
+        "1.800 – 2.200 RPM"
+      ],
+      [
+        "16 – 22 mm (estándar 16/19 mm)",
+        "Ø 8 mm (Brad-Point)",
+        "35 – 40 mm",
+        "25 mm en canto / 14 mm en cara",
+        "1.500 – 2.000 RPM"
+      ],
+      [
+        "24 – 35 mm (madera gruesa)",
+        "Ø 10 mm (Brad-Point)",
+        "40 – 50 mm",
+        "30 mm en canto / 18 mm en cara",
+        "1.200 – 1.600 RPM"
+      ],
+      [
+        "Listones > 38 mm (estructuras)",
+        "Ø 12 mm (Brad-Point)",
+        "50 – 60 mm",
+        "35 mm en canto / 25 mm en cara",
+        "1.000 – 1.400 RPM"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 4640000 Guía Universal para Espigar / Tubillones (6, 8 y 10 mm)",
+      "badge": "Imprescindible para Uniones Exactas",
+      "bestFor": "Realizar uniones en ángulo, en T y canto con canto totalmente alineadas sin taladro de columna",
+      "shankOrMount": "Guía manual con casquillos de acero endurecido de 6, 8 y 10 mm",
+      "materialScope": "Tableros de 12 a 30 mm de espesor (melamina, pino, MDF, contrachapado)",
+      "powerOrSpec": "Casquillos guía de acero + tope deslizable para uniones en T y borde",
+      "priceRange": "18 € – 26 € / $20 – $29",
+      "keySpecs": [
+        "3 casquillos guía calibrados para brocas de 6, 8 y 10 mm",
+        "Permite perforar cantos, superficies planas y uniones en esquina a 90°",
+        "Pasador de alineación integrado para enlazar cantos largos",
+        "Cuerpo plástico robusto con apoyo antideslizante"
+      ],
+      "pros": [
+        "Garantiza que la broca entre perpendicular a 90° evitando agujeros torcidos",
+        "Ahorra tiempo frente al marcado manual con escuadra y punzón",
+        "Muy económica en comparación con plantillas metálicas profesionales"
+      ],
+      "cons": [
+        "En uniones en T sobre tableros muy anchos requiere usar sargentos para fijar una regla guía",
+        "Si inclinas mucho el taladro dentro del casquillo puedes desgastar el borde superior"
+      ],
+      "analysis": "Taladrar el canto de un tablero de 16 o 19 mm a pulso es la receta segura para que la broca salga de lado o las dos maderas queden escalonadas medio milímetro al encolar. La guía Wolfcraft 4640000 resuelve este problema con una inversión mínima. Sus casquillos de acero mantienen la broca perfectamente perpendicular y su diseño autocentrante (o regulable mediante tope) facilita repetir taladros en esquina, canto contra canto y uniones en T. Para sacarle el máximo partido, sujeta siempre el tablero con un gato o sargento a la mesa antes de taladrar.",
+      "queryES": "Wolfcraft 4640000 guia tubillones espigar",
+      "queryUS": "Wolfcraft doweling jig 6 8 10mm"
+    },
+    {
+      "name": "Bosch Professional Juego de 7 Brocas para Madera Brad-Point (3-10 mm)",
+      "badge": "Corte Limpio Sin Astillas",
+      "bestFor": "Perforaciones limpias en melamina, madera maciza y tableros para alojar espigas con ajuste exacto",
+      "shankOrMount": "Vástago cilíndrico (compatible con portabrocas 10-13 mm)",
+      "materialScope": "Madera blanda, madera dura, contrachapado, MDF y aglomerado laminado",
+      "powerOrSpec": "Acero endurecido rectificado, punta centradora y doble espolón lateral",
+      "priceRange": "12 € – 18 € / $14 – $20",
+      "keySpecs": [
+        "Incluye medidas exactas de espigado: 6, 8 y 10 mm (además de 3, 4, 5 y 7 mm)",
+        "Espolones precortadores que seccionan la fibra antes de vaciar el centro",
+        "Geometría cilíndrica exacta para que el tubillón entre ajustado sin holgura",
+        "Estuche compacto robusto"
+      ],
+      "pros": [
+        "No astilla los bordes de la melamina al iniciar el agujero",
+        "Diámetro muy fiel a la medida nominal: las espigas entran con la presión justa",
+        "Evacuación rápida de viruta sin quemar la madera"
+      ],
+      "cons": [
+        "No incluye anillos tope de profundidad en el estuche básico",
+        "En maderas tropicales muy duras conviene limpiar la viruta a mitad del agujero"
+      ],
+      "analysis": "Nunca uses brocas de metal HSS para hacer agujeros de tubillones: las brocas de metal tienden a patinar sobre la veta de la madera, desgarran el laminado superior y dejan un diámetro ligeramente impreciso. Las brocas Brad-Point de Bosch incorporan una afilada punta central de aguja que fija la posición exacta y dos espolones laterales que marcan un círculo perfecto antes de arrancar el centro. El resultado es un alojamiento cilíndrico limpio donde la espiga estriada entra firme sin bailar.",
+      "queryES": "Bosch juego brocas madera Brad Point",
+      "queryUS": "Bosch Brad Point wood drill bit set metric"
+    }
+  ],
+  "sections": [
+    {
+      "id": "elegir-diametro-tubillon-y-broca",
+      "heading": "Cómo elegir el diámetro de espiga y broca según tu tablero",
+      "level": 2,
+      "paragraphs": [
+        "La regla clásica de carpintería dicta que el diámetro del tubillón debe situarse entre 1/3 y 1/2 del espesor del tablero. Si pones una espiga demasiado gruesa en un tablero fino de 16 mm, las paredes laterales quedan debilitadas y pueden abombarse o agrietarse al clavar el tubillón con cola.",
+        "Para el grosor estándar de muebles en melamina o pino (16, 18 o 19 mm), la medida universal es la espiga de 8 mm de diámetro por 35 o 40 mm de largo, taladrada con broca Brad-Point de 8 mm. En tableros finos de 12 a 15 mm baja a 6 mm, y reserva los tubillones de 10 mm para vigas, patas o tableros macizos de 24 mm en adelante."
+      ],
+      "bullets": [
+        "Usa siempre tubillones de madera de haya estriados (ranurados) con puntas biseladas: las estrías permiten que el exceso de cola blanca escape y no reviente la madera por presión hidráulica.",
+        "La broca debe ser exactamente del mismo diámetro nominal que el tubillón (8 mm para espiga de 8 mm), nunca 0,5 mm más grande."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Reparte la profundidad de forma asimétrica en uniones en esquina o T: taladra más profundo en el canto de la pieza (25 mm) y más corto en la cara plana (14 mm) para no atravesar el tablero."
+      }
+    },
+    {
+      "id": "controlar-profundidad-sin-atravesar",
+      "heading": "Cómo controlar la profundidad exacta para no perforar la cara vista",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los desastres más comunes al hacer uniones ocultas con espigas es pasarse dos milímetros y ver aparecer la punta de la broca por la cara exterior del mueble. Cuando perforas la cara plana de un tablero de 18 mm, el agujero no debe superar los 13 o 14 mm de profundidad, dejando al menos 4 mm de madera maciza de margen.",
+        "Para controlar este límite sin fallos, instala un anillo metálico tope de profundidad fijado con llave Allen sobre la broca. Si no tienes tope metálico a mano, envuelve varias vueltas de cinta de carrocero (cinta de pintor) formando una banderita a la distancia exacta medida desde el hombro de la broca (no desde la puntita central, o la punta te hará pasarte)."
+      ],
+      "bullets": [
+        "Suma las dos profundidades de taladro y asegúrate de que superan en 2 mm la longitud total de la espiga (ej. 25 mm + 15 mm = 40 mm para una espiga de 38 mm, dejando 2 mm de cámara para la cola).",
+        "En taladro de columna, regula directamente el tope mecánico de bajada del cabezal."
+      ],
+      "callout": null
+    },
+    {
+      "id": "dos-metodos-alineacion-perfecta",
+      "heading": "Los dos métodos fiables para alinear los agujeros sin desfase",
+      "level": 2,
+      "paragraphs": [
+        "Método 1: Guía de espigar (como la Wolfcraft 4640000). Es el sistema más rápido y seguro para uniones largas o repetitivas. Fijas el tablero con sargentos, apoyas la guía contra el borde de referencia y taladras a través del casquillo de acero. Como el casquillo guía la broca en verticalidad y distancia al borde, ambas piezas encajarán enrasadas.",
+        "Método 2: Marcadores centradores metálicos. Si no tienes guía, taladra primero los agujeros en el canto de una de las piezas usando una escuadra de referencia visual. Introduce en esos agujeros unos pequeños cilindros metálicos con punta (marcadores de espigas), enfrenta las dos piezas en su posición exacta y presiona firme. Las puntas dejarán una huella milimétrica en la segunda pieza indicando dónde clavar la aguja de la broca Brad-Point."
+      ],
+      "bullets": [
+        "En tableros largos, coloca una espiga cada 12-15 cm y nunca a menos de 2,5 cm de los extremos.",
+        "Numera las uniones (A-A, B-B) con lápiz antes de desmontar para no invertir el sentido de la pieza al encolar."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Haz siempre un montaje en seco sin cola antes de pegar nada. Si una espiga entra demasiado justa a mano, líjala suavemente un par de pasadas para no forzar el tablero al ensamblar."
+      }
+    },
+    {
+      "id": "velocidad-taladro-y-encolado",
+      "heading": "Velocidad del taladro, evacuación de serrín y encolado limpio",
+      "level": 2,
+      "paragraphs": [
+        "La madera agradece revoluciones alegres para que los espolones de la broca Brad-Point corten limpio sin desgarrar. Trabaja en la marcha 2 de tu taladro atornillador (entre 1.500 y 2.000 RPM para brocas de 6 y 8 mm) con rotación pura. Entra de forma suave y retira la broca un segundo a mitad de profundidad para evacuar el serrín acumulado.",
+        "Antes de encolar, aspira o sopla bien el fondo de cada agujero. Aplica una pequeña cantidad de cola blanca PVA (D2 o D3) en las paredes del agujero —no solo en la espiga—, inserta los tubillones en el canto, vuelve a aplicar un hilo fino en los agujeros de la otra pieza y prensa con sargentos durante al menos 30-45 minutos limpiando el sobrante con un trapo húmedo."
+      ],
+      "bullets": [
+        "No llenes el agujero de cola hasta arriba: al meter la espiga la presión puede rajar el tablero.",
+        "En MDF, refuerza con dos espigas próximas en las esquinas porque sus fibras absorben más cola y tienen menor resistencia a tracción que el pino macizo."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Kit mínimo para empezar a ensamblar muebles con tubillones",
+    "paragraphs": [
+      "No necesitas maquinaria cara ni engalletadoras eléctricas para hacer muebles sólidos con uniones invisibles. Con un juego de brocas Brad-Point de calidad (que incluya 6, 8 y 10 mm), un juego de topes de profundidad con llave Allen y una guía de espigar básica como la Wolfcraft, puedes ensamblar estanterías, mesillas, bastidores y reparaciones de sillas con acabado de carpintería.",
+      "Añade a tu caja una bolsa surtida de tubillones de haya estriados de 8x40 mm (la medida más versátil en bricolaje) y cuatro marcadores centradores metálicos de 8 mm para aquellas uniones interiores en mitad de un tablero donde una guía de borde no llega."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una broca normal de metal o pared para hacer agujeros de espigas?",
+      "answer": "No es recomendable. Una broca de metal no tiene punta centradora fina ni espolones laterales, por lo que suele desplazarse al empezar sobre la veta y deja bordes astillados en melamina o contrachapado. Una broca Brad-Point de 3 puntas cuesta muy poco y garantiza corte limpio y diámetro exacto."
+    },
+    {
+      "question": "¿Qué hago si un agujero me ha quedado ligeramente desalineado?",
+      "answer": "Si el desfase es mínimo (menos de 1 mm) en una unión no estructural, puedes rebajar ligeramente un lado del tubillón con lija o escofina, o ampliar un poco el agujero con lima redonda y rellenar la holgura con cola mezclada con serrín fino. Si el fallo es mayor, tapa el agujero encolando una espiga, corta al ras, deja secar y vuelve a taladrar bien."
+    },
+    {
+      "question": "¿Cuántos tubillones hacen falta por unión?",
+      "answer": "Para listones estrechos o patas de silla bastan 2 tubillones colocados en diagonal o en línea para impedir que la pieza gire. Para costados de estantería o tableros de 25 a 40 cm de fondo, coloca entre 3 y 4 tubillones repartidos de forma uniforme, dejando unos 3 cm de margen respecto a los bordes."
+    },
+    {
+      "question": "¿Es mejor usar espigas de madera o tornillos ocultos (pocket holes)?",
+      "answer": "Los tubillones bien ejecutados ofrecen un acabado 100 % limpio sin agujeros oblicuos visibles por dentro del mueble y una excelente resistencia a compresión y cizalla. Los tornillos ocultos (tipo Kreg) son más rápidos de montar sin esperar al secado de la cola, pero dejan cavidades visibles que requieren tapones si están a la vista."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletines-brocas-puntas-completos",
+    "mejores-brocas-madera-carpinteria",
+    "mejores-coronas-perforadoras-bimetalicas-diamante",
+    "mejores-brocas-dewalt-extreme-toughcase"
+  ]
+}

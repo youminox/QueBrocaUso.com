@@ -1,0 +1,214 @@
+{
+  "id": 116,
+  "slug": "como-instalar-taco-quimico-paso-a-paso-tamiz",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tacos-fijaciones-pared",
+  "title": "Cómo Aplicar Taco Químico con y sin Tamiz Paso a Paso",
+  "metaDescription": "Guía paso a paso para aplicar taco químico con y sin tamiz: diámetro de broca exacto, limpieza del taladro, tiempos de curado y errores frecuentes.",
+  "primaryKeyword": "como poner taco quimico paso a paso",
+  "secondaryKeywords": [
+    "fischer fis vl 300 t",
+    "fischer tamiz fis h",
+    "tacos taquetes tarugos",
+    "tabla broca taco"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como poner taco quimico paso a paso con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Fischer FIS VL 300 T",
+    "Fischer Tamiz FIS H"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón, piedra maciza, ladrillo hueco y bloque termoarcilla",
+    "recommendedBit": "Broca SDS-Plus o de widia (+2 mm en macizo / según tamiz en hueco)",
+    "rpmAndMode": "600–1,000 RPM · Percusión en hormigón / Sin percusión en ladrillo hueco",
+    "chuckOrShank": "SDS-Plus o mordaza cilíndrica según el soporte",
+    "plugMatch": "Resina viniléster/poliéster + varilla roscada M8–M16 + tamiz FIS H"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1379,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar un taco químico correctamente debes perforar 2 mm por encima de la varilla en material macizo (o al diámetro exacto del tamiz en ladrillo hueco), cepillar y soplar el polvo al menos dos veces, desechar los primeros 10 cm de resina sin mezclar, rellenar del fondo hacia fuera e insertar la varilla girando suavemente.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de broca, tamiz y profundidad para taco químico (varillas M8 a M16)",
+    "headers": [
+      "Varilla roscada",
+      "Broca en hormigón macizo",
+      "Tamiz + Broca en ladrillo hueco",
+      "Profundidad estándar",
+      "Modo de taladro"
+    ],
+    "rows": [
+      [
+        "M8",
+        "10 mm",
+        "Tamiz 12x80 · Broca 12 mm",
+        "80 mm",
+        "Percusión en hormigón / Rotación en hueco"
+      ],
+      [
+        "M10",
+        "12 mm",
+        "Tamiz 16x85 · Broca 16 mm",
+        "85–90 mm",
+        "Percusión en hormigón / Rotación en hueco"
+      ],
+      [
+        "M12",
+        "14 mm",
+        "Tamiz 16x130 · Broca 16 mm",
+        "110–130 mm",
+        "Percusión en hormigón / Rotación en hueco"
+      ],
+      [
+        "M16",
+        "18 mm",
+        "Tamiz 20x130 · Broca 20 mm",
+        "125–130 mm",
+        "Percusión en hormigón / Rotación en hueco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fischer FIS VL 300 T (Resina Viniléster 300 ml)",
+      "badge": "Estándar Profesional Homologado",
+      "bestFor": "Fijaciones de alta carga en hormigón fisurado y mampostería con pistola de silicona estándar",
+      "shankOrMount": "Cartucho coaxial 300 ml (apto para pistola normal)",
+      "materialScope": "Hormigón, ladrillo macizo, bloque hueco, piedra natural y termoarcilla",
+      "powerOrSpec": "Resina híbrida viniléster sin estireno · ETA homologado",
+      "priceRange": "16 € – 24 € / $19 – $28",
+      "keySpecs": [
+        "Formato 300 ml compatible con pistolas de silicona convencionales reforzadas",
+        "Incluye 2 cánulas mezcladoras estáticas de espiral",
+        "Apto para taladros húmedos y temperaturas de soporte desde -10 °C",
+        "Tiempo de curado rápido (unos 45 min a 20 °C)"
+      ],
+      "pros": [
+        "No requiere pistola especial de doble émbolo",
+        "Resistencia mecánica muy superior a las resinas de poliéster básicas",
+        "Secado rápido sin olor penetrante a estireno"
+      ],
+      "cons": [
+        "Si el cartucho está muy frío cuesta apretarlo con pistola económica",
+        "Una vez seca la cánula hay que cambiarla para reutilizar el cartucho"
+      ],
+      "analysis": "La Fischer FIS VL 300 T es la resina más práctica para trabajos de instalación exigentes como pérgolas, termos eléctricos grandes, barandillas o toldos. Al ser un cartucho coaxial de 300 ml, encaja en cualquier pistola de silicona metálica robusta sin obligarte a invertir en aplicadores neumáticos o de doble pistón. Su base de viniléster soporta cargas elevadas tanto a tracción como a cizallamiento y fragua en menos de una hora a temperatura ambiente.",
+      "queryES": "Fischer FIS VL 300 T taco quimico",
+      "queryUS": "Fischer FIS VL 300 T chemical anchor"
+    },
+    {
+      "name": "Fischer Tamiz FIS H 16x85 K (Caja de 20 uds)",
+      "badge": "Imprescindible en Ladrillo Hueco",
+      "bestFor": "Anclajes seguros en ladrillo perforado, termoarcilla y bloque hueco de hormigón",
+      "shankOrMount": "Diámetro exterior 16 mm (para varillas M8–M10)",
+      "materialScope": "Ladrillo hueco doble, bloque de hormigón hueco y mampostería",
+      "powerOrSpec": "Poliamida perforada · Lengüetas de centrado",
+      "priceRange": "9 € – 14 € / $11 – $16",
+      "keySpecs": [
+        "Estructura de malla que dosifica la resina hacia las cámaras del ladrillo",
+        "Tapa de cierre integrada para centrar la varilla roscada",
+        "Compatible con varillas M8 y M10",
+        "Evita desperdiciar resina en el interior de ladrillos huecos"
+      ],
+      "pros": [
+        "Crea un tapón sólido por detrás de cada tabiquillo del ladrillo",
+        "Centra la varilla perfectamente para que no quede caída",
+        "Reduce el consumo de resina química por agujero"
+      ],
+      "cons": [
+        "Requiere broca de 16 mm, más gruesa que en soporte macizo",
+        "No sirve para hormigón macizo (en macizo se inyecta directo)"
+      ],
+      "analysis": "Intentar aplicar taco químico sin tamiz en un ladrillo hueco es un error clásico: toda la resina cae por el hueco interno y la varilla queda suelta. El tamiz Fischer FIS H 16x85 retiene la mezcla y la obliga a salir por su rejilla formando bulbos de anclaje detrás de las paredes del ladrillo.",
+      "queryES": "Fischer tamiz FIS H 16x85",
+      "queryUS": "Fischer FIS H 16x85 anchor sleeve"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-usar-tamiz-y-cuando-no",
+      "heading": "Cuándo usar tamiz y cuándo inyectar directo",
+      "level": 2,
+      "paragraphs": [
+        "La regla es sencilla: en materiales macizos como hormigón, concreto armado o piedra natural, la resina se inyecta directamente dentro del agujero porque no hay cavidades donde pueda fugarse. Además, el contacto directo entre la resina y el poro del hormigón maximiza la adherencia.",
+        "En materiales huecos (ladrillo perforado, termoarcilla o bloque de hormigón hueco) el tamiz de plástico o malla metálica es obligatorio. Su función es contener la resina el tiempo suficiente para que, al introducir la varilla, la pasta salga por los orificios de la malla y cree un anclaje mecánico por forma detrás de cada pared interna."
+      ]
+    },
+    {
+      "id": "paso-1-perforar-sin-romper",
+      "heading": "Paso 1: Perforar con la broca y el modo correctos",
+      "level": 2,
+      "paragraphs": [
+        "Marca el punto exacto y comprueba el diámetro de broca en la tabla superior. En hormigón macizo usarás siempre 2 mm más que el diámetro de la varilla (por ejemplo, broca de 12 mm para varilla M10) con el rotomartillo en modo percusión a unas 800–1,000 RPM.",
+        "En ladrillo hueco, desactiva la percusión del taladro y trabaja solo en rotación entre 600 y 800 RPM con una broca multiuso o de widia afilada. Si activas el percutor en ladrillo hueco, reventarás las paredes internas y el tamiz no tendrá donde apoyarse."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si el taladro es muy profundo o va en techo, coloca un trozo de cinta aislante alrededor de la broca para marcar la profundidad exacta del tamiz y no pasarte."
+      }
+    },
+    {
+      "id": "paso-2-limpieza-del-agujero",
+      "heading": "Paso 2: Limpieza del polvo (el paso que define la resistencia)",
+      "level": 2,
+      "paragraphs": [
+        "El polvo fino que queda adherido a las paredes del taladro actúa como un desencofrante: si no lo eliminas, la resina se pegará al polvo en lugar de al hormigón, reduciendo la carga soportada hasta en un 50%.",
+        "En soporte macizo, sigue la secuencia profesional 2x2x2: sopla con bomba de aire manual o compresor desde el fondo hacia fuera dos veces, pasa un cepillo cilíndrico de cerdas metálicas girando dos veces y vuelve a soplar dos veces. En ladrillo hueco con tamiz, basta con aspirar o soplar suavemente para no dejar restos sueltos en la boca del agujero."
+      ]
+    },
+    {
+      "id": "paso-3-purgado-e-inyeccion",
+      "heading": "Paso 3: Purgar la boquilla e inyectar desde el fondo",
+      "level": 2,
+      "paragraphs": [
+        "Enrosca la cánula mezcladora en el cartucho y colócalo en la pistola. Antes de tocar la pared, aprieta el gatillo sobre un cartón y desecha los primeros 10 centímetros de pasta hasta que el color sea completamente uniforme (gris homogéneo sin vetas blancas ni negras). Ese primer tramo no está bien catalizado y nunca fraguaría duro.",
+        "Introduce la punta de la cánula hasta el fondo del taladro o del tamiz y ve apretando mientras retiras la boquilla despacio. En hormigón macizo rellena aproximadamente dos tercios del agujero; en tamiz, rellénalo al 100% desde el fondo hasta la boca para que la resina rebose por toda la malla."
+      ]
+    },
+    {
+      "id": "paso-4-varilla-y-tiempos-curado",
+      "heading": "Paso 4: Insertar la varilla roscada y respetar el curado",
+      "level": 2,
+      "paragraphs": [
+        "Limpia la varilla roscada de aceites o virutas e introdúcela inmediatamente con un movimiento suave de giro mientras empujas hasta el fondo. Ese giro expulsa las burbujas de aire atrapadas y reparte la resina por todos los filetes de la rosca. Debe rebosar un pequeño cordón de resina en la boca; si no rebosa, faltó producto.",
+        "No muevas ni cargues la varilla durante el tiempo de curado indicado en el cartucho. A 20 °C una resina viniléster permite trabajar unos 5 minutos y alcanza su resistencia de carga a los 45–60 minutos; en invierno (5 °C) ese tiempo puede duplicarse hasta 2 o 3 horas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la resina y varilla adecuadas",
+    "paragraphs": [
+      "Para fijaciones críticas en altura o exterior (toldos extensibles, soportes de aire acondicionado, barandillas o pérgolas), elige resinas viniléster o epoxi-acrilato sin estireno y varillas roscadas de acero inoxidable A2/A4 o cincadas clase 5.8/8.8. Las resinas de poliéster económicas sirven para cargas medias en interior, pero tienen menor resistencia a la humedad y a la temperatura.",
+      "Utiliza siempre una pistola de silicona de cuerpo metálico reforzado o una pistola específica de alta relación de empuje (18:1 o 26:1). Las pistolas de chapa fina suelen doblarse al empujar resinas densas de dos componentes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto peso soporta un taco químico bien instalado?",
+      "answer": "Depende del soporte y del diámetro de varilla. En hormigón macizo de buena calidad, una varilla M10 con resina viniléster soporta fácilmente entre 600 y 1,000 kg de carga de tracción de trabajo. En ladrillo hueco con tamiz, la resistencia la limita el propio ladrillo, situándose normalmente entre 80 y 180 kg por punto."
+    },
+    {
+      "question": "¿Se puede reutilizar un cartucho de taco químico empezado?",
+      "answer": "Sí. Deja la cánula usada puesta como tapón para que la resina del interior de la boquilla se seque y selle las dos cámaras del cartucho. Cuando vuelvas a usarlo semanas después, desenrosca la cánula vieja, comprueba que los dos orificios estén despejados, coloca una cánula nueva y vuelve a purgar los primeros 10 cm."
+    },
+    {
+      "question": "¿Qué hago si necesito instalar un toldo sobre fachada con SATE o aislamiento?",
+      "answer": "No puedes apoyar el tamiz ni la resina en el poliestireno del SATE porque se aplastará al apretar las tuercas. En fachadas aisladas debes usar varillas largas de corte térmico o manguitos distanciadores específicos que atraviesen todo el aislamiento y anclen profundamente en el muro portante interior."
+    }
+  ],
+  "relatedSlugs": [
+    "fischer-duopower-tacos-bimaterial",
+    "mejores-tacos-pared-cargas-pesadas",
+    "mejores-tacos-pladur-tablaroca",
+    "mejores-tacos-fischer-guia-completa"
+  ]
+}

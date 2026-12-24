@@ -1,0 +1,212 @@
+{
+  "id": 196,
+  "slug": "que-broca-usar-para-madera-dura-roble-haya-ipe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-madera-coronas",
+  "title": "Qué Broca y Velocidad Usar en Maderas Duras (Roble, Haya, Ipe)",
+  "metaDescription": "Guía técnica para perforar maderas duras como roble, haya o ipé sin quemar la fibra: tipo de broca exacta, tabla de RPM según diámetro y errores a evitar.",
+  "primaryKeyword": "broca para madera dura roble ipe",
+  "secondaryKeywords": [
+    "fisch wave cutter",
+    "bosch brad-point",
+    "carpinteria bricolaje",
+    "corte limpio madera"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso broca para madera dura roble ipe con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Fisch Wave Cutter",
+    "Bosch Brad-Point"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Maderas duras y tropicales (roble, haya, fresno, ipé, cumarú)",
+    "recommendedBit": "Brad-Point HSS / Cromo-Vanadio afilada o Forstner Wave Cutter (Forstner)",
+    "rpmAndMode": "800 - 1.800 RPM (broca fina) / 300 - 600 RPM (Forstner) — SIN percusión",
+    "chuckOrShank": "Vástago cilíndrico o hexagonal 1/4\" en portabrocas de 10/13 mm",
+    "plugMatch": "Espigas de madera de 6/8/10 mm o tirafondos con pretaladro obligatorio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1421,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para perforar maderas duras como roble, haya o ipé sin astillar ni quemar la madera, utiliza brocas helicoidales con punta de centrado (Brad-Point) de acero HSS o cromo-vanadio de calidad en diámetros de 3 a 12 mm, y brocas Forstner de filo ondulado (como Fisch Wave Cutter) de 15 a 50 mm. Trabaja siempre sin percusión, a velocidad media-baja (400 a 1.500 RPM según diámetro) y evacuando viruta cada pocos milímetros.",
+  "comparisonTable": {
+    "caption": "Tabla de velocidades (RPM) y broca recomendada en maderas duras (Roble, Haya, Ipé)",
+    "headers": [
+      "Diámetro de perforación",
+      "Tipo de broca recomendada",
+      "RPM en Roble / Haya",
+      "RPM en Ipé / Tropicales"
+    ],
+    "rows": [
+      [
+        "3 mm – 6 mm (pretaladro)",
+        "Brad-Point HSS o HSS-G metal",
+        "1.400 – 1.800 RPM",
+        "1.000 – 1.300 RPM"
+      ],
+      [
+        "8 mm – 12 mm (espigas / pernos)",
+        "Brad-Point Cromo-Vanadio / HSS",
+        "900 – 1.200 RPM",
+        "600 – 900 RPM"
+      ],
+      [
+        "15 mm – 25 mm (agujeros ciegos)",
+        "Forstner Wave Cutter / Carburo",
+        "500 – 750 RPM",
+        "350 – 500 RPM"
+      ],
+      [
+        "30 mm – 50 mm (cazoletas bisagra)",
+        "Forstner Wave Cutter (taladro columna)",
+        "300 – 450 RPM",
+        "200 – 350 RPM"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fisch Wave Cutter Broca Forstner (Acero Forjado)",
+      "badge": "Referencia en Carpintería",
+      "bestFor": "Agujeros ciegos limpios de 15 a 50 mm en roble, haya e ipé",
+      "shankOrMount": "Cilíndrico rebajado (3 caras planas)",
+      "materialScope": "Maderas duras europeas, maderas exóticas densas y tableros macizos",
+      "powerOrSpec": "Filo perimetral ondulado patentado anti-calentamiento",
+      "priceRange": "18 € – 38 € (unidad según mm) / $20 – $42",
+      "keySpecs": [
+        "Filo ondulado que reduce la fricción y evita quemar el borde",
+        "Acero forjado austriaco de alta retención de filo",
+        "Vástago con tres caras antideslizantes",
+        "Válida para taladro portátil y taladro de columna"
+      ],
+      "pros": [
+        "No quema el roble ni el haya incluso sin refrigeración",
+        "Entrada limpia sin desgarros en la fibra superficial",
+        "Mantiene el filo muchísimo más tiempo que una Forstner económica"
+      ],
+      "cons": [
+        "Precio unitario alto si necesitas muchos diámetros",
+        "En ipé muy resinoso conviene limpiar la resina acumulada tras cada sesión"
+      ],
+      "analysis": "Las brocas Forstner convencionales de borde liso sufren muchísimo en maderas densas: generan fricción continua en todo el perímetro, calientan el acero por encima de los 200 °C y terminan carbonizando las paredes del agujero en roble o haya. La Fisch Wave Cutter resuelve este problema con un bisel ondulado que corta de forma intermitente, evacuando mejor el calor y rompiendo la viruta en trozos manejables. Su vástago con tres caras planas impide que gire en falso dentro del portabrocas cuando el par aumenta.",
+      "queryES": "Fisch Wave Cutter broca forstner madera",
+      "queryUS": "Fisch Wave Cutter Forstner bit"
+    },
+    {
+      "name": "Bosch Juego de Brocas para Madera Brad-Point (Punta de Centrado)",
+      "badge": "Imprescindible para Espigas y Pretaladros",
+      "bestFor": "Perforaciones pasantes y de espiga de 3 a 10 mm en madera dura",
+      "shankOrMount": "Cilíndrico estándar",
+      "materialScope": "Roble, haya, fresno, nogal y tarima maciza",
+      "powerOrSpec": "Punta de centrado + 2 precortadores laterales",
+      "priceRange": "12 € – 22 € (estuche) / $14 – $25",
+      "keySpecs": [
+        "Punta fina de centrado para evitar desplazamientos al iniciar",
+        "Hombros precortadores que marcan el círculo antes de vaciar",
+        "Espiral ancha para evacuar viruta densa",
+        "Diámetros habituales de 3, 4, 5, 6, 8 y 10 mm"
+      ],
+      "pros": [
+        "Precisión milimétrica al marcar con punzón",
+        "Salida mucho más limpia que una broca de pala",
+        "Muy accesible en estuches con las medidas más usadas"
+      ],
+      "cons": [
+        "En ipé o cumarú con sílice pierden el filo antes que una broca HSS-Co",
+        "En agujeros profundos (>50 mm) requiere sacar la broca para limpiar viruta"
+      ],
+      "analysis": "Para diámetros entre 3 y 10 mm en carpintería de madera dura, una broca helicoidal con punta de centrado (Brad-Point) es la herramienta estándar. Los dos espolones exteriores cortan primero las fibras superficiales antes de que la cuchilla central arranque el material, dejando un borde definido perfecto para espigas o tornillos vistos. Si trabajas tarimas exteriores de ipé de forma intensiva, alterna con brocas HSS-G o de cobalto en los pretaladros finos de 3-4 mm, pues aguantan mejor la abrasión de la sílice natural de las maderas tropicales.",
+      "queryES": "Bosch juego brocas madera brad point",
+      "queryUS": "Bosch brad point wood drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-quema-la-madera-dura",
+      "heading": "Por qué se queman y astillan el roble, el haya y el ipé",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del pino o el abeto, las maderas duras europeas (roble, haya, fresno) y las tropicales de exterior (ipé, cumarú, teca) combinan una densidad superior a 700–1.050 kg/m³ con aceites naturales y sílice microscópica. Si entras con una broca desafilada o a 2.500 RPM, la fricción supera el punto de corte y el filo empieza a bruñir la madera en lugar de cortarla.",
+        "El resultado es inmediato: humo, manchas negras carbonizadas en el borde del orificio y una broca que pierde su temple por sobrecalentamiento. En tarimas de ipé, además, intentar meter un tirafondo inoxidable sin pretaladro previo acaba partiendo la cabeza del tornillo."
+      ],
+      "bullets": [
+        "Haya: muy propensa a quemarse por fricción si bajas poco a poco sin evacuar viruta.",
+        "Roble: rico en taninos que manchan de negro al contactar con acero húmedo o caliente.",
+        "Ipé: extrema dureza (más de 1.000 kg/m³); exige pretaladro en el 100 % de las fijaciones."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si ves salir polvo fino en vez de viruta rizada continua, estás yendo demasiado rápido o la broca ha perdido el filo. Baja las RPM a la mitad antes de quemar la pieza."
+      }
+    },
+    {
+      "id": "tipos-brocas-madera-dura",
+      "heading": "Qué broca elegir según el diámetro y el acabado",
+      "level": 2,
+      "paragraphs": [
+        "No existe una única broca para todo. Para diámetros pequeños (3 a 10 mm), las brocas Brad-Point de punta centradora ofrecen la mejor combinación de precisión y borde limpio. Cuando perforas ipé en tiradas largas de tarima exterior, una broca helicoidal HSS-G o HSS-Co (pensada para metal) de 4 mm suele durar más que una de cromo-vanadio blando porque resiste mejor la abrasión.",
+        "Entre 12 y 20 mm en agujeros pasantes profundos, las brocas salomónicas (tipo Lewis) arrastran la viruta hacia fuera sin atascarse. Para cajeados ciegos de bisagras o encastres de 15 a 50 mm, descarta las brocas de pala planas y usa siempre una Forstner de calidad como la Fisch Wave Cutter o una Forstner con plaquitas de carburo de tungsteno."
+      ]
+    },
+    {
+      "id": "guia-paso-a-paso-perforar-sin-astillar",
+      "heading": "Cómo perforar roble, haya o ipé paso a paso sin astillar",
+      "level": 2,
+      "paragraphs": [
+        "1. Marca el centro con un punzón o lezna para que la punta de la broca no derive siguiendo la veta dura. 2. Selecciona la primera marcha del taladro (0–500 RPM) si superas los 12 mm, o regula a media velocidad en brocas finas, siempre con el selector de percusión desactivado.",
+        "3. Si el agujero es pasante y la cara trasera queda vista, coloca un retal de madera de sacrificio firmemente apretado con un sargento debajo de la pieza. Al salir la broca apoyada contra el mártir, evitarás que la última capa de fibra estalle hacia fuera."
+      ],
+      "bullets": [
+        "Evacúa la viruta cada 10–15 mm de profundidad tirando de la broca hacia atrás sin detener el giro.",
+        "En pretaladros para tornillos en ipé, usa una broca del diámetro del núcleo del tornillo (habitualmente 4 mm para tornillo de 5 mm) y avellana la entrada."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-maderas-densas",
+      "heading": "Errores frecuentes que arruinan piezas y brocas",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno es aplicar demasiada presión con poca evacuación. Si presionas fuerte para compensar una broca roma, la madera se recalienta y la espiga del tornillo o el taco de madera entrará forzado o rajará la tabla por tensión.",
+        "También es habitual olvidar el avellanado en maderas densas: al atornillar sin cono previo, la cabeza cónica del tirafondo actúa como cuña y levanta astillas alrededor del borde o parte el cuello del tornillo inoxidable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir un juego de brocas duradero para carpintería",
+    "paragraphs": [
+      "Huye de los maletines genéricos de 100 piezas con brocas de madera negras sin rectificar: suelen venir con los precortadores romos de fábrica y doblan en cuanto encuentran un nudo de roble. Es mucho más rentable invertir en un estuche específico de 5 a 8 brocas Brad-Point de marca contrastada (Fisch, Bosch, Alpen o Famag) y comprar sueltas las Forstner en los diámetros que realmente uses, como 20 mm o 35 mm."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una broca de metal HSS en madera dura como el ipé?",
+      "answer": "Sí, especialmente para pretaladros de 3 a 6 mm en ipé o cumarú. Las brocas HSS-G o HSS-Co resisten mucho mejor el desgaste por sílice que el acero al cromo-vanadio estándar, aunque dejan la entrada ligeramente menos nítida que una Brad-Point."
+    },
+    {
+      "question": "¿A qué velocidad debo poner el taladro para una broca Forstner de 35 mm en roble?",
+      "answer": "Entre 300 y 450 RPM como máximo, siempre en primera marcha y sin percusión. A velocidades superiores quemarás el roble en segundos y destemplarás el filo perimetral de la broca."
+    },
+    {
+      "question": "¿Sirven las brocas de pala planas para hacer agujeros en haya o roble?",
+      "answer": "Solo para pasos ocultos donde no importe el acabado. En maderas duras las brocas de pala vibran, requieren mucha fuerza axial y suelen arrancar astillas tanto en la entrada como en la salida."
+    },
+    {
+      "question": "¿Qué diámetro de broca usar para pretaladro en tarima de ipé?",
+      "answer": "La regla práctica en ipé es taladrar con el mismo diámetro que el cuerpo liso interior del tornillo (sin contar la rosca). Para tornillos de tarima de 5 mm de diámetro exterior, usa una broca de 3,5 mm o 4 mm y avellana la superficie."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletines-brocas-puntas-completos",
+    "mejores-brocas-madera-carpinteria",
+    "mejores-coronas-perforadoras-bimetalicas-diamante",
+    "mejores-brocas-dewalt-extreme-toughcase"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": 82,
+  "slug": "como-pasar-cables-escritorio-corona-pasacables",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-madera-coronas",
+  "title": "Cómo Hacer un Agujero Pasacables de 60 mm en un Escritorio",
+  "metaDescription": "Cómo hacer un agujero pasacables de 60 mm en un escritorio sin astillar la melamina o madera: corona exacta, RPM, modo sin percusión y paso a paso.",
+  "primaryKeyword": "hacer agujero pasacables escritorio",
+  "secondaryKeywords": [
+    "bosch expert tough material",
+    "wolfcraft 5985000",
+    "carpinteria bricolaje",
+    "corte limpio madera"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso hacer agujero pasacables escritorio con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch Expert Tough Material",
+    "Wolfcraft 5985000"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Tablero de melamina, aglomerado, MDF lacado y madera maciza",
+    "recommendedBit": "Sierra de corona de 60 mm con broca piloto de 6 mm",
+    "rpmAndMode": "400–700 RPM (1ª velocidad) — Modo rotación SIN percusión",
+    "chuckOrShank": "Vástago hexagonal o cilíndrico de 10 mm en portabrocas de 13 mm",
+    "plugMatch": "Embellecedor pasacables estándar de 60 mm (encaje por presión)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1495,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un agujero pasacables de 60 mm en un escritorio sin astillar el tablero, utiliza una sierra de corona de 60 mm con broca piloto central en primera velocidad (400–700 RPM) y siempre SIN percusión. Coloca cinta de carrocero en ambas caras, perfora hasta que asome la broca guía por debajo y termina el corte desde la cara inferior.",
+  "comparisonTable": {
+    "caption": "Parámetros recomendados según el material del tablero de escritorio",
+    "headers": [
+      "Material del escritorio",
+      "Tipo de corona (60 mm)",
+      "Velocidad (RPM)",
+      "Precaución clave contra astillado"
+    ],
+    "rows": [
+      [
+        "Melamina / Aglomerado (Ikea, oficina)",
+        "Carburo Bosch Expert o bimetálica fina",
+        "450–650 RPM",
+        "Cinta de carrocero y corte final por debajo"
+      ],
+      [
+        "MDF lacado o pintado",
+        "Bimetálica HSS o carburo",
+        "500–700 RPM",
+        "Evacuar polvo de serrín a mitad de corte"
+      ],
+      [
+        "Madera maciza (pino, roble, haya)",
+        "Carburo de tungsteno o bimetálica",
+        "400–600 RPM (roble) / 700 (pino)",
+        "No forzar avance para no quemar la madera"
+      ],
+      [
+        "Tablero nido de abeja (hueco interno)",
+        "Bimetálica de paso fino",
+        "500–700 RPM",
+        "Poca presión al cruzar las dos láminas finas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Expert Tough Material Sierra de Corona 60 mm",
+      "badge": "Corte Más Rápido y Limpio",
+      "bestFor": "Melamina, madera maciza, encimeras laminadas y tableros con tornillos ocultos",
+      "shankOrMount": "Sistema Power Change Plus (requiere husillo adaptador Bosch)",
+      "materialScope": "Madera dura/blanda, aglomerado, MDF, plástico y chapa fina",
+      "powerOrSpec": "Diámetro 60 mm / Dientes de carburo soldados / Profundidad 60 mm",
+      "priceRange": "18 € – 26 € (corona) + 12 € husillo / $20 – $30",
+      "keySpecs": [
+        "Dientes individuales de carburo de tungsteno de alta durabilidad",
+        "Ranuras laterales amplias para expulsar el disco cortado fácilmente",
+        "Profundidad de corte de hasta 60 mm (sobrada para tableros de 18–40 mm)",
+        "Apta para trabajar sin atascos en madera con restos de clavos"
+      ],
+      "pros": [
+        "Corta tableros gruesos de roble o encimera mucho más rápido que una bimetálica",
+        "No se desafila al rozar resinas duras de melamina",
+        "Expulsión rápida del núcleo de madera con el sistema Power Change"
+      ],
+      "cons": [
+        "Necesitas comprar el husillo Power Change Plus aparte si no lo tienes",
+        "Precio superior al de una corona básica de bricolaje"
+      ],
+      "analysis": "La Bosch Expert Tough Material de 60 mm es la opción más fiable si buscas un acabado profesional en un escritorio de madera maciza o melamina densa. A diferencia de las coronas económicas de acero al carbono que queman el aglomerado y pierden el filo en dos agujeros, sus dientes de carburo cortan con limpieza sin requerir presión excesiva sobre el taladro. Esto es fundamental para evitar que la corona salte al inicio del corte y raye la superficie visible de la mesa.",
+      "queryES": "bosch expert tough material 60mm",
+      "queryUS": "bosch expert tough material hole saw 60mm"
+    },
+    {
+      "name": "Wolfcraft 5985000 Set Pasacables + Sierra Corona 60 mm",
+      "badge": "Kit Completo Todo en Uno",
+      "bestFor": "Quien necesita hacer 1 o 2 agujeros y quiere los embellecedores incluidos",
+      "shankOrMount": "Vástago hexagonal estándar incluido para cualquier mandril",
+      "materialScope": "Madera blanda, tableros aglomerados y placas de yeso",
+      "powerOrSpec": "Diámetro 60 mm / Incluye husillo + 2 pasacables plásticos",
+      "priceRange": "12 € – 18 € / $14 – $20",
+      "keySpecs": [
+        "Incluye sierra de corona de 60 mm lista para usar en el taladro",
+        "Trae broca centradora y vástago adaptador montado",
+        "Incluye embellecedores pasacables de 60 mm a juego",
+        "Compatible con cualquier taladro de portabrocas de 10 o 13 mm"
+      ],
+      "pros": [
+        "No tienes que buscar el adaptador ni medir el embellecedor aparte",
+        "Precio muy económico para una instalación puntual en casa"
+      ],
+      "cons": [
+        "Acero más básico: requiere bajas RPM en melamina para no recalentar",
+        "No sirve para tableros muy gruesos de madera dura ni metal"
+      ],
+      "analysis": "El kit Wolfcraft 5985000 resuelve el problema habitual de comprar una corona de 60 mm y descubrir que el embellecedor pasacables baila o que falta el husillo adaptador. Al venir calibrados corona y embellecedor en el mismo paquete, el ajuste en tableros estándar de escritorio (18 a 30 mm) queda firme a presión. Eso sí, al tratarse de dientes de acero convencionales, respeta las bajas revoluciones y retira la corona cada pocos segundos para evacuar el serrín.",
+      "queryES": "wolfcraft 5985000 pasacables 60mm",
+      "queryUS": "wolfcraft 60mm hole saw grommet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medida-estandar-pasacables-escritorio",
+      "heading": "Por qué usar corona de 60 mm y dónde ubicar el agujero",
+      "level": 2,
+      "paragraphs": [
+        "La gran mayoría de los embellecedores pasacables para escritorios de oficina y mesas gaming tienen un diámetro de encaje de 60 mm (algunos modelos grandes para regletas usan 80 mm). Mide primero el cuello inferior del embellecedor —no el ala superior decorativa— para confirmar que coincide exactamente con los 60 mm de la sierra de corona.",
+        "Antes de marcar el centro con lápiz, agáchate y revisa por debajo del tablero que no pase ningún travesaño metálico, guía de cajón o pata de la estructura justo en la vertical del taladro. Deja al menos 6 a 8 cm de separación desde el borde trasero de la mesa para que el tablero conserve rigidez."
+      ],
+      "bullets": [
+        "Comprueba el grosor del escritorio: los tableros estándar miden entre 18 mm y 30 mm.",
+        "Si vas a pasar un conector HDMI o enchufe Schuko entero, 60 mm ofrece margen suficiente.",
+        "Si el escritorio tiene estructura de acero debajo, desplaza el centro hacia la esquina libre."
+      ]
+    },
+    {
+      "id": "preparacion-y-modo-taladro",
+      "heading": "Preparación del tablero y ajuste exacto del taladro",
+      "level": 2,
+      "paragraphs": [
+        "Pega dos tiras paralelas de cinta de carrocero (cinta de pintor) cubriendo la zona donde vas a perforar, tanto en la cara superior como en la cara inferior del escritorio. La cinta sujeta las fibras superficiales de la melamina o chapa de madera justo cuando los dientes entran y salen.",
+        "Ajusta el taladro en primera velocidad (entre 450 y 700 RPM) y verifica dos veces que el selector está en modo rotación pura (icono de broca), nunca en percusión. Un solo segundo con percusión activada destrozaría el recubrimiento laminado alrededor del círculo."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Asegura la broca piloto de 6 mm bien apretada en el husillo de la corona. Si sobresale al menos 10 mm por delante de los dientes, guiará el círculo sin que la corona patine sobre la melamina."
+      }
+    },
+    {
+      "id": "tecnica-corte-dos-caras",
+      "heading": "Paso a paso: la técnica de corte por ambas caras",
+      "level": 2,
+      "paragraphs": [
+        "Apoya la punta de la broca centradora sobre la cruz marcada y empieza a girar despacio hasta que la corona trace un surco limpio de 2 o 3 mm en la superficie. Mantén el taladro completamente perpendicular al tablero (puedes usar una escuadra pequeña al lado como referencia visual) y deja que los dientes corten por su propio peso sin apretar con fuerza.",
+        "Cuando hayas profundizado aproximadamente la mitad del tablero —o en cuanto notes que la broca piloto ha atravesado por completo la cara inferior—, detén el taladro y saca la corona. Sitúate debajo del escritorio, encaja la broca piloto en el agujero guía recién salido y termina de cortar los últimos milímetros desde abajo hacia arriba. Al atacar ambas superficies externas desde fuera hacia dentro, el borde queda limpio y sin astillas."
+      ],
+      "bullets": [
+        "Para cada 5 segundos si notas olor a madera quemada y aspira el serrín del surco.",
+        "Coloca un mártir (un retal de madera viejo) debajo si prefieres no taladrar desde abajo, apretándolo con sargentos.",
+        "Pasa una lija fina grano 180 por el canto interior antes de encajar el pasacables."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-escritorios-ikea",
+      "heading": "Errores habituales en escritorios huecos tipo nido de abeja",
+      "level": 2,
+      "paragraphs": [
+        "Muchos escritorios económicos (como los tableros ligeros de 34 mm rellenos de cartón en nido de abeja) solo tienen 3 o 4 mm de tablero HDF arriba y abajo. Si empujas el taladro con fuerza al cruzar la primera lámina, la corona cae de golpe al hueco interior y rompe la lámina inferior al salir.",
+        "En estos tableros huecos, el corte por ambas caras es todavía más importante. Una vez instalado el embellecedor pasacables de 60 mm, conviene sellar su borde interior con un cordón fino de silicona neutra o cola blanca si vas a mover cables pesados a menudo, para que el cartón interno no quede expuesto a la humedad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué corona elegir según cuántos agujeros vayas a hacer",
+    "paragraphs": [
+      "Si solo vas a instalar un pasacables en tu mesa de estudio, un kit económico con vástago incluido como el Wolfcraft 5985000 te ahorra tiempo y dinero. Asegúrate únicamente de trabajar a pocas revoluciones para no sobrecalentar el diente.",
+      "Si tienes un escritorio de madera maciza gruesa (roble, nogal o encimera de 38 mm) o quieres conservar una herramienta precisa para futuros trabajos de carpintería y electricidad, invierte en una corona de dientes de carburo como la Bosch Expert Tough Material de 60 mm junto a su husillo adaptador."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer el agujero pasacables con una broca de pala o una caladora?",
+      "answer": "No es recomendable. Una broca de pala de 60 mm no existe para taladro de mano con control seguro porque engancharía el tablero al instante, y una sierra de calar deja cortes ovalados difíciles de tapar con el embellecedor estándar de 60 mm."
+    },
+    {
+      "question": "¿Qué hago si el embellecedor pasacables queda algo suelto en el agujero?",
+      "answer": "Si el agujero ha cedido medio milímetro por cabeceo del taladro, envuelve el cuello del embellecedor con una o dos vueltas de cinta aislante negra o aplica tres puntos discretos de silicona neutra por la cara oculta antes de presionarlo en su sitio."
+    },
+    {
+      "question": "¿Sirve un taladro de 12V para mover una corona de 60 mm?",
+      "answer": "Sí en melamina de 18 mm o tableros huecos si trabajas en primera velocidad y sin presionar en exceso. En tableros de madera maciza de 30–40 mm conviene usar un taladro de 18V con al menos 45–50 Nm de par para que no salte la protección por sobrecarga."
+    },
+    {
+      "question": "¿De qué diámetro debe ser el agujero si quiero pasar enchufes grandes?",
+      "answer": "Para un único enchufe Schuko o cables de monitor estándar, 60 mm basta sin problemas. Si planeas pasar varios cables gruesos a la vez o cabezales de regleta anchos, elige una corona y embellecedor de 80 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletines-brocas-puntas-completos",
+    "mejores-brocas-madera-carpinteria",
+    "mejores-coronas-perforadoras-bimetalicas-diamante",
+    "mejores-brocas-dewalt-extreme-toughcase"
+  ]
+}

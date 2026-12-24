@@ -1,0 +1,205 @@
+{
+  "id": 122,
+  "slug": "como-cambiar-portabrocas-taladro-tornillo-izquierda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "taladros-percutores",
+  "title": "Cómo Cambiar el Portabrocas de un Taladro Paso a Paso",
+  "metaDescription": "Guía paso a paso para cambiar el portabrocas de un taladro: cómo aflojar el tornillo de rosca izquierda, soltar el mandril atascado y elegir repuesto 1/2\"-20 UNF.",
+  "primaryKeyword": "como cambiar portabrocas taladro",
+  "secondaryKeywords": [
+    "röhm supra sk 13 mm",
+    "bosch portabrocas rápido",
+    "taladro bateria 18v",
+    "par apriete nm"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como cambiar portabrocas taladro con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Röhm Supra SK 13 mm",
+    "Bosch Portabrocas Rápido"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Mantenimiento de taladro percutor o atornillador",
+    "recommendedBit": "Destornillador PH2 / Torx T20 + llave Allen de 8–10 mm",
+    "rpmAndMode": "Velocidad 1 (par alto) para bloquear o herramienta manual",
+    "chuckOrShank": "Rosca estándar 1/2\"-20 UNF o 3/8\"-24 UNF con tornillo M5/M6 izquierda",
+    "plugMatch": "No aplica (reparación de mandril y eje)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1447,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar el portabrocas de un taladro, primero abre las mordazas al máximo, retira el tornillo central interior girándolo en sentido horario (rosca izquierda), sujeta una llave Allen gruesa en el mandril y dale un golpe seco en sentido antihorario para desenroscar el cuerpo del portabrocas del eje.",
+  "comparisonTable": {
+    "caption": "Especificaciones habituales de rosca y tornillo de bloqueo en taladros de 13 mm y 10 mm",
+    "headers": [
+      "Capacidad del portabrocas",
+      "Rosca del eje habitual",
+      "Tornillo interior de seguridad",
+      "Sentido de aflojado"
+    ],
+    "rows": [
+      [
+        "1.5 – 13 mm (taladros 18V / red)",
+        "1/2\"-20 UNF",
+        "M6 rosca izquierda (PH2 o Torx)",
+        "Tornillo: horario / Mandril: antihorario"
+      ],
+      [
+        "0.8 – 10 mm (compactos 12V)",
+        "3/8\"-24 UNF",
+        "M5 rosca izquierda (PH2)",
+        "Tornillo: horario / Mandril: antihorario"
+      ],
+      [
+        "1.5 – 13 mm (cabezal SDS Quick)",
+        "Encastre rápido propietario",
+        "Sin tornillo (anillo de bola)",
+        "Tirar del collarín trasero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Röhm Supra SK 13 mm (1/2\"-20 UNF)",
+      "badge": "Mejora Profesional Metálica",
+      "bestFor": "Sustituir portabrocas plásticos desgastados en taladros de 18V o cable de alto par",
+      "shankOrMount": "Rosca hembra 1/2\"-20 UNF con bloqueo radial",
+      "materialScope": "Uso intensivo en acero, hormigón ligero y coronas de madera",
+      "powerOrSpec": "Capacidad 1.5–13 mm / Cuerpo metálico / Bloqueo automático",
+      "priceRange": "32 € – 48 € / $35 – $52",
+      "keySpecs": [
+        "Fabricación alemana con mordazas de carburo de alta concentricidad",
+        "Casquillo metálico resistente a roces contra paredes",
+        "Anillo de retención antirretroceso para modo percutor",
+        "Orificio pasante para tornillo de seguridad rosca izquierda"
+      ],
+      "pros": [
+        "Reduce el cabeceo de la broca respecto a mandriles económicos de serie",
+        "Las brocas cilíndricas no patinan ni con pares superiores a 60 Nm",
+        "Soporta golpes del modo percutor sin aflojarse en medio del agujero"
+      ],
+      "cons": [
+        "Más pesado en la punta del taladro que un mandril de poliamida",
+        "Requiere verificar si tu eje es 1/2\"-20 UNF antes de pedirlo"
+      ],
+      "analysis": "Röhm es el fabricante OEM detrás de muchos de los mejores taladros alemanes del mercado. Instalar un Supra SK de 13 mm es la mejora más rentable cuando el mandril original ha empezado a soltar las brocas o tiene mordazas melladas. Su mecanismo de autoapriete aprovecha el giro del motor para morder más fuerte el vástago, mientras su bloqueo interno impide que la vibración del percutor lo abra.",
+      "queryES": "Rohm Supra SK 13 mm portabrocas",
+      "queryUS": "Rohm Supra SK 13mm keyless chuck 1/2-20"
+    },
+    {
+      "name": "Bosch Portabrocas de Sujeción Rápida 13 mm",
+      "badge": "Repuesto Universal Fiable",
+      "bestFor": "Reemplazo directo en taladros Bosch, Makita, DeWalt y Black+Decker con eje 1/2\"",
+      "shankOrMount": "Rosca 1/2\"-20 UNF con bloqueo Auto-Lock",
+      "materialScope": "Bricolaje avanzado y obra general",
+      "powerOrSpec": "Capacidad 1.5–13 mm / Compatible giro izquierda-derecha",
+      "priceRange": "20 € – 32 € / $22 – $35",
+      "keySpecs": [
+        "Apto para taladros con bloqueo de husillo (Auto-Lock)",
+        "Cuerpo combinado acero/polímero ligero",
+        "Admite brocas de 1.5 mm a 13 mm",
+        "Resistente a impactos de percusión mecánica"
+      ],
+      "pros": [
+        "Peso contenido que mantiene equilibrado un taladro de 18V",
+        "Precio competitivo y compatibilidad universal con eje de media pulgada",
+        "Fácil de apretar con una sola mano si el taladro tiene bloqueo de eje"
+      ],
+      "cons": [
+        "El recubrimiento exterior se marca antes que un mandril íntegramente metálico",
+        "No suele incluir tornillo M6 nuevo en la caja (conviene conservar el original)"
+      ],
+      "analysis": "Si buscas un recambio directo sin complicarte ni añadir peso extra en la punta, el portabrocas rápido de Bosch en rosca 1/2\"-20 UNF resuelve la papeleta en casi cualquier taladro percutor estándar. Funciona bien con giro reversible y permite apretar con una mano en máquinas modernas con bloqueo automático del husillo.",
+      "queryES": "Bosch portabrocas sujecion rapida 13 mm 1/2",
+      "queryUS": "Bosch 1/2-20 keyless chuck 13mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-tornillo-interior-gira-al-reves",
+      "heading": "El secreto del tornillo de rosca izquierda (por qué no sale)",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al intentar cambiar un portabrocas es girar el tornillo interior hacia la izquierda para sacarlo. Como el taladro gira mayoritariamente en sentido horario cuando perfora, un tornillo normal se aflojaría solo por inercia; por eso los fabricantes utilizan un tornillo de seguridad con rosca invertida (rosca izquierda).",
+        "Para extraerlo, debes abrir las tres mordazas del mandril hasta el tope, iluminar el fondo con una linterna e introducir un destornillador Phillips PH2 o punta Torx T20/T25 de buena calidad (que encaje sin holgura para no pasar la cabeza). Gira con firmeza en sentido horario —como si estuvieras apretando un tornillo convencional— hasta notar que cede."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si el tornillo interior está pegado con fijador de roscas (Loctite azul o rojo) y cuesta moverlo, dale un toque suave con el martillo al mango del destornillador mientras ejerces presión hacia abajo, o calienta ligeramente el eje con un soldador de estaño durante 15 segundos para ablandar el adhesivo."
+      }
+    },
+    {
+      "id": "como-desenroscar-el-portabrocas-del-eje",
+      "heading": "Cómo soltar el cuerpo del portabrocas paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Una vez fuera el tornillo de seguridad, el portabrocas sigue fuertemente enroscado al eje del taladro mediante una rosca estándar derecha (normalmente 1/2\"-20 UNF en mandriles de 13 mm). Después de años de trabajo con alto par de apriete, esa unión suele quedar gripada y no basta con sujetarlo con la mano.",
+        "El método más limpio y seguro es usar la llave Allen más gruesa que quepa entre las mordazas (8 mm o 10 mm). Inserta el lado corto de la llave dentro del portabrocas y aprieta las mordazas al máximo alrededor de ella. Coloca el selector de velocidad del taladro en la posición 1 (mayor par) y apoya la máquina sobre una mesa firme."
+      ],
+      "bullets": [
+        "1. Retira la batería o desenchufa el taladro de la corriente.",
+        "2. Con la llave Allen sujeta, golpea el brazo largo con un martillo o maza en sentido antihorario (mirando el portabrocas de frente).",
+        "3. Un golpe seco suele vencer la fricción inicial mucho mejor que empujar despacio, evitando dañar los engranajes internos.",
+        "4. Cuando gire libre, termina de desenroscarlo con la mano."
+      ]
+    },
+    {
+      "id": "que-hacer-si-el-eje-gira-o-el-tornillo-se-redondea",
+      "heading": "Qué hacer si el eje gira libre o el tornillo está pasado de rosca",
+      "level": 2,
+      "paragraphs": [
+        "Algunos taladros antiguos sin bloqueo automático del husillo permiten que el eje gire al golpear la llave Allen. En esos modelos, busca dos caras planas justo detrás del portabrocas sobre el cuello metálico del eje: ahí puedes sujetar una llave fija plana (habitualmente de 17 mm o 19 mm) para inmovilizar el husillo mientras golpeas la llave Allen.",
+        "Si el tornillo central se ha redondeado porque usaste un destornillador pequeño, no intentes taladrar la cabeza sin más: utiliza una broca de cobalto de 5 mm o 6 mm a bajas RPM para descabezar únicamente el sombrerete del tornillo. Al desenroscar después el mandril, el espárrago sobrante quedará al aire y podrás sacarlo fácilmente con unos alicates de presión."
+      ]
+    },
+    {
+      "id": "como-instalar-el-nuevo-portabrocas-y-comprobar-rosca",
+      "heading": "Instalación del nuevo mandril y verificación de la rosca",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar el repuesto, mide o comprueba la rosca de tu eje. La inmensa mayoría de taladros de 13 mm (tanto de cable como de 18V de Bosch, Makita, DeWalt, Milwaukee o Einhell) montan rosca 1/2\"-20 UNF (aprox. 12.7 mm de diámetro exterior). Los taladros pequeños de 10 mm o 12V suelen usar rosca 3/8\"-24 UNF (aprox. 9.5 mm).",
+        "Limpia los hilos de la rosca del eje con un cepillo de alambre suave y un poco de desengrasante. Enrosca el nuevo portabrocas a mano en sentido horario hasta el tope, repite el truco de la llave Allen con un golpe seco suave en sentido horario para asentarlo, abre las mordazas y vuelve a colocar el tornillo de rosca izquierda apretándolo en sentido antihorario."
+      ],
+      "bullets": [
+        "Comprueba que no quede holgura axial antes de poner una broca.",
+        "Aplica una gota mínima de fijador de roscas medio solo en la punta del tornillo interior si el original lo llevaba.",
+        "Haz una prueba en vacío con una broca recta de 8 mm para verificar que gira centrada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene cambiar el portabrocas y qué modelo elegir",
+    "paragraphs": [
+      "Cambiar el portabrocas merece totalmente la pena si el motor y las baterías de tu taladro están sanos, pero las mordazas ya no cierran paralelas, patinan con brocas lisas o el mandril hace ruido de rozamiento interno. Es una reparación de diez minutos que cuesta entre 20 y 45 euros frente a los más de 120 euros de un cuerpo nuevo.",
+      "Elige un mandril íntegramente metálico como el Röhm Supra SK si usas brocas de pala, coronas o trabajas en metal con pares altos (60 Nm o más). Si priorizas ligereza para bricolaje doméstico o montaje de muebles en altura, un portabrocas rápido mixto acero-polímero de Bosch mantendrá el peso equilibrado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Todos los taladros llevan tornillo interior de rosca izquierda?",
+      "answer": "Casi todos los taladros modernos con giro reversible (izquierda y derecha) llevan ese tornillo de seguridad para evitar que el mandril se desenrosque al usar la marcha atrás. Solo algunos taladros muy antiguos de un solo sentido de giro o máquinas de columna con cono Morse carecen de él."
+    },
+    {
+      "question": "¿Puedo quitar el portabrocas usando la fuerza del propio motor del taladro?",
+      "answer": "Es posible en algunos modelos sujetando una llave Allen en un tornillo de banco y activando el gatillo en reversa con mucho cuidado, pero no es recomendable: un golpe brusco del motor puede partir un diente del engranaje planetario. El golpe seco con martillo sobre la llave Allen es mucho más seguro."
+    },
+    {
+      "question": "¿Cómo sé si mi taladro tiene rosca 1/2\"-20 UNF o 3/8\"-24 UNF?",
+      "answer": "Mide el diámetro exterior de la rosca del eje una vez retirado el mandril viejo o consulta el despiece del fabricante. Si mide unos 12.7 mm, es 1/2\"-20 UNF (el estándar en mandriles de 13 mm); si mide unos 9.5 mm, corresponde a 3/8\"-24 UNF."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-taladros-percutores-bateria-18v",
+    "bosch-professional-gsb-18v-55",
+    "dewalt-dcd796-taladro-percutor-xr",
+    "dewalt-dcd796-vs-makita-dhp484"
+  ]
+}

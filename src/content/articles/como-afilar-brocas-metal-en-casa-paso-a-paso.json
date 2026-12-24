@@ -1,0 +1,212 @@
+{
+  "id": 60,
+  "slug": "como-afilar-brocas-metal-en-casa-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-detectores-accesorios",
+  "title": "Cómo Afilar Brocas de Metal Desafiladas en Casa (Ángulo y Técnica)",
+  "metaDescription": "Guía paso a paso para afilar brocas de metal HSS y cobalto en casa. Ángulo exacto de 118° o 135°, técnica en amoladora de banco, errores comunes y afiladores recomendados.",
+  "primaryKeyword": "como afilar brocas de metal",
+  "secondaryKeywords": [
+    "drill doctor 750x",
+    "bosch s41",
+    "accesorios taladro",
+    "perforacion precisa"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como afilar brocas de metal con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Drill Doctor 750X",
+    "Bosch S41"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Brocas HSS-R, HSS-G, Titanio (TiN) y Cobalto M35/M42",
+    "recommendedBit": "Ángulo de punta 118° (acero dulce) o 135° (acero inoxidable)",
+    "rpmAndMode": "Muela grano 80–120 a 2,800 RPM o accesorio afilador a 2,000–3,000 RPM",
+    "chuckOrShank": "Vástagos cilíndricos de 2 mm a 13 mm (o hasta 19 mm en Drill Doctor)",
+    "plugMatch": "No aplica (recuperación de filo de corte para metal)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1792,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para afilar una broca de metal en casa, apoya el labio de corte contra la muela formando un ángulo de 59° respecto al eje (118° totales entre ambos labios) o 67.5° para brocas de 135°. Gira suavemente la broca sobre su eje hacia abajo para crear el destalonado trasero, enfría la punta en agua cada 3 segundos y repite exactamente igual en el labio opuesto.",
+  "comparisonTable": {
+    "caption": "Ángulos de afilado y métodos según tipo de broca y uso",
+    "headers": [
+      "Tipo de Broca / Material",
+      "Ángulo de Punta",
+      "Ángulo de Incidencia (Destalonado)",
+      "Método Recomendado en Casa"
+    ],
+    "rows": [
+      [
+        "HSS estándar para hierro y aluminio",
+        "118° (59° por labio)",
+        "8° a 12°",
+        "Esmeriladora de banco grano 80 o guía Bosch S41"
+      ],
+      [
+        "HSS Cobalto M35 para acero inoxidable",
+        "135° (67.5° por labio)",
+        "8° a 10°",
+        "Muela de óxido de aluminio blanco o Drill Doctor 750X"
+      ],
+      [
+        "Brocas pequeñas (< 3 mm)",
+        "118° / 135°",
+        "10°",
+        "Afilador con mordaza de precisión o reemplazo directo"
+      ],
+      [
+        "Brocas rotas o despuntadas (> 6 mm)",
+        "118° / 135°",
+        "10° a 12°",
+        "Esmeril de banco para rehacer cono + enfriado frecuente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Drill Doctor 750X",
+      "badge": "Mejor Afilador Profesional",
+      "bestFor": "Talleres y aficionados exigentes que recuperan brocas HSS, cobalto y carburo de 2.5 a 19 mm con punta Split Point",
+      "shankOrMount": "Mordaza autocentrante de 2.5 a 19 mm (3/32\" a 3/4\")",
+      "materialScope": "Brocas HSS, Titanio, Cobalto y mampostería",
+      "powerOrSpec": "Muela diamantada interna + ajuste variable de 115° a 140°",
+      "priceRange": "155 € – 195 € / $145 – $180",
+      "keySpecs": [
+        "Rango de afilado amplio: de 2.5 mm hasta 19 mm",
+        "Permite elegir ángulo personalizado entre 115° y 140° (incluye 118° y 135°)",
+        "Puerto dedicado para crear punta autocentrante Split Point",
+        "Muela de diamante reemplazable de larga duración"
+      ],
+      "pros": [
+        "Garantiza simetría exacta entre ambos labios de corte sin depender del pulso",
+        "Recupera brocas de cobalto caras en menos de 40 segundos",
+        "La función Split Point evita que las brocas gruesas patinen sobre el acero"
+      ],
+      "cons": [
+        "Inversión elevada si solo afilas 4 o 5 brocas económicas al año",
+        "Requiere leer bien el manual las primeras veces para alinear correctamente las estrías"
+      ],
+      "analysis": "El Drill Doctor 750X es el referente indiscutible entre los afiladores domésticos y de taller ligero. A diferencia de los accesorios baratos de plástico que solo repasan superficialmente la punta a 118°, este equipo motorizado utiliza una mordaza de levas que replica el movimiento excéntrico exacto de un afilado industrial, generando tanto el ángulo de punta como el destalonado trasero necesario para que la broca muerda el acero. Su gran ventaja frente a modelos inferiores como el 500X es que admite ángulos variables de 115° a 140° (imprescindible para no perder el ángulo de 135° en brocas de cobalto) y llega hasta los 19 mm. Si trabajas habitualmente con perfiles metálicos y tienes un juego de brocas buenas despuntadas en el cajón, se amortiza recuperando unas veinte piezas.",
+      "queryES": "Drill Doctor 750X afilador brocas",
+      "queryUS": "Drill Doctor 750X drill bit sharpener"
+    },
+    {
+      "name": "Bosch S41",
+      "badge": "Mejor Accesorio Económico",
+      "bestFor": "Usuarios domésticos con taladro de cuello de 43 mm que afilan brocas HSS estándar de 2.5 a 10 mm",
+      "shankOrMount": "Acoplamiento a taladro con cuello europeo de 43 mm",
+      "materialScope": "Brocas helicoidales HSS estándar a 118°",
+      "powerOrSpec": "Muela corindón integrada para 17 diámetros predefinidos",
+      "priceRange": "20 € – 32 € / $25 – $35",
+      "keySpecs": [
+        "Compatible con cualquier taladro con cuello de 43 mm",
+        "Orificios calibrados para brocas de 2.5 mm a 10 mm",
+        "Ángulo fijo prefijado en 118°",
+        "Muela de esmeril intercambiable"
+      ],
+      "pros": [
+        "Precio muy accesible para tenerlo guardado en la caja de herramientas",
+        "No requiere motor propio ni destreza previa a mano alzada",
+        "Deja un filo limpio y simétrico en brocas de acero rápido convencionales"
+      ],
+      "cons": [
+        "Solo afila a 118°, no respeta el ángulo de 135° de las brocas de cobalto",
+        "Necesitas un taladro con cable o cuello de 43 mm para accionarlo"
+      ],
+      "analysis": "El accesorio Bosch S41 es la solución sencilla para quien no quiere gastar más de treinta euros ni ocupar espacio en el banco con una esmeriladora. Se fija directamente al cuello de 43 mm de un taladro eléctrico convencional, aprovechando su giro entre 2,000 y 3,000 RPM para mover un disco de corindón interior. Solo tienes que insertar la broca en el orificio correspondiente a su diámetro en milímetros, presionar suavemente un par de segundos, girar media vuelta y repetir. Aunque no está pensado para reconstruir brocas partidas por la mitad ni para crear puntas Split Point, cumple perfectamente su cometido: devolver el filo a brocas HSS de 4 a 10 mm que han perdido capacidad de corte tras perforar hierro o chapa.",
+      "queryES": "Bosch S41 afilador brocas",
+      "queryUS": "Bosch S41 drill bit sharpener"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-filo-broca",
+      "heading": "Qué debes lograr al afilar: simetría y destalonado",
+      "level": 2,
+      "paragraphs": [
+        "Afilar una broca no consiste simplemente en sacarle punta como si fuera un lápiz. Si dejas un cono perfecto pero plano detrás del filo, la broca rozará contra el metal, calentará la pieza hasta destemplarla y no sacará ni una sola viruta.",
+        "Para que una broca helicoidal corte acero o aluminio necesita cumplir tres condiciones geométricas estrictas: ambos labios de corte deben tener exactamente la misma longitud, ambos deben formar el mismo ángulo respecto al eje central (59° cada uno para sumar 118°, o 67.5° para sumar 135°) y la superficie trasera de cada labio debe descender ligeramente hacia atrás entre 8° y 12°. Ese descenso se llama destalonado o ángulo de incidencia, y es lo que permite que el borde cortante penetre en el material."
+      ],
+      "bullets": [
+        "Labios asimétricos: si un labio queda más largo que el otro, la broca hará agujeros más grandes que su diámetro nominal y vibrará.",
+        "Sin destalonado: el talón trasero toca el fondo antes que el filo, generando chirridos y humo.",
+        "Recalentamiento azul: si la punta cambia a color azul o morado por exceso de fricción, el acero ha perdido su temple y volverá a desafilarse al instante."
+      ]
+    },
+    {
+      "id": "paso-a-paso-amoladora-banco",
+      "heading": "Cómo afilar brocas a mano en esmeriladora de banco paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si dispones de una esmeriladora de banco convencional (idealmente con muela fina grano 80 o 100 de óxido de aluminio), puedes afilar cualquier broca HSS o cobalto en menos de dos minutos siguiendo una postura fija. Coloca siempre gafas de protección y un vaso con agua fría justo al lado del banco.",
+        "Para acertar con los 59 grados de inclinación sin medir cada vez, puedes dibujar una línea a 59° con rotulador permanente sobre el apoyo metálico de la amoladora, o utilizar dos tuercas hexagonales pegadas juntas: el ángulo exterior de una tuerca hexagonal estándar es de 120°, prácticamente idéntico a los 118° de una broca HSS."
+      ],
+      "bullets": [
+        "Paso 1 — Presenta el labio horizontal: sujeta la broca con la mano derecha cerca de la punta y la izquierda en el vástago. Coloca el filo cortante totalmente paralelo y horizontal frente a la cara de la muela, inclinando el cuerpo de la broca 59° hacia la izquierda.",
+        "Paso 2 — Contacto y giro de muñeca: apoya suavemente el filo contra la muela girando y, sin desplazar el ángulo de 59°, baja lentamente el codo izquierdo mientras giras la broca unos 15° en sentido horario. Este movimiento crea el destalonado trasero.",
+        "Paso 3 — Enfría cada 3 segundos: retira la broca y sumerge la punta en el vaso de agua antes de que queme al tacto. Nunca dejes que la punta se ponga roja o azul.",
+        "Paso 4 — Gira 180° y repite: da media vuelta exacta a la broca manteniendo la postura de tus brazos y aplica exactamente la misma presión y tiempo en el segundo labio.",
+        "Paso 5 — Comprueba la simetría: junta dos tuercas o usa una galga de afilado económica para verificar que el vértice central está justo en el medio y ambos filos miden lo mismo."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si no tienes amoladora de banco, puedes sujetar una amoladora angular (radial) con disco de láminas grano 120 en un tornillo de banco o usar un disco de lija en el plato del taladro. Eso sí, trabaja siempre con la rotación hacia abajo respecto al filo para evitar rebabas."
+      }
+    },
+    {
+      "id": "errores-frecuentes-y-titanio",
+      "heading": "Errores típicos y qué pasa con las brocas de Titanio y Cobalto",
+      "level": 2,
+      "paragraphs": [
+        "Una duda muy habitual es si se pueden afilar las brocas doradas con recubrimiento de Nitruro de Titanio (TiN). La respuesta es sí: al afilarlas eliminarás la fina capa dorada de la punta, pero el núcleo sigue siendo acero rápido HSS perfectamente funcional. Eso sí, perderá parte de su resistencia térmica superficial, por lo que conviene usar aceite de corte al volver a perforar.",
+        "Con las brocas de Cobalto M35 o M42 el escenario es mejor: el cobalto forma parte de toda la aleación del acero, no es un simple baño superficial. Al afilarlas recuperan exactamente el 100% de sus propiedades originales, siempre que respetes su ángulo de punta de 135° y no las sobrecalientes en la muela."
+      ]
+    },
+    {
+      "id": "como-saber-si-quedo-bien",
+      "heading": "Prueba rápida de corte tras el afilado",
+      "level": 2,
+      "paragraphs": [
+        "No guardes la broca sin probarla sobre un retal de chapa o pletina de hierro. Una broca bien afilada debe empezar a morder casi sin esfuerzo a 600–800 RPM, expulsando dos espirales continuas e idénticas de viruta metálica por ambas estrías.",
+        "Si solo sale viruta por un lado, uno de los labios ha quedado más alto que el otro y está cargando con todo el trabajo. Si salen escamas finas de polvo metálico y la broca chilla sin avanzar, te falta ángulo de destalonado trasero o has invertido el sentido del giro al apoyar la broca en la piedra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre afilado manual o afilador eléctrico",
+    "paragraphs": [
+      "Si perforas metal de forma esporádica y usas juegos económicos de brocas HSS-R laminadas de ferretería, invertir en una guía acoplable al taladro como la Bosch S41 o aprender a repasar el filo a pulso en una esmeriladora de banco es más que suficiente. Las brocas de menos de 3 mm rara vez compensa afilarlas a mano por lo frágiles que son.",
+      "Por el contrario, si trabajas con acero inoxidable, perfilería estructural o utilizas juegos de brocas de cobalto rectificadas de 6 a 13 mm cuyo precio por unidad supera los 8–15 euros, un afilador con mordaza de precisión como el Drill Doctor 750X te permite mantener ángulos exactos de 135° y punta Split Point sin margen de error."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pueden afilar brocas de metal con una piedra de afilar cuchillos o una lima?",
+      "answer": "Con una lima de acero convencional no es posible, porque la broca HSS tiene una dureza cercana a 62–65 HRC, superior a la propia lima. Con una piedra de diamante o carburo de silicio manual sí podrías retocar un filo ligeramente mellado, pero tardarías demasiado en reconstruir una punta quemada."
+    },
+    {
+      "question": "¿Por qué la broca afilada no entra en el acero aunque la punta parece puntiaguda?",
+      "answer": "El fallo más común al afilar a mano es dejar el talón (la parte posterior del labio) a la misma altura o más alto que el filo delantero. Aunque parezca afilada, el talón choca contra el fondo del agujero e impide que el borde cortante muerda. Repite el giro descendente de muñeca para darle más caída trasera."
+    },
+    {
+      "question": "¿Es obligatorio enfriar la broca en agua mientras se afila?",
+      "answer": "En brocas HSS estándar sí es muy recomendable dar toques cortos de 2–3 segundos y mojar la punta para no perder el temple. En brocas de carburo sólido (widia), en cambio, nunca debes sumergirlas al rojo en agua fría porque el choque térmico puede fisurar el metal duro; déjalas enfriar al aire."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-detectores-cables-tuberias-pared",
+    "mejores-guias-soportes-verticales-taladro",
+    "bosch-gms-120-27-detector-pared",
+    "mejores-accesorios-wolfcraft-perforacion"
+  ]
+}

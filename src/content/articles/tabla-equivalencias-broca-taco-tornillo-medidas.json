@@ -1,0 +1,236 @@
+{
+  "id": 55,
+  "slug": "tabla-equivalencias-broca-taco-tornillo-medidas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tacos-fijaciones-pared",
+  "title": "Tabla Maestra de Equivalencias: Qué Broca, Taco y Tornillo Usar",
+  "metaDescription": "Tabla exacta de equivalencias entre diámetro de broca, taco (taquete o tarugo) y tornillo en mm y pulgadas. Evita que el taco gire en la pared y calcula la profundidad.",
+  "primaryKeyword": "tabla equivalencias broca taco tornillo",
+  "secondaryKeywords": [
+    "fischer duopower box",
+    "bosch cyl-9 multiconstruction",
+    "tacos taquetes tarugos",
+    "tabla broca taco"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso tabla equivalencias broca taco tornillo con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Fischer DuoPower Box",
+    "Bosch CYL-9 MultiConstruction"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón, ladrillo macizo, ladrillo hueco, bloque y tabique de yeso",
+    "recommendedBit": "Carburo de tungsteno / MultiConstruction CYL-9 del mismo diámetro exacto del taco",
+    "rpmAndMode": "800-1,200 RPM (sin percusión en ladrillo hueco; con percusión en hormigón)",
+    "chuckOrShank": "Cilíndrico de 3 planos o SDS-Plus según el taladro",
+    "plugMatch": "Diámetro nominal idéntico al de la broca (ej. taco 6 mm = broca 6 mm)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1605,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La regla universal es usar una broca exactamente del mismo diámetro exterior que el taco (taquete o tarugo): para un taco de 6 mm, broca de 6 mm; para taco de 8 mm, broca de 8 mm. El tornillo debe medir entre 1.5 mm y 2 mm menos que el taco en diámetros estándar, y superar su longitud sumando el grosor del objeto a fijar.",
+  "comparisonTable": {
+    "caption": "Tabla maestra de equivalencias métricas: diámetro de broca, taco y tornillo",
+    "headers": [
+      "Taco (mm / pulg.)",
+      "Broca exacta",
+      "Tornillo recomendado (Ø)",
+      "Longitud mínima tornillo",
+      "Uso típico"
+    ],
+    "rows": [
+      [
+        "5 x 25 mm (3/16\")",
+        "5 mm",
+        "3.0 - 4.0 mm",
+        "30 mm + grosor objeto",
+        "Cuadros ligeros, canaletas, detectores de humo"
+      ],
+      [
+        "6 x 30 mm (1/4\")",
+        "6 mm",
+        "4.0 - 5.0 mm",
+        "35 mm + grosor objeto",
+        "Estantes ligeros, espejos, barras de cortina"
+      ],
+      [
+        "8 x 40 mm (5/16\")",
+        "8 mm",
+        "4.5 - 6.0 mm",
+        "45 mm + grosor objeto",
+        "Muebles de baño, soportes TV medianos, estanterías"
+      ],
+      [
+        "10 x 50 mm (3/8\")",
+        "10 mm",
+        "6.0 - 8.0 mm",
+        "55 mm + grosor objeto",
+        "Muebles altos de cocina, termos, calentadores"
+      ],
+      [
+        "12 x 60 mm (1/2\")",
+        "12 mm",
+        "8.0 - 10.0 mm",
+        "65 mm + grosor objeto",
+        "Toldos, soportes pesados en hormigón o ladrillo macizo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fischer DuoPower RedBox Maletín Surtido (320 piezas con tornillos)",
+      "badge": "Surtido Universal de Referencia",
+      "bestFor": "Resolver fijaciones en hormigón, ladrillo macizo, hueco y pladur sin cambiar de taco",
+      "shankOrMount": "Tacos bimaterial de 5x25, 6x30, 8x40 y 10x50 mm con tornillos calibrados",
+      "materialScope": "Todos los materiales de obra: hormigón, ladrillo hueco/macizo, piedra y tablaroca",
+      "powerOrSpec": "Nylon bimaterial (expansión, plegado o anudado automático)",
+      "priceRange": "22 € – 32 € / $25 – $35",
+      "keySpecs": [
+        "Incluye los diámetros más usados (5, 6, 8 y 10 mm) ya emparejados con su tornillo",
+        "Aletas antirrotación que impiden que el taco gire al apretar",
+        "Cuello estrecho que evita que se cuele dentro del agujero en ladrillo hueco",
+        "Maletín apilable con separadores transparentes"
+      ],
+      "pros": [
+        "Elimina dudas entre tornillo y taco al venir emparejados de fábrica",
+        "Se adapta automáticamente: expande en macizo y se anuda en hueco",
+        "Mordida inicial muy firme incluso en tabiques antiguos"
+      ],
+      "cons": [
+        "Los tornillos incluidos tienen cabeza Pozidriv (PZ), no Torx en todos los tamaños",
+        "Para cargas extremas en hormigón (> 100 kg por punto) conviene anclaje metálico"
+      ],
+      "analysis": "El maletín Fischer DuoPower RedBox resuelve de raíz el problema de mezclar tornillos demasiado finos o demasiado cortos con tacos genéricos de PVC barato. Cada compartimento trae el taco bimaterial junto al tirafondo de diámetro exacto, asegurando que el cuerpo gris y rojo trabaje al 100 % de su capacidad de expansión o anudado. En ladrillo hueco, el nylon se repliega detrás de la primera pared creando un nudo firme sin necesidad de buscar tacos específicos de cuerpo largo.",
+      "queryES": "Fischer DuoPower Box maletin surtido tacos tornillos",
+      "queryUS": "Fischer DuoPower assortment box anchors screws"
+    },
+    {
+      "name": "Bosch Professional CYL-9 MultiConstruction Juego de Brocas (4, 5, 6, 8, 10 mm)",
+      "badge": "Broca Exacta Multi-Material",
+      "bestFor": "Taladrar sin holguras en ladrillo, azulejo, hormigón ligero, madera y metal",
+      "shankOrMount": "Vástago cilíndrico compatible con cualquier portabrocas de 10 o 13 mm",
+      "materialScope": "Azulejo cerámico, ladrillo hueco, hormigón, yeso, madera y chapa",
+      "powerOrSpec": "Punta de carburo afilada con diamante / Espiral de 4 aristas",
+      "priceRange": "15 € – 24 € / $18 – $26",
+      "keySpecs": [
+        "Punta centradora que evita que la broca patine al iniciar el agujero",
+        "Diámetros exactos de 4, 5, 6, 8 y 10 mm para cubrir la tabla estándar",
+        "Permite taladrar sin percusión en ladrillo hueco para no agrandar el hueco",
+        "Soldadura de alta temperatura entre punta de carburo y cuerpo"
+      ],
+      "pros": [
+        "Abre agujeros cilíndricos limpios donde el taco entra ajustado",
+        "Atraviesa el azulejo del baño y continúa en el ladrillo sin cambiar de broca",
+        "Reduce vibraciones respecto a una broca de widia roma"
+      ],
+      "cons": [
+        "En hormigón armado con árido muy duro es mucho más lenta que una SDS-Plus",
+        "No está pensada para uso intensivo con percusión pesada"
+      ],
+      "analysis": "De nada sirve respetar la tabla de equivalencias si la broca baila y convierte un agujero de 6 mm en uno de 7 mm. Las Bosch CYL-9 MultiConstruction destacan precisamente porque su punta afilada con diamante corta el material en lugar de machacarlo cuando trabajas sin percusión. En ladrillo hueco o azulejos, esto marca la diferencia entre un taco de 6 mm que entra a presión y uno que gira loco al meter el tornillo.",
+      "queryES": "Bosch CYL-9 MultiConstruction juego brocas",
+      "queryUS": "Bosch MultiConstruction drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-equivalencia-broca-taco",
+      "heading": "La regla de oro entre diámetro de broca y diámetro de taco",
+      "level": 2,
+      "paragraphs": [
+        "Todo taco comercial indica dos cifras en su cuerpo o caja, por ejemplo 6x30 o 8x40. El primer número es el diámetro exterior en milímetros (6 mm u 8 mm) y exige utilizar exactamente la broca de ese mismo número. Nunca uses una broca 1 mm más grande pensando que entrará mejor, ni 1 mm más pequeña para que quede más fuerte.",
+        "El segundo número marca la longitud del taco en milímetros. Para evitar que el taco choque contra el fondo antes de quedar a ras de pared, perfora siempre entre 5 mm y 10 mm más profundo que la longitud del taco. Así queda espacio libre para el polvo residual y para que la punta del tornillo atraviese el extremo del taco."
+      ],
+      "bullets": [
+        "Taco 6x30 mm: broca de 6 mm y profundidad de taladro de 40 mm.",
+        "Taco 8x40 mm: broca de 8 mm y profundidad de taladro de 50 mm.",
+        "Taco 10x50 mm: broca de 10 mm y profundidad de taladro de 60 mm."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Enrolla un trozo de cinta aislante alrededor de la broca marcando la profundidad exacta (longitud del taco + 10 mm). En cuanto la cinta roce la pared, detén el taladro."
+      }
+    },
+    {
+      "id": "ajuste-de-diametro-y-largo-del-tornillo",
+      "heading": "Cómo calcular el diámetro y la longitud exacta del tornillo",
+      "level": 2,
+      "paragraphs": [
+        "Cada taco admite un rango de diámetro de tornillo (por ejemplo, de 4.5 a 6 mm para un taco del 8). Si montas un tornillo más fino del mínimo recomendado, las paredes del taco no se expandirán lo suficiente y el anclaje se saldrá con un tirón suave. Si metes un tornillo demasiado grueso, partirás el nylon o romperás la cabeza del tornillo a mitad de roscado.",
+        "Para la longitud del tornillo aplica siempre esta fórmula sencilla: Largo mínimo del tornillo = Longitud del taco + Grosor de la pletina o listón a fijar + 5 mm extra para que la punta asome por detrás del taco y asegure la expansión completa."
+      ],
+      "bullets": [
+        "Ejemplo práctico: taco 8x40 mm + soporte metálico de 5 mm = tornillo de al menos 50 mm (5x50 o 6x50 mm).",
+        "En tirafondos para madera/taco, prefiere rosca completa o rosca parcial corta para que el cuello no empuje el objeto hacia fuera."
+      ],
+      "callout": null
+    },
+    {
+      "id": "adaptacion-segun-material-pared",
+      "heading": "Ajustes de RPM y percusión según el tipo de pared",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la broca y el taco exactos de la tabla, un error en el modo de percusión arruina el ajuste. En ladrillo hueco, tabique de yeso o bloque celular, activar la percusión rompe las celdillas internas y deja un cráter cónico donde el taco del 8 baila sin agarre.",
+        "En esos materiales blandos, taladra siempre sin percusión a unas 800-1,200 RPM usando una broca afilada tipo MultiConstruction. Reserva el modo percutor o el martillo SDS-Plus exclusivamente para hormigón armado, piedra natural o ladrillo macizo muy cocido."
+      ],
+      "bullets": [
+        "Azulejo y gres: 500-700 RPM sin percusión hasta atravesar el esmalte.",
+        "Ladrillo hueco o pladur: 800-1,200 RPM sin percusión para un diámetro exacto.",
+        "Hormigón o ladrillo macizo: 900-1,300 RPM con percusión o rotomartillo SDS."
+      ],
+      "callout": {
+        "label": "Limpieza Obligatoria",
+        "text": "Antes de introducir el taco, aspira o sopla el polvo del agujero con una pera de goma. El polvo compactado reduce la fricción hasta un 40 % y hace que el taco gire al atornillar."
+      }
+    },
+    {
+      "id": "errores-frecuentes-que-arruinan-fijacion",
+      "heading": "Errores comunes al emparejar broca, taco y tornillo",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno es reutilizar una broca de widia desgastada o doblada. Cuando el eje oscila medio milímetro al girar, ensancha la boca del agujero y obliga a meter un taco de diámetro superior. Otro error clásico es usar tornillos para pladur (de rosca muy fina y paso corto) dentro de tacos de nylon: su perfil cortante rasga el plástico por dentro en lugar de expandirlo.",
+        "Por último, nunca golpees con el martillo un tornillo para acelerarlo ni dejes la cabeza del taco sobresaliendo fuera de la pared. Si el taco no entra con golpes suaves de martillo hasta quedar enrasado, repasa la profundidad del taladro con la broca."
+      ],
+      "bullets": [
+        "Si el agujero quedó ligeramente holgado en ladrillo, cambia a un taco bimaterial largo o aplica resina de anclaje.",
+        "Usa siempre tornillos de rosca madera/aglomerado (paso ancho) para tacos plásticos."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit básico tener en casa para no fallar nunca",
+    "paragraphs": [
+      "El 90 % de las instalaciones domésticas se resuelven teniendo únicamente tres medidas bien emparejadas: tacos de 6x30 mm con tornillos de 4.5x40 mm, tacos de 8x40 mm con tornillos de 5x50 mm, y tacos de 10x50 mm con tirafondos de 6x60 mm.",
+      "Acompaña ese surtido con un juego de brocas multi-material de 5, 6, 8 y 10 mm y una cinta métrica o tope de profundidad. Evitarás viajes de última hora a la ferretería y te asegurarás de que cada fijación soporte la carga real declarada por el fabricante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué hago si el taco de 6 mm gira dentro de la pared al meter el tornillo?",
+      "answer": "Significa que el agujero quedó más ancho de 6 mm o que el ladrillo está hueco y roto por dentro. Retira el taco, limpia el polvo, perfora con broca de 8 mm sin percusión e instala un taco bimaterial de 8x40 mm o 8x50 mm que se anude en el interior."
+    },
+    {
+      "question": "¿Puedo usar un tornillo más largo si el taco es de 30 mm?",
+      "answer": "Sí, de hecho es obligatorio cuando el objeto que vas a sujetar tiene grosor. Lo importante es que el diámetro del tornillo respete el rango del taco (por ejemplo, 4 a 5 mm para un taco del 6) y que el agujero en la pared sea lo bastante profundo para que la punta no haga tope."
+    },
+    {
+      "question": "¿Cuál es la equivalencia aproximada en pulgadas de los tacos de 6, 8 y 10 mm?",
+      "answer": "El taco de 6 mm equivale prácticamente a 1/4\" (6.35 mm), el de 8 mm corresponde a 5/16\" (7.94 mm) y el de 10 mm equivale a 3/8\" (9.53 mm). Siempre conviene usar broca milimétrica para tacos europeos y broca fraccional para taquetes americanos."
+    }
+  ],
+  "relatedSlugs": [
+    "fischer-duopower-tacos-bimaterial",
+    "mejores-tacos-pared-cargas-pesadas",
+    "mejores-tacos-pladur-tablaroca",
+    "mejores-tacos-fischer-guia-completa"
+  ]
+}

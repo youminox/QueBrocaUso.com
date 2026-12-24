@@ -1,0 +1,215 @@
+{
+  "id": 142,
+  "slug": "cuando-usar-broca-multimaterial-vs-widia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-hormigon-pared",
+  "title": "Broca Multimaterial vs Broca de Widia: Cuándo Usar Cada Una",
+  "metaDescription": "Broca multimaterial vs widia: cuándo usar cada una en ladrillo, azulejo, hormigón o madera, qué modo de percusión elegir, RPM y taco compatible.",
+  "primaryKeyword": "broca multimaterial vs broca widia",
+  "secondaryKeywords": [
+    "bosch expert cyl-9 multiconstruction",
+    "bosch cyl-5",
+    "broca concreto",
+    "taladrar pared"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso broca multimaterial vs broca widia con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch Expert CYL-9 MultiConstruction",
+    "Bosch CYL-5"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Ladrillo hueco, azulejo, hormigón, madera y chapa",
+    "recommendedBit": "Multimaterial (mixto) / Widia CYL-5 (mampostería)",
+    "rpmAndMode": "800–1,400 RPM | Rotación vs Percusión",
+    "chuckOrShank": "Cilíndrico o Hex 1/4\"",
+    "plugMatch": "Taco de nailon Fischer SX / Duopower 6–8 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1575,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Usa una broca multimaterial (como Bosch Expert CYL-9) en modo solo rotación cuando debas atravesar materiales distintos en un mismo taladro (azulejo + ladrillo, aluminio + hormigón ligero o PVC + pladur) sin cambiar de broca. Elige una broca de widia pura (como Bosch CYL-5) con percusión activada cuando perfores hormigón duro, piedra o ladrillo macizo de forma repetitiva.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: broca multimaterial vs broca de widia para mampostería",
+    "headers": [
+      "Criterio técnico",
+      "Broca Multimaterial (ej. CYL-9)",
+      "Broca de Widia (ej. CYL-5)",
+      "Recomendación práctica"
+    ],
+    "rows": [
+      [
+        "Afilado de la placa de carburo",
+        "Afilado con filo vivo y ángulo agudo (tipo diamante)",
+        "Afilado romo y robusto para resistir golpes",
+        "La multimaterial corta; la widia machaca"
+      ],
+      [
+        "Modo de taladro recomendado",
+        "Solo rotación (0 percusión) en cerámica, madera y metal",
+        "Percusión ligera/media en ladrillo macizo y hormigón",
+        "Percusión ligera en multimaterial solo en hormigón"
+      ],
+      [
+        "Velocidad habitual (6–8 mm)",
+        "800 – 1,200 RPM",
+        "1,000 – 1,600 RPM",
+        "Bajar a 500 RPM sobre chapa o azulejo"
+      ],
+      [
+        "Ladrillo hueco sin reventar tabique",
+        "Excelente (corte limpio)",
+        "Riesgo de desportillar si activas percusión",
+        "Gana multimaterial sin percusión"
+      ],
+      [
+        "Hormigón estructural / concreto duro",
+        "Lenta en diámetros > 8 mm",
+        "Rápida y duradera",
+        "Gana widia (o SDS-Plus si hay grava)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Expert CYL-9 MultiConstruction (Juego 4–10 mm)",
+      "badge": "Referencia Multimaterial",
+      "bestFor": "Colgar muebles sobre paredes mixtas, azulejos de baño y marcos de ventana",
+      "shankOrMount": "Cilíndrico estándar (compatible con portabrocas de 3 mordazas)",
+      "materialScope": "Azulejo blando, ladrillo hueco, hormigón ligero, madera, PVC y chapa fina",
+      "powerOrSpec": "Punta de carburo afilada con diamante + hélice de 4 espirales",
+      "priceRange": "15 € – 24 € / $18 – $28",
+      "keySpecs": [
+        "Punta centradora de carburo de grano fino afilada con diamante",
+        "Canales optimizados para evacuar tanto polvo mineral como viruta de madera",
+        "Trabaja en modo rotación pura evitando roturas en ladrillo hueco",
+        "Apta para percusión ligera en hormigón blando"
+      ],
+      "pros": [
+        "Evita cambiar de broca al atravesar aluminio/madera y entrar en pared",
+        "Agujeros calibrados sin holguras, ideales para tacos de 6 y 8 mm",
+        "No raja azulejos cerámicos estándar al entrar sin percusión"
+      ],
+      "cons": [
+        "En hormigón armado o concreto con árido de cuarzo avanza despacio y se desgasta antes",
+        "En metal grueso es más lenta que una HSS-G específica"
+      ],
+      "analysis": "La Bosch Expert CYL-9 MultiConstruction es la herramienta que resuelve el 80% de las instalaciones domésticas y de carpintería en obra. Su secreto está en el afilado con diamante de la pastilla de carburo: en lugar de tener un borde romo pensado para golpear piedra, tiene aristas cortantes capaces de morder cerámica, perfil de aluminio, madera y ladrillo en una sola pasada sin percusión. Eso se traduce en agujeros exactos donde un taco Fischer Duopower de 6 u 8 mm entra ajustado sin bailar. Conviene reservarla para materiales mixtos o mampostería media, evitando forzarla con percusión pesada contra pilares de hormigón armado.",
+      "queryES": "bosch expert cyl-9 multiconstruction",
+      "queryUS": "bosch expert cyl-9 multiconstruction"
+    },
+    {
+      "name": "Bosch CYL-5 BlueGranite (Juego mampostería y hormigón)",
+      "badge": "Referencia Widia Mampostería",
+      "bestFor": "Perforaciones repetitivas en hormigón, bloque de cemento, piedra y ladrillo macizo",
+      "shankOrMount": "Vástago cilíndrico Power-Grip",
+      "materialScope": "Hormigón, ladrillo macizo, piedra natural, bloque y mortero",
+      "powerOrSpec": "Placa de carburo de tungsteno de alta resistencia al impacto + diseño 2 espirales",
+      "priceRange": "14 € – 22 € / $16 – $25",
+      "keySpecs": [
+        "Geometría Power-Grip en el vástago para máxima transmisión de par",
+        "Soldadura de alta temperatura entre cuerpo y placa de widia",
+        "Certificación PGM para tolerancias de diámetro exactas en anclajes",
+        "Diseñada específicamente para trabajar con percutor activado"
+      ],
+      "pros": [
+        "Mucho más resistente a los impactos en hormigón duro que una multimaterial",
+        "Mantiene el filo en obra pesada tras decenas de taladros en mortero",
+        "Certificación PGM que garantiza el agarre seguro de tacos mecánicos"
+      ],
+      "cons": [
+        "Patinará o astillará si intentas usarla en azulejo esmaltado, madera o chapa metálica",
+        "En ladrillo hueco con percusión activada puede romper la pared interior"
+      ],
+      "analysis": "La Bosch CYL-5 representa la broca de widia clásica llevada a nivel profesional para taladro percutor convencional. Su pastilla de carburo es más gruesa y menos afilada que la de la CYL-9 precisamente para no fracturarse cuando el taladro percutor golpea miles de veces por minuto contra la grava del hormigón. Si vas a fijar estanterías pesadas en una pared de concreto o fachada de ladrillo macizo, la CYL-5 perforará más rápido y sufrirá menos desgaste térmico que una broca multimaterial.",
+      "queryES": "bosch cyl-5 brocas hormigon",
+      "queryUS": "bosch cyl-5 masonry drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-estructural-filo-widia-vs-multimaterial",
+      "heading": "La diferencia real está en cómo corta la pastilla de carburo",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista ambas parecen similares porque llevan una pastilla de carburo de tungsteno (widia) soldada en la punta, pero su geometría de corte es opuesta. Una broca de widia clásica para pared tiene los labios de ataque ligeramente redondeados o con ángulo obtuso: su trabajo no es rebanar el material, sino pulverizarlo a base de golpes axiales del taladro percutor mientras la hélice saca el polvo.",
+        "En cambio, una broca multimaterial como la Bosch Expert CYL-9 lleva esa misma pastilla afilada con muela de diamante hasta dejar un filo vivo y un ángulo de ataque agudo. Gracias a ese filo puede cortar viruta fina en aluminio o madera, raspar el esmalte de un azulejo sin hacerlo estallar y perforar ladrillo hueco en modo rotación pura."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si activas la percusión en un azulejo o en un marco de aluminio usando una broca multimaterial, destruirás el azulejo y mellarás el filo en tres segundos."
+      }
+    },
+    {
+      "id": "cuando-elegir-broca-multimaterial",
+      "heading": "Cuándo usar broca multimaterial (y qué modo poner en el taladro)",
+      "level": 2,
+      "paragraphs": [
+        "La broca multimaterial es imbatible cuando no sabes exactamente qué hay detrás de la pared o cuando debes atravesar capas de distinta dureza. El caso típico es instalar una mampara o un mueble de baño: primero atraviesas el esmalte vítreo del azulejo (sin percusión, a 600–800 RPM), luego el cemento cola y finalmente el ladrillo hueco.",
+        "También brilla en paredes de ladrillo hueco doble o tabiques antiguos de yeso y rasilla. Al taladrar sin percusión, evitas que la broca reviente la cara interna del tabique y cree un cráter donde luego el taco de 6 mm o 8 mm baila sin hacer fuerza. Si durante el taladro notas que entras en un pilar de hormigón muy duro, puedes activar la percusión de forma suave solo si el fabricante lo autoriza (como en las CYL-9), aunque lo ideal para hormigón frecuente es cambiar de broca."
+      ],
+      "bullets": [
+        "Paredes alicatadas (azulejo + ladrillo): multimaterial 6 mm u 8 mm en rotación pura.",
+        "Fijación directa de marcos de aluminio o PVC a pared: atraviesa el perfil y marca el muro sin cambiar broca.",
+        "Tabiques de ladrillo hueco o termoarcilla: agujero limpio y calibrado para taco universal."
+      ]
+    },
+    {
+      "id": "cuando-elegir-broca-de-widia",
+      "heading": "Cuándo usar broca de widia clásica con percusión",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el material objetivo es hormigón, piedra natural, bloque de cemento vibrante o ladrillo macizo de fachada, la broca multimaterial pierde velocidad y se calienta rápido. Aquí es donde debes montar una broca de widia pura (como la Bosch CYL-5) y girar el selector del taladro al símbolo del martillo.",
+        "La placa robusta de una broca de widia soporta los impactos contra piedras de árido duro sin astillarse. Eso sí, si vas a hacer más de cuatro o cinco agujeros de 8 mm o 10 mm en hormigón armado estructural (techo de viguetas o pilares), un taladro percutor convencional se quedará corto y conviene pasar directamente a un rotomartillo con brocas SDS-Plus."
+      ]
+    },
+    {
+      "id": "rpm-tacos-y-errores-frecuentes",
+      "heading": "Tabla rápida de RPM, diámetro de broca y elección de taco",
+      "level": 2,
+      "paragraphs": [
+        "El diámetro de la broca siempre debe coincidir exactamente con el diámetro nominal del taco (broca de 6 mm para taco de 6 mm, broca de 8 mm para taco de 8 mm). En ladrillo hueco con broca de widia y percusión es muy frecuente que el agujero salga sobredimensionado a 6.5 mm, lo que obliga a meter un taco de 8 mm o resina química. Con una broca multimaterial en modo rotación, el orificio mantiene los 6.0 mm exactos.",
+        "Controla siempre la velocidad del gatillo: si ves chispas o el polvo sale oscuro y muy caliente, estás girando demasiado rápido. Baja a 800–1,000 RPM, retira la broca cada 15 mm de profundidad para limpiar el polvo de las estrías y deja que el filo trabaje sin apretar el taladro con todo tu peso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo combinar ambas brocas en tu caja de herramientas",
+    "paragraphs": [
+      "No hace falta elegir una y descartar la otra para siempre. La combinación más inteligente para el hogar o el instalador polivalente es llevar un juego de brocas multimaterial (4, 5, 6, 8 y 10 mm) para paredes interiores, cerámica, muebles y reparaciones rápidas, acompañado de dos o tres brocas de widia buenas en 6, 8 y 10 mm para exteriores y hormigón.",
+      "Si solo puedes comprar un juego hoy para colgar cuadros, estores, espejos y muebles en un piso estándar con paredes de ladrillo, pladur o azulejo, empieza por el estuche multimaterial: te ahorrará roturas en cerámica y holguras en los tacos desde el primer día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una broca multimaterial con el percutor activado?",
+      "answer": "Depende del modelo y del material. Modelos como la Bosch Expert CYL-9 admiten percusión ligera en hormigón o ladrillo macizo, pero NUNCA debes activar la percusión sobre azulejo, porcelánico, madera, metal o ladrillo hueco porque dañarás el material y el filo."
+    },
+    {
+      "question": "¿Una broca de widia sirve para taladrar madera o hierro?",
+      "answer": "No. La pastilla de widia para mampostería tiene un ángulo romo que quema la madera sin evacuar la viruta y patina sobre el hierro generando calor extremo. Para madera usa brocas helicoidales o de pala, y para hierro brocas HSS-G o HSS-Co."
+    },
+    {
+      "question": "¿Sirve la broca multimaterial para gres porcelánico muy duro?",
+      "answer": "En azulejo cerámico blando funciona sin problemas en modo rotación, pero en gres porcelánico rectificado de alta dureza (PEI 4–5) se desgasta muy rápido. Para porcelánico duro es mejor usar brocas específicas de carburo en punta de lanza o brocas de diamante refrigeradas."
+    },
+    {
+      "question": "¿Por qué se me cae el taco si taladré con la broca de la misma medida?",
+      "answer": "Casi siempre ocurre por usar una broca de widia con la percusión activada sobre ladrillo hueco o yeso: la vibración ensancha el agujero 1 o 2 milímetros. Cambia a broca multimaterial en modo solo rotación y el taco entrará ajustado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-hormigon-armado-sds-plus",
+    "bosch-expert-cyl-9-multiconstruction",
+    "mejores-brocas-multimaterial-pared-madera-metal",
+    "bosch-expert-sds-plus-7x"
+  ]
+}

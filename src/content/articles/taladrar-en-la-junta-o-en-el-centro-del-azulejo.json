@@ -1,0 +1,208 @@
+{
+  "id": 86,
+  "slug": "taladrar-en-la-junta-o-en-el-centro-del-azulejo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-porcelanato-vidrio",
+  "title": "¿Conviene Taladrar en la Junta o en el Centro del Azulejo?",
+  "metaDescription": "Guía paso a paso: ¿conviene taladrar en la junta o en el centro del azulejo? Broca exacta, diámetro, RPM, modo sin percusión, errores a evitar y tacos recomendados.",
+  "primaryKeyword": "taladrar junta o centro azulejo",
+  "secondaryKeywords": [
+    "bosch expert hex-9 hardceramic",
+    "fischer duopower",
+    "perforar porcelanico",
+    "sin percusion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso taladrar junta o centro azulejo con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch Expert HEX-9 HardCeramic",
+    "Fischer DuoPower"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Azulejo cerámico esmaltado, gres porcelánico y junta de mortero cementoso",
+    "recommendedBit": "Bosch Expert HEX-9 HardCeramic (5, 6 u 8 mm) o broca de carburo multifaceta para cerámica",
+    "rpmAndMode": "400–600 RPM estrictamente SIN percusión (modo taladro normal)",
+    "chuckOrShank": "Vástago hexagonal 1/4\" (HEX-9) o cilíndrico en taladro con embrague suave",
+    "plugMatch": "Fischer DuoPower 6x30 mm o 8x40 mm sin cuello saliente, superando el espesor del azulejo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1605,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si puedes elegir, conviene taladrar en el centro o zona interior del azulejo (a más de 2,5 cm del borde) antes que en la junta, salvo que la pieza sea muy pequeña o no necesites soportar carga. Las juntas actuales miden apenas 1,5 a 2 mm: al meter una broca de 6 mm morderás igualmente dos cantos cerámicos a la vez, multiplicando el riesgo de desportillar los bordes.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: taladrar en el centro del azulejo vs. taladrar en la junta",
+    "headers": [
+      "Criterio técnico",
+      "Centro del azulejo (≥ 2,5 cm del borde)",
+      "Junta de mortero entre azulejos"
+    ],
+    "rows": [
+      [
+        "Riesgo de rotura",
+        "Bajo si usas broca adecuada sin percusión",
+        "Alto en juntas estrechas (< 3 mm): muerde ambos cantos"
+      ],
+      [
+        "Broca recomendada",
+        "Carburo multifaceta (Bosch HEX-9 HardCeramic)",
+        "Widia afilada sin percusión al inicio o HEX-9"
+      ],
+      [
+        "Velocidad (RPM)",
+        "400–600 RPM constante, sin percusión",
+        "350–500 RPM con apoyo muy firme para no deslizar"
+      ],
+      [
+        "Fijación del taco",
+        "Óptima: el taco expande detrás de la cerámica",
+        "Media: el mortero de junta cede si no profundizas bien"
+      ],
+      [
+        "Reparación estética",
+        "Requiere tapar con masilla/silicona o cambiar pieza",
+        "Fácil de disimular rellenando con lechada del mismo tono"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Expert HEX-9 HardCeramic (Set 5 / 6 / 8 mm)",
+      "badge": "Referencia en Porcelánico",
+      "bestFor": "Perforar en seco azulejos esmaltados y gres porcelánico duro sin que la broca patine.",
+      "shankOrMount": "Vástago hexagonal 1/4\"",
+      "materialScope": "Azulejo cerámico, porcelanato PEI 4–5, piedra blanda y tejas",
+      "powerOrSpec": "Carburo de grano fino con punta centradora de 5 aristas",
+      "priceRange": "18 € – 26 € / $20 – $28",
+      "keySpecs": [
+        "Punta centradora que evita el deslizamiento sobre esmaltes lisos",
+        "Geometría multifaceta para trabajar en seco sin agua",
+        "Vástago HEX-9 compatible con portabrocas de 3 garras y atornilladores",
+        "Hasta 10 veces más vida útil que una broca de flecha convencional"
+      ],
+      "pros": [
+        "No requiere guía de ventosa ni cinta de carrocero si entras suave",
+        "Reduce drásticamente los desconchados en los bordes del orificio",
+        "Corta porcelánico duro donde una broca de widia normal se quema"
+      ],
+      "cons": [
+        "Precio por unidad superior a una broca de lanza básica",
+        "Se destruye rápido si activas por error la percusión del taladro"
+      ],
+      "analysis": "La Bosch Expert HEX-9 HardCeramic cambia por completo la seguridad al perforar el centro de un azulejo. A diferencia de las clásicas brocas de punta de flecha económicas que tienden a resbalar por el esmalte vítreo y calientan el porcelánico hasta fisurarlo, su punta de carburo multiarista muerde el material desde el primer giro a bajas revoluciones. Es la opción más fiable tanto si perforas en medio de una baldosa rectificada como si necesitas tocar parte del canto en una junta estrecha.",
+      "queryES": "Bosch Expert HEX-9 HardCeramic set",
+      "queryUS": "Bosch Expert HEX-9 HardCeramic drill bit set"
+    },
+    {
+      "name": "Tacos Fischer DuoPower (6x30 mm y 8x40 mm)",
+      "badge": "Fijación Segura en Pared Alicatada",
+      "bestFor": "Anclar toalleros, mamparas, muebles de baño y espejos sin reventar la cerámica.",
+      "shankOrMount": "Para broca de 6 mm u 8 mm según modelo",
+      "materialScope": "Ladrillo hueco, hormigón, piedra, tablaroca/pladur detrás del azulejo",
+      "powerOrSpec": "Nylon bimaterial (expansión, plegado y anudado automático)",
+      "priceRange": "8 € – 15 € / $10 – $18",
+      "keySpecs": [
+        "Cuello estrecho que no genera presión radial contra el esmalte del azulejo",
+        "Aletas antirrotación para que no gire en vacío al atornillar",
+        "Se adapta automáticamente tanto a ladrillo macizo como a hueco o pladur",
+        "Borde superior que impide que el taco se cuele dentro de la cámara"
+      ],
+      "pros": [
+        "Evita que el azulejo estalle por expansión superficial al apretar el tornillo",
+        "Agarre muy superior a los tacos de plástico rígido que traen los accesorios de baño"
+      ],
+      "cons": [
+        "Requiere perforar con la profundidad justa para que la zona de expansión quede tras el azulejo"
+      ],
+      "analysis": "De nada sirve hacer un agujero limpio en el centro del azulejo si luego metes un taco rígido barato que expande justo en el grosor de la cerámica: al apretar el tornillo, la baldosa puede rajar de lado a lado. Los Fischer DuoPower concentran su expansión en el cuerpo trasero, dentro del ladrillo o el pladur, protegiendo el revestimiento cerámico.",
+      "queryES": "Fischer DuoPower 6x30 8x40 caja",
+      "queryUS": "Fischer DuoPower wall anchors 6mm 8mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-elegir-bien",
+      "heading": "Por qué suele ser mejor el centro del azulejo que la junta",
+      "level": 2,
+      "paragraphs": [
+        "Existe la creencia extendida de que taladrar en la junta siempre es más seguro porque evita tocar la cerámica. Eso solo era cierto en alicatados antiguos con llagas anchas de 4 a 6 mm de mortero. En baños y cocinas modernas con azulejo rectificado, las juntas miden entre 1,5 y 2 mm. Si intentas meter ahí una broca de 6 mm u 8 mm para colgar una mampara o un mueble, la broca es tres veces más ancha que la junta.",
+        "Al apoyar una broca de 6 mm sobre una junta de 2 mm, las aristas de corte golpean simultáneamente los bordes de dos azulejos distintos. Esos cantos son precisamente la zona con mayor tensión interna de la baldosa y la que menos apoyo de cemento cola suele tener detrás, por lo que es muy fácil que salte un desconchado visible en ambos lados."
+      ],
+      "bullets": [
+        "Junta estrecha (< 3 mm): la broca muerde dos cantos a la vez y puede astillarlos",
+        "Centro del azulejo: ofrece apoyo uniforme de cemento cola y resistencia homogénea",
+        "Distancia de seguridad: mantén al menos 2,5 a 3 cm respecto a cualquier borde o esquina"
+      ]
+    },
+    {
+      "id": "cuando-si-conviene-la-junta",
+      "heading": "Cuándo sí conviene taladrar en la junta",
+      "level": 2,
+      "paragraphs": [
+        "Hay dos escenarios concretos en los que taladrar en la junta tiene sentido práctico. El primero es en pisos de alquiler o instalaciones temporales donde sabes que retirarás el accesorio en el futuro: tapar un orificio en la junta con pasta de rejuntado del mismo color resulta casi invisible, mientras que un agujero en mitad de un azulejo siempre deja marca.",
+        "El segundo escenario ocurre cuando trabajas con gresite, mosaico pequeño o ladrillo visto con junta ancha de al menos 4 a 5 mm y necesitas colgar objetos ligeros (un portarrollos, una jabonera o un cuadro pequeño) usando tacos de 4 o 5 mm. En ese caso, la broca cabe casi íntegramente dentro del mortero de la junta sin presionar los bordes cerámicos."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Antes de perforar, da unos golpecitos suaves con los nudillos sobre el punto elegido. Si suena a hueco, el azulejo tiene una bolsa de aire detrás sin cemento cola: ahí el riesgo de fisura al presionar es mucho mayor, así que desplaza el punto unos centímetros hasta oír un sonido macizo."
+      }
+    },
+    {
+      "id": "paso-a-paso-centro-azulejo",
+      "heading": "Paso a paso para taladrar sin rajar ni patinar",
+      "level": 2,
+      "paragraphs": [
+        "Para perforar el centro del azulejo con limpieza, el primer paso obligatorio es desconectar la percusión del taladro. Selecciona el símbolo de broca normal (sin martillo) y coloca el selector en velocidad baja o media, entre 400 y 600 RPM. Si usas una broca multifaceta como la Bosch Expert HEX-9 HardCeramic, apoya la punta formando un ángulo recto de 90 grados respecto a la pared.",
+        "Si utilizas una broca de flecha convencional o el esmalte es muy brillante, coloca un trozo de cinta de carrocero en cruz sobre la marca para darle tracción inicial. Empieza muy despacio durante los primeros tres segundos hasta crear una pequeña muesca guía, y después mantén una presión firme pero moderada. Cuando notes que la broca atraviesa los 8 o 10 mm del azulejo y llega al ladrillo trasero, puedes cambiar a una broca de widia convencional si la pared es dura para no desgastar la broca cerámica en el ladrillo."
+      ],
+      "bullets": [
+        "Modo: estrictamente SIN percusión mientras atraviesas el esmalte y el bizcocho cerámico",
+        "RPM: entre 400 y 600 revoluciones por minuto, nunca a gatillo a fondo",
+        "Refrigeración: si notas calor excesivo en porcelánico duro, haz pausas de 5 segundos o moja la punta en un vaso con agua"
+      ]
+    },
+    {
+      "id": "tacos-y-profundidad-correcta",
+      "heading": "Cómo elegir el taco y la profundidad para no reventar la baldosa",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico tras lograr un agujero perfecto es usar un taco demasiado corto o apretar el tornillo hasta que el taco expande contra la cerámica. Calcula siempre el espesor total del azulejo más el cemento cola (habitualmente entre 10 y 15 mm) y asegúrate de que el taco quede embutido por completo detrás de esa capa, trabajando dentro del ladrillo o del tabique.",
+        "Si el taco trae un collarín o reborde superior grueso que sobresale, recórtalo con un cúter o empuja el taco unos milímetros hacia el interior usando el propio tornillo ligeramente roscado y un martillo suave antes de atornillar. De este modo, al apretar la pieza, toda la fuerza de expansión se reparte en el muro portante y jamás contra el azulejo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de perforar paredes alicatadas",
+    "paragraphs": [
+      "Antes de encender el taladro en un baño o cocina, pasa un detector de tuberías y cables por la vertical y horizontal de grifos, enchufes e interruptores. Un agujero mal ubicado no solo arruina un azulejo difícil de reponer, sino que puede pinchar una tubería multicapa o un tubo corrugado eléctrico.",
+      "Por último, distingue bien el material de tu pared: un azulejo de pasta roja tradicional se deja perforar con broca de carburo en segundos, mientras que un gres porcelánico rectificado de suelo colocado en pared requiere brocas específicas de carburo de grano fino (como HEX-9 HardCeramic) o coronas diamantadas en seco si necesitas diámetros de 10 mm o superiores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar la percusión si taladro en la junta del azulejo?",
+      "answer": "No al inicio. Aunque apuntes a la junta, la vibración del percutor se transmite directamente a los cantos laterales de los azulejos vecinos y puede astillarlos o despegarlos. Empieza siempre sin percusión hasta superar la profundidad de la cerámica y activa la percusión suave solo cuando ya estés perforando el ladrillo del fondo."
+    },
+    {
+      "question": "¿Qué diámetro de broca usar en azulejos para colgar una mampara o mueble?",
+      "answer": "Para toalleros y accesorios ligeros basta una broca de 6 mm con taco de 6x30 mm. Para mamparas de ducha, muebles suspendidos de baño o termos pequeños necesitas broca de 8 mm con tacos Fischer DuoPower 8x40 mm, procurando perforar en el centro del azulejo para maximizar el apoyo."
+    },
+    {
+      "question": "¿Por qué patina la broca al empezar sobre el azulejo?",
+      "answer": "El esmalte cerámico es liso y vítreo, por lo que una broca de widia redondeada resbala en cuanto gira. Para evitarlo, usa una broca con punta centradora afilada como la Bosch HEX-9 HardCeramic, pega cinta de carrocero sobre el punto exacto y arranca el taladro muy despacio hasta marcar una guía inicial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-porcelanato",
+    "bosch-expert-hex-9-hardceramic",
+    "mejores-brocas-vidrio-espejos",
+    "mejores-brocas-alpen-catalogo"
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "id": 171,
+  "slug": "diablo-rebar-demon-sds-plus",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "brocas-hormigon-pared",
+  "title": "Diablo Rebar Demon SDS-Plus: Análisis Contra Varilla",
+  "metaDescription": "Análisis técnico de Diablo Rebar Demon SDS-Plus: rendimiento al chocar con varilla en hormigón armado, pros, contras y comparativa frente a Bosch Expert 7X.",
+  "primaryKeyword": "diablo rebar demon sds plus",
+  "secondaryKeywords": [
+    "diablo rebar demon sds-plus",
+    "bosch expert sds-plus-7x",
+    "broca concreto",
+    "taladrar pared"
+  ],
+  "searchIntentSummary": "Intención comercial específica de modelo: evaluar diablo rebar demon sds plus con ficha técnica, pros/contras y alternativas en Amazon.",
+  "amazonBrandsModels": [
+    "Diablo Rebar Demon SDS-Plus",
+    "Bosch Expert SDS-Plus-7X",
+    "Milwaukee MX4"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón armado con varilla corrugada, piedra dura y bloque macizo",
+    "recommendedBit": "Diablo Rebar Demon SDS-Plus (cabeza maciza de 4 filos en carburo)",
+    "rpmAndMode": "800–1.100 RPM en modo martillo perforador (2,0 a 3,2 Julios)",
+    "chuckOrShank": "Vástago SDS-Plus universal (10 mm)",
+    "plugMatch": "Tacos metálicos de expansión, anclajes de perno y tacos químicos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "10 min de lectura",
+  "wordCount": 2095,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Diablo Rebar Demon SDS-Plus es una broca de cuatro filos con cabeza íntegra de carburo soldada por difusión Tri-Metal, diseñada específicamente para atravesar varillas de acero embebidas en hormigón armado sin desoldarse ni atascarse. Frente a brocas convencionales de dos filos, ofrece orificios más cilíndricos para anclajes químicos y una vida útil muy superior en obra pesada.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Diablo Rebar Demon SDS-Plus frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Geometría de punta",
+      "Resistencia a varilla",
+      "Diámetros habituales",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Diablo Rebar Demon SDS-Plus",
+        "4 filos de carburo macizo (soldadura Tri-Metal)",
+        "Muy alta (hasta 800 °C sin desoldar)",
+        "5 mm a 25 mm (3/16\" a 1\")",
+        "14 € – 38 € / $12 – $35"
+      ],
+      [
+        "Bosch Expert SDS-Plus-7X",
+        "4 filos en cruz (Carbide Technology)",
+        "Muy alta (unión soldada por difusión)",
+        "5 mm a 28 mm",
+        "12 € – 35 € / $14 – $38"
+      ],
+      [
+        "Milwaukee MX4 SDS-Plus",
+        "4 filos simétricos 90° con punta centradora",
+        "Alta (cabeza soldada en diámetros clave)",
+        "5 mm a 32 mm",
+        "11 € – 32 € / $11 – $34"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Diablo Rebar Demon SDS-Plus",
+      "badge": "Especialista en Varilla Corrugada",
+      "bestFor": "Instaladores estructurales, electricistas y montadores que perforan losas y vigas de hormigón armado donde es frecuente chocar con ferralla.",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Hormigón armado con varilla, hormigón curado de alta resistencia, granito y ladrillo macizo.",
+      "powerOrSpec": "Cabeza 100% carburo Dura-Carbide / Soldadura Tri-Metal / 4 flautas",
+      "priceRange": "14 € – 38 € / $12 – $35",
+      "keySpecs": [
+        "Cabeza sólida de carburo de tungsteno con cuatro aristas de corte",
+        "Soldadura Tri-Metal capaz de soportar picos de hasta 800 °C al tocar acero",
+        "Punta de precisión con ángulo optimizado para inicio sin patinaje",
+        "Hélice de cuatro canales para evacuación rápida y menor vibración"
+      ],
+      "pros": [
+        "Atraviesa varilla corrugada sin partir las esquinas de la punta ni bloquear el martillo",
+        "Mantiene el calibre exacto del agujero para tacos mecánicos de expansión y resinas",
+        "Menor calentamiento del cuerpo en perforaciones profundas de 150 a 250 mm"
+      ],
+      "cons": [
+        "Más cara por unidad que una broca de dos filos para ladrillo o mampostería",
+        "Disponibilidad de medidas métricas concretas algo más limitada en España frente a pulgadas en EE. UU."
+      ],
+      "analysis": "La Diablo Rebar Demon SDS-Plus destaca por resolver el mayor punto de rotura de las brocas de hormigón: el choque térmico y mecánico al impactar contra una varilla de ferralla. Mientras una broca tradicional de dos filos con plaquita incrustada tiende a engancharse en el acero, girar bruscamente el martillo y saltar la soldadura de latón a unos 500 °C, Diablo utiliza una cabeza completa de carburo unida al cuerpo de acero mediante un proceso Tri-Metal que resiste hasta 800 °C. En la práctica, esto significa que cuando notas el cambio de sonido metálico al tocar varilla, puedes mantener la presión moderada y el rotomartillo avanza cortando la barra sin destrozar la broca. Además, sus cuatro flautas simétricas reparten el desgaste de manera uniforme, logrando agujeros perfectamente redondos donde un taco de expansión o un espárrago químico entra sin holguras ni ovalamientos. Si solo taladras ladrillo hueco o pared de bloque blando, es excesiva; pero en hormigón estructural amortiza su precio evitando brocas rotas a mitad de jornada.",
+      "queryES": "Diablo Rebar Demon SDS Plus broca hormigon",
+      "queryUS": "Diablo Rebar Demon SDS Plus drill bit"
+    },
+    {
+      "name": "Bosch Expert SDS-Plus-7X",
+      "badge": "Mejor Alternativa Métrica en Europa",
+      "bestFor": "Profesionales en España y Latinoamérica que buscan gama métrica completa (de 5 a 28 mm) con disponibilidad inmediata.",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Hormigón armado, hormigón fresco o curado, piedra caliza y mampostería pesada.",
+      "powerOrSpec": "Cabeza maciza de 4 aristas / Tecnología Carbide IDS",
+      "priceRange": "12 € – 35 € / $14 – $38",
+      "keySpecs": [
+        "Cabeza integral de carburo soldada por difusión sin costuras débiles",
+        "Geometría de 4 filos a 90 grados para perforación simétrica",
+        "Indicador de desgaste visible en la punta para controlar tolerancias",
+        "Amplio catálogo métrico con longitudes desde 110 mm hasta 1.000 mm"
+      ],
+      "pros": [
+        "Rendimiento casi idéntico a la Rebar Demon al atravesar ferralla",
+        "Muy fácil de encontrar en kits de 5, 6, 8, 10 y 12 mm en Amazon.es",
+        "Excelente evacuación de polvo en orificios profundos"
+      ],
+      "cons": [
+        "Precio ligeramente elevado en diámetros superiores a 16 mm",
+        "En hormigón muy abrasivo con árido de cuarzo el avance es algo más lento que una broca de 2 filos sin varilla"
+      ],
+      "analysis": "La Bosch Expert SDS-Plus-7X es el equivalente directo en métrica europea de la Diablo Rebar Demon. Emplea igualmente una cabeza completa de carburo soldada por difusión al vástago de acero, eliminando la ranura clásica donde se incrustan las placas convencionales. En pruebas de perforación sobre losas con malla electrosoldada y varilla de 10 mm, su estabilidad torsional evita los latigazos en la muñeca y mantiene un ritmo constante. Su gran ventaja práctica frente a Diablo es la disponibilidad inmediata de juegos métricos estándar en Europa y la presencia de marcas de desgaste en la cabeza que confirman si el diámetro sigue siendo apto para anclajes certificados.",
+      "queryES": "Bosch Expert SDS-Plus-7X broca hormigon",
+      "queryUS": "Bosch Bulldog Tough Xtreme SDS-Plus bit"
+    },
+    {
+      "name": "Milwaukee MX4 SDS-Plus",
+      "badge": "Gran Relación Velocidad-Precio",
+      "bestFor": "Perforaciones rápidas en serie para fijación de bandejas, guías de pladur y anclajes de 6 a 12 mm.",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Hormigón armado, bloque de hormigón, piedra y ladrillo macizo.",
+      "powerOrSpec": "4 filos simétricos 90° / Punta centradora afilada",
+      "priceRange": "11 € – 32 € / $11 – $34",
+      "keySpecs": [
+        "Punta centradora de 4 aristas que evita el desvío al iniciar el taladro",
+        "Protecciones laterales en la cabeza para resistir el roce con varilla",
+        "Hélice de volumen variable para acelerar la salida del escombro",
+        "Certificación PGM para tolerancia exacta de anclajes"
+      ],
+      "pros": [
+        "Inicio muy rápido y preciso sobre hormigón liso o encofrado visto",
+        "Suele costar algo menos en packs multipack de obra",
+        "Buena durabilidad en diámetros de 6, 8 y 10 mm"
+      ],
+      "cons": [
+        "En diámetros pequeños (5–6 mm) sufre más que la Diablo ante varillas gruesas de 12 mm",
+        "Menor masa de carburo en las aletas secundarias respecto a una cabeza monolítica completa"
+      ],
+      "analysis": "La gama Milwaukee MX4 ofrece un equilibrio muy atractivo entre velocidad de avance en hormigón limpio y protección ante encuentros ocasionales con ferralla. Su punta centradora muerde el hormigón liso sin patinar, lo que agiliza el trabajo al marcar soportes en techos o pilares. Aunque sus aristas laterales están reforzadas para no engancharse con el hierro, cuando el trabajo implica cortar varillas de forma sistemática y no solo esporádica, la cabeza monolítica de Diablo Rebar Demon y Bosch 7X aguanta más ciclos térmicos sin fatigarse.",
+      "queryES": "Milwaukee MX4 SDS Plus broca hormigon",
+      "queryUS": "Milwaukee MX4 SDS Plus drill bit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-cabeza-carburo-trimetal",
+      "heading": "Arquitectura de la cabeza de carburo y soldadura Tri-Metal",
+      "level": 2,
+      "paragraphs": [
+        "Para entender por qué la Diablo Rebar Demon rinde distinto en hormigón armado, hay que fijarse en cómo se fabrica su punta. Una broca SDS-Plus económica ranura la punta del vástago de acero e inserta una lámina plana de carburo mediante soldadura de latón. Cuando esa lámina golpea una varilla corrugada, la temperatura sube por encima de los 500 °C, el latón se ablanda y la punta se desprende o se parte por la mitad.",
+        "Diablo sustituye esa lámina por un bloque macizo de carburo Dura-Carbide con cuatro filos integrados y lo une al cuerpo mediante soldadura Tri-Metal por difusión. Esta unión soporta temperaturas cercanas a los 800 °C y absorbe impactos laterales sin fracturarse. El resultado es una punta continua sin punto de cizallamiento en el centro."
+      ],
+      "bullets": [
+        "Cabeza íntegra de carburo con cuatro aristas de corte a 90 grados.",
+        "Mayor masa de carburo en el perímetro exterior para mantener el diámetro nominal.",
+        "Vástago tratado térmicamente para transmitir la energía del martillo sin pandear."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Si chocas contra una varilla y el rotomartillo se queda bloqueado, no fuerces la máquina en exceso: reduce ligeramente la presión de empuje para que los 4 filos vayan fresando el acero por impacto progresivo."
+      }
+    },
+    {
+      "id": "rendimiento-real-hormigon-armado",
+      "heading": "Rendimiento real al perforar hormigón curado y ferralla",
+      "level": 2,
+      "paragraphs": [
+        "En hormigón limpio sin hierro, una broca de cuatro filos como la Rebar Demon avanza prácticamente a la misma velocidad que una buena broca de dos filos, con la ventaja de vibrar menos en la empuñadura. La diferencia decisiva aparece en los primeros diez centímetros de pilares, vigas y losas de techo, donde la malla metálica está cerca de la superficie.",
+        "Al entrar en contacto con una varilla de 8 o 12 mm, los cuatro filos mantienen centrada la broca dentro del orificio en lugar de deslizarse hacia un lado y ovalar el agujero. Esto evita tener que abandonar la perforación a medias y desplazar el soporte metálico varios centímetros, ahorrando tiempo y material en instalaciones de climatización, barandillas o bandejas eléctricas."
+      ],
+      "bullets": [
+        "Orificios circulares compatibles con tacos metálicos M8, M10 y M12 sin holguras.",
+        "Reducción clara de rebotes bruscos en la muñeca al atravesar acero embebido.",
+        "Menos atascos en rotomartillos a batería de 18V entre 2,0 y 2,6 julios."
+      ],
+      "callout": null
+    },
+    {
+      "id": "diablo-vs-bosch-expert-7x",
+      "heading": "Diablo Rebar Demon frente a Bosch Expert SDS-Plus-7X",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos pertenecen a la misma élite técnica: cabezas completas de carburo soldadas por difusión y cuatro flautas de evacuación. En pruebas reales sobre hormigón armado, la resistencia al corte de varilla y la durabilidad del filo están prácticamente empatadas.",
+        "La elección entre una y otra suele depender de la disponibilidad de medidas y del mercado. Diablo domina en Estados Unidos y Latinoamérica con medidas en pulgadas (1/4\", 3/8\", 1/2\", 5/8\") ideales para anclajes imperiales, mientras que Bosch Expert SDS-Plus-7X ofrece todo el abanico métrico europeo (6, 8, 10, 12, 14 mm) con stock constante en Amazon.es."
+      ],
+      "bullets": [
+        "Elige Diablo Rebar Demon si trabajas con anclajes en pulgadas o encuentras buen precio en packs.",
+        "Elige Bosch Expert 7X si necesitas diámetros métricos exactos para tacos Fisher o Hilti europeos.",
+        "Evita comprar brocas de dos filos baratas si el proyecto es en pilares o techos de hormigón armado."
+      ],
+      "callout": null
+    },
+    {
+      "id": "pros-contras-honestos",
+      "heading": "Ventajas y limitaciones reales en obra",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna broca SDS-Plus es irrompible si se utiliza mal. Aunque la Rebar Demon soporta varilla corrugada, no es una broca para taladrar perfiles estructurales de acero al aire ni vigas IPE: necesita el confinamiento del hormigón alrededor para no patinar y para que la percusión trabaje de forma controlada.",
+        "Asimismo, su precio por unidad duplica al de una broca estándar de carburo simple. Por eso no tiene sentido gastarla en tabiques de ladrillo hueco, bloque de termoarcilla o mortero blando, donde una broca multimaterial o una SDS-Plus convencional rinde más rápido y cuesta la mitad."
+      ],
+      "bullets": [
+        "Pros: durabilidad extrema, agujeros calibrados, tolerancia térmica hasta 800 °C.",
+        "Contras: coste inicial más alto y menor sentido en albañilería blanda.",
+        "Recomendación: llévala en la caja específicamente para hormigón estructural y piedra dura."
+      ],
+      "callout": null
+    },
+    {
+      "id": "para-quien-vale-la-pena",
+      "heading": "¿Para quién merece la pena comprar la Diablo Rebar Demon?",
+      "level": 2,
+      "paragraphs": [
+        "Si instalas aires acondicionados, pérgolas, portones, estanterías pesadas industriales o sistemas de anclaje químico en obra nueva, una sola broca Diablo Rebar Demon puede hacer el trabajo de cuatro o cinco brocas convencionales que acabarían quemadas al primer encuentro con ferralla.",
+        "Para un uso doméstico ocasional —colgar dos cuadros o un soporte de televisor en pared de ladrillo—, no necesitas este nivel de especialización. En cambio, si tu vivienda tiene muros de hormigón armado y vas a fijar cargas críticas como un televisor articulado pesado o una barra de dominadas, invertir en una unidad de 8 o 10 mm te garantiza un agujero limpio a la primera."
+      ],
+      "bullets": [
+        "Ideal para rotomartillos SDS-Plus de 2,0 a 3,5 julios.",
+        "Compatible con cualquier taladro SDS-Plus de Bosch, Makita, DeWalt, Milwaukee o Hilti.",
+        "Mantén el vástago engrasado para aprovechar toda su vida útil."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu medida de Diablo Rebar Demon SDS-Plus",
+    "paragraphs": [
+      "Antes de añadir la broca al carrito, verifica si tus tacos o pernos trabajan en sistema métrico o en pulgadas. En España y gran parte de Latinoamérica residencial se utilizan diámetros métricos (6 mm, 8 mm, 10 mm y 12 mm), mientras que en Norteamérica y ciertos anclajes importados predominan 1/4\" (6,35 mm), 3/8\" (9,5 mm) y 1/2\" (12,7 mm). Usar una broca de 3/8\" para un taco de 10 mm dejará el anclaje ligeramente holgado.",
+      "Revisa también la longitud útil de perforación frente a la longitud total. Una broca de 160 mm de largo total suele ofrecer unos 100 mm de profundidad efectiva, suficiente para tacos de 50 a 80 mm. Si vas a atravesar cámaras o instalar varilla roscada con taco químico profundo, salta a longitudes de 210 mm o 260 mm."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Diablo Rebar Demon sirve para taladrar vigas de hierro o acero puro?",
+      "answer": "No. Está diseñada para atravesar varillas de refuerzo embebidas dentro del hormigón usando un rotomartillo en modo percusión. Para acero estructural al aire debes usar brocas helicoidales HSS al cobalto (M35) en modo solo rotación sin golpe."
+    },
+    {
+      "question": "¿Cuántos julios de rotomartillo necesita para rendir bien?",
+      "answer": "Funciona de forma óptima en rotomartillos SDS-Plus entre 2,0 y 3,2 julios, tanto con cable como a batería de 18V. En diámetros de 16 a 25 mm conviene usar un martillo de al menos 2,7 a 3,5 julios para no fatigar el motor."
+    },
+    {
+      "question": "¿Se puede usar en un taladro con portabrocas normal de tres mordazas?",
+      "answer": "No, el vástago tiene ranuras SDS-Plus y está pensado para portabrocas SDS-Plus de acoplamiento rápido. Si intentas apretarlo en un portabrocas cilíndrico convencional no centrará bien y el taladro no tendrá la energía de impacto necesaria."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Diablo Rebar Demon y una broca SDS-Plus normal de 2 filos?",
+      "answer": "Una broca normal de 2 filos tiene una plaquita de carburo incrustada que suele partirse o desoldarse al chocar con una varilla de hierro. La Rebar Demon lleva una cabeza maciza de 4 filos de carburo unida por soldadura Tri-Metal que corta el acero sin perder el filo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-hormigon-armado-sds-plus",
+    "bosch-expert-cyl-9-multiconstruction",
+    "mejores-brocas-multimaterial-pared-madera-metal",
+    "bosch-expert-sds-plus-7x"
+  ]
+}

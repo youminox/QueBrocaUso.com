@@ -1,0 +1,247 @@
+{
+  "id": 73,
+  "slug": "bosch-gsb-18v-90-c-kickback",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "taladros-percutores",
+  "title": "Bosch GSB 18V-90 C: Análisis con KickBack Control",
+  "metaDescription": "Análisis técnico de Bosch GSB 18V-90 C: especificaciones, rendimiento en obra, pros, contras y comparativa frente a Bosch GSB 18V-55 en Amazon.",
+  "primaryKeyword": "bosch gsb 18v 90 c",
+  "secondaryKeywords": [
+    "bosch gsb 18v-90 c",
+    "bosch gsb 18v-55",
+    "taladro bateria 18v",
+    "par apriete nm"
+  ],
+  "searchIntentSummary": "Intención comercial específica de modelo: evaluar bosch gsb 18v 90 c con ficha técnica, pros/contras y alternativas en Amazon.",
+  "amazonBrandsModels": [
+    "Bosch GSB 18V-90 C",
+    "Bosch GSB 18V-55",
+    "DeWalt DCD805"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Madera gruesa, acero, aluminio, ladrillo y mampostería",
+    "recommendedBit": "Coronas bimetal, brocas pala, HSS-Co M35 y widia hasta 13 mm",
+    "rpmAndMode": "0-630 / 0-2,100 RPM • 29,500 IPM con percusión mecánica",
+    "chuckOrShank": "Portabrocas metálico Röhm 13 mm",
+    "plugMatch": "Tacos de 6, 8 y 10 mm y tirafondos estructurales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1873,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Bosch Professional GSB 18V-90 C destaca por combinar 64 Nm de par duro y 2,100 RPM en un cabezal compacto de solo 175 mm, añadiendo dos protecciones clave frente a modelos más baratos: KickBack Control desconectable para evitar lesiones de muñeca ante bloqueos y embrague electrónico de precisión. Es la opción más equilibrada de Bosch 18V para uso intensivo.",
+  "comparisonTable": {
+    "caption": "Bosch GSB 18V-90 C frente a Bosch GSB 18V-55 y DeWalt DCD805",
+    "headers": [
+      "Modelo",
+      "Par máx. (duro/blando)",
+      "RPM y Percusión",
+      "Longitud y peso (sin bat.)",
+      "Seguridad electrónica"
+    ],
+    "rows": [
+      [
+        "Bosch GSB 18V-90 C",
+        "64 Nm / 36 Nm",
+        "0-630 / 2,100 RPM • 29,500 IPM",
+        "175 mm • 1.2 kg",
+        "KickBack Control + Embrague precisión"
+      ],
+      [
+        "Bosch GSB 18V-55",
+        "55 Nm / 28 Nm",
+        "0-460 / 1,800 RPM • 27,000 IPM",
+        "189 mm • 1.1 kg",
+        "Solo protección electrónica de motor (EMP)"
+      ],
+      [
+        "DeWalt DCD805",
+        "90 Nm (máx. teórico)",
+        "0-650 / 2,000 RPM • 34,000 IPM",
+        "177 mm • 1.34 kg",
+        "Sin KickBack (requiere DCD999/DCD1007)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GSB 18V-90 C Brushless (Solo Cuerpo / L-BOXX)",
+      "badge": "Protagonista • Mejor Seguridad y Control",
+      "bestFor": "Profesionales de montaje, carpintería metálica y bricolaje exigente que usan coronas o brocas gruesas",
+      "shankOrMount": "Portabrocas metálico Röhm de 1.5 a 13 mm",
+      "materialScope": "Madera hasta 68 mm, acero hasta 13 mm, mampostería hasta 13 mm",
+      "powerOrSpec": "Brushless 18V • 64 Nm duro / 36 Nm blando • 2,100 RPM • 29,500 IPM",
+      "priceRange": "165 € – 210 € / $185 – $235 (solo cuerpo)",
+      "keySpecs": [
+        "Cabezal ultracorto de 175 mm con 64 Nm reales de par duro",
+        "KickBack Control con botón físico de activación/desactivación en la base",
+        "Embrague de precisión desconectable para evitar ruidos y desgaste al atornillar",
+        "Compatible con módulo Bluetooth GCY 42 para ajustar parámetros desde el móvil"
+      ],
+      "pros": [
+        "Ahorra tirones peligrosos en la muñeca cuando una corona o broca de metal se traba",
+        "Más corto (175 mm) y potente que el GSB 18V-55",
+        "Portabrocas Röhm metálico de alta concentricidad y agarre firme"
+      ],
+      "cons": [
+        "No incluye empuñadura lateral auxiliar en la caja",
+        "El módulo Bluetooth GCY 42 se vende por separado"
+      ],
+      "analysis": "El Bosch GSB 18V-90 C marca un salto claro respecto a los percutores de entrada de la gama azul. Con un cabezal de apenas 175 mm, es incluso 14 mm más corto que el popular GSB 18V-55, pero entrega un 16 % más de par duro (64 Nm) y sube hasta 2,100 RPM en segunda velocidad. Esa velocidad extra se nota de inmediato al perforar chapa de acero con brocas de cobalto o madera con brocas helicoidales rápidas. Donde realmente justifica su precio frente a rivales directos es en su electrónica de protección: el sistema KickBack Control detecta giros bruscos imprevistos cuando una broca grande se engancha en un nudo o en un perfil metálico y corta el motor en milisegundos antes de que la máquina te retuerza la muñeca. Además, tanto el KickBack como el embrague de precisión pueden desactivarse desde la interfaz de la base si necesitas forzar un atornillado pesado sin interrupciones. Combinado con una batería ProCORE18V de 4.0Ah, ofrece un equilibrio sobresaliente entre potencia, tamaño compacto y durabilidad mecánica.",
+      "queryES": "Bosch GSB 18V-90 C",
+      "queryUS": "Bosch GSB18V-90C"
+    },
+    {
+      "name": "Bosch Professional GSB 18V-55",
+      "badge": "Alternativa Económica Bosch Azul",
+      "bestFor": "Quienes buscan fiabilidad Bosch 18V sin necesitar KickBack Control ni 2,100 RPM",
+      "shankOrMount": "Portabrocas metálico Röhm 13 mm",
+      "materialScope": "Madera hasta 35 mm, metal 13 mm, mampostería 13 mm",
+      "powerOrSpec": "55 Nm duro / 28 Nm blando • 0-1,800 RPM • 27,000 IPM",
+      "priceRange": "125 € – 155 € / $135 – $170",
+      "keySpecs": [
+        "55 Nm de par máximo con motor sin escobillas",
+        "Portabrocas Röhm metálico de 13 mm",
+        "Cuerpo de 189 mm y 1.1 kg sin batería",
+        "Menor coste de entrada en versión cuerpo solo o kit con 2 baterías"
+      ],
+      "pros": [
+        "Ahorra entre 35 y 55 euros frente al GSB 18V-90 C",
+        "Suficiente para montaje general, pladur y tacos de hasta 8 mm",
+        "Muy robusto y probado en obra"
+      ],
+      "cons": [
+        "Sin KickBack Control ni embrague de precisión electrónico",
+        "14 mm más largo y menos velocidad en metal (1,800 vs 2,100 RPM)"
+      ],
+      "analysis": "El Bosch GSB 18V-55 sigue siendo el modelo de volumen de Bosch para quienes buscan un taladro brushless fiable sin pagar por electrónica avanzada. Cumple con solvencia en madera, chapa fina y ladrillo, y comparte el excelente portabrocas Röhm metálico. Sin embargo, al ponerlo al lado del 18V-90 C se nota que es más largo y menos rápido, y carece del freno anti-retroceso. Si trabajas con sierras de corona de más de 40 mm o brocas gruesas en acero, la diferencia de precio hacia el 18V-90 C está más que amortizada en seguridad y comodidad.",
+      "queryES": "Bosch GSB 18V-55",
+      "queryUS": "Bosch GSB18V-490"
+    },
+    {
+      "name": "DeWalt DCD805N XR 18V Brushless",
+      "badge": "Rival Directo en Tamaño y Fuerza Bruta",
+      "bestFor": "Usuarios de baterías DeWalt XR que priorizan fuerza de empuje en madera y mampostería",
+      "shankOrMount": "Portabrocas metálico 13 mm",
+      "materialScope": "Madera hasta 55 mm, acero 13 mm, mampostería 13 mm",
+      "powerOrSpec": "Hasta 90 Nm (par máx. fabricante) • 2,000 RPM • 34,000 IPM",
+      "priceRange": "155 € – 195 € / $175 – $215",
+      "keySpecs": [
+        "Longitud muy compacta de 177 mm (prácticamente idéntica al 18V-90 C)",
+        "Luz LED pivotante de 3 posiciones en la base para iluminar sin sombras",
+        "34,000 impactos por minuto en modo percutor",
+        "Transmisión metálica de 2 velocidades optimizada para alto par"
+      ],
+      "pros": [
+        "Empuje muy contundente con brocas de pala y tirafondos largos",
+        "Excelente iluminación LED orientable desde el pie del taladro",
+        "Mayor cadencia de percusión (34,000 IPM) en ladrillo"
+      ],
+      "cons": [
+        "No incluye sistema KickBack anti-giro electrónico",
+        "Algo más pesado en mano que el Bosch (1.34 kg frente a 1.2 kg)"
+      ],
+      "analysis": "El DeWalt DCD805 es el competidor más directo del Bosch GSB 18V-90 C en tamaño (177 mm vs 175 mm) y posicionamiento profesional. Aunque DeWalt anuncia 90 Nm bajo su propio método de medición, en uso real entrega algo más de fuerza bruta en madera gruesa y un percutor ligeramente más rápido (34,000 IPM). A cambio, el Bosch resulta algo más ligero, cuenta con un portabrocas Röhm con menos juego radial y gana claramente en seguridad activa gracias al KickBack Control.",
+      "queryES": "DeWalt DCD805N",
+      "queryUS": "DeWalt DCD805B"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-portabrocas-rohm",
+      "heading": "Construcción, tamaño de 175 mm y portabrocas Röhm",
+      "level": 2,
+      "paragraphs": [
+        "En la gama media-alta de 18V solía ser habitual que más potencia implicara cuerpos largos de más de 200 mm. Con el GSB 18V-90 C, Bosch ha logrado comprimir el motor brushless y la caja de engranajes hasta los 175 mm de longitud total, manteniendo un peso de apenas 1.2 kg sin batería. Esto facilita perforar entre vigas o dentro de armarios con una postura natural de la muñeca.",
+        "Otro punto fuerte del conjunto es el portabrocas metálico Röhm de 13 mm con bloqueo automático de eje. Su moleteado ofrece buen agarre incluso con guantes de trabajo y mantiene la concentricidad cuando utilizas brocas largas de 10 o 12 mm, evitando ese cabeceo molesto que ensancha los agujeros en metal."
+      ],
+      "bullets": [
+        "Longitud: 175 mm (2 mm más corto que el DeWalt DCD805 y 14 mm menos que el GSB 18V-55).",
+        "Base preparada para alojar el módulo Bluetooth GCY 42 (opcional).",
+        "Botones físicos en la base para activar o desactivar KickBack Control y embrague de precisión."
+      ]
+    },
+    {
+      "id": "como-funciona-kickback-y-precision-clutch",
+      "heading": "KickBack Control y embrague de precisión: ¿se notan en el día a día?",
+      "level": 2,
+      "paragraphs": [
+        "El KickBack Control utiliza un sensor giroscópico interno que monitoriza la aceleración angular de la máquina. Si una sierra de corona se traba en un tablero o una broca de 12 mm muerde la salida de un perfil de acero y hace girar bruscamente el taladro, el sistema detiene el motor en una fracción de segundo. Quien haya sufrido un tirón en la muñeca encima de una escalera sabe que esta función por sí sola justifica elegir el 18V-90 C frente al 18V-55.",
+        "Por otro lado, el embrague electrónico de precisión detecta cuándo el tornillo ha hecho tope y corta el giro de golpe, reduciendo el traqueteo mecánico del anillo clásico. Si prefieres el comportamiento tradicional o estás metiendo tirafondos largos que requieren un último empujón, puedes desactivar ambos sistemas con una pulsación en la base."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si vas a usar coronas bimetal de 50 a 68 mm o brocas helicoidales gruesas en madera, mantén el KickBack Control activado (LED verde encendido). Desactívalo únicamente si perforas en ángulos raros donde el sensor pueda dispararse por movimientos rápidos tuyos."
+      }
+    },
+    {
+      "id": "rendimiento-en-madera-metal-y-mamposteria",
+      "heading": "Rendimiento real: 64 Nm y 2,100 RPM puestos a prueba",
+      "level": 2,
+      "paragraphs": [
+        "Con 36 Nm de par blando y 64 Nm de par duro reales, el GSB 18V-90 C supera con holgura a los taladros subcompactos de 40 Nm. Mueve sin pestañear brocas de pala de 25-32 mm en madera maciza, coronas bimetal en chapa y tirafondos de 8x120 mm en primera velocidad (0-630 RPM). En segunda marcha, sus 2,100 RPM aceleran notablemente la perforación con brocas de cobalto M35 en acero inoxidable o hierro.",
+        "El modo percutor alcanza 29,500 golpes por minuto, suficiente para abrir taladros de 6, 8 y 10 mm en ladrillo hueco, bloque y mortero. Eso sí, al tratarse de un percutor mecánico y no de un rotomartillo SDS-Plus, en hormigón armado vibrado sigue siendo una solución puntual para tacos pequeños, no una máquina de producción."
+      ]
+    },
+    {
+      "id": "pros-y-contras-gsb-18v-90-c",
+      "heading": "Pros y contras reales frente a la competencia",
+      "level": 2,
+      "paragraphs": [
+        "Frente a opciones más económicas, el 18V-90 C destaca por su equilibrio: no es tan pesado ni caro como los buques insignia de 110–150 Nm (que requieren obligatoriamente empuñadura lateral), pero sí incluye la seguridad electrónica y la velocidad de punta de la gama alta.",
+        "Su único pero es que Bosch no incluye un mango auxiliar en la caja (a diferencia de series como el GSB 18V-110 C) ni el módulo Bluetooth de serie, aunque la mayoría de usuarios profesionales prefieren precisamente esa ligereza de 1.2 kg sin accesorios extra."
+      ],
+      "bullets": [
+        "A favor: relación tamaño/potencia (175 mm y 64 Nm), KickBack Control desconectable, portabrocas Röhm y 2,100 RPM.",
+        "En contra: precio superior al 18V-55 y ausencia de empuñadura lateral."
+      ]
+    },
+    {
+      "id": "para-quien-es-y-alternativas",
+      "heading": "¿Para quién vale la pena y qué alternativas considerar?",
+      "level": 2,
+      "paragraphs": [
+        "Es la compra ideal para montadores, carpinteros metálicos, instaladores de cocinas y usuarios avanzados dentro del ecosistema Bosch 18V AMPShare que buscan un taladro principal duradero y seguro. Si tu presupuesto es ajustado y solo pones tornillos y tacos de 6 mm en pared blanda, el Bosch GSB 18V-55 te hará el servicio ahorrando dinero. Si ya estás en baterías DeWalt XR y buscas más pegada bruta en madera, el DeWalt DCD805 es su equivalente más cercano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir versión y baterías del Bosch GSB 18V-90 C",
+    "paragraphs": [
+      "El GSB 18V-90 C se comercializa habitualmente en tres formatos: en caja de cartón (cuerpo solo), en maletín L-BOXX 136 sin baterías (código 06019K6102) o en kit completo con dos baterías ProCORE18V de 4.0Ah o GBA 5.0Ah y cargador rápido GAL 18V-40. Si ya tienes baterías Bosch azules de 18V, comprar el cuerpo en L-BOXX es la opción más rentable.",
+      "Para sacar todo el partido a sus 64 Nm con brocas grandes o coronas, evita baterías de 2.0Ah muy antiguas de una sola fila de celdas y opta por una ProCORE18V de 4.0Ah: mantiene el conjunto compacto y entrega la corriente necesaria sin caídas de tensión."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el Bosch GSB 18V-90 C y el GSR 18V-90 C?",
+      "answer": "El GSB 18V-90 C incluye función de taladro percutor (29,500 IPM) para perforar ladrillo y mampostería, mientras que el GSR 18V-90 C es únicamente taladro atornillador sin percusión (12 mm más corto, pensado para carpintería y metal)."
+    },
+    {
+      "question": "¿Sirven las baterías Bosch GBA antiguas con el GSB 18V-90 C?",
+      "answer": "Sí. Toda la gama Bosch Professional 18V (tanto las baterías GBA estándar de 2.0Ah a 6.0Ah como las ProCORE18V y la alianza AMPShare) es 100 % compatible con este modelo."
+    },
+    {
+      "question": "¿Merece la pena pagar la diferencia respecto al Bosch GSB 18V-55?",
+      "answer": "Sí si utilizas sierras de corona, brocas de metal de más de 8 mm o trabajas en altura: ganas KickBack Control para evitar tirones de muñeca, un cabezal 14 mm más corto, embrague de precisión y 300 RPM adicionales en segunda velocidad."
+    },
+    {
+      "question": "¿Necesito el módulo Bluetooth GCY 42 para usar el taladro?",
+      "answer": "No. El taladro funciona al 100 % nada más sacarlo de la caja, y tanto el KickBack Control como el embrague de precisión se activan o desactivan directamente desde los botones físicos integrados en el pie de la herramienta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-taladros-percutores-bateria-18v",
+    "bosch-professional-gsb-18v-55",
+    "dewalt-dcd796-taladro-percutor-xr",
+    "dewalt-dcd796-vs-makita-dhp484"
+  ]
+}

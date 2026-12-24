@@ -1,0 +1,210 @@
+{
+  "id": 258,
+  "slug": "como-elegir-largo-correcto-tornillo-para-cada-taco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tacos-fijaciones-pared",
+  "title": "Fórmula Exacta para Calcular el Largo del Tornillo Según el Taco",
+  "metaDescription": "Guía paso a paso: fórmula exacta para calcular el largo del tornillo según el taco. Broca exacta, diámetro, espesor de la pieza y errores a evitar.",
+  "primaryKeyword": "largo correcto tornillo segun taco",
+  "secondaryKeywords": [
+    "fischer duopower box",
+    "fischer sx plus",
+    "tacos taquetes tarugos",
+    "tabla broca taco"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso largo correcto tornillo segun taco con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Fischer DuoPower Box",
+    "Fischer SX Plus"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón, ladrillo macizo, ladrillo hueco, bloque y pladur / tablaroca",
+    "recommendedBit": "Broca del mismo diámetro exacto que el taco (5, 6, 8 o 10 mm)",
+    "rpmAndMode": "800-1.200 RPM sin percusión en ladrillo hueco/pladur; con percusión en hormigón",
+    "chuckOrShank": "SDS-Plus en hormigón / Portabrocas 13 mm en ladrillo hueco o tablaroca",
+    "plugMatch": "Fórmula: Largo taco + Espesor objeto + Diámetro del tornillo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1446,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La fórmula exacta para calcular el largo mínimo del tornillo es: Longitud del taco + Espesor del objeto a fijar + Diámetro del tornillo (para que la punta sobresalga por detrás del taco y asegure la expansión completa). Si además hay capa de yeso o revoque flojo, suma ese grosor adicional.",
+  "comparisonTable": {
+    "caption": "Tabla maestra de equivalencia: Taco, Broca, Tornillo y Largo mínimo (para pieza de 5 mm)",
+    "headers": [
+      "Taco / Taquete",
+      "Diámetro de broca",
+      "Diámetro del tornillo",
+      "Largo mínimo (taco + 5 mm + Ø)"
+    ],
+    "rows": [
+      [
+        "5 x 25 mm",
+        "5 mm",
+        "3,0 – 4,0 mm",
+        "35 mm (3,5 x 35 / 4,0 x 35)"
+      ],
+      [
+        "6 x 30 mm",
+        "6 mm",
+        "4,0 – 5,0 mm",
+        "40 mm (4,5 x 40)"
+      ],
+      [
+        "8 x 40 mm",
+        "8 mm",
+        "4,5 – 6,0 mm",
+        "50 mm (5,0 x 50 / 6,0 x 50)"
+      ],
+      [
+        "10 x 50 mm",
+        "10 mm",
+        "6,0 – 8,0 mm",
+        "65 mm (6,0 x 65 o 70)"
+      ],
+      [
+        "6 x 50 mm (largo)",
+        "6 mm",
+        "4,0 – 5,0 mm",
+        "60 mm (4,5 x 60)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fischer DuoPower RedBox Maletín Surtido con Tornillos",
+      "badge": "Estándar Multimaterial",
+      "bestFor": "Fijaciones seguras en cualquier pared (hormigón, ladrillo hueco o pladur) sin calcular tornillos aparte",
+      "shankOrMount": "Tacos de 6x30, 8x40 y 10x50 mm con sus tornillos exactos",
+      "materialScope": "Hormigón, ladrillo macizo, ladrillo hueco, bloque hueco, piedra natural y placa de yeso laminado",
+      "powerOrSpec": "Nylon bimaterial inteligente (expande, pliega o anuda)",
+      "priceRange": "18 € – 26 € / $20 – $30",
+      "keySpecs": [
+        "Combina dos componentes de nailon para máximo par de apriete y resistencia",
+        "Se adapta automáticamente al material expandiéndose, plegándose o haciendo nudo",
+        "Incluye tornillos perfectamente dimensionados para cada medida de taco",
+        "Borde perimetral fino que evita que el taco se cuele dentro del taladro"
+      ],
+      "pros": [
+        "Elimina el riesgo de comprar tornillos demasiado cortos o demasiado finos",
+        "Apriete progresivo con excelente tacto de 'tope' al llegar al final",
+        "Caja organizadora reutilizable con compartimentos etiquetados"
+      ],
+      "cons": [
+        "Más caro por unidad que los tacos genéricos de bolsa",
+        "Si el yeso de la pared mide más de 15 mm, conviene usar la versión larga DuoPower 6x50 u 8x65"
+      ],
+      "analysis": "El Fischer DuoPower se ha convertido en la referencia indiscutible en ferretería porque resuelve el problema más habitual en viviendas modernas: no saber qué hay detrás de la pintura. En material macizo se expande de forma clásica; en ladrillo hueco o tablaroca se pliega o forma un nudo compacto por detrás de la pared del tabique. Comprar el maletín RedBox con tornillos incluidos te garantiza que el diámetro y el largo del tirafondo cumplen exactamente la fórmula del fabricante para soportar la carga nominal declarada. En un taco DuoPower de 6x30 mm, por ejemplo, Fischer acompaña un tornillo de 4,5x40 mm, dejando margen suficiente para una pletina de 5 mm y la salida completa de la punta.",
+      "queryES": "Fischer DuoPower maletin con tornillos",
+      "queryUS": "Fischer DuoPower anchor kit with screws"
+    },
+    {
+      "name": "Fischer SX Plus Tacos de Expansión con Tornillos",
+      "badge": "Especial Macizo y Ladrillo",
+      "bestFor": "Instalaciones en hormigón, ladrillo macizo o bloque donde se necesita expansión en 4 direcciones",
+      "shankOrMount": "Tacos 6x30 / 8x40 / 10x50 mm con alas de fijación",
+      "materialScope": "Hormigón, concreto, ladrillo macizo, piedra y bloque hueco",
+      "powerOrSpec": "Expansión cuádruple con aletas laterales antirrotación",
+      "priceRange": "12 € – 19 € / $14 – $22",
+      "keySpecs": [
+        "Aletas de fijación integradas que mantienen el tornillo centrado antes de apretar",
+        "Cuello sin expansión para no desconchar azulejos ni revoques superficiales",
+        "Expansión en 4 direcciones que reparte la carga uniformemente",
+        "Soporta temperaturas de -40 °C a +80 °C sin cristalizar el nailon"
+      ],
+      "pros": [
+        "Permite trabajar con una sola mano en techos porque las aletas sujetan el tornillo",
+        "No daña el esmalte de los azulejos al apretar",
+        "Muy económico en cajas grandes de obra"
+      ],
+      "cons": [
+        "En pladur o tablaroca de una sola placa es menos efectivo que el DuoPower",
+        "Exige respetar la profundidad de perforación para no doblar la punta del taco"
+      ],
+      "analysis": "El Fischer SX Plus mejora al clásico taco de expansión de 4 patas añadiendo unas pequeñas pestañas internas que retienen el tornillo en posición nada más presentarlo, algo muy práctico cuando instalas lámparas en el techo o trabajas sobre una escalera. Su cuello liso no ejerce presión en los primeros milímetros del orificio, evitando que el yeso o el azulejo estallen alrededor de la cabeza del tornillo. Al elegir el largo del tornillo para el SX Plus es fundamental respetar que la punta roscada atraviese por completo el fondo del taco para abrir las cuatro alas de expansión hasta el extremo.",
+      "queryES": "Fischer SX Plus tacos",
+      "queryUS": "Fischer SX Plus wall plugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desglose-de-la-formula-paso-a-paso",
+      "heading": "La fórmula exacta explicada con un ejemplo real",
+      "level": 2,
+      "paragraphs": [
+        "Muchos fallos de sujeción no ocurren por culpa del taco (taquete o tarugo), sino por montar un tornillo que se queda corto. Para que un taco trabaje al 100 % de su capacidad de carga, el tornillo debe atravesar todo el cuerpo plástico y asomar ligeramente por la punta.",
+        "La fórmula universal es: Largo del tornillo = Largo del taco + Espesor de la pieza a fijar + Diámetro del tornillo. Si vas a colgar una pletina metálica de 4 mm usando un taco de 8x40 mm con un tornillo de 5 mm de grosor, el cálculo es: 40 + 4 + 5 = 49 mm. Por tanto, debes comprar tornillos de 5 x 50 mm (o 5 x 55 mm si el yeso de la pared es algo blando)."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Nunca elijas un tornillo más fino de lo que marca el taco: si un taco de 8 mm pide tornillo de 4,5 a 6 mm y le pones uno de 3,5 mm, el plástico apenas se expandirá y el taco saldrá entero al colgar peso."
+      }
+    },
+    {
+      "id": "ajuste-para-paredes-con-yeso-o-aislante",
+      "heading": "Qué hacer cuando la pared tiene yeso grueso o pladur",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas con paredes de ladrillo revestidas con 15 o 20 mm de yeso, un taco estándar de 30 mm queda enterrado casi por completo en el revestimiento blando y apenas muerde el ladrillo. En ese caso, la fórmula necesita un ajuste: realiza el taladro más profundo, empuja el taco hasta que llegue al ladrillo firme y suma ese espesor de yeso muerto al largo del tornillo.",
+        "Para tabiques de pladur (tablaroca / drywall), la regla cambia: el taco no expande en profundidad sino por detrás de la placa (12,5 mm o 15 mm). Aquí basta con que el tornillo sea entre 5 y 10 mm más largo que el propio taco más el espesor de la pieza, asegurando que el mecanismo de plegado o nudo cierre por completo."
+      ]
+    },
+    {
+      "id": "como-calcular-la-profundidad-del-taladro",
+      "heading": "Profundidad del agujero: un detalle que muchos olvidan",
+      "level": 2,
+      "paragraphs": [
+        "No sirve de nada calcular el tornillo perfecto si el agujero en la pared es demasiado corto y la punta choca contra el fondo de hormigón. Taladra siempre al menos 10 mm más profundo que la longitud del taco (por ejemplo, 50 mm de profundidad para un taco de 8x40 mm).",
+        "Ese espacio extra aloja el polvo residual que no haya salido al aspirar y deja hueco libre para que la punta del tornillo atraviese el extremo del taco sin hacer tope contra la piedra."
+      ],
+      "bullets": [
+        "Marca la profundidad exacta en la broca con un trozo de cinta aislante o usa el tope de profundidad del taladro.",
+        "Limpia siempre el polvo del agujero soplando con una pera de aire o aspirando antes de meter el taco."
+      ]
+    },
+    {
+      "id": "errores-tipicos-al-elegir-tornillos",
+      "heading": "Tres errores típicos con tornillos y tacos",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es usar tornillos de rosca métrica (punta plana para tuerca) en lugar de tirafondos para madera o aglomerado (rosca gruesa y punta afilada). Los tacos de nailon están diseñados para rosca tipo tirafondo.",
+        "El segundo error es apretar en exceso con atornillador de impacto hasta hacer girar el taco dentro de la pared. En cuanto notes que el tornillo hace tope firme y el soporte queda pegado a la pared, detén el gatillo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el diámetro de taco según la carga",
+    "paragraphs": [
+      "Para cuadros ligeros, canaletas, detectores y accesorios de baño pequeños, un taco de 5 o 6 mm (con tornillo de 4 a 4,5 mm) es más que suficiente. Para estanterías con libros, soportes de televisión fijos o muebles de cocina, sube a tacos de 8x40 mm con tornillos de 5 o 6 mm.",
+      "Reserva los tacos de 10x50 mm o anclajes metálicos expansivos para termos eléctricos, soportes articulados de televisores grandes, toldos o cargas dinámicas sometidas a palanca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un tornillo más largo si solo tengo ese en casa?",
+      "answer": "Sí, siempre que hayas perforado la pared lo suficientemente profundo para que la punta no choque contra el fondo del agujero. Si hace tope contra el ladrillo u hormigón antes de apretar el soporte, el tornillo se partirá o arrancará el taco hacia fuera."
+    },
+    {
+      "question": "¿Qué diámetro de tornillo corresponde a un taco de 6 mm y a uno de 8 mm?",
+      "answer": "Un taco de 6 mm admite tornillos de 4,0 a 5,0 mm (lo ideal suele ser 4,5 mm). Un taco de 8 mm trabaja óptimamente con tornillos de 4,5 a 6,0 mm (siendo 5,0 mm la medida más habitual para soportes y muebles)."
+    },
+    {
+      "question": "¿La broca debe ser del mismo diámetro que el taco o un milímetro menor?",
+      "answer": "Siempre del mismo diámetro nominal que el taco: taco de 6 mm lleva broca de 6 mm; taco de 8 mm lleva broca de 8 mm. En paredes de ladrillo hueco muy blando o yeso antiguo, recuerda taladrar sin percusión para no ensanchar el agujero."
+    }
+  ],
+  "relatedSlugs": [
+    "fischer-duopower-tacos-bimaterial",
+    "mejores-tacos-pared-cargas-pesadas",
+    "mejores-tacos-pladur-tablaroca",
+    "mejores-tacos-fischer-guia-completa"
+  ]
+}

@@ -1,0 +1,288 @@
+@import "tailwindcss";
+
+:root {
+  /* Juno Workshop Sandstone & Forged Tungsten Palette */
+  --sand-hero: #e8d8c3;
+  --sand-soft: #f3e8d8;
+  --sand-pill: #f8f2ea;
+  --ivory: #faf7f2;
+  --surface: #ffffff;
+  --ink: #231c17;
+  --ink-strong: #17120e;
+  --ink-muted: #5a4d43;
+  --line: #e4d8c8;
+  --accent-amber: #d95d1e;
+  --accent-gold: #f59e0b;
+  --accent-soft: #fdebd8;
+  --steel: #3b4a59;
+
+  --display-condensed: var(--font-oswald), "Oswald", system-ui, sans-serif;
+  --display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --body: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --hand: var(--font-caveat), "Caveat", cursive;
+  --mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+  --wrap: 1240px;
+}
+
+@theme inline {
+  --color-sandhero: #e8d8c3;
+  --color-sandsoft: #f3e8d8;
+  --color-sandpill: #f8f2ea;
+  --color-ivory: #faf7f2;
+  --color-ink: #231c17;
+  --color-inkmuted: #5a4d43;
+  --color-line: #e4d8c8;
+  --color-amberindustrial: #d95d1e;
+  --color-amberwarm: #f59e0b;
+  --font-condensed: var(--font-oswald), "Oswald", system-ui, sans-serif;
+  --font-display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-hand: var(--font-caveat), "Caveat", cursive;
+  --font-mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 84px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: var(--body);
+    color: var(--ink);
+    background: var(--ivory);
+    line-height: 1.68;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--display);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+  .wrap {
+    width: 100%;
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding-left: clamp(16px, 4.5vw, 32px);
+    padding-right: clamp(16px, 4.5vw, 32px);
+  }
+  :focus-visible {
+    outline: 2.5px solid var(--accent-amber);
+    outline-offset: 3px;
+  }
+}
+
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+@layer components {
+  /* ===== MotionSites Juno Hero Canvas (Workshop Sandstone Adaptation) ===== */
+  .juno-stage {
+    position: relative;
+    background-color: #e8d8c3;
+    background-image:
+      radial-gradient(ellipse 68% 60% at 46% 48%, rgba(255, 250, 242, 0.55) 0%, rgba(232, 216, 195, 0.92) 60%, #dfc9ae 100%),
+      radial-gradient(circle 460px at 88% 18%, rgba(217, 93, 30, 0.08), transparent 72%);
+    color: #231c17;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .juno-dark-stage {
+    position: relative;
+    background-color: #231c17;
+    background-image:
+      radial-gradient(ellipse 70% 60% at 50% 15%, rgba(217, 93, 30, 0.18) 0%, rgba(35, 28, 23, 0.96) 58%, #181310 100%),
+      radial-gradient(circle 420px at 86% 84%, rgba(245, 158, 11, 0.12), transparent 70%);
+    color: #faf7f2;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .juno-grid {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse 80% 72% at 50% 42%, black 22%, transparent 92%);
+  }
+
+  .juno-ring {
+    border: 13px solid #ffffff;
+    box-shadow:
+      0 26px 60px -28px rgba(35, 28, 23, 0.25),
+      inset 0 0 36px rgba(255, 255, 255, 0.35);
+  }
+
+  .juno-medallion {
+    background: rgba(249, 244, 237, 0.94);
+    border: 1.5px solid rgba(255, 255, 255, 0.92);
+    box-shadow: 0 16px 34px -18px rgba(35, 28, 23, 0.28);
+    backdrop-filter: blur(8px);
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+    will-change: transform;
+  }
+  .juno-medallion:hover {
+    transform: translate3d(0, -4px, 0) scale(1.03);
+    box-shadow: 0 22px 42px -18px rgba(35, 28, 23, 0.34);
+  }
+
+  .juno-pill-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    border-radius: 9999px;
+    background: #231c17;
+    color: #ffffff;
+    padding: 0.62rem 1.45rem 0.62rem 0.72rem;
+    font-weight: 700;
+    font-size: 0.9rem;
+    box-shadow: 0 14px 30px -14px rgba(35, 28, 23, 0.55);
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease;
+    will-change: transform;
+  }
+  .juno-pill-btn:hover {
+    background: #362b23;
+    transform: translate3d(0, -2px, 0);
+  }
+
+  .juno-pill-light {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.85);
+    color: #231c17;
+    padding: 0.5rem 1.15rem 0.5rem 0.6rem;
+    font-weight: 700;
+    font-size: 0.82rem;
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    transition: transform 0.22s ease, background-color 0.2s ease;
+  }
+  .juno-pill-light:hover {
+    background: #ffffff;
+    transform: translate3d(0, -2px, 0);
+  }
+
+  .juno-dock-pill {
+    border-radius: 9999px;
+    background: rgba(211, 187, 159, 0.65);
+    color: #231c17;
+    padding: 0.45rem 1.15rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    border: 1px solid rgba(255, 255, 255, 0.38);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+  }
+  .juno-dock-pill:hover {
+    background: rgba(255, 255, 255, 0.82);
+    transform: translate3d(0, -2px, 0);
+  }
+
+  .drill-float {
+    animation: drillFloat 6.5s ease-in-out infinite;
+    will-change: transform;
+  }
+  @keyframes drillFloat {
+    0%, 100% { transform: translate3d(0, 0, 0) rotate(-14deg); }
+    50% { transform: translate3d(0, -8px, 0) rotate(-12.5deg); }
+  }
+
+  /* ===== Dual-Direction 60fps Marquee (prunex1.com engine) ===== */
+  .marquee {
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    gap: 2.25rem;
+    mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+  }
+  .marquee-track {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 2.25rem;
+    min-width: 100%;
+    animation: marqueeScroll 36s linear infinite;
+    will-change: transform;
+  }
+  .marquee.reverse .marquee-track {
+    animation-direction: reverse;
+    animation-duration: 42s;
+  }
+  .marquee:hover .marquee-track {
+    animation-play-state: paused;
+  }
+  @keyframes marqueeScroll {
+    from { transform: translate3d(0, 0, 0); }
+    to { transform: translate3d(calc(-100% - 2.25rem), 0, 0); }
+  }
+
+  /* ===== Scroll Reveal Micro-Interactions (60fps GPU) ===== */
+  [data-reveal] {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+    transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  [data-reveal].is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+
+  /* ===== Cursor Spotlight Card & Magnetic Buttons (prunex1.com) ===== */
+  .workshop-card {
+    position: relative;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+  .workshop-card:hover {
+    transform: translate3d(0, -3px, 0);
+    border-color: rgba(217, 93, 30, 0.48);
+    box-shadow: 0 22px 44px -24px rgba(35, 28, 23, 0.24);
+  }
+  .spot {
+    --mx: 50%;
+    --my: 50%;
+    background-image: radial-gradient(340px circle at var(--mx) var(--my), rgba(217, 93, 30, 0.085), transparent 64%);
+  }
+
+  /* ===== Article Typography ===== */
+  .prose-qbu p {
+    margin-bottom: 1.05rem;
+    color: #3a3028;
+    font-size: 1.02rem;
+    line-height: 1.75;
+  }
+  .prose-qbu ul {
+    margin: 0.9rem 0 1.25rem;
+    padding-left: 1.25rem;
+    list-style: disc;
+  }
+  .prose-qbu li {
+    margin-bottom: 0.45rem;
+    color: #3a3028;
+    font-size: 0.98rem;
+  }
+  .prose-qbu strong {
+    color: #231c17;
+    font-weight: 700;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drill-float,
+  .marquee-track {
+    animation: none !important;
+  }
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

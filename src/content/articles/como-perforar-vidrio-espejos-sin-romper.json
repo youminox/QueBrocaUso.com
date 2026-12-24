@@ -1,0 +1,211 @@
+{
+  "id": 42,
+  "slug": "como-perforar-vidrio-espejos-sin-romper",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-porcelanato-vidrio",
+  "title": "Cómo Perforar Vidrio, Botellas y Espejos sin Que Se Rajen",
+  "metaDescription": "Aprende cómo perforar vidrio, botellas y espejos sin que se rajen: broca de diamante o punta de lanza, refrigeración con agua, RPM mínimas y apoyo trasero.",
+  "primaryKeyword": "como perforar vidrio sin romper",
+  "secondaryKeywords": [
+    "alpen keramik & glass",
+    "dremel 662 diamante",
+    "perforar porcelanico",
+    "sin percusion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como perforar vidrio sin romper con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Alpen Keramik & Glass",
+    "Dremel 662 Diamante"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Vidrio recocido (float), botellas y espejos (NO vidrio templado)",
+    "recommendedBit": "Broca de diamante hueca/fresa (Dremel 662) o punta de lanza Alpen Keramik",
+    "rpmAndMode": "200–400 RPM (carburo) o 3,000–5,000 RPM (diamante Dremel) con agua",
+    "chuckOrShank": "Portabrocas estándar o pinza Dremel 3.2 mm",
+    "plugMatch": "Fijación con arandelas de goma/nylon para no apretar metal sobre cristal"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1394,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para perforar vidrio, botellas o espejos sin que se rajen, trabaja siempre sobre una base plana firme, apaga la percusión y refrigera el punto de corte de forma continua con agua o trementina. Utiliza una broca de diamante o punta de lanza a muy bajas revoluciones (200-400 RPM con carburo) y alivia casi por completo la presión justo antes de traspasar la cara trasera.",
+  "comparisonTable": {
+    "caption": "Parámetros críticos para taladrar distintos tipos de cristal y espejo",
+    "headers": [
+      "Pieza de vidrio",
+      "Broca recomendada",
+      "Velocidad y refrigeración",
+      "Precaución clave"
+    ],
+    "rows": [
+      [
+        "Espejo de baño (4-5 mm)",
+        "Alpen Keramik & Glass o corona diamante",
+        "250-400 RPM + agua/trementina",
+        "No dañar el plateado trasero; cinta atrás"
+      ],
+      [
+        "Botella de vidrio / jarra",
+        "Fresa o corona de diamante (ej. Dremel 662)",
+        "Sumergida en agua / goteo continuo",
+        "Rellenar botella con arena húmeda o agua"
+      ],
+      [
+        "Cristal de ventana o vitrina (no templado)",
+        "Punta de lanza carburo o diamante",
+        "200-350 RPM + dique de plastilina con agua",
+        "Apoyar sobre tablero MDF completamente plano"
+      ],
+      [
+        "Vidrio templado (mamparas, mesas)",
+        "IMPOSIBLE PERFORAR",
+        "No intentar",
+        "Estalla en mil trozos al primer toque"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Alpen Keramik & Glass",
+      "badge": "Precisión en Espejos y Vidrio Plano",
+      "bestFor": "Taladros limpios de 4 a 10 mm en espejos y cristales planos con taladro convencional",
+      "shankOrMount": "Cilíndrico estándar",
+      "materialScope": "Vidrio flotado, espejos, cerámica esmaltada",
+      "powerOrSpec": "Punta de lanza en carburo de tungsteno rectificada con diamante",
+      "priceRange": "10 € – 20 € / $12 – $22",
+      "keySpecs": [
+        "Geometría afilada para raspar cristal sin ejercer presión excesiva",
+        "Punta centradora exacta que evita el patinaje sobre superficies lisas",
+        "Apta para taladros atornilladores de batería a baja velocidad",
+        "Requiere lubricación con agua o esencia de trementina en vidrio"
+      ],
+      "pros": [
+        "Se usa con cualquier taladro doméstico sin necesitar multiherramienta",
+        "Orificios calibrados ideales para embellecedores de espejo",
+        "Muy buena durabilidad si se refrigera correctamente"
+      ],
+      "cons": [
+        "En botellas curvas es más difícil de iniciar que una corona de diamante",
+        "Si presionas fuerte al salir por detrás, puede producir lascas en el cristal"
+      ],
+      "analysis": "Para colgar espejos perforados o realizar agujeros pasantes en cristal plano de 4 a 6 mm, la Alpen Keramik & Glass ofrece un equilibrio excelente entre control y limpieza. Al funcionar por raspado controlado con sus dos aristas simétricas, permite sentir exactamente cuándo la punta empieza a asomar por el reverso, momento clave para levantar la presión y evitar que salte el recubrimiento plateado del espejo.",
+      "queryES": "Alpen Keramik Glass broca vidrio espejo",
+      "queryUS": "Alpen Keramik Glass drill bit"
+    },
+    {
+      "name": "Dremel 662 Broca de Diamante 3,2 mm",
+      "badge": "Favorita para Botellas y Detalle",
+      "bestFor": "Perforar botellas de vidrio, artesanía y agujeros pequeños con agua",
+      "shankOrMount": "Vástago 3,2 mm (1/8\") para multiherramienta rotativa",
+      "materialScope": "Vidrio, botellas, porcelana fina, conchas y piedra",
+      "powerOrSpec": "Cabeza hueca recubierta de grano de diamante industrial",
+      "priceRange": "12 € – 18 € / $13 – $20",
+      "keySpecs": [
+        "Diámetro de corte de 3,2 mm con orificio lateral para evacuación",
+        "Recubrimiento de diamante 360° que desgasta sin golpear",
+        "Diseñada para trabajar con refrigeración por agua constante",
+        "Compatible con Dremel y multiherramientas con pinza de 3,2 mm"
+      ],
+      "pros": [
+        "No requiere presión axial: el diamante desgasta el cristal por roce",
+        "Ideal para superficies curvas como botellas donde una punta plana patina",
+        "Mínimo riesgo de astillado en la salida"
+      ],
+      "cons": [
+        "Requiere herramienta rotativa tipo Dremel (no para portabrocas grandes)",
+        "Si trabaja en seco más de 5 segundos, el diamante se desprende del núcleo"
+      ],
+      "analysis": "Perforar una botella cilíndrica para hacer una lámpara es uno de los trabajos más traicioneros con brocas de lanza porque la curvatura desvía la punta. La Dremel 662 resuelve el problema gracias a su formato hueco recubierto de diamante: permite atacar el vidrio inclinando la herramienta a 45 grados para crear una media luna guía y luego enderezarla suavemente mientras el agua enfría la zona y arrastra el polvo de vidrio.",
+      "queryES": "Dremel 662 broca diamante vidrio",
+      "queryUS": "Dremel 662 diamond drill bit glass"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-oro-vidrio-templado-vs-normal",
+      "heading": "Comprobación previa obligatoria: ¿es vidrio normal o templado?",
+      "level": 2,
+      "paragraphs": [
+        "Antes de acercar cualquier broca a un cristal, debes estar 100 % seguro de que no se trata de vidrio templado. El vidrio templado (usado en mamparas de ducha, puertas de horno, estantes de frigorífico y mesas de cristal) tiene una tensión interna enorme fruto de su tratamiento térmico: en cuanto una broca perfora su capa superficial, toda la lámina estalla instantáneamente en miles de fragmentos cúbicos.",
+        "Fíjate en las esquinas buscando un pequeño sello grabado al ácido que ponga 'Tempered', 'ESG' o 'Securit'. En espejos decorativos de pared y botellas comerciales el vidrio es recocido (normal) y sí se puede perforar sin problemas."
+      ],
+      "bullets": [
+        "Vidrio flotado / recocido y espejos: perforables con refrigeración.",
+        "Vidrio templado (mamparas, mesas, lunas laterales de coche): imposible de perforar.",
+        "Vidrio laminado (dos láminas con plástico en medio): perforable solo con diamante y mucha paciencia."
+      ],
+      "callout": {
+        "label": "Advertencia de Seguridad",
+        "text": "Usa siempre gafas de protección cerradas y mascarilla FFP2 cuando perfores cristal: el polvo de sílice vitrificado es muy fino y, aunque trabajes con agua, pueden saltar microesquirlas."
+      }
+    },
+    {
+      "id": "como-refrigerar-y-sujetar-el-vidrio",
+      "heading": "Cómo preparar el dique de agua y el apoyo trasero",
+      "level": 2,
+      "paragraphs": [
+        "El vidrio es un pésimo conductor térmico. Si la punta de la broca se calienta en un punto concreto, esa zona se dilata mientras el resto del cristal sigue frío, provocando una grieta inmediata que recorre toda la pieza. La solución más limpia en casa es moldear un pequeño anillo o 'dique' de plastilina o masilla de fontanero alrededor de la marca y llenarlo con agua fría o unas gotas de aguarrás/trementina (muy eficaz con puntas de carburo).",
+        "Igual de importante es el apoyo: coloca el espejo o cristal plano sobre un tablero de madera MDF perfectamente liso y sin granos de arena debajo. Pega cinta de carrocero tanto en la cara superior (para evitar patinazos) como en la cara trasera justo en el punto de salida para contener las astillas."
+      ]
+    },
+    {
+      "id": "tecnica-paso-a-paso-espejos-y-botellas",
+      "heading": "Paso a paso para taladrar espejos y botellas sin que estallen",
+      "level": 2,
+      "paragraphs": [
+        "En espejos planos con broca de carburo, regula el taladro al mínimo (200-400 RPM) sin percusión y deja que el propio peso de la máquina haga casi todo el trabajo. Si perforas una botella con fresa o corona de diamante, rellénala previamente con agua o arena húmeda para amortiguar la vibración de la pared curva y trabaja dentro de un barreño con un hilo continuo de agua.",
+        "El momento crítico llega en el último milímetro de espesor. Cuando notes que la punta empieza a asomar por debajo o cambie el sonido, levanta casi toda la presión y deja que la broca termine el corte por simple rotación suave. Si empujas al salir, arrancarás un cráter en forma de concha en la cara trasera."
+      ],
+      "bullets": [
+        "Paso 1: Apoya la pieza en plano (o rellena la botella) y coloca cinta en ambas caras.",
+        "Paso 2: Haz un anillo de plastilina y llénalo de agua para refrigerar.",
+        "Paso 3: Inicia a 45° con corona de diamante o recto a 200-400 RPM con punta de lanza.",
+        "Paso 4: Alivia la presión en el último 10 % del espesor hasta traspasar limpio."
+      ]
+    },
+    {
+      "id": "fijacion-sin-tensiones-en-espejos",
+      "heading": "Cómo atornillar un espejo perforado sin rajarlo al apretar",
+      "level": 2,
+      "paragraphs": [
+        "Un espejo ya perforado puede romperse días después si el tornillo metálico toca directamente el canto del cristal o si se aprieta en exceso. Utiliza siempre casquillos y arandelas de goma, silicona o nylon entre el tornillo y el vidrio.",
+        "Ajusta el tornillo a mano con un destornillador hasta que el espejo quede firme pero sin aplastar la goma; nunca uses el atornillador eléctrico para dar el apriete final sobre cristal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Elegir entre broca de lanza o corona de diamante para vidrio",
+    "paragraphs": [
+      "Si solo necesitas hacer 2 o 4 agujeros en un espejo de baño para colgarlo con embellecedores, una broca de punta de lanza como la Alpen Keramik & Glass te dará un resultado rápido con el taladro de casa.",
+      "Para proyectos de manualidades en botellas, peceras o cristales gruesos (8-12 mm), las coronas huecas recubiertas de diamante trabajan con mucha menos tensión mecánica y evitan casi por completo los astillamientos de salida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el aceite doméstico en lugar de agua o trementina para taladrar vidrio?",
+      "answer": "El agua es mejor refrigerante térmico que el aceite de cocina y resulta mucho más limpia. La trementina (aguarrás puro) se usa tradicionalmente con brocas de carburo porque mejora el mordiente sobre el vidrio, pero el agua fría continua funciona perfectamente tanto con carburo como con diamante."
+    },
+    {
+      "question": "¿Por qué se estropea el plateado del espejo alrededor del agujero?",
+      "answer": "Ocurre por desgarro al salir la broca por la cara trasera o por filtración de humedad si usas cinta agresiva al despegarla. Pon cinta de pintor de baja adherencia detrás, reduce la presión al final y limpia cualquier resto de agua del borde tras perforar."
+    },
+    {
+      "question": "¿A cuántas RPM debe girar una corona de diamante en comparación con una punta de lanza?",
+      "answer": "Las brocas de carburo en punta de lanza deben girar muy lento (200 a 400 RPM) para no quemar el filo. En cambio, las fresas y coronas de diamante pequeñas (como la Dremel 662) necesitan más velocidad periférica para desgastar, entre 3,000 y 5,000 RPM, siempre bañadas en agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-porcelanato",
+    "bosch-expert-hex-9-hardceramic",
+    "mejores-brocas-vidrio-espejos",
+    "mejores-brocas-alpen-catalogo"
+  ]
+}

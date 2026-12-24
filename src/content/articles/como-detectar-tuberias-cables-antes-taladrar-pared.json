@@ -1,0 +1,223 @@
+{
+  "id": 58,
+  "slug": "como-detectar-tuberias-cables-antes-taladrar-pared",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-detectores-accesorios",
+  "title": "Cómo Detectar Cables Eléctricos y Tuberías Antes de Taladrar",
+  "metaDescription": "Cómo localizar cables eléctricos con tensión, tuberías de cobre, tubos multicapa/PEX y perfiles metálicos antes de perforar la pared: calibración, falsos positivos y protocolo seguro.",
+  "primaryKeyword": "como detectar cables y tuberias antes de taladrar",
+  "secondaryKeywords": [
+    "bosch gms 120-27",
+    "bosch truvo",
+    "accesorios taladro",
+    "perforacion precisa"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como detectar cables y tuberias antes de taladrar con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch GMS 120-27",
+    "Bosch Truvo"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Tabiques de ladrillo, hormigón, pladur / tablaroca y paredes alicatadas",
+    "recommendedBit": "Broca acorde al taco elegido, siempre con tope de profundidad tras escanear",
+    "rpmAndMode": "Escaneo previo con pared seca; perforación controlada tras marcar zona segura",
+    "chuckOrShank": "Aplica a cualquier taladro percutor, rotomartillo o atornillador",
+    "plugMatch": "Verificación obligatoria en zonas de baños, cocinas y verticales de enchufes"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1413,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para detectar cables y tuberías antes de taladrar, pasa un detector digital multi-material lentamente en trazos horizontales y verticales manteniendo la otra mano apoyada en la pared para descargar electricidad estática. Calibra el equipo lejos de metales, verifica las líneas verticales y horizontales desde enchufes o llaves de paso y recuerda que los tubos de PVC o PEX sin aluminio no activan sensores magnéticos básicos.",
+  "comparisonTable": {
+    "caption": "Qué detecta cada tecnología de escáner de pared y sus límites reales",
+    "headers": [
+      "Elemento oculto en la pared",
+      "Detector básico (inductivo + tensión)",
+      "Detector profesional (ej. Bosch GMS 120-27)",
+      "Escáner de radar UWB (ej. Bosch D-tect)",
+      "Cómo confirmar antes de taladrar"
+    ],
+    "rows": [
+      [
+        "Cable eléctrico CON tensión (230V/120V)",
+        "Sí (hasta 40-50 mm)",
+        "Sí (hasta 50 mm con icono de rayo)",
+        "Sí (hasta 60-80 mm)",
+        "Enciende la luz/carga del circuito para que pase corriente"
+      ],
+      [
+        "Cable eléctrico SIN tensión",
+        "No (salvo cable grueso apantallado)",
+        "Solo como metal si es grueso (cobre)",
+        "Sí (detecta cambio de densidad)",
+        "Sigue el trazado vertical/horizontal desde cajas de registro"
+      ],
+      [
+        "Tubería de cobre, hierro o acero",
+        "Sí (hasta 50-70 mm)",
+        "Sí (hasta 100-120 mm, diferencia ferroso/no ferroso)",
+        "Sí (hasta 120-150 mm)",
+        "Comprueba continuidad vertical hacia grifos o radiadores"
+      ],
+      [
+        "Montante de madera (en pladur)",
+        "No",
+        "Sí (hasta 38 mm en modo Drywall)",
+        "Sí (hasta 60 mm)",
+        "Confirma con imán buscando tornillos de la placa"
+      ],
+      [
+        "Tubería de PVC, PEX o multicapa sin alma",
+        "No",
+        "Solo si es multicapa con lámina de aluminio",
+        "Sí (si tiene agua o hueco de aire)",
+        "Traza líneas rectas desde llaves de corte y desagües"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GMS 120-27 Detector de Pared Digital",
+      "badge": "Estándar Profesional Multi-Material",
+      "bestFor": "Localizar cables eléctricos, tuberías de cobre/hierro y subestructuras de madera antes de taladrar",
+      "shankOrMount": "Escáner portátil con anillo LED tricolor y orificio central de marcado",
+      "materialScope": "Ladrillo, hormigón, pladur/tablaroca y azulejo seco",
+      "powerOrSpec": "Profundidad máx. 120 mm (no ferroso) / 100 mm (ferroso) / 50 mm (tensión) / 38 mm (madera)",
+      "priceRange": "85 € – 115 € / $95 – $125",
+      "keySpecs": [
+        "3 modos dedicados: Metal, Corriente Eléctrica y Subestructura de Madera",
+        "Diferencia en pantalla entre metal magnético (ferroso) y no magnético (cobre)",
+        "Anillo luminoso verde/naranja/rojo con orificio central para marcar con lápiz",
+        "Protección IP54 frente a polvo y salpicaduras en obra"
+      ],
+      "pros": [
+        "Calibración automática que reduce drásticamente las falsas alarmas",
+        "Distingue una tubería de cobre de una varilla de ferralla o perfil de acero",
+        "Muy fiable localizando montantes detrás de placa de yeso"
+      ],
+      "cons": [
+        "No detecta tuberías 100 % plásticas (PVC o PEX sin aluminio)",
+        "En hormigón armado muy denso el hierro de la malla pita en toda la superficie"
+      ],
+      "analysis": "El Bosch GMS 120-27 (evolución del clásico GMS 120) es la herramienta más equilibrada para trabajar con seguridad sin gastar cientos de euros en un radar de banda ultraancha. Su mayor ventaja práctica es la discriminación entre metales ferrosos y no ferrosos: si escaneas una pared de ladrillo y marca metal no magnético en línea recta vertical hacia un radiador o grifo, sabes al instante que estás sobre una tubería de cobre y no sobre un simple clavo perdido.",
+      "queryES": "Bosch Professional GMS 120-27 detector pared",
+      "queryUS": "Bosch GMS120-27 wall scanner"
+    },
+    {
+      "name": "Bosch Truvo Detector Digital Doméstico",
+      "badge": "Sencillo y Directo para Bricolaje",
+      "bestFor": "Colgar cuadros, espejos, lámparas y muebles en casa evitando cables y tubos metálicos",
+      "shankOrMount": "Un solo botón de encendido con semáforo LED verde/amarillo/rojo",
+      "materialScope": "Paredes secas de ladrillo, yeso y pladur",
+      "powerOrSpec": "Profundidad máx. 70 mm en acero / 60 mm en cobre / 50 mm en cables con tensión",
+      "priceRange": "38 € – 52 € / $42 – $58",
+      "keySpecs": [
+        "Manejo automático con un único botón sin menús complejos",
+        "Semáforo LED intuitivo y señal acústica progresiva",
+        "Calibración automática nada más encenderlo",
+        "Diseño ligero y compacto que cabe en cualquier caja de taladro"
+      ],
+      "pros": [
+        "Cero curva de aprendizaje: encender, apoyar y deslizar",
+        "Precio accesible para evitar una reparación eléctrica o de fontanería",
+        "Fiable en cables con tensión y tuberías metálicas hasta 5-7 cm"
+      ],
+      "cons": [
+        "No dispone de modo específico para buscar listones de madera en tablaroca",
+        "Menos profundidad y precisión de centro que el GMS 120-27"
+      ],
+      "analysis": "El Bosch Truvo está pensado para quien solo quiere saber si puede taladrar un punto concreto con seguridad antes de colocar cuatro tacos. Al prescindir de modos manuales, calibra automáticamente sus sensores electromagnéticos y muestra luz verde cuando la zona está libre, amarilla cerca del borde de un objeto y roja cuando estás encima de un cable vivo o tubería metálica. Es una inversión mínima frente al coste de perforar un tubo de agua.",
+      "queryES": "Bosch Truvo detector cables tuberias",
+      "queryUS": "Bosch Truvo wall detector"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reglas-de-instalacion-donde-pasan-cables",
+      "heading": "Zonas prohibidas por normativa: dónde suelen ir cables y tubos",
+      "level": 2,
+      "paragraphs": [
+        "Antes siquiera de encender el detector, la observación visual te ahorra la mitad de los sustos. En construcción estándar, los cables eléctricos discurren en líneas estrictamente verticales u horizontales desde los interruptores, enchufes y cajas de registro superiores (habitualmente a 30 cm del techo).",
+        "Nunca taladres justo en la vertical superior o inferior de un enchufe, ni en la línea horizontal entre dos mecanismos cercanos. En baños y cocinas, aplica la misma regla respecto a llaves de corte, tomas de lavadora, radiadores y desagües: las tuberías suben o bajan rectas buscando el techo o el suelo."
+      ],
+      "bullets": [
+        "Franja de 15 a 45 cm bajo el techo: zona habitual de rozas horizontales eléctricas.",
+        "Vertical exacta de enchufes, interruptores y apliques: prohibido taladrar sin comprobar.",
+        "Paredes compartidas con cuartos de baño: revisa la posición de grifos al otro lado del tabique."
+      ],
+      "callout": {
+        "label": "Truco Eléctrico",
+        "text": "Si vas a taladrar cerca de un aplique de pared o persiana motorizada, enciende la luz o acciona el motor durante el escaneo: un cable sin consumo puede pasar desapercibido para sensores inductivos básicos."
+      }
+    },
+    {
+      "id": "como-pasar-detector-sin-falsos-positivos",
+      "heading": "Protocolo paso a paso para escanear la pared sin lecturas falsas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios culpan al detector de pitar en toda la pared porque lo apoyan mal o lo mueven demasiado rápido. Los detectores capacitivos y electromagnéticos necesitan tomar una referencia limpia del material base (ladrillo, yeso u hormigón) antes de señalar anomalías.",
+        "Apoya el aparato plano sobre la pared, enciende o calibra, y deslízalo despacio (unos 3-5 cm por segundo) haciendo primero un barrido horizontal amplio y después un barrido vertical cruzado sobre el punto exacto del taladro."
+      ],
+      "bullets": [
+        "Apoya la palma de tu otra mano sobre la pared a unos 15-20 cm del aparato: descargas la estática superficial que hace pitar el sensor de tensión en falso.",
+        "No lleves anillos metálicos ni reloj en la mano que sujeta el detector.",
+        "Si la pared está recién pintada o húmeda, el agua conduce electricidad y altera la lectura."
+      ],
+      "callout": null
+    },
+    {
+      "id": "el-peligro-de-tuberias-pvc-y-pex",
+      "heading": "Cuidado con las tuberías de PVC, polibutileno y PEX",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas construidas o reformadas en los últimos 20 años, casi toda la fontanería de agua fría y caliente se instala con tubo plástico (PEX, polibutileno o multicapa) y los desagües con PVC. Un detector inductivo estándar de 40 € a 100 € no ve el plástico puro.",
+        "La única excepción son los tubos multicapa (PEX-AL-PEX), cuya fina lámina intermedia de aluminio sí activa el sensor en modo metal. Si sospechas que hay fontanería plástica cerca, limita la profundidad del taladro al mínimo necesario del taco (por ejemplo 35-40 mm en pared de 10 cm) y evita taladrar en la trayectoria recta entre llaves de paso y sanitarios."
+      ],
+      "bullets": [
+        "Tubo de cobre o hierro: detectable fácilmente hasta 100-120 mm.",
+        "Tubo multicapa con aluminio: detectable en modo metal a corta profundidad (30-50 mm).",
+        "Tubo PEX / PVC puro: invisible para detectores estándar; solo lo localiza un radar UWB profesional o inspección visual."
+      ],
+      "callout": {
+        "label": "Regla de Profundidad",
+        "text": "Si al empezar a taladrar con cuidado notas que la broca cambia bruscamente de resistencia (de ladrillo blando a plástico elástico o tubo corrugado), detente de inmediato sin forzar el avance."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué detector elegir según tu nivel de uso",
+    "paragraphs": [
+      "Si solo realizas instalaciones domésticas puntuales (colgar cuadros, espejos, barras de cortina o soportes de TV), un modelo automático sencillo como el Bosch Truvo te da la seguridad necesaria en cables con tensión y tuberías metálicas sin complicaciones.",
+      "Si haces reformas, montas cocinas, trabajas frecuentemente sobre pladur o necesitas distinguir si detrás del azulejo hay cobre, acero o un montante de madera, el salto al Bosch GMS 120-27 merece totalmente la pena por su mayor profundidad y discriminación de materiales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi detector de cables pita en toda la pared?",
+      "answer": "Las tres causas habituales son: electricidad estática en paredes de yeso o papel pintado (se soluciona apoyando la mano libre sobre la pared), exceso de humedad en el tabique tras pintar o fugas, o presencia de malla metálica de refuerzo y hormigón armado muy denso."
+    },
+    {
+      "question": "¿Detectan estos aparatos tuberías de agua de plástico o PVC?",
+      "answer": "Los detectores inductivos y capacitivos habituales (como Bosch Truvo o GMS 120-27) no detectan plástico puro como PVC o PEX. Únicamente localizan tubos plásticos si son tipo multicapa con alma de aluminio. Para plástico puro lleno de agua se requieren escáneres de radar UWB de gama alta."
+    },
+    {
+      "question": "¿A qué profundidad máxima detecta un escáner de pared normal?",
+      "answer": "Los modelos domésticos y semiprofesionales detectan cables eléctricos con tensión hasta unos 50 mm de profundidad, montantes de madera hasta 38 mm y tuberías metálicas de cobre o acero entre 70 mm y 120 mm, dependiendo del grosor del tubo y de la densidad de la pared."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-detectores-cables-tuberias-pared",
+    "mejores-guias-soportes-verticales-taladro",
+    "bosch-gms-120-27-detector-pared",
+    "mejores-accesorios-wolfcraft-perforacion"
+  ]
+}

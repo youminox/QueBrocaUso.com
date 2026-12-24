@@ -1,0 +1,200 @@
+{
+  "id": 264,
+  "slug": "como-colocar-bien-broca-portabrocas-sin-cabeceo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "taladros-percutores",
+  "title": "Por Qué Cabecea o Se Afloja la Broca en el Portabrocas y Solución",
+  "metaDescription": "Descubre por qué cabecea, patina o se afloja la broca en el portabrocas del taladro y cómo solucionarlo paso a paso: apriete, mordazas y recambios.",
+  "primaryKeyword": "por que se afloja la broca portabrocas",
+  "secondaryKeywords": [
+    "röhm supra sk 13 mm",
+    "bosch expert hex-9",
+    "taladro bateria 18v",
+    "par apriete nm"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso por que se afloja la broca portabrocas con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Röhm Supra SK 13 mm",
+    "Bosch Expert HEX-9"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Metal, madera, cerámica y mampostería",
+    "recommendedBit": "Brocas con vástago hexagonal 1/4\" o tres caras anti-giro",
+    "rpmAndMode": "Apriete manual firme + clic de bloqueo del portabrocas",
+    "chuckOrShank": "Portabrocas 13 mm (rosca 1/2\"-20 UNF)",
+    "plugMatch": "No aplica (ajuste mecánico de mordazas y husillo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1427,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una broca se afloja o cabecea en el portabrocas porque queda apoyada entre dos mordazas en lugar de centrada en las tres, por suciedad interna, por olvidar el bloqueo de trinquete al apretar o por usar brocas cilíndricas lisas con alto par en percusión. Para solucionarlo, limpia las mordazas, inserta el vástago a 2/3 de profundidad, aprieta hasta oír el clic de trinquete o usa brocas hexagonales.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido: causa y solución según el síntoma del portabrocas",
+    "headers": [
+      "Síntoma observado",
+      "Causa más frecuente",
+      "Solución inmediata",
+      "Solución definitiva"
+    ],
+    "rows": [
+      [
+        "La broca gira en vacío y raya el vástago",
+        "Falta de apriete o trinquete sin bloquear",
+        "Apretar fuerte hasta el clic y limpiar aceite del vástago",
+        "Usar brocas con vástago hexagonal o 3 caras"
+      ],
+      [
+        "La punta dibuja círculos (cabeceo)",
+        "Broca doblada o mordida fuera de centro entre garras",
+        "Abrir al máximo, alinear las 3 garras y reinsertar",
+        "Sustituir broca torcida o cambiar portabrocas"
+      ],
+      [
+        "Se suelta al activar la percusión",
+        "Vibración axial en portabrocas plástico sin bloqueo",
+        "Comprobar apriete tras los primeros 5 segundos",
+        "Portabrocas metálico con bloqueo (ej. Röhm Supra)"
+      ],
+      [
+        "El portabrocas entero oscila sin broca",
+        "Eje del taladro doblado por caída o golpe",
+        "Desmontar portabrocas y revisar rosca 1/2\"-20",
+        "Revisar en servicio técnico o sustituir husillo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Röhm Supra SK 13 mm Portabrocas Metálico Automático",
+      "badge": "Estándar Alemán Anti-Afloje",
+      "bestFor": "Sustituir portabrocas plásticos desgastados en taladros percutores de 18V o con cable",
+      "shankOrMount": "Rosca estándar 1/2\"-20 UNF / Capacidad 1,5 - 13 mm",
+      "materialScope": "Apto para taladros con y sin percusión hasta 70 Nm",
+      "powerOrSpec": "Carcasa metálica radialmente bloqueable + garras de metal duro",
+      "priceRange": "28 € – 42 € / $32 – $46",
+      "keySpecs": [
+        "Mordazas con plaquitas de carburo de tungsteno de alta mordida",
+        "Bloqueo radial integrado contra giro inverso y percusión",
+        "Rosca hembra 1/2\"-20 UNF compatible con Bosch, Makita, DeWalt y Einhell",
+        "Concentricidad (runout) muy superior a portabrocas genéricos"
+      ],
+      "pros": [
+        "No se afloja al detener de golpe el motor (freno eléctrico de taladros 18V)",
+        "Cuerpo metálico resistente a roces contra esquinas o paredes",
+        "Recupera la precisión original de un buen taladro en 10 minutos"
+      ],
+      "cons": [
+        "Añade unos gramos extra al morro del taladro",
+        "Necesitas verificar si tu taladro usa rosca 1/2\"-20 y tornillo interior rosca izquierda"
+      ],
+      "analysis": "Muchos taladros de gama media vienen de fábrica con portabrocas de plástico que, tras un par de años de polvo de obra y uso de percutor, acaban perdiendo el temple de sus mordazas. El Röhm Supra SK de 13 mm es el repuesto profesional por excelencia (de hecho, es el fabricante original que equipa muchos taladros industriales de Bosch, Metabo o Fein). Sus mordazas incorporan insertos de carburo que muerden el acero del vástago de la broca sin resbalar y cuenta con un mecanismo de bloqueo que impide que la inercia del freno eléctrico del taladro abra las garras cuando sueltas el gatillo.",
+      "queryES": "rohm supra sk 13mm portabrocas 1/2 20",
+      "queryUS": "rohm supra sk 13mm keyless chuck"
+    },
+    {
+      "name": "Bosch Expert HEX-9 MultiConstruction (Juego 5 brocas)",
+      "badge": "Imposible que Patine en el Portabrocas",
+      "bestFor": "Evitar deslizamientos en madera, ladrillo, azulejo y metal ligero",
+      "shankOrMount": "Vástago hexagonal 1/4\" universal",
+      "materialScope": "Multimaterial (hormigón ligero, ladrillo, azulejo, madera y metal)",
+      "powerOrSpec": "Punta de carburo afilada + hexágono anti-giro",
+      "priceRange": "15 € – 22 € / $18 – $25",
+      "keySpecs": [
+        "Vástago hexagonal 1/4\" encastrable en tres mordazas o portapuntas",
+        "Diámetros habituales de 4, 5, 6, 6 y 8 mm",
+        "Centrado perfecto sin holgura lateral al apretar",
+        "Válida para taladros 18V y atornilladores de impacto"
+      ],
+      "pros": [
+        "Las seis caras planas impiden físicamente que la broca patine bajo par alto",
+        "Se centra de forma automática entre las tres garras del portabrocas",
+        "Resuelve varios materiales sin cambiar de broca"
+      ],
+      "cons": [
+        "No diseñada para percusión pesada en hormigón armado",
+        "El vástago de 1/4\" tiene una longitud ligeramente menor que una broca extra-larga"
+      ],
+      "analysis": "Si tu taladro sufre de deslizamiento recurrente con brocas cilíndricas lisas, cambiar a brocas con vástago hexagonal de 1/4\" o de tres caras rebajadas resuelve el problema mecánicamente. Las mordazas del portabrocas apoyan directamente sobre las caras planas del hexágono en lugar de intentar sujetar por pura fricción un cilindro de acero endurecido. La gama Bosch Expert HEX-9 MultiConstruction aprovecha este anclaje para trabajar madera, plástico, chapa fina, ladrillo hueco y azulejo sin que la broca gire jamás dentro del mandril.",
+      "queryES": "bosch expert hex-9 multiconstruction juego",
+      "queryUS": "bosch hex-9 multiconstruction drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-colocar-bien-una-broca-en-4-pasos",
+      "heading": "Cómo colocar correctamente una broca para evitar el cabeceo",
+      "level": 2,
+      "paragraphs": [
+        "El 80 % de los casos de cabeceo en taladros en buen estado se debe a una mala inserción inicial. Si las tres mordazas no están igualadas o metes una broca fina demasiado adentro, una de las garras muerde las estrías helicoidales en lugar del vástago liso, descentrando la punta varios milímetros.",
+        "Sigue esta secuencia rápida cada vez que cambies de diámetro: abre el portabrocas un poco más que el grosor de la broca, introduce el vástago recto hasta unos 2/3 de su parte lisa (nunca hasta morder la espiral de corte) y sujeta la broca centrada mientras cierras el anillo con la mano."
+      ],
+      "bullets": [
+        "Nunca aprietes el portabrocas acelerando el motor con la mano puesta en el anillo: además de peligroso, genera un apriete desigual y quema los guantes o la piel.",
+        "En portabrocas con bloqueo (los de una sola anilla en taladros modernos), sigue girando fuerte al final hasta escuchar dos o tres clics secos del trinquete.",
+        "Comprueba en vacío a bajas RPM que la punta gira como un punto fijo y no dibuja un círculo."
+      ],
+      "callout": {
+        "label": "Truco del Retroceso",
+        "text": "En algunos portabrocas automáticos de calidad, tras apretar fuerte hasta el tope, un ligerísimo giro de un milímetro hacia atrás (sin aflojar) libera la tensión del trinquete para que luego no cueste horrores soltar la broca."
+      }
+    },
+    {
+      "id": "por-que-se-afloja-la-broca-en-taladros-18v",
+      "heading": "Por qué se afloja la broca en taladros modernos de 18V",
+      "level": 2,
+      "paragraphs": [
+        "Los taladros a batería brushless de 18V actuales entregan pares de apriete de 50 a 90 Nm y cuentan con freno eléctrico instantáneo: cuando sueltas el gatillo, el motor se detiene en una fracción de segundo. La inercia de un portabrocas pesado girando a 1.800 RPM tiende a seguir girando hacia delante mientras el eje se frena, lo que equivale exactamente al movimiento de abrir el portabrocas.",
+        "Si tu taladro tiene freno eléctrico y percusión, exige un portabrocas con bloqueo radial automático (como el Röhm Supra SK). Si además usas brocas con vástago de tres caras o hexagonal, eliminarás el resbalamiento por completo."
+      ]
+    },
+    {
+      "id": "limpieza-y-prueba-del-eje-doblado",
+      "heading": "Cómo saber si el fallo es de la broca, del portabrocas o del taladro",
+      "level": 2,
+      "paragraphs": [
+        "Para aislar el origen del cabeceo, haz una prueba sencilla sobre una superficie plana: haz rodar la broca sobre una mesa de cristal o mármol. Si la punta oscila, la broca está doblada y debes desecharla (es muy común en brocas largas de 4 y 5 mm tras un enganchón en metal).",
+        "Si la broca está recta, monta una broca corta y gruesa (8 o 10 mm) y observa el cuerpo metálico del portabrocas girando en vacío: si el propio portabrocas oscila, puede haber polvo apelmazado detrás o un golpe en el husillo del taladro. Sopla aire comprimido en el interior de las garras abiertas y aplica una gota mínima de lubricante seco (PTFE), nunca grasa espesa que atraiga el polvo de obra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena cambiar el portabrocas",
+    "paragraphs": [
+      "Si el cuerpo de tu taladro funciona bien, tiene baterías sanas y buena fuerza, pero las mordazas ya están melladas o redondeadas y sueltan cualquier broca cilíndrica, sustituir el portabrocas cuesta entre 25 y 40 euros y deja la máquina mejor que nueva.",
+      "Antes de pedir el recambio, abre el portabrocas al máximo, mira al fondo con una linterna y comprueba si lleva un tornillo de seguridad (de rosca izquierda, se afloja girando en sentido horario) y verifica en el manual si la rosca del eje es la estándar 1/2\"-20 UNF."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué patina la broca al taladrar metal aunque apriete mucho?",
+      "answer": "Al perforar metal con brocas cilíndricas lisas, el par de resistencia sube de golpe cuando la broca sale por la cara trasera. Si las mordazas están gastadas o tienen aceite, patinan. Usa brocas con vástago de tres caras o hexagonal, y limpia el vástago con alcohol antes de apretar."
+    },
+    {
+      "question": "¿Se puede apretar el portabrocas haciendo girar el taladro con el gatillo?",
+      "answer": "No es recomendable. Aunque mucha gente lo hace por costumbre, apretar a motor suele enganchar la piel, desgasta prematuramente el bloqueo interno del eje y deja una tensión desigual. Lo correcto es apretar a mano con firmeza hasta oír el clic de bloqueo."
+    },
+    {
+      "question": "¿Es normal un mínimo cabeceo en un taladro percutor doméstico?",
+      "answer": "En taladros percutores portátiles (con cable o 18V) existe una tolerancia mecánica mínima en el mecanismo de percusión que puede producir una oscilación casi imperceptible de décimas de milímetro. Solo es un problema si la punta dibuja un círculo visible al girar o si el agujero sale agrandado."
+    },
+    {
+      "question": "¿Cómo quito un portabrocas atascado para cambiarlo por un Röhm?",
+      "answer": "Primero abre las mordazas y retira el tornillo central del fondo girándolo en el sentido de las agujas del reloj (es rosca inversa). Después, sujeta una llave Allen grande (8 o 10 mm) en el portabrocas, pon el taladro en velocidad 1 y da un golpe seco a la llave en sentido antihorario para soltar el portabrocas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-taladros-percutores-bateria-18v",
+    "bosch-professional-gsb-18v-55",
+    "dewalt-dcd796-taladro-percutor-xr",
+    "dewalt-dcd796-vs-makita-dhp484"
+  ]
+}

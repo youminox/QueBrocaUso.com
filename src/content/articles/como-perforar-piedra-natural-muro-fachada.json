@@ -1,0 +1,215 @@
+{
+  "id": 128,
+  "slug": "como-perforar-piedra-natural-muro-fachada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-hormigon-pared",
+  "title": "Cómo Perforar Piedra Natural, Granito y Muros de Fachada",
+  "metaDescription": "Guía paso a paso: cómo perforar piedra natural, granito y muros de fachada. Broca exacta, diámetro, RPM, modo de percusión, errores a evitar y anclajes.",
+  "primaryKeyword": "como perforar piedra natural granito",
+  "secondaryKeywords": [
+    "bosch expert sds-plus-7x",
+    "alpen profi beton",
+    "broca concreto",
+    "taladrar pared"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como perforar piedra natural granito con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch Expert SDS-Plus-7X",
+    "Alpen Profi Beton"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Granito, basalto, piedra caliza, pizarra, arenisca, cuarcita y muros antiguos de mampostería",
+    "recommendedBit": "SDS-Plus de 4 aristas de carburo integral (Bosch Expert 7X) o diamante en losas pulidas",
+    "rpmAndMode": "600–1,000 RPM; percusión activa en muros gruesos, SOLO GIRO en placas finas o pizarra",
+    "chuckOrShank": "Vástago SDS-Plus para rotomartillo o cilíndrico en piedra ornamental delicada",
+    "plugMatch": "Tacos largos de nylon Fischer DuoPower / SXRL o anclaje químico con tamiz en piedra irregular"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1683,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para perforar piedra natural y muros de fachada sin partir la pieza ni quemar la broca, identifica primero la dureza y el espesor: en bloques gruesos de granito o caliza usa un rotomartillo SDS-Plus con broca de 4 aristas de carburo macizo a velocidad moderada; en losas finas de fachada, pizarra o mármol pulido, desactiva la percusión y utiliza broca de diamante refrigerada con agua.",
+  "comparisonTable": {
+    "caption": "Guía rápida de perforación según el tipo de piedra natural y espesor",
+    "headers": [
+      "Tipo de piedra",
+      "Broca recomendada",
+      "Modo de taladro y RPM",
+      "Taco / Anclaje ideal"
+    ],
+    "rows": [
+      [
+        "Granito macizo o basalto (muro > 5 cm)",
+        "SDS-Plus 4 aristas carburo macizo (ej. Bosch 7X)",
+        "Percusión media, 600–900 RPM",
+        "Taco nylon largo o perno expansión / químico"
+      ],
+      [
+        "Losa de granito o mármol (< 3 cm)",
+        "Corona o broca de diamante húmedo",
+        "SOLO GIRO (sin percusión), 500–800 RPM",
+        "Taco en muro trasdós o químico sin tensión"
+      ],
+      [
+        "Piedra caliza o arenisca (fachada)",
+        "Broca de hormigón cilíndrica o SDS ligera",
+        "Percusión suave o giro inicial, 800–1,100 RPM",
+        "Taco químico con tamiz o taco largo Fischer SXRL"
+      ],
+      [
+        "Pizarra natural (lajas o tejado)",
+        "Broca multimaterial afilada o diamante",
+        "SOLO GIRO (prohibido percutor), 600–900 RPM",
+        "Tornillo con arandela EPDM o taco en base firme"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Expert SDS-Plus-7X (Cabezal de carburo integral)",
+      "badge": "Mejor para Granito y Piedra Dura",
+      "bestFor": "Perforar bloques macizos de granito, cuarcita y muros antiguos de mampostería sin que salten las aristas",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Granito macizo, hormigón armado, basalto y piedra natural compacta",
+      "powerOrSpec": "Cabeza maciza 100 % carburo soldada por difusión con 4 cortadores",
+      "priceRange": "12 € – 22 € / $14 – $25",
+      "keySpecs": [
+        "Cabeza integral de carburo de tungsteno unida al cuerpo sin punto débil de soldadura lateral",
+        "Geometría de 4 aristas a 90° que evita desvíos por vetas duras de cuarzo",
+        "Punta centradora marcada para iniciar en piedra abujardada o rústica",
+        "Canal de 4 estrías de alta evacuación para polvo silíceo denso"
+      ],
+      "pros": [
+        "Soporta el impacto continuo sobre granito sin desoldarse ni partir la pastilla",
+        "Mantiene la dirección recta incluso al atravesar juntas entre piedra y mortero",
+        "Vida útil muy superior a cualquier broca estándar de dos filos"
+      ],
+      "cons": [
+        "Precio unitario elevado si solo necesitas hacer dos taladros en casa",
+        "No debe usarse con percusión sobre chapados delgados de piedra pegados con cemento cola"
+      ],
+      "analysis": "El granito y las piedras ricas en cuarzo destruyen en cuestión de segundos las brocas baratas de dos aristas porque recalientan la soldadura de la pastilla. La Bosch Expert SDS-Plus-7X resuelve ese punto débil sustituyendo la placa incrustada por una cabeza maciza de carburo soldada por difusión sobre todo el diámetro del vástago. Cuando taladras un muro de fachada de piedra rústica o un dintel de granito de gran espesor, sus cuatro cortadores trituran el mineral de forma progresiva sin atascarse en las vetas más duras.",
+      "queryES": "Bosch Expert SDS-Plus-7X broca",
+      "queryUS": "Bosch Expert SDS-Plus-7X drill bit"
+    },
+    {
+      "name": "Alpen Profi Beton (Cilíndrica para taladro percutor)",
+      "badge": "Mejor en Piedra Blanda / Taladro Normal",
+      "bestFor": "Fachadas de piedra caliza, arenisca y muros mixtos donde no conviene un martillo SDS agresivo",
+      "shankOrMount": "Cilíndrico",
+      "materialScope": "Piedra caliza, arenisca, ladrillo macizo, hormigón ligero y mampostería",
+      "powerOrSpec": "Carburo de tungsteno rectificado con afilado de precisión austriaco",
+      "priceRange": "8 € – 15 € / $9 – $17",
+      "keySpecs": [
+        "Afilado agresivo de carburo ideal para taladros percutores convencionales",
+        "Acero al cromo-níquel-molibdeno de alta tenacidad",
+        "Excelente concentricidad para que el taco entre ajustado sin holguras",
+        "Disponible en longitudes estándar y largas para muros de fachada"
+      ],
+      "pros": [
+        "Control mucho más fino que un rotomartillo cuando la piedra es quebradiza",
+        "No desportilla el borde exterior de la piedra caliza al iniciar",
+        "Compatible con cualquier taladro percutor doméstico o profesional de 3 mordazas"
+      ],
+      "cons": [
+        "En granito macizo muy compacto avanza lento y exige paradas para enfriar",
+        "Limitada a taladros de mandril convencional (sin encastre SDS)"
+      ],
+      "analysis": "No todas las fachadas de piedra agradecen los 2.5 julios de un martillo SDS-Plus. En muros de piedra caliza, arenisca o sillares históricos algo degradados por la humedad, la energía de un rotomartillo puede agrietar la arista o desmenuzar el orificio. La Alpen Profi Beton permite trabajar con un taladro percutor convencional controlando el avance a mano y logrando taladros limpios y calibrados.",
+      "queryES": "Alpen Profi Beton broca piedra",
+      "queryUS": "Alpen Profi Beton masonry drill bit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identificar-tipo-de-piedra-y-espesor",
+      "heading": "Antes de empezar: diferencia entre muro macizo y chapado de fachada",
+      "level": 2,
+      "paragraphs": [
+        "El error más costoso al perforar piedra natural en una fachada ocurre por confundir un muro portante de sillería maciza con un aplacado ornamental de piedra de 2 o 3 centímetros pegado sobre ladrillo. Si atacas con un martillo percutor SDS-Plus una losa delgada de granito, mármol o pizarra fijada con mortero cola, la vibración despegará la placa o la partirá en dos por la línea del taladro.",
+        "Da unos golpes suaves con los nudillos o observa las juntas laterales: si suena hueco o ves cantos finos en las esquinas, trata la piedra como si fuera porcelánico grueso. Perfora la capa exterior de piedra sin percusión (con broca de diamante o multimaterial muy afilada) y activa el percutor solo cuando hayas alcanzado el ladrillo o el mortero de atrás."
+      ],
+      "bullets": [
+        "Muro macizo (> 8 cm de piedra): admite rotomartillo SDS-Plus y broca de 4 aristas.",
+        "Chapado fino (< 3 cm): prohibida la percusión mientras atraviesas la piedra.",
+        "Juntas de mortero: evita taladrar justo en la junta si vas a colgar peso; busca el centro sano del sillar."
+      ],
+      "callout": {
+        "label": "Seguridad y Salud",
+        "text": "El polvo de granito, arenisca y cuarcita contiene sílice cristalina respirable. Usa mascarilla FFP2/FFP3 y gafas cerradas siempre que perfores piedra natural en seco o conecta un aspirador al punto de corte."
+      }
+    },
+    {
+      "id": "paso-a-paso-perforar-granito-y-piedra-dura",
+      "heading": "Paso a paso para perforar granito y piedra natural sin quemar la broca",
+      "level": 2,
+      "paragraphs": [
+        "Cuando trabajas sobre granito macizo o basalto, el enemigo principal es la temperatura. El cuarzo presente en el granito es sumamente abrasivo y genera calor extremo en la punta de carburo si giras demasiado rápido.",
+        "1. Marca el punto con cinta de carrocero y un lápiz; si la superficie es rústica o abujardada, empieza a muy bajas revoluciones (300 RPM) hasta que la punta haga un pequeño nido. 2. Sube a velocidad media (600–900 RPM) con percusión moderada. 3. Nunca forces la máquina en seco durante 30 segundos seguidos: cada 10 o 15 segundos de trabajo, saca la broca para evacuar el polvo y deja que el aire la enfríe.",
+        "Si notas que la punta empieza a ponerse roja o sale polvo muy fino sin avanzar, detente de inmediato. Puedes mojar la punta de una broca de carburo en un vaso con agua entre pasada y pasada para enfriarla fuera del agujero, pero nunca eches agua dentro de un taladro hecho con SDS-Plus porque formarás una pasta sólida."
+      ],
+      "bullets": [
+        "En diámetros de 12 mm o más sobre granito, haz primero un taladro guía de 6 mm.",
+        "Limpia el fondo del agujero con soplador de pera y cepillo antes de meter el taco.",
+        "Si perforas con broca de diamante en losa pulida, usa guía de ventosa y refrigeración continua con esponja o pulverizador de agua."
+      ]
+    },
+    {
+      "id": "tacos-y-anclajes-para-fachada-de-piedra",
+      "heading": "Qué taco elegir para muros de piedra irregular o antigua",
+      "level": 2,
+      "paragraphs": [
+        "Un muro de piedra natural antigua rara vez es homogéneo por dentro: puedes encontrar una piedra muy dura por fuera y mortero de cal blando o huecos internos a partir de los 5 cm de profundidad. Si pones un taco metálico de expansión corta en piedra caliza blanda, la presión lateral puede reventar la cara de la piedra hacia afuera.",
+        "Para cargas ligeras y medias (faroles, buzones, bajantes, carteles), funcionan muy bien los tacos largos de nylon tipo Fischer DuoPower o SXRL de 80 a 100 mm de longitud, que reparten el agarre en profundidad. Para toldos, barandillas o pérgolas sometidas a tracción fuerte en fachadas antiguas, la opción más segura es el anclaje químico con varilla roscada (y tamiz si hay oquedades), ya que fija sin generar tensión expansiva que fracture la piedra."
+      ]
+    },
+    {
+      "id": "errores-comunes-en-fachadas",
+      "heading": "Errores habituales al taladrar piedra en exteriores",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente es taladrar cerca del borde de un sillar o de un escalón de granito. A menos de 5 o 6 cm del canto libre, la energía del rotomartillo o la expansión posterior del taco puede desconchar toda la esquina de la piedra. Respeta siempre una distancia mínima al borde de al menos cinco veces el diámetro del agujero.",
+        "Otro descuido habitual en exteriores es usar tornillos cincados comunes en fachadas de piedra húmeda. La piedra natural retiene humedad capilar y sales minerales que oxidan el acero estándar en pocos meses, manchando de óxido el muro; utiliza siempre tornillería de acero inoxidable A2 o A4."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo seleccionar la broca correcta antes de atacar la fachada",
+    "paragraphs": [
+      "Si el muro es de piedra dura maciza (granito, basalto, pizarra compacta de bloque) y tienes un rotomartillo SDS-Plus, invierte directamente en una broca de cuatro aristas de carburo integral como la Bosch Expert SDS-Plus-7X. Intentar ahorrar comprando una broca de dos filos económica suele acabar con la pastilla desoldada al segundo agujero.",
+      "Por el contrario, si vas a taladrar piedra arenisca, caliza blanda o un aplacado fino de fachada, el exceso de impacto juega en tu contra. En esos casos, un taladro percutor convencional con una broca cilíndrica afilada como la Alpen Profi Beton —o una broca de diamante en modo solo giro para losas pulidas— te dará el control necesario para no dañar el revestimiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede perforar granito con un taladro normal sin SDS-Plus?",
+      "answer": "En losas finas de encimera o aplacado (2–3 cm) sí es lo recomendable usando una broca de diamante en modo solo giro y refrigerando con agua. En bloques macizos de granito de gran espesor, un taladro percutor doméstico tardará muchísimo y quemará la broca; ahí hace falta un rotomartillo SDS-Plus."
+    },
+    {
+      "question": "¿Cómo evitar que salte la piedra al empezar el agujero?",
+      "answer": "Coloca un trozo de cinta de carrocero doble sobre el punto de marcado, empieza a muy bajas revoluciones (300 RPM) y, si trabajas sobre piedra caliza o pizarra, desactiva la percusión durante los primeros 4 o 5 milímetros hasta formar una guía limpia."
+    },
+    {
+      "question": "¿Qué broca uso si no sé si la piedra es natural o cerámica imitación piedra?",
+      "answer": "Haz la prueba inicial sin percusión usando una broca multimaterial afilada (tipo Bosch CYL-9) o una de diamante. Si avanza sacando polvo blanco o gris blando sin esfuerzo, es cerámica o piedra blanda; si patina sin morder tras 5 segundos, es granito o porcelánico muy duro."
+    },
+    {
+      "question": "¿Por qué no debo usar tacos metálicos de expansión cerca del borde de un escalón de piedra?",
+      "answer": "Los tacos metálicos de camisa o perno ejercen una presión radial muy concentrada al apretar la tuerca. Si están a menos de 5–6 cm del borde de un escalón de granito o caliza, esa cuña interna suele agrietar y arrancar el canto de la piedra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-hormigon-armado-sds-plus",
+    "bosch-expert-cyl-9-multiconstruction",
+    "mejores-brocas-multimaterial-pared-madera-metal",
+    "bosch-expert-sds-plus-7x"
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "id": 173,
+  "slug": "izar-hss-co5-1016-cobalto",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Izar HSS-Co5 1016: Análisis de Brocas de Taller para Inox",
+  "metaDescription": "Análisis técnico de Izar HSS-Co5 1016: geometría DIN 338, rendimiento en acero inoxidable AISI 304/316, pros, contras y comparativa frente a Ruko HSS-Co5.",
+  "primaryKeyword": "izar hss co5 1016",
+  "secondaryKeywords": [
+    "izar hss-co5 1016",
+    "ruko hss-co5",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención comercial específica de modelo: evaluar izar hss co5 1016 con ficha técnica, pros/contras y alternativas en Amazon.",
+  "amazonBrandsModels": [
+    "Izar HSS-Co5 1016",
+    "Ruko HSS-Co5",
+    "Alpen HSS-Cobalt"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Acero inoxidable (AISI 304/316), aceros aleados hasta 1.200 N/mm² y fundición",
+    "recommendedBit": "Izar 1016 HSS-Co5 (5% cobalto M35 rectificada DIN 338)",
+    "rpmAndMode": "400–900 RPM en inox (según diámetro) siempre SIN percusión y con taladrina",
+    "chuckOrShank": "Mango cilíndrico rectificado para portabrocas de 3 mordazas o pinza",
+    "plugMatch": "No aplica (roscado, remaches, tornillos autotaladrantes o pasantes)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "10 min de lectura",
+  "wordCount": 2015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La broca Izar HSS-Co5 serie 1016 es una herramienta cilíndrica DIN 338 fabricada en acero rápido con 5% de cobalto (M35), ángulo de punta de 135° y afilado en cruz Split Point. Está pensada para perforar acero inoxidable, fundición y aceros aleados de hasta 1.200 N/mm² sin destemplarse por calor, superando ampliamente en precisión y duración a las brocas HSS laminadas.",
+  "comparisonTable": {
+    "caption": "Comparativa de brocas profesionales de cobalto al 5% (M35) para acero inoxidable",
+    "headers": [
+      "Modelo",
+      "Norma y aleación",
+      "Punta y ángulo",
+      "Resistencia térmica",
+      "Precio orientativo (estuche 1-10 mm)"
+    ],
+    "rows": [
+      [
+        "Izar HSS-Co5 Serie 1016",
+        "DIN 338 / HSS-E 5% Co (M35)",
+        "135° Split Point rectificada",
+        "Muy alta (hasta 600 °C en filo)",
+        "28 € – 42 € / $32 – $48"
+      ],
+      [
+        "Ruko HSS-Co5 DIN 338",
+        "DIN 338 / HSS-E 5% Co (M35)",
+        "135° Split Point rectificada",
+        "Muy alta (con tratamiento dorado)",
+        "26 € – 39 € / $30 – $45"
+      ],
+      [
+        "Alpen HSS-Cobalt",
+        "DIN 338 / HSS-E 5% Co",
+        "135° autocentrante",
+        "Alta (excelente en portátil)",
+        "30 € – 45 € / $34 – $50"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Izar HSS-Co5 1016",
+      "badge": "Referencia de Taller Español para Inox",
+      "bestFor": "Cerrajeros, mecánicos de mantenimiento y talleres que perforan acero inoxidable AISI 304/316 y chapas duras con taladro de columna o portátil.",
+      "shankOrMount": "Cilíndrico DIN 338",
+      "materialScope": "Acero inoxidable, aceros aleados e inoxidables hasta 1.200 N/mm², fundición gris, bronce y aluminio duro.",
+      "powerOrSpec": "HSS-Co5 (M35) / Punta 135° Split Point / Acabado ámbar",
+      "priceRange": "28 € – 42 € (estuche 19 piezas) / 3 € – 9 € unidad",
+      "keySpecs": [
+        "Aleación M35 con 5% de cobalto en toda la masa (no es un recubrimiento superficial)",
+        "Afilado en cruz DIN 1412 C (Split Point) a 135° para entrar sin granete previo",
+        "Rectificado CBN de alta precisión que asegura concentricidad y baja vibración",
+        "Disponible desde 0,5 mm hasta 20 mm en pasos de 0,1 o 0,5 mm"
+      ],
+      "pros": [
+        "Mantiene el filo afilado tras decenas de taladros en acero inoxidable bien refrigerados",
+        "No patina al iniciar el corte sobre superficies curvas o tubos de inox",
+        "Admite múltiples reafilados porque el cobalto está integrado en todo el acero"
+      ],
+      "cons": [
+        "Más frágil ante flexiones laterales que una HSS-G normal: si ladeas el taladro a pulso puede partirse",
+        "Requiere bajar mucho las RPM en inox; si trabajas a 2.500 RPM se quema igual que cualquier broca"
+      ],
+      "analysis": "La serie 1016 de Izar es probablemente la broca de cobalto más extendida en la industria metalmecánica española por una razón sencilla: su control de concentricidad y su temple uniforme. A diferencia de brocas económicas que solo llevan un baño dorado superficial que imita al cobalto, la Izar 1016 está mecanizada íntegramente en acero rápido M35 con un 5% real de cobalto. Esto eleva su resistencia a la dureza en caliente, evitando que el filo se redondee al instante cuando perforas acero inoxidable austenítico (304 o 316), un material que se endurece por acritud en cuanto la broca roza sin cortar. Su punta de 135° con afilado Split Point muerde la chapa desde el primer giro reduciendo la presión axial necesaria. Eso sí, al ser un acero más duro y menos elástico que el HSS convencional, exige sujetar firme el taladro y evitar tirones laterales al salir por la cara opuesta de la chapa.",
+      "queryES": "Izar 1016 HSS Co5 cobalto broca",
+      "queryUS": "Izar HSS Co5 cobalt drill bit"
+    },
+    {
+      "name": "Ruko HSS-Co5 DIN 338",
+      "badge": "Alternativa Alemana Directa",
+      "bestFor": "Usuarios que buscan un rendimiento equivalente al de Izar con estuches metálicos muy bien ordenados y amplia oferta en Amazon.",
+      "shankOrMount": "Cilíndrico DIN 338",
+      "materialScope": "Acero inoxidable, acero al carbono, fundición y aleaciones resistentes al calor hasta 1.100 N/mm².",
+      "powerOrSpec": "HSS-E 5% Cobalto / Punta 135° Split Point",
+      "priceRange": "26 € – 39 € / $30 – $45",
+      "keySpecs": [
+        "Fabricación rectificada en acero rápido aleado con 5% de cobalto",
+        "Ángulo de corte de 135° con destalonado cónico",
+        "Hélice de 25–30° optimizada para evacuación de viruta continua",
+        "Estuches industriales de 19 o 25 piezas de 1 a 13 mm"
+      ],
+      "pros": [
+        "Precio ligeramente más competitivo en estuches completos de 19 brocas",
+        "Corte muy limpio y silencioso en chapa de acero inoxidable de 2 a 5 mm",
+        "Buena disponibilidad de recambios sueltos"
+      ],
+      "cons": [
+        "En diámetros muy finos (1 a 2,5 mm) exige taladro de columna o pulso muy firme",
+        "Menor variedad de pasos decimales intermedios que la serie industrial de Izar"
+      ],
+      "analysis": "La Ruko HSS-Co5 comparte exactamente la misma norma DIN 338 y composición M35 que la Izar 1016. En banco de pruebas sobre pletina de inoxidable AISI 304 de 4 mm refrigerada con aceite de corte, ambas completan un número de agujeros prácticamente idéntico antes de requerir un repaso en la piedra. La elección entre Izar y Ruko suele decantarse por el precio puntual del estuche de 1 a 10 mm en incrementos de 0,5 mm o por la preferencia de taller.",
+      "queryES": "Ruko HSS Co5 DIN 338 estuche brocas",
+      "queryUS": "Ruko HSS Co5 cobalt drill bit set"
+    },
+    {
+      "name": "Alpen HSS-Cobalt",
+      "badge": "Excelente en Taladro Portátil",
+      "bestFor": "Montadores de campo que taladran metal a pulso con atornilladores a batería de 18V.",
+      "shankOrMount": "Cilíndrico DIN 338",
+      "materialScope": "Acero inoxidable, aceros tratados, hierros estructurales y perfiles laminados.",
+      "powerOrSpec": "HSS-Co5 / Geometría patentada de flauta de baja fricción",
+      "priceRange": "30 € – 45 € / $34 – $50",
+      "keySpecs": [
+        "Cuerpo optimizado para reducir el riesgo de rotura en uso manual",
+        "Punta de 135° con afilado en cruz de centrado rápido",
+        "Elevada resistencia a la torsión en diámetros de 4 a 10 mm",
+        "Fabricación austriaca bajo estrictas tolerancias DIN"
+      ],
+      "pros": [
+        "Algo más tolerante a pequeñas desviaciones de ángulo en taladro portátil",
+        "Evacuación muy fluida de la viruta rizada sin embotarse",
+        "Gran durabilidad en acero estructural y perfiles galvanizados"
+      ],
+      "cons": [
+        "Precio por unidad superior al de Izar o Ruko",
+        "Menos conocida en suministros locales de barrio fuera de internet"
+      ],
+      "analysis": "Alpen diseña sus brocas de cobalto buscando un equilibrio ligeramente mayor hacia la tenacidad para soportar el trabajo con taladro portátil a batería, donde es casi imposible mantener una perpendicularidad perfecta de 90 grados. Frente a la Izar 1016, resulta algo más cara pero perdona un poco mejor las vibraciones al atravesar tubos o perfiles en obra.",
+      "queryES": "Alpen HSS Cobalt broca cobalto metal",
+      "queryUS": "Alpen HSS Cobalt drill bit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-hss-g-vs-hss-co5",
+      "heading": "Por qué Izar HSS-Co5 1016 supera a las brocas HSS estándar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando taladras acero al carbono blando o hierro dulce, una broca HSS-G rectificada estándar funciona perfectamente. El problema llega con el acero inoxidable (AISI 304 o 316) y los aceros aleados de alta resistencia. El inoxidable disipa muy mal el calor y tiene una propiedad crítica llamada endurecimiento por deformación: si la broca patina medio segundo sin arrancar viruta, la superficie del metal se vuelve mucho más dura que antes.",
+        "La Izar 1016 incorpora un 5% de cobalto en su aleación M35, lo que eleva la temperatura límite de trabajo hasta unos 600 °C sin perder temple. Además, su punta a 135° (más plana que los 118° de las brocas de hierro común) reduce el brazo de palanca sobre el filo y mantiene toda la arista dentro del corte."
+      ],
+      "bullets": [
+        "118° (HSS normal): ideal para hierro dulce, aluminio y plásticos.",
+        "135° Split Point (Izar 1016): ideal para inox, aceros duros y taladrado sin granete.",
+        "Cobalto 5% integrado en toda la pieza: permite reafilar la broca sin perder prestaciones."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si ves que la broca chirría y solo saca polvo metálico en lugar de una viruta continua rizada, detente de inmediato: estás quemando el filo y endureciendo el acero inoxidable."
+      }
+    },
+    {
+      "id": "rpm-avance-refrigeracion-inox",
+      "heading": "RPM exactas, avance y lubricación para no quemar la Izar 1016",
+      "level": 2,
+      "paragraphs": [
+        "Incluso la mejor broca de cobalto del mercado se destruye en diez segundos si la haces girar a 2.000 RPM sobre acero inoxidable. Para trabajar con la Izar HSS-Co5 1016 necesitas velocidad baja y presión firme constante. En un taladro a batería de dos velocidades, usa siempre la marcha 1 (lenta) y controla el gatillo para no pasar de 600–800 RPM en diámetros de 5 a 8 mm.",
+        "El uso de aceite de corte o taladrina es prácticamente obligatorio en espesores superiores a 2 mm. Si no tienes aceite específico de mecanizado en ese momento, una gota de aceite hidráulico o de motor ayuda a evacuar calor, aunque nunca uses aceite en aerosol muy volátil que se evapora al instante."
+      ],
+      "bullets": [
+        "Diámetro 3–4 mm en inox: 900 – 1.200 RPM.",
+        "Diámetro 5–8 mm en inox: 500 – 800 RPM.",
+        "Diámetro 10–12 mm en inox: 300 – 450 RPM (con taladro previo de 4 o 5 mm)."
+      ],
+      "callout": null
+    },
+    {
+      "id": "izar-1016-vs-ruko-cobalto",
+      "heading": "Izar HSS-Co5 1016 frente a Ruko HSS-Co5",
+      "level": 2,
+      "paragraphs": [
+        "En el mercado hispanohablante, Izar y Ruko compiten cara a cara en prácticamente todos los suministros industriales. Ambas fabrican bajo norma DIN 338 con acero M35 y acabado rectificado ámbar o bronce. En pruebas reales de perforación sobre pletinas de 304, la diferencia en vida útil entre una y otra es marginal si se respetan las revoluciones y la refrigeración.",
+        "Izar destaca por su disponibilidad de medidas sueltas muy específicas (como 3,2 mm para remaches o 6,8 mm para machos de roscar M8) y por el prestigio de su planta en Vizcaya. Ruko, por su parte, suele ofrecer estuches completos de 19 piezas (1 a 10 mm) a un precio ligeramente inferior en campañas de Amazon."
+      ],
+      "bullets": [
+        "Elige Izar 1016 si compras diámetros sueltos de precisión para roscado o mantenimiento.",
+        "Elige Ruko HSS-Co5 si buscas un maletín completo de 1 a 10 mm al mejor precio.",
+        "Ambas rinden muy por encima de kits genéricos chinos marcados falsamente como 'Titanium' o 'Cobalt'."
+      ],
+      "callout": null
+    },
+    {
+      "id": "pros-contras-en-obra",
+      "heading": "Puntos fuertes y precauciones de uso con taladro manual",
+      "level": 2,
+      "paragraphs": [
+        "La principal ventaja de la Izar 1016 es la precisión del agujero y su capacidad de corte sin patinar gracias al afilado en cruz. Sin embargo, toda broca con cobalto tiene un talón de Aquiles físico: a mayor dureza, menor flexibilidad. Si perforas a pulso con un taladro portátil y la broca se engancha al romper la salida de la chapa, una flexión lateral puede partirla limpiamente.",
+        "Para evitar roturas al salir, alivia ligeramente la presión justo antes de traspasar el material y mantén el taladro sujeto con las dos manos. En diámetros mayores a 8 mm sobre chapa gruesa, haz siempre un agujero piloto de 4 mm primero."
+      ],
+      "bullets": [
+        "Pros: corte rápido en inox, cero patinaje al inicio, reafilable.",
+        "Contras: sensible a golpes laterales y más cara que una HSS-G básica.",
+        "Nunca actives el modo percutor del taladro con brocas de metal."
+      ],
+      "callout": null
+    },
+    {
+      "id": "como-reafilar-broca-cobalto",
+      "heading": "Mantenimiento y reafilado para alargar su vida útil",
+      "level": 2,
+      "paragraphs": [
+        "Una de las grandes ventajas de pagar por una broca M35 maciza como la Izar 1016 es que no pierdes sus propiedades al afilarla, a diferencia de las brocas HSS bañadas en nitruro de titanio (doradas) cuyo recubrimiento desaparece en el primer afilado.",
+        "Cuando notes que exige demasiada fuerza para avanzar, puedes repasarla en una esmeriladora de banco con muela blanca de óxido de aluminio o un afilador eléctrico respetando el ángulo original de 135°. Enfría la punta en agua cada pocos segundos durante el afilado para no destemplar el filo."
+      ],
+      "bullets": [
+        "Guarda las brocas en su estuche metálico para que no choquen entre sí.",
+        "Limpia los restos de aceite y viruta después de terminar la faena.",
+        "Desecha o recorta brocas que presenten grietas en los canales helicoidales."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el formato correcto de Izar HSS-Co5 1016",
+    "paragraphs": [
+      "Izar comercializa la serie 1016 tanto en unidades sueltas (blíster o tubo) como en estuches metálicos de 19 piezas (de 1 a 10 mm en saltos de 0,5 mm) o 25 piezas (de 1 a 13 mm). Si realizas trabajos variados de cerrajería, bricolaje avanzado o mantenimiento de vehículos, el estuche de 19 piezas es la compra más rentable por broca.",
+      "Si solo necesitas hacer unos pocos taladros para instalar un pasamanos de acero inoxidable o fijar bisagras marinas, compra dos unidades sueltas del diámetro exacto que necesitas (por ejemplo 4,2 mm para rosca M5 o 6,5 mm para tornillo M6) junto con un bote pequeño de aceite de corte. Así evitas quedarte tirado si rompes una por un mal apoyo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Izar HSS-Co5 1016 sirve también para hierro normal, aluminio y madera?",
+      "answer": "Sí, corta hierro dulce, aluminio, bronce y madera sin problemas, aunque en aluminio muy blando conviene usar algo de lubricante para que la viruta no se pegue a los canales. Su verdadero valor, sin embargo, está en el acero inoxidable y aceros duros."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Izar 1010 (HSS-G) y la Izar 1016 (HSS-Co5)?",
+      "answer": "La serie 1010 es acero rápido rectificado con punta a 118°, excelente para aceros suaves hasta 850 N/mm² y uso general. La serie 1016 añade un 5% de cobalto y punta a 135°, soportando aceros inoxidables y aleaciones duras hasta 1.200 N/mm² sin quemarse."
+    },
+    {
+      "question": "¿Es obligatorio usar aceite de corte con las brocas de cobalto?",
+      "answer": "En chapas finas de menos de 1,5 mm puedes perforar en seco si mantienes RPM bajas, pero en espesores de 2 mm o más en acero inoxidable el aceite de corte o taladrina multiplica por cuatro la vida útil de la broca."
+    },
+    {
+      "question": "¿Puedo usar la Izar 1016 en un taladro percutor?",
+      "answer": "Sí, siempre y cuando desconectes completamente la función de percusión y la uses en modo solo rotación a baja velocidad. Un solo impacto accidental sobre metal duro astillará al instante la punta de cobalto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

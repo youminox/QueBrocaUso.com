@@ -1,0 +1,202 @@
+{
+  "id": 47,
+  "slug": "como-hacer-agujero-bisagra-cazoleta-35-mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-madera-coronas",
+  "title": "Cómo Hacer Agujeros de Bisagra de Cazoleta 35 mm con Broca Forstner",
+  "metaDescription": "Guía paso a paso para perforar cazoletas de 35 mm en puertas de muebles: medidas exactas de borde, profundidad (12-13 mm), RPM para broca Forstner y plantilla.",
+  "primaryKeyword": "agujero bisagra cazoleta 35 mm forstner",
+  "secondaryKeywords": [
+    "cmt orange tools forstner",
+    "wolfcraft forstner 35 mm",
+    "carpinteria bricolaje",
+    "corte limpio madera"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso agujero bisagra cazoleta 35 mm forstner con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "CMT Orange Tools Forstner",
+    "Wolfcraft Forstner 35 mm"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Puertas de cocina y armario en melamina, MDF o madera maciza (16-22 mm)",
+    "recommendedBit": "Broca Forstner 35 mm (acero rápido o dientes de carburo HM)",
+    "rpmAndMode": "500–800 RPM · SIN percusión (empuje suave en taladro o columna)",
+    "chuckOrShank": "Vástago cilíndrico de 8 mm o 10 mm en portabrocas de 3 garras",
+    "plugMatch": "Tornillos Euro 6,3x13 mm o tirafondos 3,5x16 mm para fijar la cazoleta"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1393,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer el agujero de una bisagra de cazoleta de 35 mm marca el centro a 21,5–22,5 mm desde el canto de la puerta (dejando 4–5 mm de borde intacto), usa una broca Forstner de 35 mm a 500–800 RPM sin percusión y perfora hasta una profundidad exacta de 12 a 13 mm, usando un tope de profundidad para no traspasar la cara vista.",
+  "comparisonTable": {
+    "caption": "Medidas estándar y parámetros de perforación para bisagras de cazoleta",
+    "headers": [
+      "Diámetro de cazoleta",
+      "Distancia del borde al centro",
+      "Profundidad del rebaje",
+      "RPM recomendadas (Forstner)"
+    ],
+    "rows": [
+      [
+        "35 mm (estándar cocina/armario)",
+        "21,5 – 22,5 mm (borde de 4 a 5 mm)",
+        "12 – 13 mm",
+        "500 – 800 RPM"
+      ],
+      [
+        "26 mm (mini para puertas ligeras)",
+        "17 – 18 mm (borde de 4 a 5 mm)",
+        "10 – 11 mm",
+        "700 – 1.000 RPM"
+      ],
+      [
+        "40 mm (puertas gruesas > 22 mm)",
+        "24 – 26 mm (borde de 4 a 6 mm)",
+        "13 – 14 mm",
+        "400 – 600 RPM"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "CMT Orange Tools Broca Forstner 35 mm (Serie 537)",
+      "badge": "Precisión de Ebanistería",
+      "bestFor": "Puertas de melamina y tableros duros donde se necesita filo duradero y cero rebabas",
+      "shankOrMount": "Cilíndrico de 10 mm con planos antideslizantes",
+      "materialScope": "Melamina, MDF, tableros alistonados, roble, haya y contrachapado",
+      "powerOrSpec": "Acero SP de alta precisión con 2 filos principales y 2 trazadores dentados",
+      "priceRange": "18 € – 28 € / $22 – $34",
+      "keySpecs": [
+        "Diámetro calibrado de 35 mm para encaje exacto de cazoletas Blum, Hettich o Salice",
+        "Corona periférica continua que corta la melamina sin astillar",
+        "Punta centradora corta para no marcar el frente en puertas de 16 mm",
+        "Vástago de 10 mm robusto sin vibraciones"
+      ],
+      "pros": [
+        "Fondo completamente plano para que la bisagra asiente sin cabecear",
+        "Mantiene el filo durante decenas de puertas en aglomerado abrasivo",
+        "Evacuación limpia de viruta sin quemar el canto"
+      ],
+      "cons": [
+        "Requiere taladro con portabrocas de al menos 10 mm",
+        "Más cara que las brocas básicas de ferretería"
+      ],
+      "analysis": "La CMT Serie 537 de 35 mm es la preferida por carpinteros que trabajan con taladro portátil o soporte vertical. Su gran ventaja frente a brocas baratas está en la longitud controlada de la punta centradora: en una puerta estándar de 16 mm de grosor, cuando alcanzas los 12,5 mm de profundidad, la punta de centrado queda todavía a más de 2 mm de la cara exterior lacada.",
+      "queryES": "CMT Orange Tools broca Forstner 35 mm",
+      "queryUS": "CMT 35mm Forstner hinge boring bit"
+    },
+    {
+      "name": "Wolfcraft Broca Forstner 35 mm con Plantilla de Bisagras",
+      "badge": "Mejor Kit para Bricolaje",
+      "bestFor": "Montar o renovar puertas de cocina en casa sin taladro de columna",
+      "shankOrMount": "Cilíndrico de 8 mm compatible con todos los taladros",
+      "materialScope": "Melamina, pino, aglomerado y DM",
+      "powerOrSpec": "Forstner 35 mm + guía de centrado y marcaje de tornillos",
+      "priceRange": "14 € – 24 € / $16 – $26",
+      "keySpecs": [
+        "Incluye plantilla con tope al canto para clavar los 21,5–22 mm sin medir",
+        "Marca automáticamente los dos agujeritos laterales de fijación de la bisagra",
+        "Borde dentado que reduce el esfuerzo necesario en taladros de batería",
+        "Fácil almacenamiento en caja compacta"
+      ],
+      "pros": [
+        "Elimina errores de medición al repetir 8 o 10 bisagras seguidas",
+        "Funciona muy bien con taladro de 18V estándar",
+        "Excelente relación coste-resultado para proyectos puntuales"
+      ],
+      "cons": [
+        "La plantilla de plástico exige sujetarla bien para que no se mueva al inicio",
+        "En maderas muy duras conviene lubricar con cera o ir más lento"
+      ],
+      "analysis": "Si solo vas a instalar cuatro puertas de armario en casa, medir manualmente con regla y escuadra suele acabar en bisagras descentradas medio milímetro. El conjunto de Wolfcraft combina una broca Forstner 35 mm funcional con una plantilla de posicionamiento que alinea al instante tanto el centro de la cazoleta como los dos taladros laterales.",
+      "queryES": "Wolfcraft broca Forstner 35 mm bisagras",
+      "queryUS": "Wolfcraft 35mm Forstner hinge jig kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-exactas-cazoleta-35-mm",
+      "heading": "Medidas exactas antes de tocar el taladro",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de una bisagra de cazoleta depende de dos cotas milimétricas: la distancia desde el canto lateral de la puerta hasta el centro del agujero, y la altura respecto a los extremos superior e inferior. Una desviación de 1,5 mm puede hacer que la puerta choque con el módulo contiguo o no cierre.",
+        "La mayoría de bisagras estándar de 35 mm piden un margen intacto (conocido como cota K) de entre 4 y 5 mm desde el borde hasta el inicio del rebaje. Sumando la mitad del diámetro (17,5 mm), el centro exacto del punzón debe ir a 21,5 mm o 22,5 mm del canto. Respecto a la altura, sitúa el centro de la cazoleta superior e inferior a unos 80–100 mm de las esquinas."
+      ],
+      "bullets": [
+        "Puerta estándar de 16–19 mm: centro a 22 mm del canto (deja 4,5 mm de borde).",
+        "Profundidad estándar del cazo: 12,5 mm (comprueba las instrucciones de tu bisagra; algunas ocultas de gran apertura piden 13 mm)."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Antes de perforar tu puerta definitiva, haz un agujero de prueba en un retal del mismo grosor (16 o 19 mm), encaja la bisagra y verifica que el borde queda paralelo y la punta no ha abultado la melamina por detrás."
+      }
+    },
+    {
+      "id": "como-taladrar-a-pulso-sin-traspasar",
+      "heading": "Cómo perforar a 12,5 mm de profundidad sin traspasar la puerta",
+      "level": 2,
+      "paragraphs": [
+        "El miedo más habitual al trabajar con taladro de mano es perforar demasiado hondo y que la punta centradora atraviese la cara vista de la puerta. En una puerta de 16 mm, solo te quedan 3,5 mm de material sano por debajo del fondo de la cazoleta.",
+        "Para controlar la profundidad sin taladro de columna, coloca un tope mecánico en el vástago de la broca o envuelve cinta aislante de color vivo alrededor del cuerpo de la Forstner exactamente a 12,5 mm medidos desde los filos planos (no desde la punta centradora). Cuando la parte inferior de la cinta roce la superficie de la melamina, detente."
+      ],
+      "bullets": [
+        "Sujeta la puerta firmemente a la mesa de trabajo con sargentos sobre una superficie plana.",
+        "Mantén el taladro en primera velocidad (500–800 RPM). Si subes a 2.000 RPM, una broca de 35 mm quemará la melamina y oscurecerá los bordes."
+      ]
+    },
+    {
+      "id": "alinear-y-atornillar-la-bisagra",
+      "heading": "Alineación final de la bisagra y tornillos de fijación",
+      "level": 2,
+      "paragraphs": [
+        "Una vez vaciado y aspirado el agujero de 35 mm, introduce la cazoleta de la bisagra. Debe entrar ajustada sin holgura lateral. Antes de meter los dos tornillos pequeños, apoya un listón recto o una regla metálica larga contra los laterales de las bisagras si hay más de una, o usa la misma pletina trasera para asegurar que quedan perfectamente perpendiculares al canto.",
+        "Marca los dos puntos de los tornillos con un punzón y haz un pretaladro de 2 mm con tope de profundidad a 8 mm para evitar que el tornillo de 3,5x16 mm hinche la melamina al apretar."
+      ]
+    },
+    {
+      "id": "problemas-habituales-y-soluciones",
+      "heading": "Qué hacer si la broca quema, vibra o el agujero queda flojo",
+      "level": 2,
+      "paragraphs": [
+        "Si notas humo y olor a resina quemada y la broca avanza muy lento, la Forstner ha perdido el filo o estás yendo a demasiadas revoluciones. Baja la velocidad y limpia la resina pegada en los filos con un poco de disolvente o limpiador de frenos.",
+        "Si el agujero se ha quedado ligeramente holgado o los tornillitos de fijación giran en vacío porque el aglomerado se deshizo, rellena los dos agujeritos con palillos de madera y cola blanca, deja secar, corta al ras y vuelve a atornillar, o utiliza placas metálicas de reparación para bisagras."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué buscar al elegir una broca Forstner de 35 mm",
+    "paragraphs": [
+      "Descarta las brocas de 35 mm de acero al carbono sin marca que vienen en blísteres de oferta: tras cinco o seis agujeros en aglomerado melamínico pierden el filo y empiezan a arrancar el laminado. Busca acero de herramientas de calidad (SP/CV) o dientes de metal duro (HM / carburo) si vas a montar una cocina entera.",
+      "Comprueba también el diámetro del vástago: las brocas industriales suelen traer vástago de 10 mm que entra en cualquier portabrocas moderno de 13 mm, pero si usas un atornillador compacto antiguo con portabrocas de hasta 10 mm, asegúrate de que cierra bien y no patina."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede hacer el agujero de bisagra de 35 mm sin broca Forstner?",
+      "answer": "No es recomendable. Una broca de pala o una sierra de corona tienen una punta guía demasiado larga que atravesaría la puerta de 16 mm antes de alcanzar los 12 mm de profundidad, además de dejar el fondo irregular o con un hueco pasante en el centro."
+    },
+    {
+      "question": "¿Cuántas bisagras de 35 mm lleva una puerta de armario?",
+      "answer": "Para puertas de hasta 90 cm de altura bastan 2 bisagras. Entre 90 y 160 cm se colocan 3 bisagras; entre 160 y 200 cm se recomiendan 4 bisagras, y en puertas altas de más de 200 cm conviene instalar 5 unidades para evitar que la hoja se combe con el peso."
+    },
+    {
+      "question": "¿Qué diferencia hay entre bisagra recta, acodada y superacodada?",
+      "answer": "Las tres usan exactamente el mismo agujero de cazoleta de 35 mm en la puerta. La diferencia está en la curvatura del brazo según cómo monta la puerta sobre el lateral del mueble: recta para montaje exterior completo, acodada para montaje medio y superacodada para puerta interior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletines-brocas-puntas-completos",
+    "mejores-brocas-madera-carpinteria",
+    "mejores-coronas-perforadoras-bimetalicas-diamante",
+    "mejores-brocas-dewalt-extreme-toughcase"
+  ]
+}

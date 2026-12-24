@@ -1,0 +1,207 @@
+{
+  "id": 242,
+  "slug": "por-que-gira-taco-dentro-pared-y-como-sacarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tacos-fijaciones-pared",
+  "title": "Por Qué Gira el Taco Dentro de la Pared y Cómo Sacarlo Limpiamente",
+  "metaDescription": "Aprende por qué gira el taco o taquete dentro de la pared al atornillar, cómo sacarlo sin destrozar el yeso y qué broca y taco usar para que no vuelva a pasar.",
+  "primaryKeyword": "por que gira taco en la pared como sacarlo",
+  "secondaryKeywords": [
+    "fischer duopower",
+    "bosch cyl-9 multiconstruction",
+    "tacos taquetes tarugos",
+    "tabla broca taco"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso por que gira taco en la pared como sacarlo con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Fischer DuoPower",
+    "Bosch CYL-9 MultiConstruction"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Ladrillo hueco, yeso, hormigón, bloque y tabique antiguo",
+    "recommendedBit": "Broca multimaterial CYL-9 (sin percusión en ladrillo hueco) o SDS-Plus en hormigón",
+    "rpmAndMode": "800–1.200 RPM sin percusión en ladrillo hueco/yeso; con percusión en hormigón",
+    "chuckOrShank": "Cilíndrico de 10–13 mm o SDS-Plus",
+    "plugMatch": "Taco de expansión bimaterial (ej. Fischer DuoPower 6x30 u 8x40)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1494,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un taco (taquete o tarugo) gira dentro de la pared porque el agujero quedó ligeramente más ancho que su diámetro nominal —casi siempre por taladrar ladrillo hueco con percusión activada o por cabecear con la broca— o porque el tornillo es demasiado fino y no abre las aletas antirrotación. Para sacarlo sin romper la pared, mete un tornillo a mano solo dos vueltas y tira recto con unos alicates o sacacorchos.",
+  "comparisonTable": {
+    "caption": "Equivalencia exacta entre broca, taco, tornillo y modo de percusión para evitar holguras",
+    "headers": [
+      "Diámetro de taco",
+      "Broca exacta",
+      "Tornillo recomendado",
+      "Modo en ladrillo hueco / yeso"
+    ],
+    "rows": [
+      [
+        "Taco de 5 mm",
+        "Broca de 5,0 mm",
+        "3,0 – 4,0 mm",
+        "Sin percusión (rotación pura)"
+      ],
+      [
+        "Taco de 6 mm",
+        "Broca de 6,0 mm",
+        "4,0 – 5,0 mm",
+        "Sin percusión (rotación pura)"
+      ],
+      [
+        "Taco de 8 mm",
+        "Broca de 8,0 mm",
+        "4,5 – 6,0 mm",
+        "Sin percusión (rotación pura)"
+      ],
+      [
+        "Taco de 10 mm",
+        "Broca de 10,0 mm",
+        "6,0 – 8,0 mm",
+        "Sin percusión (rotación pura)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fischer DuoPower (Caja de tacos bimateriales 6x30 / 8x40)",
+      "badge": "Taco Antirrotación",
+      "bestFor": "Evitar que el taco dé vueltas en falso gracias a sus dientes laterales de bloqueo y doble componente",
+      "shankOrMount": "Fijación universal por expansión, plegado y anudado",
+      "materialScope": "Hormigón, ladrillo macizo, ladrillo hueco, piedra, pladur y bloque ligero",
+      "powerOrSpec": "Nylon gris de alta carga + componente rojo flexible con aletas antirrotación",
+      "priceRange": "10 € – 18 € / $12 – $20",
+      "keySpecs": [
+        "Aletas dentadas laterales que muerden la pared desde la primera vuelta del tornillo",
+        "Collarín estrecho que impide que el taco se cuele hacia el hueco del ladrillo",
+        "Se adapta automáticamente: expande en macizo, se pliega o anuda en hueco y pladur",
+        "Disponible en formatos de 5, 6, 8, 10 y 12 mm"
+      ],
+      "pros": [
+        "Muchísimo menos propenso a girar en falso que los tacos grises lisos baratos",
+        "Transmite un punto claro de apriete cuando queda fijado",
+        "Sirve prácticamente para cualquier pared de una vivienda"
+      ],
+      "cons": [
+        "Si el agujero ya quedó agrandado a 7 mm para un taco de 6 mm, tampoco hará milagros",
+        "Precio algo superior a los tacos de polipropileno genéricos"
+      ],
+      "analysis": "Gran parte de los problemas de tacos que giran dentro de la pared desaparecen simplemente sustituyendo los tacos blancos o grises lisos que vienen de regalo con las estanterías por un taco técnico como el Fischer DuoPower. Su combinación de nylon rígido y elastómero rojo incorpora dientes antirrotación muy marcados a lo largo del cuerpo. En cuanto introduces el tornillo del calibre correcto, el componente rojo se expande y clava esos dientes contra las paredes del orificio antes de que el cuerpo empiece a girar. En ladrillo hueco, además, se anuda en la cámara interna creando un tope mecánico mucho más fiable.",
+      "queryES": "Fischer DuoPower caja tacos 6 8",
+      "queryUS": "Fischer DuoPower wall anchors"
+    },
+    {
+      "name": "Bosch Professional CYL-9 MultiConstruction (Juego de brocas multimaterial)",
+      "badge": "Broca Sin Holgura",
+      "bestFor": "Perforar ladrillo hueco, azulejo, yeso y tabiques sin percusión para conseguir agujeros calibrados",
+      "shankOrMount": "Vástago cilíndrico estándar",
+      "materialScope": "Ladrillo hueco, azulejo, hormigón ligero, madera, plástico y metal",
+      "powerOrSpec": "Punta de carburo de tungsteno afilada con diamante (corte por rotación)",
+      "priceRange": "15 € – 24 € / $18 – $26",
+      "keySpecs": [
+        "Filo de diamante diseñado para cortar sin necesidad de activar el percutor",
+        "Punta centradora que evita que la broca baile sobre el yeso o el azulejo",
+        "Hélice de doble canal que evacua el polvo rápido sin recalentar el agujero",
+        "Incluye diámetros clave de 4, 5, 6 y 8 mm"
+      ],
+      "pros": [
+        "Consigue agujeros cilíndricos exactos de 6,0 mm u 8,0 mm en ladrillo hueco",
+        "Evita que el martillo percutor reviente la pared trasera del tabique",
+        "Corta directamente atravesando azulejo de baño o cocina sin cambiar de broca"
+      ],
+      "cons": [
+        "En hormigón estructural duro es más lenta que una broca SDS-Plus con percusión",
+        "No debe usarse con percusión fuerte porque daña el afilado fino"
+      ],
+      "analysis": "El 80 % de los tacos giran porque la pared era de ladrillo hueco con capa de yeso y se taladró con el percutor activado. Los golpes del percutor rompen el yeso blando y crean un embudo de 7 u 8 mm donde debería haber un cilindro exacto de 6 mm. La Bosch CYL-9 MultiConstruction resuelve el problema de raíz: su punta de carburo afilada corta el ladrillo cerámico y el yeso girando en modo taladro normal (sin percusión). El resultado es un orificio limpio, con paredes firmes donde el taco entra ajustado a golpes suaves de martillo.",
+      "queryES": "Bosch CYL-9 MultiConstruction set brocas",
+      "queryUS": "Bosch CYL-9 MultiConstruction drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-gira-el-taco-causas-reales",
+      "heading": "Por qué da vueltas el taco dentro de la pared",
+      "level": 2,
+      "paragraphs": [
+        "Para que un taco de expansión funcione, el rozamiento entre el plástico exterior y la pared debe ser mayor que el rozamiento del tornillo al roscar por dentro. En cuanto ocurre lo contrario, el taco se solidariza con el tornillo y gira entero en el agujero sin llegar a apretar nunca.",
+        "Esto sucede casi siempre por una de estas tres razones: el agujero quedó abocardado por usar percusión en ladrillo hueco o yeso, la broca usada era medio milímetro mayor o cabeceó al perforar, o el tornillo elegido es demasiado corto o fino y no expande las paredes del taco."
+      ],
+      "bullets": [
+        "Percusión activada en tabiques huecos o paredes enyesadas: ensancha la boca del orificio.",
+        "Polvo acumulado en el fondo: impide que el taco entre hasta el tope y lo deja en la capa blanda de pintura.",
+        "Tornillo con diámetro insuficiente o demasiado grueso (si es muy grueso, arrastra el plástico consigo).",
+        "Taco plástico liso de mala calidad sin aletas ni dientes antirrotación."
+      ]
+    },
+    {
+      "id": "como-sacar-taco-que-gira-paso-a-paso",
+      "heading": "Cómo sacar un taco que gira en la pared sin destrozar el yeso",
+      "level": 2,
+      "paragraphs": [
+        "Si el taco está atascado y da vueltas, no intentes sacarlo tirando con el atornillador eléctrico ni haciendo palanca brusca contra la pintura. Lo primero es retirar el tornillo sujetando la cabeza del taco con unos alicates de punta fina o presionando lateralmente el tornillo mientras giras en sentido antihorario.",
+        "Una vez fuera el tornillo, existen tres métodos limpios para extraer el taco entero sin dejar un cráter en la pared."
+      ],
+      "bullets": [
+        "Método 1 (Tornillo de tracción): enrosca a mano un tornillo ligeramente más grueso solo 2 o 3 vueltas —lo justo para que muerda la boca del taco sin abrirlo del todo— y tira recto hacia ti con unos alicates.",
+        "Método 2 (Sacacorchos): enrosca un sacacorchos de vino en el centro del taco de plástico hasta que haga presa y extráelo tirando firme en línea recta.",
+        "Método 3 (Taladro destructivo): si el taco está anudado por detrás o muy agarrado, córtale el labio con un cúter, empújalo hacia el hueco interior si es tabique hueco, o destrózalo con una broca de metal del mismo diámetro."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si quieres aprovechar el taco sin sacarlo porque solo gira un poco, prueba a meter dos palillos de dientes de madera o un trozo de brida de plástico entre el taco y la pared antes de volver a atornillar."
+      }
+    },
+    {
+      "id": "como-reparar-agujero-dado-de-si",
+      "heading": "Qué hacer después: cómo fijar en un agujero que ya quedó grande",
+      "level": 2,
+      "paragraphs": [
+        "Si tras sacar el taco ves que el agujero ha quedado abocardado (por ejemplo, mide 7,5 mm cuando necesitabas 6 mm), no metas otro taco de 6 mm porque volverá a girar. Tienes dos soluciones fiables según el peso que vaya a soportar.",
+        "Para cargas ligeras o medias, puedes pasar la broca de 8 mm, limpiar bien el polvo con un aspirador y montar un taco de 8 mm (como un Fischer DuoPower 8x40). Si el agujero está muy deshecho o lleva peso importante, rellénalo con masilla reparadora de alta resistencia o taco químico, espera al fraguado completo y vuelve a taladrar con precisión."
+      ],
+      "bullets": [
+        "Sube un calibre (de 6 mm a 8 mm) si la pared alrededor está sana.",
+        "Envuelve el taco con una malla impregnada en yeso/resina (parches reparadores de tacos) si no puedes cambiar de diámetro de tornillo.",
+        "Aspira siempre el polvo del interior antes de meter el taco nuevo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo evitar que vuelva a girar un taco en tu próxima instalación",
+    "paragraphs": [
+      "La prevención empieza en el selector del taladro: en cualquier pared interior que no sea hormigón armado visto, empieza siempre probando sin percusión con una broca multimaterial afilada como la Bosch CYL-9. Si ves que la broca avanza sacando polvo rojo o blanco a buen ritmo, mantén la percusión apagada hasta terminar.",
+      "Elige siempre tacos bimateriales con aletas antirrotación y respeta la tabla de tornillos del fabricante: en un taco de 6 mm nunca uses un tornillo de 3 mm; usa uno de 4 o 4,5 mm con longitud suficiente para atravesar el soporte a fijar más toda la longitud del taco."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué gira el taco cuando intento quitar el tornillo?",
+      "answer": "Al desenroscar, el tornillo arrastra el taco hacia fuera o lo hace girar si perdió agarre contra la pared. Para sacar el tornillo, tira suavemente de él hacia fuera mientras desenroscas lento, o sujeta el borde del taco con la punta de un destornillador plano haciendo cuña contra la pared."
+    },
+    {
+      "question": "¿Es buena idea pegar el taco con silicona o pegamento rápido?",
+      "answer": "La silicona normal no tiene resistencia mecánica suficiente y acaba cediendo con el giro del tornillo. Si quieres fijar un taco en un agujero algo holgado de forma definitiva, utiliza resina epoxi de dos componentes, taco químico o masilla reparadora rígida, dejando curar por completo antes de atornillar."
+    },
+    {
+      "question": "¿Qué broca uso para un taco del 6 si la pared tiene azulejo?",
+      "answer": "Usa una broca de 6 mm multimaterial (como la Bosch CYL-9) o punta de lanza para cerámica siempre sin percusión hasta atravesar el esmalte y el ladrillo de detrás. Nunca uses percusión sobre un azulejo o lo rajarás y el agujero quedará abocardado."
+    }
+  ],
+  "relatedSlugs": [
+    "fischer-duopower-tacos-bimaterial",
+    "mejores-tacos-pared-cargas-pesadas",
+    "mejores-tacos-pladur-tablaroca",
+    "mejores-tacos-fischer-guia-completa"
+  ]
+}

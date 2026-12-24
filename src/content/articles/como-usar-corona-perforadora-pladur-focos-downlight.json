@@ -1,0 +1,212 @@
+{
+  "id": 212,
+  "slug": "como-usar-corona-perforadora-pladur-focos-downlight",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-madera-coronas",
+  "title": "Cómo Hacer Agujeros de Focos Empotrados Downlight en Pladur",
+  "metaDescription": "Aprende a hacer agujeros limpios para focos downlight en pladur y escayola: diámetro de corona exacto, RPM del taladro, control de polvo y errores a evitar.",
+  "primaryKeyword": "agujeros focos downlight pladur corona",
+  "secondaryKeywords": [
+    "wolfcraft 5985000",
+    "bosch expert tough material",
+    "carpinteria bricolaje",
+    "corte limpio madera"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso agujeros focos downlight pladur corona con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Wolfcraft 5985000",
+    "Bosch Expert Tough Material"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Pladur (tablaroca), escayola, madera blanda y falso techo",
+    "recommendedBit": "Corona bimetálica/carburo de 68 mm, 75 mm o corona ajustable",
+    "rpmAndMode": "500–900 RPM sin percusión (rotación pura)",
+    "chuckOrShank": "Portabrocas 10/13 mm con adaptador hexagonal o SDS",
+    "plugMatch": "No requiere taco: sujeción por pinzas de resorte del foco"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1499,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para abrir huecos de focos downlight en pladur, mide el diámetro de corte interior del foco (habitualmente 68 mm, 75 mm o 150–200 mm en plafones grandes) y utiliza una corona perforadora sin percusión entre 500 y 900 RPM. Marca el centro primero, comprueba que no hay perfiles metálicos detrás con un imán y recoge el polvo con una campana colectora.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de coronas perforadoras para focos downlight en techo",
+    "headers": [
+      "Diámetro de corte",
+      "Aplicación habitual",
+      "Velocidad recomendada",
+      "Tipo de corona ideal"
+    ],
+    "rows": [
+      [
+        "60 – 68 mm",
+        "Ojos de buey GU10 / MR16 estándar",
+        "700 – 900 RPM (sin percusión)",
+        "Corona bimetálica HSS o carburo 68 mm"
+      ],
+      [
+        "75 – 83 mm",
+        "Downlights LED empotrables compactos",
+        "600 – 800 RPM (sin percusión)",
+        "Corona de carburo o bimetálica"
+      ],
+      [
+        "100 – 150 mm",
+        "Downlights LED medianos de pasillo/baño",
+        "450 – 650 RPM (sin percusión)",
+        "Corona ajustable con campana antipolvo"
+      ],
+      [
+        "160 – 220 mm",
+        "Plafones LED grandes de cocina/salón",
+        "350 – 500 RPM (sin percusión)",
+        "Cortacírculos ajustable Wolfcraft con tapa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 5985000 (Sierra de corona ajustable con recogepolvo)",
+      "badge": "Mejor Cortacírculos Ajustable",
+      "bestFor": "Instalar focos de distintos tamaños (45 a 130 mm) sin comprar 5 coronas fijas",
+      "shankOrMount": "Vástago triangular / hexagonal para taladro estándar",
+      "materialScope": "Pladur, tablaroca, paneles OSB, madera blanda y escayola",
+      "powerOrSpec": "Ajuste continuo de 45 a 130 mm · Profundidad máx. 30 mm",
+      "priceRange": "32 € – 45 € / $35 – $48",
+      "keySpecs": [
+        "Rango regulable milimétrico de 45 mm a 130 mm con tres pasos sencillos",
+        "Campana transparente colectora que atrapa casi todo el polvo de yeso en el techo",
+        "Cuchillas de carburo intercambiables de corte limpio sin desgarrar el cartón",
+        "Incluye broca centradora integrada para guiar el corte desde el primer segundo"
+      ],
+      "pros": [
+        "Ahorra dinero y espacio frente a un maletín con múltiples coronas grandes",
+        "La cúpula recogepolvo evita manchar muebles, suelo y ojos al taladrar hacia arriba",
+        "Ajuste rápido para adaptarse a medidas raras de focos LED (72 mm, 88 mm, 115 mm)"
+      ],
+      "cons": [
+        "No sirve para cortar perfiles metálicos ocultos detrás del pladur",
+        "Al ser de diámetro amplio, exige sujetar el taladro firme y a bajas RPM"
+      ],
+      "analysis": "El Wolfcraft 5985000 es una de las herramientas más prácticas para reformas domésticas de iluminación. Muchos focos LED actuales traen diámetros de corte no estandarizados (como 72 mm, 95 mm o 125 mm) que obligan a buscar coronas específicas difíciles de encontrar. Este cortacírculos permite ajustar el radio exacto con una escala graduada y bloquearlo firmemente. Su mayor ventaja en trabajos en techo es la campana de plástico translúcido con borde suave: al presionar contra el pladur recoge el polvo fino de yeso en el interior del plato, evitando la nube blanca habitual en habitaciones ya pintadas o amuebladas.",
+      "queryES": "wolfcraft 5985000 corona ajustable",
+      "queryUS": "wolfcraft adjustable hole cutter drywall"
+    },
+    {
+      "name": "Bosch Expert Tough Material (Sierra de corona de carburo)",
+      "badge": "Máxima Durabilidad Multiuso",
+      "bestFor": "Electricistas que cortan pladur, madera con clavos y techos de madera/PVC",
+      "shankOrMount": "Sistema Power Change Plus (cambio rápido sin llave)",
+      "materialScope": "Pladur, madera dura, tableros MDF, ladrillo blando, fibra y plástico",
+      "powerOrSpec": "Dientes de carburo soldados individualmente · Hasta 60 mm prof.",
+      "priceRange": "18 € – 30 € / $22 – $35",
+      "keySpecs": [
+        "Tecnología Bosch Carbide Technology con dientes afilados de larga vida útil",
+        "Ranuras laterales anchas que facilitan expulsar el disco de pladur recortado",
+        "Cambio rápido Power Change Plus con un solo clic para extraer el tapón de yeso",
+        "Disponible en diámetros exactos clave como 68 mm, 76 mm y 83 mm"
+      ],
+      "pros": [
+        "Corta pladur, friso de madera y hasta ladrillo hueco si encuentras un tabique detrás",
+        "No se desafila con yeso abrasivo ni con restos de pasta de juntas",
+        "El adaptador rápido permite sacar el disco de yeso atascado en segundos"
+      ],
+      "cons": [
+        "Requiere comprar el adaptador Power Change Plus aparte si no lo tienes",
+        "Cada diámetro se vende por separado (no es ajustable)"
+      ],
+      "analysis": "Si vas a perforar veinte o treinta huecos de 68 mm en una vivienda entera, una corona económica de acero al carbono acaba mellada y quemando el cartón del pladur tras cinco o seis agujeros por culpa de lo abrasivo que es el yeso. La Bosch Expert Tough Material monta dientes de carburo de tungsteno con un paso amplio que evacua la viruta sin embozarse y mantiene un borde nítido en todo el perímetro. Si trabajas junto al sistema Power Change Plus de Bosch, liberar la galleta de pladur que queda encajada dentro de la copa lleva dos segundos sin pelearte con un destornillador.",
+      "queryES": "bosch expert tough material 68 mm",
+      "queryUS": "bosch expert tough material hole saw"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medir-corte-vs-aro-exterior",
+      "heading": "Paso 1: Mide el diámetro de corte interior, nunca el aro exterior",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más costoso al instalar focos empotrados ocurre por confundir el diámetro total del embellecedor con el diámetro de corte. Un foco con aro exterior de 85 mm suele pedir un agujero de 68 o 75 mm; si cortas a 85 mm, el foco se colará por el hueco y no tendrá apoyo.",
+        "Revisa siempre la caja del foco o mide el círculo interior entre las bases de las dos pinzas de resorte. Deja una holgura de apenas 1 o 2 mm como máximo para que las pestañas entren suaves sin quedar flojas."
+      ],
+      "bullets": [
+        "Ojos de buey clásicos (GU10): casi siempre piden corona de 68 a 72 mm.",
+        "Downlights extraplanos: comprueba la ficha técnica porque cada fabricante varía entre 75, 105, 145 o 205 mm."
+      ]
+    },
+    {
+      "id": "comprobar-perfiles-y-cables",
+      "heading": "Paso 2: Comprueba perfiles metálicos y tuberías antes de cortar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de apoyar la corona, pasa un imán fuerte alrededor de cada punto marcado con lápiz. Si el imán se adhiere, hay un perfil metálico (maestra o primaria) justo encima: desplaza el foco 5 cm hacia un lado antes de taladrar.",
+        "Haz primero un agujero pequeño de 6 mm en el centro de la marca y mete un alambre curvado o un trozo de cable rígido para confirmar que no hay conductos de aire acondicionado, tuberías de fontanería o cables eléctricos tensados justo sobre el yeso."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si ya hiciste el corte pequeño de prueba y descubres un perfil encima, puedes taparlo fácilmente con un recorte de pladur o masilla, pero si cortas el perfil con la corona debilitarás la estructura del falso techo."
+      }
+    },
+    {
+      "id": "tecnica-corte-rpm-sin-desgarros",
+      "heading": "Paso 3: Cómo usar la corona paso a paso sin desgarrar el papel",
+      "level": 2,
+      "paragraphs": [
+        "Configura el taladro en modo rotación pura (símbolo de broca, nunca martillo) y en primera velocidad o segunda moderada entre 500 y 900 RPM. Si usas una corona bimetálica en pladur ya pintado, un truco infalible para evitar que el borde del papel se desgarre consiste en dar las primeras dos vueltas en sentido inverso (reversa) para marcar suavemente el cartón.",
+        "Una vez marcado el círculo superficial, pasa a giro normal hacia delante aplicando presión ligera y constante. En cuanto la broca piloto atraviese la placa, deja que los dientes periféricos trabajen solos; empujar con fuerza al final del corte suele arrancar trozos de yeso por la cara superior."
+      ],
+      "bullets": [
+        "Usa gafas de seguridad cerradas siempre que perfores por encima de tu cabeza.",
+        "Si trabajas con un cortacírculos ajustable sin campana, pega una bolsa de plástico abierta con cinta de carrocero debajo o pide a alguien que sujete la boquilla del aspirador cerca."
+      ]
+    },
+    {
+      "id": "que-hacer-si-agujero-grande-o-pequeno",
+      "heading": "Qué hacer si el agujero quedó pequeño o te pasaste de tamaño",
+      "level": 2,
+      "paragraphs": [
+        "Si el hueco ha quedado 3 o 4 mm pequeño, nunca intentes centrar una corona más grande sobre el vacío porque la broca piloto no tendrá dónde apoyarse y la corona bailará rayando todo el techo. En su lugar, recorta los milímetros sobrantes con un serrucho de punta para pladur o una escofina.",
+        "Si necesitas agrandar un hueco existente con corona, atornilla primero un listón de madera atravesando por detrás del agujero viejo para tener un punto sólido donde clavar la broca piloto de la nueva corona. Si por error el agujero quedó demasiado grande, existen aros adaptadores reductores metálicos que tapan la holgura sin tener que emplastecer."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Corona fija frente a cortacírculos ajustable: cuál elegir",
+    "paragraphs": [
+      "Si vas a instalar ojos de buey estándar de 68 mm o 75 mm en toda la casa, una corona fija de carburo como la Bosch Expert Tough Material ofrece mayor precisión, menor vibración y una vida útil altísima incluso si rozas madera o restos de mortero.",
+      "En cambio, para reformas puntuales donde combinas varios diámetros de downlights grandes en cocina, baño y pasillo, un cortacírculos ajustable con campana recogepolvo como el Wolfcraft 5985000 te ahorra comprar cuatro coronas caras y mantiene la estancia limpia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A cuántas RPM se usa una corona para pladur?",
+      "answer": "Entre 500 y 900 RPM para coronas de 60 a 80 mm, y bajando a 350–500 RPM si usas cortacírculos grandes de más de 120 mm. Ir demasiado rápido genera calor excesivo, quema el cartón y levanta polvo fino innecesario."
+    },
+    {
+      "question": "¿Sirve una corona de madera barata para hacer agujeros en pladur?",
+      "answer": "Para dos o tres agujeros puntuales sí sirve, aunque los dientes de acero al carbono pierden el filo muy rápido porque el yeso es altamente abrasivo. Si tienes que hacer más de cinco o seis focos, compensa usar una corona bimetálica o de carburo."
+    },
+    {
+      "question": "¿Cómo se quita el círculo de pladur que queda atascado dentro de la corona?",
+      "answer": "Las coronas buenas tienen ranuras laterales para empujar el disco hacia fuera con un destornillador plano. En sistemas rápidos como Bosch Power Change Plus, basta con desbloquear la copa del husillo y empujar desde atrás sin esfuerzo."
+    },
+    {
+      "question": "¿Puedo usar la corona de pladur en un techo de escayola?",
+      "answer": "Sí, pero con mucha suavidad y sin activar jamás la percusión. La escayola es más quebradiza que el pladur al no llevar cartón en las caras; entra despacio dejando que los dientes coman progresivamente sin forzar el taladro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletines-brocas-puntas-completos",
+    "mejores-brocas-madera-carpinteria",
+    "mejores-coronas-perforadoras-bimetalicas-diamante",
+    "mejores-brocas-dewalt-extreme-toughcase"
+  ]
+}

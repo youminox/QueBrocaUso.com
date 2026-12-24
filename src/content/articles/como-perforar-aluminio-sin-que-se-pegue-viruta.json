@@ -1,0 +1,215 @@
+{
+  "id": 126,
+  "slug": "como-perforar-aluminio-sin-que-se-pegue-viruta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Cómo Taladrar Aluminio Limpiamente sin Empastar la Broca",
+  "metaDescription": "Guía paso a paso: cómo taladrar aluminio limpiamente sin empastar la broca. Broca exacta, diámetro, RPM, lubricación adecuada, errores a evitar y consejos.",
+  "primaryKeyword": "como taladrar aluminio sin pegar viruta",
+  "secondaryKeywords": [
+    "bosch pointteq hss-g",
+    "milwaukee shockwave tin",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como taladrar aluminio sin pegar viruta con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch PointTeQ HSS-G",
+    "Milwaukee Shockwave TiN"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Perfiles de aluminio anodizado, chapa de aluminio, carpintería metálica y fundición de aluminio",
+    "recommendedBit": "Broca HSS-G afilada (118° o 135° con hélice pulida; evitar recubrimiento TiAlN en aluminio)",
+    "rpmAndMode": "1,200–2,500 RPM (según diámetro) en modo SOLO GIRO, sin percusión",
+    "chuckOrShank": "Portabrocas cilíndrico de 3 mordazas o vástago hexagonal 1/4\" en atornillador",
+    "plugMatch": "Remaches ciegos de aluminio, tornillos autotaladrantes o tuercas remachables M4–M8"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1561,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para taladrar aluminio sin que la viruta se pegue ni empaste la broca, utiliza una broca HSS-G de acero rápido rectificado con canales pulidos (nunca brocas desgastadas ni recubrimientos oscuros rugosos), trabaja en modo solo giro a velocidad media-alta con avance firme y aplica alcohol isopropílico, alcohol de quemar o aceite de corte específico para aluminio durante toda la perforación.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos recomendados para perforar aluminio según diámetro de broca",
+    "headers": [
+      "Diámetro de broca",
+      "Velocidad (RPM)",
+      "Lubricante recomendado",
+      "Taladro previo / Fijación habitual"
+    ],
+    "rows": [
+      [
+        "3.0 – 4.0 mm",
+        "2,000 – 2,800 RPM",
+        "Alcohol de quemar o WD-40 ligero",
+        "Directo / Remaches 3.2 o 4.0 mm"
+      ],
+      [
+        "5.0 – 6.0 mm",
+        "1,400 – 1,900 RPM",
+        "Alcohol isopropílico o taladrina sintética",
+        "Directo / Tornillo M5–M6 o remache 4.8 mm"
+      ],
+      [
+        "8.0 – 10.0 mm",
+        "900 – 1,300 RPM",
+        "Aceite de corte ligero o cera lubricante",
+        "Agujero piloto de 4 mm / Tuerca remachable"
+      ],
+      [
+        "12.0 mm o más",
+        "600 – 850 RPM",
+        "Lubricación continua por goteo o spray",
+        "Piloto de 5 mm o broca escalonada HSS"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch PointTeQ HSS-G (Estuche 1–10 mm)",
+      "badge": "Mejor Evacuación en Aluminio",
+      "bestFor": "Perforación rápida y limpia de perfiles de ventanas, pletinas y chapa de aluminio",
+      "shankOrMount": "Cilíndrico",
+      "materialScope": "Aluminio, acero dulce, chapa fina, latón y plásticos rígidos",
+      "powerOrSpec": "HSS-G rectificada con punta PointTeQ autocentrado y hélice de óxido negro",
+      "priceRange": "14 € – 24 € / $16 – $27",
+      "keySpecs": [
+        "Punta autocentrante de 135° que evita el desplazamiento sobre aluminio liso",
+        "Menor generación de fricción térmica gracias a la geometría del filo principal",
+        "Alta elasticidad del núcleo para reducir roturas en diámetros finos (3–4 mm)",
+        "Cumple norma DIN 338 para longitudes estándar de taller"
+      ],
+      "pros": [
+        "Muerde el perfil anodizado al instante sin necesidad de granete profundo",
+        "Corta viruta continua limpia cuando se combina con lubricante",
+        "Precio muy accesible frente a juegos de cobalto que no hacen falta en aluminio"
+      ],
+      "cons": [
+        "El acabado en óxido negro requiere lubricación en pasadas profundas",
+        "No está pensada para acero inoxidable grueso de forma intensiva"
+      ],
+      "analysis": "Para taladrar aluminio con taladro manual o de columna, no necesitas gastar dinero en brocas caras de cobalto M35: necesitas filo vivo y baja fricción. La serie Bosch PointTeQ HSS-G ofrece una punta muy afilada que inicia el corte sin resbalar sobre la capa dura del aluminio anodizado y genera menos calor en el centro de la broca. Acompañada de un chorro de alcohol o lubricante ligero, evacua la viruta sin soldarse a las estrías.",
+      "queryES": "Bosch PointTeQ HSS-G estuche metal",
+      "queryUS": "Bosch PointTeQ HSS-G drill bit set"
+    },
+    {
+      "name": "Milwaukee Shockwave HSS-G Red Hex TiN",
+      "badge": "Mejor para Atornilladores 1/4\"",
+      "bestFor": "Montadores de carpintería metálica que trabajan con atornillador o impacto suave en modo giro",
+      "shankOrMount": "Hexagonal 1/4\"",
+      "materialScope": "Aluminio, chapa metálica, acero estructural ligero y cobre",
+      "powerOrSpec": "HSS-G con recubrimiento de Nitruro de Titanio (TiN) y ángulo 135°",
+      "priceRange": "20 € – 34 € / $22 – $38",
+      "keySpecs": [
+        "Vástago hexagonal de 1/4\" para cambio rápido en portapuntas magnéticos",
+        "Recubrimiento dorado TiN que reduce el rozamiento superficial",
+        "Ángulo Quad Edge que fragmenta la viruta para que no forme espirales largas",
+        "Hélice variable de evacuación acelerada"
+      ],
+      "pros": [
+        "El recubrimiento TiN liso dificulta que el aluminio fundido se adhiera al filo",
+        "Cambio instantáneo entre broca y punta de atornillar en obra",
+        "Menor vibración al romper virutas cortas"
+      ],
+      "cons": [
+        "El vástago hexagonal tiene ligerísima holgura en portabrocas de precisión",
+        "Coste por broca más alto que un juego cilíndrico tradicional"
+      ],
+      "analysis": "El aluminio tiene una gran afinidad química por adherirse a brocas calientes cuando la fricción sube. El recubrimiento liso de Nitruro de Titanio (TiN) de las Milwaukee Shockwave Red Hex disminuye el coeficiente de rozamiento respecto al acero desnudo, ayudando a que la viruta resbale fuera del canal. Además, su geometría de corte trocea mejor la viruta larga típica de las aleaciones blandas.",
+      "queryES": "Milwaukee Shockwave HSS-G TiN brocas",
+      "queryUS": "Milwaukee Shockwave Red Helix Titanium drill bits"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-pega-la-viruta-en-aluminio",
+      "heading": "Por qué se empasta la broca al taladrar aluminio",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del acero o el hierro fundido, el aluminio tiene un punto de fusión bajo (alrededor de 660 °C) y una conductividad térmica altísima, además de ser un material blando y dúctil. Cuando perforas en seco, a demasiadas revoluciones o con una broca sin filo, la fricción local en la punta alcanza temperaturas suficientes para reblandecer las virutas microscópicas.",
+        "Ese aluminio pastoso se suelda por presión directamente sobre los labios de corte y dentro de los canales helicoidales. En cuanto ocurre ese fenómeno —conocido en taller como recrecimiento de filo o embotamiento—, la broca deja de cortar, empieza a chillar, calienta la pieza y puede partirse de golpe al engancharse a la salida."
+      ],
+      "bullets": [
+        "Causa 1: usar brocas viejas de acero HSS-R laminado con superficie áspera.",
+        "Causa 2: taladrar completamente en seco perfiles de más de 2 mm de espesor.",
+        "Causa 3: apretar poco y dejar que la broca patine puliendo el metal en lugar de cortar viruta."
+      ],
+      "callout": {
+        "label": "Regla de Taller",
+        "text": "Evita los recubrimientos de Nitruro de Aluminio y Titanio (TiAlN, color gris/violeta oscuro) para taladrar aluminio: al contener aluminio en el propio recubrimiento, favorecen la soldadura química de la viruta."
+      }
+    },
+    {
+      "id": "paso-a-paso-perforar-aluminio-limpio",
+      "heading": "Paso a paso para taladrar aluminio sin que se pegue la viruta",
+      "level": 2,
+      "paragraphs": [
+        "Sigue esta secuencia para lograr orificios limpios, sin rebabas excesivas y sin arruinar el filo de la broca:",
+        "1. Sujeta el perfil firmemente con sargentos o mordaza: si la pieza vibra, el filo golpea y se embota. 2. Marca el centro con un granete suave (no hace falta un golpe brutal) para que la broca no resbale sobre el anodizado. 3. Aplica dos gotas de lubricante justo en la marca antes de apoyar la punta.",
+        "4. Selecciona la velocidad primera o segunda de tu taladro según la tabla de diámetros, siempre con la percusión desactivada. 5. Ejerce una presión constante y decidida para sacar tiras continuas de viruta; si ves polvo fino en vez de viruta, estás girando demasiado rápido o apretando poco. 6. En espesores mayores a 5 mm, retrocede medio segundo cada pocos milímetros para romper la viruta y volver a mojar la punta."
+      ],
+      "bullets": [
+        "En chapa fina (1 a 2 mm), coloca un taco de madera mártir debajo para evitar que la broca enganche el borde al salir.",
+        "Para agujeros de 8 mm o más, realiza primero un taladro piloto de 3.5 o 4 mm.",
+        "Desbarba el borde final girando a mano una broca avellanadora o una broca dos medidas mayor."
+      ]
+    },
+    {
+      "id": "mejor-lubricante-para-aluminio",
+      "heading": "Qué lubricante usar (y cuál no) para evitar el empastamiento",
+      "level": 2,
+      "paragraphs": [
+        "El secreto mejor guardado de los talleres de carpintería de aluminio no es un aceite caro, sino el alcohol etílico de quemar o el alcohol isopropílico. Al evaporarse rápidamente, el alcohol roba calor de la punta de la broca por cambio de fase y elimina la adherencia de la viruta sin dejar residuos grasos que luego compliquen pintar o sellar con silicona.",
+        "Si no tienes alcohol a mano, un spray multiusos ligero tipo WD-40, aceite de corte para metales no férricos o incluso cera de vela en emergencias funcionan bien. En cambio, evita las grasas espesas o aceites de motor usados: atrapan la viruta dentro de la hélice y forman una pasta abrasiva."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-que-rompen-brocas",
+      "heading": "Errores frecuentes que parten brocas y deforman el agujero",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno ocurre justo en el último milímetro de perforación, cuando la punta atraviesa la cara trasera del perfil. Si sigues empujando con fuerza mientras la broca sale, los labios helicoidales muerden el borde fino de aluminio como un tornillo sin fin, tiran de la máquina hacia abajo y parten brocas de 3 o 4 mm al instante.",
+        "Para evitarlo, reduce ligeramente la presión de empuje en cuanto sientas que la punta asoma por detrás y mantén las revoluciones estables. Si estás trabajando en altura sobre una escalera con perfiles de mampara o ventanas, sujeta el taladro con dos manos para controlar cualquier tirón final."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué broca elegir según el tipo de trabajo en aluminio",
+    "paragraphs": [
+      "Para el 90 % de los trabajos en perfiles, ángulos y chapas de aluminio, una buena broca HSS-G (acero rápido rectificado) con canales brillantes o recubrimiento dorado TiN como la Bosch PointTeQ o la Milwaukee Shockwave supera en limpieza a las brocas económicas laminadas (HSS-R). El rectificado de las estrías deja una superficie espejo por donde la viruta desliza sin frenarse.",
+      "Si necesitas perforar chapas delgadas de aluminio de entre 1 y 3 mm con diámetros grandes (de 12 a 25 mm) para pasar tubos o prensaestopas, descarta las brocas helicoidales convencionales y usa una broca escalonada HSS: no se engancha a la salida, deja el orificio perfectamente redondo y te permite avellanar el borde en la misma operación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven las brocas de cobalto (HSS-Co) para taladrar aluminio?",
+      "answer": "Sí sirven físicamente, pero no ofrecen ventaja frente a una buena HSS-G y suelen ser más frágiles ante flexiones laterales. El cobalto está pensado para resistir altas temperaturas en acero inoxidable o fundición dura; en aluminio lo importante es el filo afilado, los canales pulidos y usar lubricante."
+    },
+    {
+      "question": "¿Puedo usar agua con jabón para refrigerar al taladrar aluminio?",
+      "answer": "Es mejor que taladrar completamente en seco, pero el alcohol de quemar, el alcohol isopropílico o un lubricante específico ligero son muy superiores. El agua con jabón lubrica menos la cara de corte y puede favorecer manchas blancas de oxidación si queda atrapada entre perfiles."
+    },
+    {
+      "question": "¿A qué velocidad debo poner el taladro para una broca de 5 mm en aluminio?",
+      "answer": "Para una broca de 5 mm en aluminio, trabaja entre 1,400 y 1,900 RPM en modo solo giro. En un taladro a batería de dos velocidades, suele corresponder a la marcha 2 con el gatillo dosificado al 75-85 % de su recorrido, siempre acompañado de lubricación."
+    },
+    {
+      "question": "¿Cómo quito el aluminio pegado si ya se empastó la broca?",
+      "answer": "No intentes rascarlo con un destornillador o una lima porque dañarás el filo de acero rápido. Si es un pegote superficial, puedes retirarlo con cuidado usando un punzón de latón o madera dura; en talleres profesionales se sumerge brevemente la punta en sosa cáustica diluida (con guantes y gafas) para disolver el aluminio sin atacar el acero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

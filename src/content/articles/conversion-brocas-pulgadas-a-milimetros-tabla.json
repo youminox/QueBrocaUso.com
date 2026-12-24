@@ -1,0 +1,264 @@
+{
+  "id": 56,
+  "slug": "conversion-brocas-pulgadas-a-milimetros-tabla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tacos-fijaciones-pared",
+  "title": "Conversión de Brocas en Pulgadas a Milímetros (1/8\" a 1/2\")",
+  "metaDescription": "Tabla completa de conversión de brocas en pulgadas a milímetros desde 1/16\" hasta 1/2\". Equivalencias exactas para taquetes, tornillería y portabrocas de 3/8\" y 1/2\".",
+  "primaryKeyword": "tabla brocas pulgadas a milimetros",
+  "secondaryKeywords": [
+    "dewalt toughcase dt71569",
+    "bosch x-line titanium",
+    "tacos taquetes tarugos",
+    "tabla broca taco"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso tabla brocas pulgadas a milimetros con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "DeWalt ToughCase DT71569",
+    "Bosch X-Line Titanium"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Metal, madera, plásticos, taquetes americanos (pulgadas) y tacos europeos (mm)",
+    "recommendedBit": "HSS-TiN o Cobalto en sistema fraccional (1/16\" a 1/2\") o métrico (1.5 a 13 mm)",
+    "rpmAndMode": "500-2,000 RPM sin percusión según diámetro y dureza del material",
+    "chuckOrShank": "Portabrocas 3/8\" (hasta 10 mm) y 1/2\" (hasta 13 mm) / Hex 1/4\"",
+    "plugMatch": "3/16\" (~5 mm), 1/4\" (~6 mm), 5/16\" (~8 mm), 3/8\" (~9.5-10 mm)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para convertir una broca en pulgadas a milímetros multiplica la fracción por 25.4: así, 1/8\" equivale a 3.18 mm, 1/4\" a 6.35 mm, 3/8\" a 9.53 mm y 1/2\" a 12.70 mm. En tacos o taquetes de pared, redondear al milímetro más cercano suele funcionar en ladrillo, pero en roscas metálicas necesitas la medida exacta.",
+  "comparisonTable": {
+    "caption": "Tabla de equivalencias de brocas en pulgadas fraccionales a milímetros",
+    "headers": [
+      "Pulgadas (fracción)",
+      "Decimal (pulg.)",
+      "Milímetros exactos",
+      "Broca métrica más cercana",
+      "Equivalencia práctica habitual"
+    ],
+    "rows": [
+      [
+        "1/16\"",
+        "0.0625\"",
+        "1.59 mm",
+        "1.5 mm",
+        "Agujero piloto fino en madera blanda"
+      ],
+      [
+        "3/32\"",
+        "0.0938\"",
+        "2.38 mm",
+        "2.5 mm",
+        "Piloto para tornillos pequeños de #6"
+      ],
+      [
+        "1/8\"",
+        "0.1250\"",
+        "3.18 mm",
+        "3.0 / 3.2 mm",
+        "Remaches pop de 1/8\" y guía de tirafondos"
+      ],
+      [
+        "5/32\"",
+        "0.1563\"",
+        "3.97 mm",
+        "4.0 mm",
+        "Remaches de 4 mm y rosca M5 previa"
+      ],
+      [
+        "3/16\"",
+        "0.1875\"",
+        "4.76 mm",
+        "5.0 mm",
+        "Taquete plástico azul/verde de 3/16\" (5 mm)"
+      ],
+      [
+        "7/32\"",
+        "0.2188\"",
+        "5.56 mm",
+        "5.5 mm",
+        "Paso libre para tornillo M5"
+      ],
+      [
+        "1/4\"",
+        "0.2500\"",
+        "6.35 mm",
+        "6.0 / 6.5 mm",
+        "Taquete rojo/gris de 1/4\" (6 mm) y vástago Hex"
+      ],
+      [
+        "5/16\"",
+        "0.3125\"",
+        "7.94 mm",
+        "8.0 mm",
+        "Taco/taquete estándar de 8 mm (ajuste exacto)"
+      ],
+      [
+        "3/8\"",
+        "0.3750\"",
+        "9.53 mm",
+        "9.5 / 10.0 mm",
+        "Taquete pesado 3/8\" y portabrocas compacto"
+      ],
+      [
+        "7/16\"",
+        "0.4375\"",
+        "11.11 mm",
+        "11.0 mm",
+        "Perno pasante M10 con holgura"
+      ],
+      [
+        "1/2\"",
+        "0.5000\"",
+        "12.70 mm",
+        "12.5 / 13.0 mm",
+        "Capacidad máxima de portabrocas estándar 13 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch X-Line Titanium Juego Mixto de Brocas y Puntas (50 o 103 piezas)",
+      "badge": "Estuche Métrico Completo",
+      "bestFor": "Tener cubiertos diámetros milimétricos de 1.5 mm a 10 mm en metal, madera y piedra",
+      "shankOrMount": "Cilíndrico estándar + adaptador magnético Hex 1/4\" para puntas",
+      "materialScope": "Acero dulce, aluminio, madera, plástico, ladrillo y mampostería",
+      "powerOrSpec": "Brocas HSS-TiN (nitruro de titanio) + carburo + madera",
+      "priceRange": "22 € – 38 € / $25 – $42",
+      "keySpecs": [
+        "Incluye brocas HSS recubiertas de titanio desde 1.5 mm hasta 6.5 mm o 10 mm",
+        "Añade brocas de carburo para pared (4 a 10 mm) y brocas de pala para madera",
+        "Organización milimétrica grabada junto a cada alojamiento",
+        "Maletín rígido con ventana transparente"
+      ],
+      "pros": [
+        "Excelente relación cantidad-precio para cubrir medidas métricas domésticas",
+        "El recubrimiento TiN reduce la fricción en metales no ferrosos y madera",
+        "Incluye avellanador y tope o galga de diámetros en los formatos grandes"
+      ],
+      "cons": [
+        "Las brocas HSS-TiN no están pensadas para acero inoxidable grueso (mejor cobalto M35)",
+        "Los diámetros vienen en milímetros, no en fracciones de pulgada"
+      ],
+      "analysis": "El maletín Bosch X-Line Titanium es uno de los más prácticos cuando trabajas con tornillería y tacos en milímetros, pero necesitas saber rápidamente qué broca sustituye a una medida americana. Su graduación en saltos de 0.5 mm (2, 2.5, 3, 3.2, 3.5, 4, 4.5, 5, 5.5, 6 mm) te permite emular casi cualquier fracción imperial habitual como 1/8\" (3.2 mm), 3/16\" (4.8-5 mm) o 5/16\" (8 mm) sin holguras peligrosas.",
+      "queryES": "Bosch X-Line Titanium juego brocas 50 piezas",
+      "queryUS": "Bosch X-Line Titanium drill bit set"
+    },
+    {
+      "name": "DeWalt ToughCase DT71569 Juego Combinado de Brocas y Puntas (100 piezas)",
+      "badge": "Maletín Modular Ultra-Resistente",
+      "bestFor": "Usuarios de taladro y atornillador de impacto que alternan metal, madera y pared",
+      "shankOrMount": "Brocas cilíndricas + puntas Hex 1/4\" con porta-puntas magnético",
+      "materialScope": "Madera, chapa metálica, PVC, mampostería ligera y tornillería PZ/PH/TX",
+      "powerOrSpec": "Carcasa ToughCase+ conectable / Brocas HSS-G + Brad Point + Mampostería",
+      "priceRange": "30 € – 45 € / $34 – $49",
+      "keySpecs": [
+        "Sistema ToughCase apilable compatible con otros estuches TSTAK de DeWalt",
+        "Brocas HSS rectificadas de precisión para perforación limpia en metal",
+        "Amplia selección de puntas largas y cortas Pozidriv, Phillips y Torx",
+        "Cierres metálicos y tapa transparente resistente a caídas"
+      ],
+      "pros": [
+        "Caja prácticamente irrompible en obra y transporte diario",
+        "Retención firme de las brocas para que no se mezclen al abrirlo",
+        "Cubre tanto taladrado como atornillado en un único maletín"
+      ],
+      "cons": [
+        "En Amazon Europa viene en milímetros; en Amazon US suele distribuirse en pulgadas",
+        "Las brocas de mampostería incluidas son básicas para ladrillo, no para hormigón duro"
+      ],
+      "analysis": "El DeWalt DT71569 destaca por su orden y resistencia mecánica. Un detalle importante al comprarlo por internet es verificar la ficha regional: DeWalt comercializa versiones métricas para Europa y versiones fraccionales para Norteamérica bajo códigos similares. Si trabajas con maquinaria importada o muebles americanos, contar con las equivalencias de milímetros a pulgadas evita arruinar remaches de 1/8\" o pasadores de 1/4\".",
+      "queryES": "DeWalt DT71569 ToughCase juego 100 piezas",
+      "queryUS": "DeWalt ToughCase drill driver bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-rapida-pulgadas-a-milimetros",
+      "heading": "La fórmula rápida para pasar cualquier fracción a milímetros",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez te encuentras frente a un plano, un tutorial estadounidense o una caja de taquetes sin la tabla delante, solo necesitas multiplicar la fracción por 25.4 (los milímetros exactos que mide una pulgada). Divide el numerador entre el denominador y multiplica el resultado por 25.4.",
+        "Por ejemplo, para saber qué mide una broca de 3/16\": divide 3 entre 16 (0.1875) y multiplica por 25.4. El resultado es 4.76 mm. En carpintería o albañilería ligera puedes usar una broca de 5 mm, pero en metal o remaches conviene buscar una broca de 4.8 mm."
+      ],
+      "bullets": [
+        "1 pulgada = 25.4 mm exactos.",
+        "1/8\" = 0.125 x 25.4 = 3.175 mm (se aproxima a 3.2 mm).",
+        "1/4\" = 0.25 x 25.4 = 6.35 mm (en taquetes de 1/4\" usa 6 mm, nunca 6.5 mm)."
+      ],
+      "callout": {
+        "label": "Regla para Tacos/Taquetes",
+        "text": "Si compras taquetes americanos de 1/4\" (6.35 mm) y solo tienes brocas métricas, elige la de 6 mm, nunca la de 6.5 mm: el plástico cede 0.35 mm al entrar a presión, mientras que 6.5 mm lo dejaría flojo."
+      }
+    },
+    {
+      "id": "cuando-importa-decima-milimetro",
+      "heading": "Cuándo puedes redondear y cuándo necesitas la medida exacta",
+      "level": 2,
+      "paragraphs": [
+        "No todos los materiales toleran igual el redondeo entre sistemas. En madera blanda o ladrillo, una diferencia de 0.2 mm es irrelevante porque las fibras ceden o el taco se expande. Sin embargo, al trabajar en hierro, aluminio o acero inoxidable, ese margen marca la diferencia entre un ajuste perfecto y una pieza inutilizada.",
+        "Por ejemplo, si vas a hacer una rosca métrica M6 con macho de roscar, necesitas perforar exactamente a 5.0 mm. Si usas una broca de 3/16\" (4.76 mm), el macho irá forzado y podría partirse dentro del acero; si usas 7/32\" (5.56 mm), los filetes de la rosca quedarán débiles."
+      ],
+      "bullets": [
+        "Madera y mampostería: toleran redondeos de ±0.25 mm sin problema.",
+        "Remaches y pasadores calibrados: exige tolerancia máxima de ±0.1 mm.",
+        "Pre-taladro para machos de roscar: respeta siempre la tabla exacta del paso de rosca."
+      ],
+      "callout": null
+    },
+    {
+      "id": "portabrocas-3-8-vs-1-2-pulgada",
+      "heading": "Qué significan las medidas 3/8\" y 1/2\" en los portabrocas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando revisas las especificaciones de un taladro de batería, casi siempre verás que su portabrocas (mandril o chuck) es de 3/8\" (10 mm) o de 1/2\" (13 mm). Esa cifra no indica potencia, sino el diámetro máximo de vástago que pueden morder las garras del cabezal.",
+        "Los taladros compactos de 12V suelen montar mandriles de 3/8\" (máximo 9.5 - 10 mm), mientras que los taladros de 18V o 20V montan mandriles de 1/2\" (hasta 12.7 - 13 mm). Ten en cuenta que algunas brocas de gran diámetro para madera o metal vienen con vástago rebajado a 10 mm o Hex 1/4\" para poder usarlas en máquinas más pequeñas."
+      ],
+      "bullets": [
+        "Mandril 3/8\" (10 mm): suficiente para el 90 % de trabajos de carpintería y tacos hasta 10 mm.",
+        "Mandril 1/2\" (13 mm): imprescindible para brocas metálicas de 11 a 13 mm y sierras de corona grandes."
+      ],
+      "callout": {
+        "label": "Velocidad en Metal",
+        "text": "Cuanto mayor sea el diámetro de la broca en pulgadas o milímetros, más debes bajar las RPM en metal: una broca de 1/8\" (3.2 mm) gira bien a 1,800 RPM en acero dulce, pero una de 1/2\" (12.7 mm) debe bajar a 400-550 RPM con aceite de corte."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu juego de brocas sin equivocarte de sistema",
+    "paragraphs": [
+      "Si vives en España, Argentina, Chile o Colombia, casi toda la tornillería, taquería y ferretería comercial está estandarizada en milímetros, por lo que tu juego principal debe ser métrico (de 1 mm a 10 mm o 13 mm en saltos de 0.5 mm).",
+      "Si estás en México, Estados Unidos o Puerto Rico, es muy habitual encontrar taquetes en 3/16\", 1/4\", 5/16\" y 3/8\" conviviendo con productos métricos. En ese caso, tener un juego fraccional de calidad y una galga medidora de brocas te ahorrará errores en obra y montajes mecánicos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué broca en milímetros equivale a 1/4 de pulgada?",
+      "answer": "Una broca de 1/4\" mide exactamente 6.35 mm. Si vas a colocar un taquete de pared de 1/4\", utiliza una broca métrica de 6 mm para que el anclaje entre ajustado. Si es para pasar un tornillo de 1/4\" por madera o chapa, usa una broca de 6.5 mm."
+    },
+    {
+      "question": "¿Qué broca en milímetros es igual a 3/8 de pulgada?",
+      "answer": "La medida exacta de 3/8\" es 9.525 mm. En ferretería métrica la equivalencia más cercana disponible suele ser 9.5 mm (para metal de precisión) o 10 mm si se trata de abrir hueco para un taco o pasar cables."
+    },
+    {
+      "question": "¿Cómo saber el diámetro de una broca si se borró el número?",
+      "answer": "Puedes medir la zona lisa del vástago (nunca las estrías de la espiral) con un pie de rey o calibrador vernier. También existen galgas metálicas económicas con 29 orificios calibrados en milímetros y pulgadas donde solo tienes que probar en qué agujero encaja la broca."
+    }
+  ],
+  "relatedSlugs": [
+    "fischer-duopower-tacos-bimaterial",
+    "mejores-tacos-pared-cargas-pesadas",
+    "mejores-tacos-pladur-tablaroca",
+    "mejores-tacos-fischer-guia-completa"
+  ]
+}

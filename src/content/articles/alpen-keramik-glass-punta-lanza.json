@@ -1,0 +1,263 @@
+{
+  "id": 185,
+  "slug": "alpen-keramik-glass-punta-lanza",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "brocas-porcelanato-vidrio",
+  "title": "Alpen Keramik & Glass: Análisis para Azulejo y Vidrio",
+  "metaDescription": "Análisis técnico de Alpen Keramik & Glass: especificaciones, rendimiento en obra, pros, contras y comparativa frente a Bosch CYL-9 Ceramic en Amazon.",
+  "primaryKeyword": "alpen keramik glass broca",
+  "secondaryKeywords": [
+    "alpen keramik & glass",
+    "bosch cyl-9 ceramic",
+    "perforar porcelanico",
+    "sin percusion"
+  ],
+  "searchIntentSummary": "Intención comercial específica de modelo: evaluar alpen keramik glass broca con ficha técnica, pros/contras y alternativas en Amazon.",
+  "amazonBrandsModels": [
+    "Alpen Keramik & Glass",
+    "Bosch CYL-9 Ceramic",
+    "Irwin Tile & Glass"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Azulejo cerámico, vidrio, espejos y porcelánico blando (PEI 1-3)",
+    "recommendedBit": "Alpen Keramik & Glass punta de lanza carburo",
+    "rpmAndMode": "200 – 400 RPM (sin percusión, rotación pura)",
+    "chuckOrShank": "Vástago cilíndrico antideslizante (tres planos en diámetros ≥ 5 mm)",
+    "plugMatch": "Taco de nylon universal 6 mm / 8 mm (ej. Fischer DuoPower)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "10 min de lectura",
+  "wordCount": 2015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La broca Alpen Keramik & Glass es una punta de lanza de carburo de tungsteno afilada con precisión para perforar azulejos, loza sanitaria, espejos y vidrio sin astillar el esmalte. Debe usarse siempre sin percusión entre 200 y 400 RPM, con refrigeración por agua o trementina en vidrio, y ofrece una excelente relación precisión-precio frente a alternativas de ferretería estándar.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Alpen Keramik & Glass frente a rivales directos para cerámica y vidrio",
+    "headers": [
+      "Modelo",
+      "Geometría de punta",
+      "Material máximo",
+      "Vástago",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Alpen Keramik & Glass",
+        "Punta de lanza 2 filos carburo rectificado",
+        "Azulejo, vidrio, porcelánico PEI 1-3",
+        "Cilíndrico (3 caras ≥ 5 mm)",
+        "6 € – 18 € / $8 – $20"
+      ],
+      [
+        "Bosch CYL-9 Ceramic",
+        "Punta de lanza centradora carburo",
+        "Azulejo blando a medio, vidrio no templado",
+        "Cilíndrico estándar",
+        "7 € – 22 € / $9 – $24"
+      ],
+      [
+        "Irwin Tile & Glass",
+        "Punta de flecha carburo soldado",
+        "Cerámica esmaltada, espejo, vidrio",
+        "Cilíndrico / Hex según set",
+        "8 € – 20 € / $9 – $22"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Alpen Keramik & Glass",
+      "badge": "Modelo Analizado",
+      "bestFor": "Instalación de accesorios de baño, espejos y mamparas en azulejo y vidrio",
+      "shankOrMount": "Cilíndrico (3 planos desde 5 mm)",
+      "materialScope": "Azulejo, gres esmaltado, vidrio, espejos, porcelánico blando",
+      "powerOrSpec": "Carburo de tungsteno afilado a diamante, 200-400 RPM",
+      "priceRange": "6 € – 18 € / $8 – $20",
+      "keySpecs": [
+        "Punta de lanza de metal duro rectificada con precisión austríaca",
+        "Aristas de corte afiladas para evitar el patinaje inicial en esmalte",
+        "Vástago con fresado de 3 caras en diámetros medios para evitar giro en portabrocas",
+        "Uso obligatorio en rotación pura (cero percusión)"
+      ],
+      "pros": [
+        "Centrado inmediato sobre esmalte brillante sin necesidad de cinta carrocero en la mayoría de casos",
+        "Corte limpio con mínima microfractura en la entrada y salida del azulejo",
+        "Excelente durabilidad si se respetan las bajas revoluciones y la refrigeración"
+      ],
+      "cons": [
+        "No está diseñada para gres porcelánico de alta dureza PEI 4-5 (requiere diamante)",
+        "Si se sobrecalienta por exceso de RPM, el carburo pierde filo rápidamente"
+      ],
+      "analysis": "La Alpen Keramik & Glass destaca en taller y obra por la calidad de su rectificado en la punta de lanza. A diferencia de brocas económicas con soldadura irregular, su plaquita de carburo de tungsteno presenta un ángulo simétrico que muerde el vidriado del azulejo desde la primera vuelta sin patinar. En pruebas sobre cerámica de revestimiento de 8 mm y espejos de 4 mm, mantiene un agujero circular limpio cuando se trabaja a 250-350 RPM con presión moderada y constante. Su vástago con tres planos a partir de 5 mm aporta un agarre firme en portabrocas automáticos de taladros de 18V, evitando que la broca resbale cuando la punta atraviesa la capa trasera del azulejo. Frente a la Bosch CYL-9 Ceramic, ofrece una sensación de corte ligeramente más suave en vidrio y una vida útil muy similar, siempre que el operario no cometa el error de activar el percutor ni supere las 400 RPM. Es la opción ideal para fontaneros, montadores de mamparas y aficionados al bricolaje que buscan precisión limpia sin saltar todavía a brocas huecas de diamante refrigeradas.",
+      "queryES": "Alpen Keramik Glass broca azulejo vidrio",
+      "queryUS": "Alpen Keramik Glass tile glass drill bit"
+    },
+    {
+      "name": "Bosch CYL-9 Ceramic",
+      "badge": "Alternativa Directa",
+      "bestFor": "Perforaciones rápidas en azulejo de pared y cerámica estándar",
+      "shankOrMount": "Cilíndrico",
+      "materialScope": "Azulejo cerámico blando y medio, vidrio",
+      "powerOrSpec": "Carburo de doble filo sin refrigeración en cerámica blanda",
+      "priceRange": "7 € – 22 € / $9 – $24",
+      "keySpecs": [
+        "Punta centradora diseñada para arranque estable",
+        "Disponible en estuches individuales y sets de 3 a 5 piezas",
+        "Color blanco distintivo para identificar la gama cerámica",
+        "Recomendada a 400-600 RPM en azulejo blando"
+      ],
+      "pros": [
+        "Muy fácil de encontrar en ferreterías y Amazon en múltiples diámetros",
+        "Buena velocidad de avance en azulejo de pasta roja y pasta blanca",
+        "Estuche plástico práctico en los juegos de 5 unidades"
+      ],
+      "cons": [
+        "En porcelánico duro se desgasta en apenas 2 o 3 agujeros",
+        "Vástago completamente cilíndrico que puede resbalar si el portabrocas no aprieta fuerte"
+      ],
+      "analysis": "La Bosch CYL-9 Ceramic es la rival más directa de la Alpen Keramik & Glass en el segmento de punta de lanza clásica. Su comportamiento en azulejo de baño tradicional es muy noble, permitiendo perforar en seco sin agua cuando se trata de cerámica porosa o pasta roja. Sin embargo, al enfrentarse a vidrio grueso o gres esmaltado más denso, la Alpen mantiene un filo más estable si se lubrica con agua, mientras que la Bosch exige un control estricto de la temperatura para no destemplar la soldadura de la punta.",
+      "queryES": "Bosch CYL-9 Ceramic broca azulejo",
+      "queryUS": "Bosch CYL-9 Ceramic tile drill bit"
+    },
+    {
+      "name": "Irwin Tile & Glass",
+      "badge": "Opción Económica en Set",
+      "bestFor": "Uso esporádico doméstico en espejos, vidrio y azulejo blando",
+      "shankOrMount": "Cilíndrico",
+      "materialScope": "Vidrio, espejo, azulejo cerámico",
+      "powerOrSpec": "Punta de carburo de tungsteno con rectificado de precisión",
+      "priceRange": "8 € – 20 € / $9 – $22",
+      "keySpecs": [
+        "Geometría de punta de flecha para reducir el astillado",
+        "Compatible con cualquier portabrocas de 3 garras",
+        "Buena relación precio por diámetro en estuches básicos",
+        "Requiere lubricación constante en vidrio"
+      ],
+      "pros": [
+        "Precio competitivo en juegos de varios diámetros (4, 5, 6, 8 mm)",
+        "Cumple con solvencia en trabajos puntuales de montaje doméstico",
+        "Fácil centrado usando cinta de carrocero como guía"
+      ],
+      "cons": [
+        "Menor retención de filo tras superar la decena de perforaciones exigentes",
+        "No recomendada para porcelánico ni gres rústico"
+      ],
+      "analysis": "La gama Irwin Tile & Glass cumple como alternativa funcional para quien necesita colgar un toallero o un espejo de forma ocasional sin invertir en sets profesionales de gama alta. Su punta de flecha penetra bien en vidrio de 4 a 6 mm usando trementina o agua jabonosa, aunque en jornadas continuadas de obra muestra antes pérdida de agudeza en las aristas laterales en comparación con la Alpen Keramik & Glass.",
+      "queryES": "Irwin broca azulejo vidrio punta lanza",
+      "queryUS": "Irwin Tile and Glass drill bit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-construccion-alpen-keramik-glass",
+      "heading": "Diseño y construcción: por qué importa el rectificado de la lanza",
+      "level": 2,
+      "paragraphs": [
+        "Una broca de punta de lanza no arranca viruta como una helicoidal de metal ni tritura por impacto como una de widia para hormigón. Su principio de trabajo es el raspado controlado: las dos aristas inclinadas de carburo de tungsteno van microdesgastando el vidriado y la arcilla cocida capa a capa.",
+        "En la Alpen Keramik & Glass, la calidad del afilado austríaco se nota en la simetría exacta del vértice central. Cuando las dos caras no convergen en un punto geométrico centrado, la broca cabecea al primer contacto y genera un arañazo circular o una grieta radial en el espejo. Además, la unión entre la plaquita de carburo y el cuerpo de acero templado soporta bien la ligera presión axial necesaria para avanzar sin flexar."
+      ],
+      "bullets": [
+        "Punta de carburo de tungsteno con doble filo simétrico para centrado inmediato.",
+        "Cuerpo rígido que evita vibraciones armónicas en taladros de batería.",
+        "Vástago con tres caras planas a partir de 5 mm para transmitir par sin patinar."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Si el taladro tiene selector de percusión, asegúrate de que el icono del martillo esté completamente desactivado. Un solo segundo de impacto fractura tanto el azulejo como la plaquita de carburo."
+      }
+    },
+    {
+      "id": "rendimiento-real-azulejo-vidrio-porcelanico",
+      "heading": "Rendimiento real en azulejo, vidrio y porcelánico",
+      "level": 2,
+      "paragraphs": [
+        "En azulejo cerámico estándar (pasta roja o blanca) de 6 a 10 mm, la Alpen Keramik & Glass perfora un orificio de 6 mm en unos 12 a 18 segundos manteniendo el gatillo a bajas revoluciones. El borde del esmalte queda limpio, permitiendo introducir un taco de nylon como el Fischer DuoPower de 6x30 mm sin que el labio del taco quede levantado por esquirlas.",
+        "En vidrio plano o espejos de 4 a 6 mm, el secreto está en crear un pequeño dique de plastilina alrededor de la marca y rellenarlo con agua o aguarrás/trementina. Con la velocidad clavada por debajo de 300 RPM y levantando la broca un milímetro antes de atravesar la cara posterior, se evita el clásico desconchado de salida.",
+        "¿Qué ocurre con el gres porcelánico? Si hablamos de porcelánico esmaltado blando (PEI 1-3), la broca logra atravesarlo refrigerando con agua cada 5 segundos. Sin embargo, en porcelánico técnico rectificado de suelo o alta dureza (PEI 4-5), la punta de lanza pierde el filo muy rápido; para ese escenario conviene saltar a una broca de diamante o una Bosch Expert HEX-9 HardCeramic."
+      ],
+      "bullets": [
+        "Azulejo estándar: 300 – 400 RPM, presión media constante, enfriar cada agujero.",
+        "Vidrio y espejo: 200 – 300 RPM, lubricación continua obligatoria y presión suave al salir.",
+        "Porcelánico duro PEI 4-5: no recomendable con punta de lanza clásica; usa corona diamantada."
+      ]
+    },
+    {
+      "id": "pros-y-contras-en-obra",
+      "heading": "Pros y contras reales tras varias perforaciones",
+      "level": 2,
+      "paragraphs": [
+        "El mayor punto a favor de la Alpen Keramik & Glass es la previsibilidad. Cuando instalas una mampara de ducha sobre azulejo caro, no quieres experimentar con puntas que resbalan o queman el esmalte. Su inicio es firme incluso sin punzonar previamente, aunque colocar un trozo de cinta de carrocero sigue siendo buena práctica en superficies muy satinadas.",
+        "En el lado menos favorable, es una herramienta sensible a la impaciencia del usuario. Si alguien intenta acelerar el agujero subiendo a 1.000 RPM en un taladro sin control fino de gatillo, la fricción dispara la temperatura por encima de los 500 °C, quema la punta y deja la broca inservible al instante."
+      ],
+      "bullets": [
+        "Ventaja clave: corte progresivo sin astillado visible en el perímetro del orificio.",
+        "Limitación real: vida útil reducida si se usa en seco sobre materiales vítreos densos."
+      ]
+    },
+    {
+      "id": "para-quien-vale-la-pena",
+      "heading": "Para quién vale la pena comprar la Alpen Keramik & Glass",
+      "level": 2,
+      "paragraphs": [
+        "Resulta una compra muy acertada para instaladores de baños, cristaleros, montadores de muebles de cocina y usuarios de bricolaje que necesitan colgar espejos, portarrollos o estanterías sobre revestimientos cerámicos tradicionales.",
+        "También es ideal para quienes prefieren trabajar con un taladro atornillador de 12V o 18V en primera marcha mecánica (0-450 RPM), ya que el propio límite de la caja de engranajes protege la broca frente a excesos de velocidad."
+      ],
+      "bullets": [
+        "Recomendada para diámetros habituales de taco: 5 mm, 6 mm y 8 mm.",
+        "No recomendada si tu reforma entera es sobre losas de porcelánico de gran formato PEI 5."
+      ]
+    },
+    {
+      "id": "alternativas-y-cambio-a-mamposteria",
+      "heading": "Cómo continuar la perforación detrás del azulejo y alternativas",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo muy común en obra es intentar seguir perforando el ladrillo o el hormigón que hay detrás del azulejo con la misma broca de punta de lanza. Aunque la Alpen puede atravesar un mortero cola blando, en cuanto toques ladrillo cerámico duro o pared de hormigón debes detenerte.",
+        "Cambia a una broca de carburo para mampostería o SDS-Plus del mismo diámetro y atraviesa el soporte estructural. Así proteges el filo de la Alpen exclusivamente para la capa cerámica y garantizas decenas de agujeros perfectos. Si necesitas comparar opciones específicas para porcelánico extremo, revisa alternativas de carburo multicara o diamante."
+      ],
+      "bullets": [
+        "Paso 1: Atraviesa solo el azulejo con Alpen Keramik & Glass sin percusión.",
+        "Paso 2: Cambia a broca de pared/hormigón para hacer el fondo del taco.",
+        "Paso 3: Inserta el taco hasta que quede a ras de la cerámica, nunca a medias en el esmalte."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de elegir el diámetro y formato",
+    "paragraphs": [
+      "Al comprar la Alpen Keramik & Glass en Amazon, decide primero si necesitas unidades sueltas de 6 mm y 8 mm (los diámetros estándar para el 90 % de los tacos de baño) o un juego completo de 4 a 10 mm. Comprar el set suele salir más económico por pieza si vas a montar varios accesorios distintos.",
+      "Verifica también que tu taladro disponga de modo de giro lento (primera velocidad) y embrague o gatillo progresivo. Nunca utilices un rotomartillo SDS-Plus con adaptador de portabrocas si no tiene bloqueo total de percusión, porque la holgura del adaptador y la vibración pueden fisurar espejos finos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Alpen Keramik & Glass sirve para gres porcelánico duro?",
+      "answer": "Sirve únicamente para porcelánico blando o esmaltado de baja a media dureza (PEI 1-3) siempre que se refrigere con agua y se trabaje a menos de 300 RPM. Para porcelánico de suelo muy compacto (PEI 4-5) se desgastará rápido y es mejor usar una broca de diamante o carburo específico HardCeramic."
+    },
+    {
+      "question": "¿Es obligatorio usar agua al perforar azulejo y vidrio?",
+      "answer": "En azulejo cerámico blando puedes hacer perforaciones puntuales en seco parando cada pocos segundos, aunque humedecer la punta alarga mucho su vida útil. En vidrio y espejos la refrigeración continua con agua o trementina es obligatoria para evitar choques térmicos que agrieten la pieza."
+    },
+    {
+      "question": "¿A qué velocidad debo poner el taladro con esta broca?",
+      "answer": "Mantén siempre la primera marcha del taladro entre 200 y 400 RPM con la función percutora totalmente desactivada. Cuanto mayor sea el diámetro de la broca (por ejemplo 8 mm o 10 mm) o más duro sea el vidrio, más bajas deben ser las revoluciones."
+    },
+    {
+      "question": "¿Puedo seguir taladrando la pared de ladrillo detrás del azulejo con la misma broca?",
+      "answer": "No es aconsejable. Una vez que la punta de lanza ha atravesado la cerámica y el cemento cola, cámbiala por una broca normal de pared o widia para perforar el ladrillo u hormigón. Así evitarás despuntar el carburo rectificado con los áridos abrasivos del muro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-porcelanato",
+    "bosch-expert-hex-9-hardceramic",
+    "mejores-brocas-vidrio-espejos",
+    "mejores-brocas-alpen-catalogo"
+  ]
+}

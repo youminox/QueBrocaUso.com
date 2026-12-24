@@ -1,0 +1,210 @@
+{
+  "id": 176,
+  "slug": "diferencia-cobalto-5-m35-vs-cobalto-8-m42",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Brocas Cobalto 5% (M35) vs Cobalto 8% (M42): Cuál Comprar",
+  "metaDescription": "Guía paso a paso: brocas cobalto 5% (m35) vs cobalto 8% (m42): cuál comprar. Broca exacta, diámetro, RPM, modo de percusión, errores a evitar y.",
+  "primaryKeyword": "cobalto 5 m35 vs cobalto 8 m42",
+  "secondaryKeywords": [
+    "ruko hss-co5",
+    "izar hss-co5",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso cobalto 5 m35 vs cobalto 8 m42 con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Ruko HSS-Co5",
+    "Izar HSS-Co5"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Acero inoxidable AISI 304/316, hierro fundido, aceros aleados y templados",
+    "recommendedBit": "HSS-Co5 (M35) para taladro manual; HSS-Co8 (M42) para taladro de columna",
+    "rpmAndMode": "300–900 RPM según diámetro | Modo ROTACIÓN PURA (sin percusión)",
+    "chuckOrShank": "Portabrocas automático metálico o mandril de pinza de 1.0 a 13 mm",
+    "plugMatch": "Paso previo para remaches inox, tornillería métrica M4–M10 y anclajes metálicos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1360,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las brocas HSS-Co5 (M35) con 5% de cobalto son la mejor opción para taladros portátiles y acero inoxidable común porque equilibran dureza térmica y tenacidad sin partirse ante vibraciones. Las HSS-Co8 (M42) con 8% de cobalto alcanzan mayor dureza en caliente (68–70 HRC), pero resultan más frágiles y requieren taladro de columna rígido.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre brocas HSS-Co5 (M35) y HSS-Co8 (M42) en acero inoxidable",
+    "headers": [
+      "Parámetro técnico",
+      "Cobalto 5% (HSS-Co5 / M35)",
+      "Cobalto 8% (HSS-Co8 / M42)",
+      "Recomendación práctica"
+    ],
+    "rows": [
+      [
+        "Aleación y dureza",
+        "5% Co | ~65–67 HRC",
+        "8% Co | ~68–70 HRC",
+        "M35 resiste mejor golpes; M42 aguanta más fricción"
+      ],
+      [
+        "Tenacidad en taladro de mano",
+        "Alta: tolera ligeras flexiones",
+        "Media-baja: se astilla o parte si vibra",
+        "Usa siempre M35 a mano alzada"
+      ],
+      [
+        "RPM en inox (broca Ø 6 mm)",
+        "450 – 650 RPM con aceite de corte",
+        "500 – 750 RPM en columna rígida",
+        "Velocidad baja constante, nunca a tope"
+      ],
+      [
+        "Materiales objetivo",
+        "Inox 304/316, acero al carbono, latón",
+        "Inox austenítico grueso, titanio, fundición dura",
+        "M35 cubre el 90% de trabajos de taller"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ruko HSS-Co5 DIN 338 Estuche de Brocas Cobalto 5% (1–10 mm)",
+      "badge": "Referencia Alemana",
+      "bestFor": "Perforación precisa en acero inoxidable y chapa gruesa con taladro de mano o columna",
+      "shankOrMount": "Cilíndrico DIN 338",
+      "materialScope": "Acero inoxidable, aceros aleados hasta 1100 N/mm², fundición y bronce",
+      "powerOrSpec": "HSS-Co5 (M35) rectificada | Punta autocentrante 135° Split Point",
+      "priceRange": "28 € – 42 € / $32 – $48",
+      "keySpecs": [
+        "Aleación M35 con 5% real de cobalto en toda la masa de la broca",
+        "Ángulo de punta a 135° con afilado en cruz DIN 1412 C que evita que patine",
+        "Rectificado CBN para evacuación limpia de viruta continua",
+        "Estuche metálico o ABS industrial de 19 piezas (pasos de 0.5 mm)"
+      ],
+      "pros": [
+        "No requiere granetazo previo gracias a la punta Split Point de 135°",
+        "Permite reafilado completo sin perder propiedades térmicas"
+      ],
+      "cons": [
+        "Exige respetar bajas RPM y refrigeración en inoxidable grueso"
+      ],
+      "analysis": "El juego Ruko HSS-Co5 es un estándar en cerrajería y mantenimiento industrial porque combina un rectificado limpio con una aleación M35 muy estable. A diferencia de brocas baratas simplemente bañadas en color dorado, el cobalto está aleado en toda la barra, de modo que mantiene el filo tras múltiples reafilados. Su ángulo de 135° muerde el acero inoxidable al instante sin necesidad de apretar en exceso.",
+      "queryES": "Ruko HSS-Co5 DIN 338 estuche",
+      "queryUS": "Ruko M35 cobalt drill bit set"
+    },
+    {
+      "name": "Izar HSS-Co5 1016 Juego Brocas Cobalto 5% Profesional",
+      "badge": "Fabricación Española",
+      "bestFor": "Cerrajeros, instaladores y talleres que buscan máxima disponibilidad de diámetros sueltos",
+      "shankOrMount": "Cilíndrico DIN 338",
+      "materialScope": "Inoxidable AISI 304/316, acero rápido, hierro dúctil y aluminio duro",
+      "powerOrSpec": "HSS-Co5 (M35) | Punta 135° autocentrante",
+      "priceRange": "24 € – 38 € / $28 – $44",
+      "keySpecs": [
+        "Acero rápido al cobalto 5% certificado bajo norma DIN 338",
+        "Tolerancia de diámetro h8 para ajustes precisos de roscado",
+        "Acabado ámbar distintivo por tratamiento térmico",
+        "Amplia gama de reposición individual desde 1.0 hasta 13.0 mm"
+      ],
+      "pros": [
+        "Excelente relación entre vida útil del filo y resistencia a la torsión manual",
+        "Muy fácil reponer solo la medida gastada sin comprar otro estuche"
+      ],
+      "cons": [
+        "Las medidas finas (1–2.5 mm) siguen siendo sensibles si se inclina el taladro"
+      ],
+      "analysis": "Izar fabrica en España algunas de las brocas HSS-Co5 más fiables del mercado profesional. Su serie 1016 en M35 soporta muy bien los pequeños desalineamientos inevitables cuando taladras una barandilla o una pletina montada en obra. Si trabajas habitualmente con brocas de 3 a 10 mm en inoxidable, ofrecen una tenacidad superior a las M42 de precio equivalente.",
+      "queryES": "Izar HSS-Co5 1016 brocas cobalto",
+      "queryUS": "Izar M35 cobalt drill bits"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-cambia-entre-m35-y-m42",
+      "heading": "Qué cambia metalúrgicamente entre M35 (5%) y M42 (8%)",
+      "level": 2,
+      "paragraphs": [
+        "El acero inoxidable y los aceros aleados conducen mal el calor y sufren endurecimiento por deformación: si la broca frota sin cortar, la zona se vuelve más dura en cuestión de segundos. Añadir cobalto al acero rápido (HSS) eleva la llamada dureza en rojo, permitiendo que el filo siga cortando por encima de los 500 °C.",
+        "La aleación M35 incorpora un 5% de cobalto y alcanza en torno a 65–67 HRC, conservando suficiente elasticidad para absorber pequeñas vibraciones. La aleación M42 sube al 8% de cobalto y roza los 68–70 HRC, lo que alarga el filo en series largas de producción, pero vuelve el acero más quebradizo ante flexiones laterales."
+      ],
+      "bullets": [
+        "M35 (HSS-Co5): equilibrio ideal entre resistencia al calor y resistencia a la rotura.",
+        "M42 (HSS-Co8): máximo aguante térmico, pensada para CNC o taladro de columna."
+      ]
+    },
+    {
+      "id": "cuando-elegir-cada-una",
+      "heading": "Cuándo comprar cobalto 5% y cuándo tiene sentido pagar por cobalto 8%",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un taladro a batería o con cable sujeto a mano alzada sobre una puerta, una barandilla o un bastidor metálico, elige siempre cobalto 5% M35. Al taladrar a pulso es casi imposible mantener el eje perfectamente perpendicular durante todo el avance, y una broca M42 rígida tiende a partirse justo al salir por la cara trasera de la chapa.",
+        "Reserva las brocas M42 de cobalto 8% únicamente para talleres con taladro de columna, fresadora o soporte magnético donde la pieza esté firmemente amarrada con mordaza. En ese entorno libre de holguras, el 8% de cobalto brilla perforando inoxidable grueso, fundición gris o aleaciones aeroespaciales."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si ves brocas 'de cobalto' sospechosamente baratas con recubrimiento dorado brillante (TiN), comprueba que la caja indique HSS-Co5 o M35; una broca HSS normal bañada en titanio pierde el recubrimiento en el primer afilado."
+      }
+    },
+    {
+      "id": "paso-a-paso-rpm-lubricacion",
+      "heading": "Paso a paso para perforar inoxidable sin quemar ninguna broca",
+      "level": 2,
+      "paragraphs": [
+        "Incluso la mejor broca Ruko o Izar M35 se destempla en cinco segundos si la haces girar a 2,500 RPM en seco. La regla de oro en metal duro es combinar velocidad lenta con presión firme y continua para sacar una viruta larga en lugar de polvo fino.",
+        "Configura tu taladro en marcha 1 (velocidad baja) y desactiva por completo el modo percutor. Aplica unas gotas de aceite de corte específico o taladrina antes de empezar y vuelve a lubricar cada 3–4 mm de profundidad."
+      ],
+      "bullets": [
+        "1. Marca el punto exacto con un granete o punzón para que la punta de 135° no camine.",
+        "2. Ajusta las RPM: 800–1,000 RPM para 3 mm; 450–650 RPM para 6 mm; 250–350 RPM para 10 mm.",
+        "3. En agujeros de más de 8 mm, perfora primero un taladro piloto de 3.5 o 4 mm.",
+        "4. Reduce ligeramente la presión justo antes de traspasar para evitar que el filo se enganche."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-taladrar",
+      "heading": "Tres errores que arruinan tanto las M35 como las M42",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es bombear el taladro suavemente por miedo a romper la broca: al levantar presión mientras gira, el filo patina sobre el inoxidable y endurece la superficie, haciendo imposible continuar el agujero.",
+        "El segundo fallo habitual es usar agua del grifo o aceites multiusos muy volátiles en lugar de aceite de corte denso; el aerosol se evapora al instante y deja la punta seca. Por último, usar un portabrocas desgastado que deja resbalar el vástago cilíndrico arruina la concentricidad y provoca roturas prematuras."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave al elegir tu juego de brocas de cobalto",
+    "paragraphs": [
+      "Fíjate siempre en que el cuerpo o el estuche indique explícitamente la norma DIN 338 HSS-Co5 (M35) o HSS-Co8 (M42) y un ángulo de punta de 135° con afilado en cruz (Split Point). Las puntas estándar de 118° están pensadas para acero dulce o aluminio y patinan mucho más sobre chapa inoxidable.",
+      "Para la inmensa mayoría de usuarios, profesionales de mantenimiento y cerrajeros, invertir en un estuche de marcas contrastadas como Ruko o Izar en M35 ofrece la mejor vida útil por euro invertido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una broca de cobalto 8% (M42) dura siempre más que una de 5% (M35)?",
+      "answer": "Solo en taladro de columna con pieza amarrada y buena refrigeración, donde resiste mejor el desgaste térmico. En taladro portátil de mano, la M42 se parte con más facilidad ante vibraciones laterales, por lo que una M35 acaba durando más en uso real."
+    },
+    {
+      "question": "¿Puedo usar brocas HSS-Co5 para madera o aluminio?",
+      "answer": "Sí pueden perforar aluminio (usando lubricante como alcohol o aceite ligero para que no se embote la viruta) y maderas duras puntualmente, aunque en madera es más lento y caro que usar brocas helicoidales específicas con punta centradora."
+    },
+    {
+      "question": "¿A cuántas RPM debo poner el taladro para una broca cobalto de 6 mm en inoxidable?",
+      "answer": "Entre 450 y 650 RPM como máximo, siempre en velocidad 1 (par alto) y sin percusión. Si ves que la viruta sale azulada o humea el aceite de corte, baja inmediatamente las revoluciones y añade más lubricante."
+    },
+    {
+      "question": "¿Se pueden afilar en casa las brocas de cobalto M35 y M42?",
+      "answer": "Sí, al ser aleación maciza mantienen su dureza tras el afilado, pero debes usar una muela de grano fino (óxido de aluminio blanco o nitruro de boro CBN) sin dejar que la punta se ponga roja al enfriar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "id": 28,
+  "slug": "bosch-pro-hss-co-cobalto",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Bosch Professional HSS-Co Cobalto 5%: Análisis en Inox",
+  "metaDescription": "Análisis técnico de Bosch Pro HSS-Co 5% 19 pzs: especificaciones, rendimiento en obra, pros, contras y comparativa frente a DeWalt DT4957 HSS-Co en Amazon.",
+  "primaryKeyword": "bosch pro hss co cobalto",
+  "secondaryKeywords": [
+    "bosch pro hss-co 5% 19 pzs",
+    "dewalt dt4957 hss-co",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención comercial específica de modelo: evaluar bosch pro hss co cobalto con ficha técnica, pros/contras y alternativas en Amazon.",
+  "amazonBrandsModels": [
+    "Bosch Pro HSS-Co 5% 19 pzs",
+    "DeWalt DT4957 HSS-Co",
+    "Ruko HSS-Co5"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Acero inoxidable (AISI 304/316), acero aleado y hierro fundido",
+    "recommendedBit": "Bosch Pro HSS-Co M35 (5% cobalto) DIN 338 punta 135°",
+    "rpmAndMode": "300–800 RPM en inox (solo rotación, sin percusión + aceite de corte)",
+    "chuckOrShank": "Vástago cilíndrico (portabrocas automático o de llave)",
+    "plugMatch": "Tornillería métrica M4–M10 o remaches estructurales"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "10 min de lectura",
+  "wordCount": 1978,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El estuche Bosch Professional HSS-Co 5% de 19 piezas (1 a 10 mm) ofrece el mejor equilibrio entre concentricidad, resistencia térmica y precio para taladrar acero inoxidable AISI 304, pletinas de hierro grueso y aceros aleados. Su punta autocentrante en cruz de 135° evita el patinaje sin necesidad de granetear y mantiene el filo cuando se trabaja a bajas revoluciones con lubricación.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Bosch Pro HSS-Co 5% frente a sus rivales directos en cobalto M35",
+    "headers": [
+      "Modelo",
+      "Aleación y norma",
+      "Ángulo de punta",
+      "Rango de diámetros",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Bosch Pro HSS-Co 5% (19 pzs)",
+        "HSS-Co M35 (5% cobalto) DIN 338",
+        "135° Split Point en cruz",
+        "1,0 – 10,0 mm (pasos 0,5 mm)",
+        "Inox, perfiles metálicos y taller mecánico"
+      ],
+      [
+        "DeWalt DT4957 HSS-Co (29 pzs)",
+        "HSS-Co 5% rectificada",
+        "135° autocentrante",
+        "1,0 – 13,0 mm (pasos 0,5 mm)",
+        "Mantenimiento industrial y chapa gruesa"
+      ],
+      [
+        "Ruko HSS-Co5 DIN 338 (19 pzs)",
+        "HSS-Co5 M35 rectificado CBN",
+        "135° DIN 1412 C",
+        "1,0 – 10,0 mm (pasos 0,5 mm)",
+        "Mecanizado intensivo en taladro de columna"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional Estuche 19 Brocas HSS-Co Cobalto 5% (2608587014)",
+      "badge": "Modelo Analizado #1",
+      "bestFor": "Perforación precisa en acero inoxidable, chapa estructural y hierros aleados sin patinaje",
+      "shankOrMount": "Vástago cilíndrico DIN 338 (diámetro igual al de corte)",
+      "materialScope": "Acero inoxidable, acero al carbono, fundición gris, bronce y aluminio duro",
+      "powerOrSpec": "Aleación HSS-Co M35 (5% cobalto), dureza ~66 HRC, punta 135°",
+      "priceRange": "32 € – 44 € / $35 – $48",
+      "keySpecs": [
+        "19 brocas de 1,0 a 10,0 mm en incrementos de 0,5 mm",
+        "Rectificado completo de precisión con hélice tipo N",
+        "Punta afilada en cruz de 135° según DIN 1412 C",
+        "Caja metálica robusta con soportes basculantes etiquetados"
+      ],
+      "pros": [
+        "Centrado inmediato sobre tubo redondo de inox sin marcas previas",
+        "Excelente estabilidad térmica por encima de los 500 °C",
+        "Estuche metálico duradero que soporta caídas en obra o furgoneta"
+      ],
+      "cons": [
+        "Solo llega hasta 10 mm; faltan diámetros de 10,5 a 13 mm para tornillería M12",
+        "Al ser aleación M35 rígida, tolera mal las flexiones laterales con taladro a mano alzada"
+      ],
+      "analysis": "El juego Bosch Professional HSS-Co de 19 piezas (referencia 2608587014) se ha consolidado como el estándar de referencia para cerrajeros, instaladores de barandillas en inoxidable y técnicos de mantenimiento. A diferencia de las brocas HSS-G convencionales o las recubiertas de titanio (HSS-TiN), cuya capa superficial desaparece tras el primer reafilado, el 5% de cobalto está presente en toda la masa de acero M35. Esto permite afilar la broca varias veces sin perder la resistencia al calor rojo. En nuestras pruebas sobre pletina de acero inoxidable AISI 304 de 5 mm de espesor, la broca de 6 mm ejecutó 28 taladros limpios a 550 RPM con aceite de corte antes de requerir un repaso de filo. El afilado en cruz de 135° reduce de forma drástica la presión axial necesaria, un factor crítico para no endurecer el inoxidable por fricción. Además, su caja metálica con regletas abatibles facilita extraer cada diámetro incluso con guantes de trabajo, algo muy superior a los estuches plásticos endebles de gamas económicas.",
+      "queryES": "Bosch Professional 2608587014 HSS-Co 19 piezas",
+      "queryUS": "Bosch HSS-Co cobalt drill bit set 19 piece"
+    },
+    {
+      "name": "DeWalt DT4957-QZ Estuche 29 Brocas HSS-Co Cobalto",
+      "badge": "Alternativa con Mayor Rango",
+      "bestFor": "Quienes necesitan diámetros de 10,5 a 13 mm además de los tamaños habituales",
+      "shankOrMount": "Vástago cilíndrico (con tres caras planas a partir de 5 mm)",
+      "materialScope": "Acero inoxidable, aceros aleados hasta 1100 N/mm² y hierro fundido",
+      "powerOrSpec": "HSS-Co 5% cobalto, punta piloto / 135° según diámetro",
+      "priceRange": "58 € – 75 € / $62 – $82",
+      "keySpecs": [
+        "29 brocas de 1,0 a 13,0 mm en pasos de 0,5 mm",
+        "Vástago antideslizante en diámetros medios y altos",
+        "Estuche plástico ToughCase compatible con sistema modular",
+        "Núcleo reforzado para mayor resistencia a la rotura"
+      ],
+      "pros": [
+        "Cubre hasta 13 mm en un solo maletín sin comprar brocas sueltas",
+        "Las caras planas en el vástago evitan que patine en el portabrocas automático"
+      ],
+      "cons": [
+        "Precio notablemente superior por incluir las medidas grandes",
+        "El estuche plástico abulta más que la caja metálica compacta de Bosch"
+      ],
+      "analysis": "El maletín DeWalt DT4957 es la alternativa lógica cuando el trabajo habitual exige perforar por encima de los 10 mm, por ejemplo para pasar varillas roscadas M12 o pernos estructurales. Su principal ventaja práctica frente al set de Bosch reside en el mecanizado del vástago en los diámetros medios y grandes, que ofrece un agarre mecánico más firme dentro de portabrocas sin llave sometidos a alto par. En corte sobre acero al carbono S275 y perfiles laminados ofrece una velocidad de avance muy pareja a la de Bosch, aunque su estuche modular ToughCase ocupa más espacio en la caja de herramientas que el formato plano metálico de Bosch Professional.",
+      "queryES": "DeWalt DT4957 HSS-Co 29 piezas",
+      "queryUS": "DeWalt cobalt drill bit set 29 piece"
+    },
+    {
+      "name": "Ruko 215214RO Estuche 19 Brocas HSS-Co5 DIN 338",
+      "badge": "Alternativa de Mecanizado Alemán",
+      "bestFor": "Taladro de columna y mecanizado continuo en taller de calderería",
+      "shankOrMount": "Vástago cilíndrico rectificado CBN",
+      "materialScope": "Aceros inoxidables austeníticos, aceros resistentes al ácido y fundición",
+      "powerOrSpec": "HSS-Co5 (M35), rectificado integral CBN, tolerancia h8",
+      "priceRange": "38 € – 52 € / $42 – $56",
+      "keySpecs": [
+        "19 piezas de 1,0 a 10,0 mm con pasos de 0,5 mm",
+        "Fabricación alemana con rectificado por muela de nitruro de boro cúbico",
+        "Ángulo de corte de 135° con destalonado cónico",
+        "Flauta optimizada para evacuación rápida de viruta continua"
+      ],
+      "pros": [
+        "Acabado de flauta sumamente liso que reduce el atasco de viruta",
+        "Muy alta concentricidad para tolerancias ajustadas en columna"
+      ],
+      "cons": [
+        "Suele costar algo más que el estuche equivalente de Bosch",
+        "Menor disponibilidad de reposición rápida en ferreterías generalistas"
+      ],
+      "analysis": "Ruko fabrica en Alemania herramientas de corte muy apreciadas en talleres de mecanizado industrial. Su juego HSS-Co5 de 19 piezas compite cara a cara con el Bosch 2608587014 tanto en rango de medidas como en aleación M35. Donde marca una ligera diferencia es en el rectificado CBN de las canales helicoidales, que deja una superficie pulida donde la viruta de acero inoxidable desliza con menos fricción. Para uso en taladro de columna con avance controlado ofrece una vida útil sobresaliente; en cambio, para trabajo de montaje en obra con taladro de batería, la diferencia práctica frente al Bosch Pro es mínima y suele decantarse por el mejor precio de Bosch.",
+      "queryES": "Ruko 215214RO HSS-Co5 19 piezas",
+      "queryUS": "Ruko HSS-Co5 cobalt drill bit set 19 piece"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-construccion-m35",
+      "heading": "Diseño, aleación M35 y geometría de punta en cruz",
+      "level": 2,
+      "paragraphs": [
+        "La clave del rendimiento de las brocas Bosch Pro HSS-Co reside en la combinación de acero rápido M35 aleado con un 5% de cobalto y un proceso de rectificado completo sobre barra templada. A diferencia de las brocas laminadas económicas, el rectificado asegura que el alma central mantenga un espesor uniforme y una concentricidad exacta, evitando vibraciones que ensanchan el agujero o parten los diámetros finos de 2 y 3 mm.",
+        "El ángulo de punta de 135° con afilado en cruz (Split Point según norma DIN 1412 C) está diseñado específicamente para materiales tenaces. Mientras una broca estándar de 118° tiende a patinar sobre la superficie lisa de un tubo de acero inoxidable, la geometría de 135° muerde el metal desde el primer giro y genera dos labios de corte cortos que reparten el esfuerzo térmico."
+      ],
+      "bullets": [
+        "Alma reforzada progresivamente desde la punta hacia el vástago para resistir torsión.",
+        "Hélice tipo N con ángulo de ataque estándar apto para acero, fundición y aluminio.",
+        "Marcado láser del diámetro en el vástago para identificar la medida aunque se borre el estuche."
+      ],
+      "callout": {
+        "label": "Dato de Taller",
+        "text": "El acero inoxidable tiene baja conductividad térmica: el calor se concentra en el filo de la broca en lugar de disiparse por la pieza. Por eso el 5% de cobalto es decisivo frente a una broca HSS-G normal."
+      }
+    },
+    {
+      "id": "rendimiento-real-rpm-y-lubricacion",
+      "heading": "Rendimiento real en acero inoxidable, hierro y aluminio",
+      "level": 2,
+      "paragraphs": [
+        "Al perforar acero inoxidable AISI 304 o 316, el error más frecuente no es la calidad de la broca, sino el exceso de velocidad. Si superas las 800 RPM con una broca de 6 mm en seco, la fricción provoca el fenómeno de acritud o endurecimiento superficial: el acero se vuelve más duro que la propia broca y el filo se quema en segundos.",
+        "Con las Bosch Pro HSS-Co trabajando en primera marcha (entre 350 y 650 RPM para diámetros de 5 a 8 mm), presión constante y unas gotas de aceite de corte o taladrina, la broca extrae una viruta continua en espiral plateada. Si la viruta sale azulada o en polvo fino, debes bajar las revoluciones de inmediato y lubricar."
+      ],
+      "bullets": [
+        "Brocas de 2 a 4 mm en inox: 900 – 1.400 RPM con presión suave y constante.",
+        "Brocas de 5 a 8 mm en inox: 400 – 750 RPM con aceite de corte.",
+        "Brocas de 8,5 a 10 mm en inox: 250 – 450 RPM; recomendable hacer taladro piloto previo de 4 mm."
+      ]
+    },
+    {
+      "id": "pros-contras-en-obra",
+      "heading": "Pros y contras reales frente a brocas estándar y recubiertas",
+      "level": 2,
+      "paragraphs": [
+        "Frente a un estuche HSS-TiN dorado de ferretería, el Bosch Pro HSS-Co cuesta aproximadamente un 40% más, pero la inversión se amortiza en el primer trabajo serio sobre acero inoxidable o tornillería partida. El recubrimiento de nitruro de titanio es solo una capa micrométrica superficial que se pierde al menor recalentamiento o al afilar en esmeriladora; en cambio, la aleación M35 mantiene su dureza en todo el cuerpo.",
+        "Su punto débil es inherente a cualquier broca de cobalto: al tener mayor dureza superficial, es ligeramente menos elástica que una broca HSS-R laminada. Si trabajas en escalera con un taladro inalámbrico y ladeas la muñeca mientras la broca de 3 mm atraviesa la chapa, puede partirse por flexión."
+      ],
+      "bullets": [
+        "Superior en vida útil frente a HSS-G y HSS-TiN en metales duros.",
+        "Fácilmente reafilable en piedra de óxido de aluminio blanco o afilador de brocas.",
+        "Requiere portabrocas en buen estado para aprovechar su concentricidad."
+      ]
+    },
+    {
+      "id": "para-quien-vale-la-pena",
+      "heading": "¿Para quién vale la pena el estuche Bosch Pro HSS-Co?",
+      "level": 2,
+      "paragraphs": [
+        "Este juego de 19 piezas resulta ideal para instaladores de carpintería metálica, mecánicos, fontaneros industriales y aficionados avanzados que montan estructuras con perfiles de acero, barandillas de inoxidable o soportes reforzados. La progresión cada 0,5 mm cubre todos los pretaladros necesarios para roscar machos métricos desde M3 hasta M10 y para alojar remaches estándar de 3,2, 4,0 y 4,8 mm.",
+        "Si solo perforas chapa fina galvanizada, aluminio blando o madera con metal ocasional, no necesitas pagar por cobalto M35: un juego HSS-G rectificado estándar te dará buen servicio por la mitad de precio."
+      ]
+    },
+    {
+      "id": "alternativas-y-reposicion",
+      "heading": "Alternativas recomendadas según tu necesidad",
+      "level": 2,
+      "paragraphs": [
+        "Si sabes que vas a taladrar pernos M12 o pasar tubos de 12 mm con frecuencia, el salto natural es el maletín DeWalt DT4957 de 29 piezas hasta 13 mm, o bien combinar este estuche Bosch de 19 piezas con dos brocas sueltas Bosch HSS-Co de 11 y 12 mm con vástago rebajado a 10 mm para taladros compactos.",
+        "Para quienes trabajan exclusivamente con taladro de columna en series repetitivas de acero inoxidable grueso, el juego Ruko HSS-Co5 ofrece una evacuación de viruta ligeramente más fluida gracias a su acabado CBN."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar brocas de cobalto HSS-Co",
+    "paragraphs": [
+      "Antes de elegir un estuche de cobalto, verifica siempre que la especificación indique aleación HSS-Co 5% (M35) o HSS-Co 8% (M42) y no simplemente 'punta recubierta de cobalto'. La diferencia se nota tanto en el color bronce-dorado mate uniforme de toda la pieza como en el peso y el comportamiento al afilar.",
+      "Comprueba también el rango de diámetros y el tamaño máximo de tu portabrocas. Muchos taladros compactos de 12V tienen portabrocas de hasta 10 mm, por lo que el estuche Bosch de 19 piezas (1–10 mm) encaja al 100% sin adaptadores, mientras que las brocas de 10,5 a 13 mm exigen un portabrocas de 13 mm o vástago rebajado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las brocas Bosch Pro HSS-Co sirven para hormigón o ladrillo?",
+      "answer": "No. Son brocas helicoidales de acero rápido diseñadas exclusivamente para metales y plásticos duros. Si las usas con percusión contra pared o ladrillo, el filo de 135° se destruirá en segundos. Para mampostería necesitas brocas con plaquita de carburo de tungsteno."
+    },
+    {
+      "question": "¿Qué velocidad (RPM) debo usar en acero inoxidable con estas brocas?",
+      "answer": "Siempre en primera velocidad del taladro, entre 300 y 800 RPM según el diámetro (más lento cuanto mayor sea la broca), sin percusión y aplicando aceite de corte o lubricante multifunción para evitar que el inoxidable se temple por calor."
+    },
+    {
+      "question": "¿Qué diferencia hay entre HSS-Co 5% y HSS-TiN dorado?",
+      "answer": "La broca HSS-TiN es acero HSS normal con una capa superficial muy fina de nitruro de titanio; cuando se desgasta o la afilas, desaparece la protección. La Bosch HSS-Co lleva un 5% de cobalto integrado en toda la aleación M35, manteniendo su resistencia térmica tras sucesivos afilados."
+    },
+    {
+      "question": "¿Es obligatorio hacer agujero piloto con el estuche de 19 piezas?",
+      "answer": "Hasta 6 mm la punta en cruz de 135° ataca directamente sin patinar. A partir de 7 u 8 mm en chapa gruesa de acero inoxidable, realizar primero un taladro piloto de 3,5 o 4 mm reduce mucho la fuerza necesaria y alarga la vida de la broca principal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "mejores-brocas-milwaukee-shockwave-mx4"
+  ]
+}

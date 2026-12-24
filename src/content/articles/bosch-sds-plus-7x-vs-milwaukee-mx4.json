@@ -1,0 +1,229 @@
+{
+  "id": 283,
+  "slug": "bosch-sds-plus-7x-vs-milwaukee-mx4",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "brocas-hormigon-pared",
+  "title": "Bosch Expert SDS-Plus-7X vs Milwaukee MX4: Hormigón Armado",
+  "metaDescription": "Comparativa Bosch Expert SDS-Plus-7X vs Milwaukee MX4 4-Cut en hormigón armado: cabeza de carburo, resistencia a la ferralla, velocidad de avance y veredicto.",
+  "primaryKeyword": "bosch sds plus 7x vs milwaukee mx4",
+  "secondaryKeywords": [
+    "bosch expert sds-plus-7x",
+    "milwaukee mx4 4-cut",
+    "broca concreto",
+    "taladrar pared"
+  ],
+  "searchIntentSummary": "Intención comercial de decisión cara a cara: elegir entre los dos modelos de bosch sds plus 7x vs milwaukee mx4.",
+  "amazonBrandsModels": [
+    "Bosch Expert SDS-Plus-7X",
+    "Milwaukee MX4 4-Cut"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón armado con ferralla, concreto estructural y piedra dura",
+    "recommendedBit": "Cabeza maciza de 4 aristas de carburo de tungsteno (6 a 20 mm)",
+    "rpmAndMode": "850–1,300 RPM | 4,000–5,000 IPM en rotomartillo SDS-Plus",
+    "chuckOrShank": "Vástago SDS-Plus universal (10 mm con 2 ranuras abiertas y 2 cerradas)",
+    "plugMatch": "Anclajes metálicos M8–M12, taco químico o tacos nylon 8x40 / 10x50 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1580,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto la Bosch Expert SDS-Plus-7X como la Milwaukee MX4 4-Cut resisten impactos contra varillas de acero gracias a su cabeza sólida de cuatro aristas de carburo. La Bosch 7X destaca ligeramente en durabilidad extrema sobre ferralla gruesa por su unión soldada por difusión IDS, mientras que la Milwaukee MX4 suele avanzar más rápido en hormigón limpio gracias a sus cuatro trituradores secundarios y ofrece mejor relación precio-set.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: Bosch Expert SDS-Plus-7X vs Milwaukee MX4 4-Cut",
+    "headers": [
+      "Parámetro Técnico",
+      "Bosch Expert SDS-Plus-7X",
+      "Milwaukee MX4 4-Cut",
+      "Ventaja Práctica"
+    ],
+    "rows": [
+      [
+        "Diseño de cabeza",
+        "4 aristas en bloque 100 % carburo (Bosch Carbide Tech)",
+        "4 aristas simétricas a 90° de carburo sólido",
+        "Empate en geometría antirrotura frente a varillas"
+      ],
+      [
+        "Unión cabeza-cuerpo",
+        "Soldadura por difusión IDS sin costura débil",
+        "Soldadura de alta resistencia en cabeza monobloque",
+        "Bosch 7X soporta mejor martillos de 3.0+ julios"
+      ],
+      [
+        "Espiral de evacuación",
+        "4 canales (4-flute) con núcleo reforzado",
+        "4 canales de volumen variable (espiral ancha)",
+        "Milwaukee evacua polvo con gran rapidez en taladros hondos"
+      ],
+      [
+        "Punta centradora",
+        "Punta activa con ángulo de 180° en corte",
+        "Punta centradora afilada para inicio sin desvío",
+        "Empate; ambas evitan patinar en concreto liso"
+      ],
+      [
+        "Indicador de desgaste",
+        "Marca lateral visible de tolerancia PGM",
+        "Marca de desgaste en el lateral de la cabeza",
+        "Empate; ambas garantizan diámetro apto para anclajes"
+      ],
+      [
+        "Precio típico (set 5–7 uds.)",
+        "28 € – 42 € / $32 – $48",
+        "22 € – 35 € / $25 – $40",
+        "Milwaukee MX4 suele encontrarse algo más económica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Expert SDS-Plus-7X",
+      "badge": "Máxima Resistencia en Ferralla",
+      "bestFor": "Obra civil, anclajes estructurales y perforaciones en pilares o vigas con alta densidad de acero",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Hormigón armado, hormigón vibrado, mampostería, granito y piedra natural",
+      "powerOrSpec": "Cabeza maciza 100 % carburo 4 aristas | Soldadura IDS",
+      "priceRange": "7 € – 15 € por unidad / 28 € – 42 € set de 5–7 uds. / $32 – $48",
+      "keySpecs": [
+        "Cabeza integral de carburo de 4 cortadores fabricada en una pieza",
+        "Tecnología de soldadura por difusión (IDS) sin material de aporte blando",
+        "Diseño de 4 espirales para reducir vibración y desgaste lateral",
+        "Certificación PGM para tolerancia exacta de anclajes"
+      ],
+      "pros": [
+        "Prácticamente inmune al desprendimiento de la pastilla al chocar con varillas",
+        "Aguanta rotomartillos potentes de 2.8 a 3.5 julios sin fatiga térmica",
+        "Orificios perfectamente cilíndricos para tacos químicos y pernos de expansión"
+      ],
+      "cons": [
+        "Precio ligeramente superior por unidad frente a la competencia",
+        "En hormigón blando o ladrillo, su avance es similar al de brocas de 2 aristas más baratas"
+      ],
+      "analysis": "La Bosch Expert SDS-Plus-7X es el estándar de referencia cuando el hormigón armado se convierte en un campo minado de ferralla. A diferencia de las brocas económicas de dos labios —cuya placa de carburo insertada en una ranura suele partirse en seco al morder una varilla de acero corrugado—, la 7X emplea una cabeza completa de carburo de tungsteno unida al cuerpo de acero mediante soldadura por difusión IDS. Esta unión molecular elimina el punto débil clásico de la soldadura con latón o cobre cuando la punta alcanza altas temperaturas. En diámetros de 8, 10 y 12 mm con martillos de hasta 3.2 julios, mantiene el diámetro nominal tras decenas de metros perforados, algo vital para que los tacos de expansión trabajen con la fricción certificada.",
+      "queryES": "Bosch Expert SDS-Plus-7X broca hormigon",
+      "queryUS": "Bosch Expert SDS-Plus-7X drill bit"
+    },
+    {
+      "name": "Milwaukee MX4 4-Cut",
+      "badge": "Mejor Velocidad y Calidad-Precio",
+      "bestFor": "Instaladores diarios que buscan rapidez de avance en hormigón y sets completos a buen precio",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Hormigón armado, concreto prefabricado, bloque y ladrillo macizo",
+      "powerOrSpec": "Cabeza sólida de carburo 4x90° | Puntos trituradores secundarios",
+      "priceRange": "6 € – 13 € por unidad / 22 € – 35 € set de 5–7 uds. / $25 – $40",
+      "keySpecs": [
+        "Geometría simétrica de 4 filos a 90 grados (4-Cut)",
+        "4 puntos trituradores adicionales que rompen el árido más rápido",
+        "Espiral de 4 canales con ancho variable para máxima evacuación de polvo",
+        "Certificación PGM e indicador de desgaste visible"
+      ],
+      "pros": [
+        "Velocidad de penetración sobresaliente en hormigón curado de alta dureza",
+        "La espiral variable reduce notablemente la fricción y el calentamiento",
+        "Muy competitiva en estuches de 5, 7 y 10 piezas"
+      ],
+      "cons": [
+        "En diámetros finos (5 mm) el cuerpo puede flexar si se fuerza en ángulo",
+        "Ligeramente más susceptible al desgaste de las aristas secundarias en uso extremo continuo"
+      ],
+      "analysis": "La Milwaukee MX4 4-Cut ataca directamente el terreno de la Bosch 7X con una propuesta muy agresiva en velocidad de corte y coste por juego. Su cabeza monobloque de carburo dispone los cuatro filos principales a 90 grados exactos, acompañados de pequeños escalones trituradores que pulverizan el cemento alrededor de la punta antes de que el cuerpo de la broca entre en contacto. Esto se traduce en menos vibración transmitida al rotomartillo y un avance muy ágil en hormigones con árido de cuarzo o granito. Además, su espiral de cuatro hélices con volumen variable —más estrecha en la entrada y más ancha hacia el vástago— expulsa el polvo con eficacia incluso en perforaciones profundas de 150 a 200 mm.",
+      "queryES": "Milwaukee MX4 broca SDS Plus 4 cortes",
+      "queryUS": "Milwaukee MX4 4-Cutter SDS Plus drill bit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-4-aristas-hormigon-armado",
+      "heading": "Por qué necesitas 4 aristas al perforar hormigón armado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una broca convencional de 2 aristas encuentra una varilla de acero dentro de una viga, uno de sus dos filos queda enganchado en el metal mientras el otro sigue girando en el vacío. Ese desequilibrio provoca un bloqueo violento, dobla el vástago o arranca de cuajo la pastilla de carburo.",
+        "Tanto la Bosch Expert SDS-Plus-7X como la Milwaukee MX4 reparten la carga en cuatro puntos de contacto separados 90 grados. Al tocar la ferralla, la cabeza centrada evita que la punta se desvíe hacia el hueco blando, permitiendo o bien rebotar de forma controlada o ir desgastando el borde de la varilla sin atascar el rotomartillo."
+      ],
+      "bullets": [
+        "Menor riesgo de bloqueo brusco y rotura de muñeca.",
+        "Agujeros mucho más redondos, sin forma triangular ni holgura para el taco."
+      ]
+    },
+    {
+      "id": "velocidad-de-avance-y-evacuacion",
+      "heading": "Velocidad de avance y evacuación de polvo en perforaciones profundas",
+      "level": 2,
+      "paragraphs": [
+        "En hormigón limpio sin hierro, la Milwaukee MX4 suele ganar unos segundos por agujero gracias a sus canales de evacuación de geometría variable. Sacar el polvo rápidamente es crucial: si la harina de cemento se acumula en el fondo, actúa como un colchón que amortigua los julios del martillo y recalienta la cabeza.",
+        "La Bosch 7X mantiene un ritmo muy constante y estable incluso cuando atraviesas capas irregulares de mortero y piedra dura. En diámetros de 6 a 10 mm con rotomartillos a batería de 2.0–2.4 julios, la diferencia de tiempo entre ambas es mínima en obra real."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Cada 40–50 mm de profundidad, retira ligeramente la broca sin soltar el gatillo para que la espiral limpie el orificio. Alargarás la vida de cualquiera de las dos brocas hasta un 40 %."
+      }
+    },
+    {
+      "id": "resistencia-al-impacto-y-soldadura",
+      "heading": "Resistencia al calor y unión cabeza-cuerpo bajo martillos potentes",
+      "level": 2,
+      "paragraphs": [
+        "Donde la Bosch Expert SDS-Plus-7X saca una ligera ventaja técnica es en trabajos intensivos con martillos electroneumáticos pesados de entre 2.8 y 3.5 julios (como un GBH 2-28 o equivalentes). Su soldadura por difusión IDS fusiona el carburo con el acero base sin depender de soldadura blanda intermedia.",
+        "La Milwaukee MX4 soporta sin problemas martillos de 2 a 3 julios en jornada completa, pero conviene respetar pausas breves si notas que la punta alcanza temperaturas muy altas tras atravesar varios pilares seguidos."
+      ]
+    },
+    {
+      "id": "certificacion-pgm-y-tacos",
+      "heading": "Certificación PGM: por qué importa para tus tacos y anclajes",
+      "level": 2,
+      "paragraphs": [
+        "Ambas gamas cuentan con el sello oficial PGM (Prüfgemeinschaft Mauerbohrer), un certificado alemán que garantiza que el diámetro real de perforación se mantiene dentro de tolerancias estrictas aunque la broca tenga decenas de agujeros encima.",
+        "Esto resulta determinante si instalas anclajes metálicos de expansión M8–M12 o tacos de nylon de alta carga (8x40 mm, 10x50 mm): un agujero ovalado o sobredimensionado por una broca barata hace que el taco gire loco al apretar el tornillo o pierda capacidad de tracción."
+      ]
+    },
+    {
+      "id": "veredicto-bosch-7x-vs-milwaukee-mx4",
+      "heading": "Veredicto final: Bosch SDS-Plus-7X o Milwaukee MX4",
+      "level": 2,
+      "paragraphs": [
+        "Elige la Bosch Expert SDS-Plus-7X si trabajas habitualmente en hormigón estructural muy armado, utilizas rotomartillos de más de 2.8 julios o buscas la máxima vida útil posible por cada broca individual en diámetros críticos (8, 10 y 12 mm).",
+        "Elige la Milwaukee MX4 4-Cut si buscas un set completo de 5 a 10 medidas al mejor precio por unidad, valoras una velocidad de perforación muy viva en hormigón limpio y usas rotomartillos compactos de 18V entre 1.8 y 2.6 julios."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el diámetro y longitud adecuados antes de comprar",
+    "paragraphs": [
+      "Para el 90 % de instalaciones domésticas y profesionales (guías, soportes de TV, rieles, barandillas y cuadros eléctricos), un estuche con diámetros de 5, 6, 8, 10 y 12 mm en longitud de trabajo de 100/160 mm cubre prácticamente todas las necesidades.",
+      "Evita comprar brocas de 260 mm o más si solo necesitas perforar 50 mm para un taco estándar: cuanto más corta es la broca, menor es la flexión lateral, más rápido transmite los julios de impacto y menos vibra el rotomartillo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Pueden cortar una varilla de ferralla por completo estas brocas?",
+      "answer": "No están diseñadas para taladrar acero macizo como una broca HSS. Si topas de lleno con una varilla gruesa en hormigón armado, las 4 aristas resisten el golpe sin romperse y pueden desgastar un roce lateral, pero lo más seguro es detenerse y desplazar el agujero 2 cm."
+    },
+    {
+      "question": "¿Sirven la Bosch 7X o la Milwaukee MX4 para un taladro percutor normal sin SDS?",
+      "answer": "No. Ambas tienen vástago SDS-Plus con ranuras de encastre rápido. Para un taladro percutor convencional con portabrocas de mordazas de 13 mm necesitas brocas de vástago cilíndrico o hexagonal, como la gama Bosch CYL-9 MultiConstruction o CYL-5."
+    },
+    {
+      "question": "¿Qué diámetro de broca necesito para un taco de 8 mm?",
+      "answer": "Para un taco de nylon estándar de 8x40 mm o 8x50 mm debes usar exactamente una broca SDS-Plus de 8 mm y perforar unos 10 mm más profundo que el largo del taco para que el polvo residual no impida su entrada."
+    },
+    {
+      "question": "¿Se pueden afilar las brocas de 4 aristas cuando pierden el filo?",
+      "answer": "En la práctica no compensa ni es recomendable. Afilar a mano una cabeza compleja de cuatro aristas con muela de carburo de silicio o diamante altera la geometría simétrica y hace perder la tolerancia PGM para anclajes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-hormigon-armado-sds-plus",
+    "bosch-expert-cyl-9-multiconstruction",
+    "mejores-brocas-multimaterial-pared-madera-metal",
+    "bosch-expert-sds-plus-7x"
+  ]
+}

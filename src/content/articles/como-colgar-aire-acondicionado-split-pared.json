@@ -1,0 +1,209 @@
+{
+  "id": 132,
+  "slug": "como-colgar-aire-acondicionado-split-pared",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tacos-fijaciones-pared",
+  "title": "Qué Broca y Anclajes Usar para Unidad Interior y Exterior de Split",
+  "metaDescription": "Guía paso a paso: qué broca y anclajes usar para colgar unidad interior y exterior de split. Diámetro exacto, RPM, percusión, tacos Fischer y errores a evitar.",
+  "primaryKeyword": "tacos para colgar aire acondicionado split",
+  "secondaryKeywords": [
+    "fischer duopower 8x40",
+    "fischer faz ii",
+    "tacos taquetes tarugos",
+    "tabla broca taco"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso tacos para colgar aire acondicionado split con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Fischer DuoPower 8x40",
+    "Fischer FAZ II"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Ladrillo hueco, bloque de hormigón, hormigón armado y pladur",
+    "recommendedBit": "Broca SDS-Plus o carburo mampostería 8 mm (interior) / 10–12 mm (exterior)",
+    "rpmAndMode": "Interior ladrillo hueco: SIN percusión | Hormigón: CON percusión 700–1,000 RPM",
+    "chuckOrShank": "SDS-Plus en rotomartillo o cilíndrico en taladro percutor",
+    "plugMatch": "Fischer DuoPower 8x40 (split interior) / Fischer FAZ II M10 (compresor exterior)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1573,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colgar la unidad interior de un aire acondicionado split (10–15 kg) usa tacos bimaterial Fischer DuoPower 8x40 con broca de 8 mm y tornillos de 5x50 mm (6 puntos de anclaje). Para las escuadras de la unidad exterior (30–55 kg en voladizo) emplea anclajes metálicos de expansión Fischer FAZ II 10/10 en hormigón macizo o taco químico en ladrillo hueco.",
+  "comparisonTable": {
+    "caption": "Tabla de brocas y anclajes recomendados para unidad interior y exterior de aire acondicionado",
+    "headers": [
+      "Unidad y soporte",
+      "Carga aproximada",
+      "Broca exacta",
+      "Anclaje / Taco recomendado",
+      "Modo de taladro"
+    ],
+    "rows": [
+      [
+        "Split interior en ladrillo hueco",
+        "10 – 15 kg (rasante)",
+        "8 mm carburo mampostería",
+        "Fischer DuoPower 8x40 (mín. 6 uds.)",
+        "Rotación pura SIN percusión"
+      ],
+      [
+        "Split interior en hormigón / ladrillo macizo",
+        "10 – 15 kg (rasante)",
+        "8 mm SDS-Plus",
+        "Fischer DuoPower 8x40 (mín. 6 uds.)",
+        "CON percusión (800 RPM)"
+      ],
+      [
+        "Split interior en pladur / tablaroca",
+        "10 – 15 kg (rasante)",
+        "10 mm madera o metal",
+        "Taco basculante / paraguas metálico M5",
+        "SIN percusión (baja RPM)"
+      ],
+      [
+        "Compresor exterior en hormigón armado",
+        "30 – 55 kg (en voladizo + vibración)",
+        "10 o 12 mm SDS-Plus",
+        "Perno expansión Fischer FAZ II 10/10 o 12/10",
+        "CON percusión (rotomartillo)"
+      ],
+      [
+        "Compresor exterior en ladrillo hueco",
+        "30 – 55 kg (en voladizo + vibración)",
+        "12 mm carburo + tamiz 12x80",
+        "Taco químico resina poliéster + varilla M8",
+        "SIN percusión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fischer DuoPower 8x40 con Tornillos (Caja 50 uds.)",
+      "badge": "Estándar Unidad Interior",
+      "bestFor": "Fijar la chapa soporte del split interior en ladrillo hueco, hormigón o bloque",
+      "shankOrMount": "Broca 8 mm / Tornillo diámetro 4.5 a 6.0 mm (mínimo 50 mm largo)",
+      "materialScope": "Hormigón, ladrillo macizo, ladrillo hueco, piedra y placa de yeso",
+      "powerOrSpec": "Nylon bimaterial: expande en macizo, pliega o anuda en hueco",
+      "priceRange": "11 € – 16 € / $13 – $18",
+      "keySpecs": [
+        "Activación inteligente en 3 principios: expansión, plegado y anudado",
+        "Borde estrecho que evita que el taco se cuele dentro de tabiques huecos",
+        "Aletas antirrotación para que no gire al apretar el tirafondo",
+        "Carga recomendada de ~20 a 45 kg por punto según el soporte"
+      ],
+      "pros": [
+        "Funciona con total fiabilidad tanto si topas con cemento como con cámara de aire",
+        "Muerde con firmeza sin necesidad de apretar hasta reventar el yeso",
+        "La versión con tornillos evita errores al elegir el largo del tirafondo"
+      ],
+      "cons": [
+        "No es un anclaje homologado para cargas estructurales en voladizo exterior",
+        "En ladrillo hueco muy viejo debes taladrar sin percusión para no agrandar el hueco"
+      ],
+      "analysis": "El Fischer DuoPower 8x40 es el taco más seguro y versátil para fijar la pletina metálica de la unidad interior de un split doméstico. Al taladrar un tabique interior nunca sabes con certeza si la broca va a entrar en el tabiquillo del ladrillo hueco, en la junta de mortero o en una cámara vacía. Los tacos de plástico baratos de dos aletas giran en vacío en cuanto encuentran un hueco, pero el DuoPower se anuda detrás de la primera pared del ladrillo y reparte la tracción. Colocando entre 6 y 8 unidades repartidas en los puntos superiores e inferiores de la chapa soportará sin pestañear los 12 kg del evaporador.",
+      "queryES": "fischer duopower 8x40 con tornillos",
+      "queryUS": "fischer duopower 8x40 wall plugs"
+    },
+    {
+      "name": "Fischer FAZ II 10/10 Anclaje de Perno Metálico (Caja 20 uds.)",
+      "badge": "Seguridad Exterior Hormigón",
+      "bestFor": "Anclar las escuadras de la unidad exterior (condensadora) sobre fachada de hormigón",
+      "shankOrMount": "Broca 10 mm SDS-Plus / Llave fija 17 mm",
+      "materialScope": "Hormigón fisurado y no fisurado (C20/25 a C50/60) y piedra natural densa",
+      "powerOrSpec": "Acero cincado M10x95 mm, certificación ETA Opción 1",
+      "priceRange": "24 € – 32 € / $26 – $35",
+      "keySpecs": [
+        "Clip de expansión probado para cargas elevadas y vibraciones",
+        "Homologación ETA Opción 1 para hormigón fisurado",
+        "Instalación pasante directa a través de la escuadra metálica",
+        "Tuerca hexagonal con arandela ancha integrada"
+      ],
+      "pros": [
+        "Resiste perfectamente las vibraciones continuas del compresor exterior",
+        "Fijación metálica incombustible que no envejece bajo el sol ni la lluvia",
+        "Apriete controlado por par que garantiza el anclaje mecánico real"
+      ],
+      "cons": [
+        "Prohibido usarlo en ladrillo hueco o bloques débiles: los revienta al expandir",
+        "Exige limpiar bien el polvo del taladro antes de golpear el perno"
+      ],
+      "analysis": "Cuando cuelgas una unidad exterior de aire acondicionado en fachada a varios metros de altura, el peso estático de 35 a 50 kg se multiplica por el brazo de palanca de las escuadras y las vibraciones del compresor al arrancar. El Fischer FAZ II 10/10 es un perno metálico de expansión con homologación europea para hormigón fisurado que no cede ni se afloja con los ciclos térmicos del exterior. Se introduce directamente a través de los agujeros de las escuadras tras taladrar con broca de 10 mm y soplar el polvo, ofreciendo un margen de seguridad muy superior a cualquier taco de nylon.",
+      "queryES": "fischer faz ii 10/10 perno anclaje",
+      "queryUS": "fischer faz ii 10/10 anchor bolt"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-critica-entre-unidad-interior-y-exterior",
+      "heading": "Por qué la unidad interior y la exterior exigen anclajes distintos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos equipos forman parte del mismo sistema de climatización, el esfuerzo mecánico que soportan los tacos en la pared es completamente diferente. La unidad interior (evaporador) pesa entre 9 y 15 kg y cuelga pegada a la pared, trabajando casi por completo a esfuerzo cortante vertical. La chapa trasera reparte la carga en múltiples agujeros, por lo que unos buenos tacos de nylon bimaterial de 8 mm cumplen con amplio margen.",
+        "La unidad exterior (condensadora), en cambio, pesa entre 30 y 55 kg y va apoyada sobre dos escuadras en L de unos 45–55 cm de fondo. Eso genera un momento de vuelco constante que intenta arrancar los tornillos superiores hacia fuera, sumado a la vibración mecánica del compresor y el viento. Aquí los tacos plásticos de ferretería quedan descartados en fachada: necesitas anclajes metálicos pesados en hormigón o taco químico con tamiz en ladrillo hueco."
+      ]
+    },
+    {
+      "id": "como-fijar-la-pletina-de-la-unidad-interior",
+      "heading": "Cómo taladrar y fijar la unidad interior paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "1. Comprueba nivel y paso de tuberías. Presenta la chapa metálica en la pared con un nivel de burbuja dejando al menos 10–15 cm libres hasta el techo para la toma de aire superior. Antes de marcar, pasa un detector de cables y tuberías por toda la zona.",
+        "2. Ajusta el modo de percusión según el muro. Si la pared es de ladrillo hueco (el caso más común en viviendas), desactiva la percusión del taladro y perfora con broca de carburo de 8 mm a 800–1,000 RPM. Si activas el percutor en tabique hueco, romperás la cara interna del ladrillo creando un cráter donde ningún taco agarrará. Solo activa la percusión si encuentras hormigón armado o ladrillo macizo.",
+        "3. Inserta los Fischer DuoPower 8x40 y atornilla. Coloca al menos 4 tacos en la fila superior (es la que soporta el tirón principal) y 2 o 3 en la inferior. Usa tornillos de 5x50 mm para que la punta sobresalga por detrás del taco y active el plegado completo."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si instalas el split interior sobre pladur (tablaroca), busca los montantes metálicos o de madera tras la placa para atornillar ahí. En los puntos donde solo haya placa de yeso simple, sustituye el taco estándar por un taco metálico tipo paraguas (Molly M5) o basculante."
+      }
+    },
+    {
+      "id": "como-anclar-las-escuadras-de-la-unidad-exterior",
+      "heading": "Anclaje de la unidad exterior en hormigón y ladrillo hueco",
+      "level": 2,
+      "paragraphs": [
+        "En frentes de forjado de hormigón armado, la solución más rápida y segura es taladrar con broca SDS-Plus de 10 mm a una profundidad de 75–80 mm, limpiar el polvo con un soplador de pera y colocar dos pernos Fischer FAZ II 10/10 en cada escuadra (cuatro en total, preferiblemente de 12 mm si la máquina supera los 45 kg).",
+        "Si la fachada es de ladrillo hueco o termoarcilla, nunca uses pernos metálicos de expansión porque la cuña destrozará las celdas del ladrillo. En ese soporte debes perforar sin percusión con broca de 12 mm, introducir un tamiz perforado de 12x80 mm, rellenar con resina química de poliéster o viniléster desde el fondo hacia fuera e insertar varilla roscada M8 o M10. Deja curar el tiempo que indique el fabricante (entre 30 y 45 minutos según temperatura) antes de apretar las tuercas."
+      ],
+      "bullets": [
+        "Coloca siempre silentblocks de goma entre la base del compresor y las escuadras para absorber vibraciones.",
+        "En exterior, utiliza anclajes cincados gruesos o acero inoxidable A2/A4 en zonas de costa.",
+        "Limpia el polvo del agujero siempre; un agujero sucio reduce hasta un 40% la resistencia del anclaje."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido de material necesario para la instalación",
+    "paragraphs": [
+      "Para la unidad interior te bastará un taladro percutor convencional (con la percusión desconectada si es ladrillo hueco), una broca de mampostería de 8 mm de calidad y una caja de Fischer DuoPower 8x40 con tornillos de 5x50 mm. No olvides comprobar la profundidad con una marca de cinta en la broca para no atravesar tabiques finos de 7 cm.",
+      "Para el compresor exterior, invierte en broca SDS-Plus de 10 o 12 mm y elige el anclaje en función del muro real: Fischer FAZ II para hormigón sólido o kit de taco químico con tamices si hay cámara hueca. En fijaciones en altura sobre vía pública o patios interiores, escatimar unos euros en anclajes no tiene ningún sentido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos tacos hacen falta para colgar el split interior?",
+      "answer": "Lo recomendable es colocar un mínimo de 6 tacos repartidos en el perímetro de la chapa soporte: 4 en la parte superior (que soporta el esfuerzo de tracción) y 2 en la parte inferior para estabilizar el equipo. Si la pared es débil o de pladur, añade 2 puntos extra."
+    },
+    {
+      "question": "¿Puedo colgar la unidad exterior con tacos normales de nylon de 10 mm?",
+      "answer": "En ladrillo hueco con tacos normales de nylon existe riesgo real de que cedan por el brazo de palanca y la vibración del compresor. En hormigón se pueden usar tacos largos de nylon tipo Fischer SXRL 10x80 con tirafondo grueso, aunque un perno metálico FAZ II ofrece mucha mayor rigidez y vida útil al sol."
+    },
+    {
+      "question": "¿Qué broca necesito para pasar los tubos frigoríficos por la pared?",
+      "answer": "Para el pasamuros completo (tubos de cobre aislados, cable de interconexión y desagüe) necesitarás una corona perforadora de widia o diamante de 60 a 65 mm de diámetro con vástago alargador SDS-Plus, perforando siempre con ligera caída hacia el exterior para facilitar el drenaje."
+    }
+  ],
+  "relatedSlugs": [
+    "fischer-duopower-tacos-bimaterial",
+    "mejores-tacos-pared-cargas-pesadas",
+    "mejores-tacos-pladur-tablaroca",
+    "mejores-tacos-fischer-guia-completa"
+  ]
+}

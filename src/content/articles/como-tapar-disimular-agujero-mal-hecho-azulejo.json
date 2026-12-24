@@ -1,0 +1,206 @@
+{
+  "id": 262,
+  "slug": "como-tapar-disimular-agujero-mal-hecho-azulejo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-porcelanato-vidrio",
+  "title": "Cómo Reparar y Disimular un Agujero o Desconchado en Azulejo",
+  "metaDescription": "Cómo tapar o disimular un agujero mal hecho o desconchado en azulejo de baño o cocina: masilla epoxi, esmalte cerámico, brocas sin percusión y tacos.",
+  "primaryKeyword": "como reparar agujero azulejo bano",
+  "secondaryKeywords": [
+    "bosch expert hex-9",
+    "fischer duopower",
+    "perforar porcelanico",
+    "sin percusion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como reparar agujero azulejo bano con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch Expert HEX-9",
+    "Fischer DuoPower"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Azulejo cerámico, gres esmaltado y porcelánico",
+    "recommendedBit": "Broca carburo afilado (Bosch Expert HEX-9) o diamante",
+    "rpmAndMode": "400-600 RPM sin percusión (modo rotación puro)",
+    "chuckOrShank": "Vástago hexagonal 1/4\" o cilíndrico",
+    "plugMatch": "Fischer DuoPower 6x30 mm (enfundado más allá del esmalte)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1438,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para reparar y disimular un agujero mal hecho o desconchado en un azulejo, limpia el polvo y desengrasa con alcohol, rellena la cavidad con masilla epoxi bicomponente dejando un milímetro libre, alisa con masilla cerámica o cemento blanco del tono de la baldosa y aplica esmalte reparador cerámico tras curar. Para evitar nuevos desconchados, taladra siempre sin percusión a 400-600 RPM.",
+  "comparisonTable": {
+    "caption": "Soluciones según el tipo de daño y la ubicación del agujero en el azulejo",
+    "headers": [
+      "Tipo de daño",
+      "Material de relleno",
+      "Acabado final",
+      "Resistencia al agua"
+    ],
+    "rows": [
+      [
+        "Agujero antiguo de taco (6-8 mm)",
+        "Masilla epoxi bicomponente",
+        "Esmalte reparador cerámico del color",
+        "100 % impermeable (apto ducha)"
+      ],
+      [
+        "Desconchado superficial por broca",
+        "Resina acrílica / kit reparador cera dura",
+        "Pulido con lija al agua grano 1200",
+        "Alta (salpicaduras y vapor)"
+      ],
+      [
+        "Agujero agrandado donde vas a colgar peso",
+        "Taco químico o epoxi + taco Fischer DuoPower",
+        "Rosetón del accesorio de baño",
+        "Soporta carga tras curado"
+      ],
+      [
+        "Agujero en junta entre baldosas",
+        "Mortero de juntas o lechada",
+        "Esponja húmeda a ras",
+        "Impermeable con aditivo antifúngico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Expert HEX-9 HardCeramic 6x90 mm",
+      "badge": "Cero Desconchados al Taladrar",
+      "bestFor": "Hacer nuevos agujeros en azulejos duros y porcelánico sin que la broca patine ni astille el esmalte",
+      "shankOrMount": "Hexagonal 1/4\" (portabrocas normal y atornillador)",
+      "materialScope": "Azulejo cerámico, gres porcelánico duro, vidrio y piedra natural",
+      "powerOrSpec": "Punta de carburo multicorte con centrado activo (sin agua)",
+      "priceRange": "8 € – 13 € / $10 – $16",
+      "keySpecs": [
+        "Punta afilada multiarista diseñada para gres duro (PEI 5)",
+        "Vástago hexagonal antideslizante en portabrocas",
+        "Trabaja en seco a bajas revoluciones sin percusión",
+        "Apta para trabajar sin cinta de carrocero previa"
+      ],
+      "pros": [
+        "No patina sobre el esmalte brillante al iniciar el corte",
+        "Deja bordes limpios sin microfisuras radiales",
+        "Dura hasta 10 veces más que una broca de widia convencional en porcelánico"
+      ],
+      "cons": [
+        "No debe usarse nunca con el modo percutor activado",
+        "Cuando atraviesa el azulejo y llega a ladrillo o cemento, conviene cambiar a broca de obra"
+      ],
+      "analysis": "La mayoría de los desconchados en el cuarto de baño se producen en los primeros dos segundos de perforación, cuando una broca convencional de widia (punta roma) patina sobre el esmalte vítreo o golpea por error con el percutor encendido. La Bosch Expert HEX-9 HardCeramic elimina ese problema gracias a su geometría de centrado activo con varias caras de corte en carburo de tungsteno de grano fino. Entra en el azulejo o el porcelánico raspando de forma controlada a 400-600 RPM sin generar vibraciones que agrieten la baldosa. Además, su vástago hexagonal de 1/4 de pulgada impide que la broca gire sobre el portabrocas cuando encuentra resistencia.",
+      "queryES": "bosch expert hex-9 hardceramic 6mm",
+      "queryUS": "bosch hex-9 hardceramic drill bit"
+    },
+    {
+      "name": "Fischer DuoPower 6x30 mm (Caja 50/100 uds)",
+      "badge": "Protege el Esmalte del Azulejo",
+      "bestFor": "Fijar toalleros y mamparas sin que la expansión del taco fracture la cerámica",
+      "shankOrMount": "Broca de 6 mm / Tornillo 4-5 mm",
+      "materialScope": "Azulejo sobre ladrillo hueco, hormigón o pladur",
+      "powerOrSpec": "Nylon bimaterial con collarín fino",
+      "priceRange": "7 € – 12 € / $9 – $14",
+      "keySpecs": [
+        "Cuello sin expansión que evita presionar el borde del azulejo",
+        "Empuja hacia dentro atravesando el grosor de la baldosa",
+        "Se adapta a pared maciza o hueca detrás del alicatado",
+        "Aletas antirrotación para no dañar el orificio"
+      ],
+      "pros": [
+        "No revienta el esmalte cerámico al apretar el tornillo",
+        "Permite reaprovechar agujeros ligeramente holgados si se combina con resina",
+        "Excelente sujeción en cuartos de baño húmedos"
+      ],
+      "cons": [
+        "Hay que empujar el taco hasta sobrepasar el grosor del azulejo",
+        "En agujeros muy agrandados (>8 mm) requiere pasar al calibre de 8 mm"
+      ],
+      "analysis": "Un error tan común como taladrar mal es romper el azulejo justo al apretar el tornillo final. Si dejas el taco a ras de la superficie esmaltada, al expandirse ejercerá presión radial contra un material vítreo que no tiene elasticidad, provocando una grieta en estrella. El Fischer DuoPower 6x30 cuenta con un collarín estrecho y una zona superior libre de expansión; si además lo introduces 1 cm hacia el interior (hasta que quede apoyado en el ladrillo o cemento de agarre detrás de la baldosa), toda la fuerza de apriete queda absorbida por el muro y nunca por la cerámica.",
+      "queryES": "fischer duopower 6x30",
+      "queryUS": "fischer duopower 6x30 wall plugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-reparar-un-agujero-antiguo-paso-a-paso",
+      "heading": "Paso a paso para tapar un agujero en azulejo de baño o cocina",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar cualquier producto, extrae el taco viejo si sigue dentro. Enrosca un tornillo apenas dos vueltas en el taco y tira con unos alicates, o recorta el collarín a ras con un cúter afilado y empújalo hacia el fondo del tabique si el hueco es imposible de sacar.",
+        "Desengrasa la zona con alcohol isopropílico o acetona para eliminar restos de jabón o silicona. Si queda polvo cerámico suelto, la masilla no adherirá y se desprenderá con la humedad de la ducha."
+      ],
+      "bullets": [
+        "Paso 1: Rellena el fondo del orificio con masilla epoxi amasable bicomponente (tipo Pattex Nural o Ceys), dejando unos 1-2 mm por debajo del nivel del esmalte.",
+        "Paso 2: Deja endurecer según el tiempo del fabricante (habitualmente 15-30 minutos) y pasa una cuchilla de rascar vidrios completamente plana para nivelar cualquier rebaba.",
+        "Paso 3: Aplica una gota de esmalte reparador cerámico o kit de resina del color más cercano al azulejo en dos capas finas, dejando secar entre ambas.",
+        "Paso 4: Si el azulejo es blanco mate o satinado, matiza suavemente el brillo con un estropajo fino o lija al agua de grano 1200 tras el secado completo (24 horas)."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si el agujero está dentro de la zona de ducha directa, evita la masilla de pared estándar o el aguaplast: absorben agua y se pudren. Usa exclusivamente masilla epoxi o cemento blanco hidrofugado sellado con esmalte."
+      }
+    },
+    {
+      "id": "que-hacer-si-el-agujero-quedo-grande-y-necesitas-colgar-algo",
+      "heading": "Qué hacer si el agujero quedó muy grande y debes reutilizarlo",
+      "level": 2,
+      "paragraphs": [
+        "A veces el taladro se va de lado y deja un agujero de 9 o 10 mm donde necesitabas uno de 6 mm para un toallero o soporte de ducha. No intentes rellenarlo con palillos ni cinta aislante: la humedad del baño hinchará la madera y el soporte acabará cayendo.",
+        "La reparación estructural correcta consiste en inyectar pasta epoxi o taco químico dentro del orificio, introducir inmediatamente un taco Fischer DuoPower de 6x30 mm hasta el fondo (pasando el grosor del azulejo) y dejar curar 24 horas antes de atornillar el accesorio. Otra alternativa limpia es pasar directamente a un taco de 8 mm si el rosetón del toallero tapa el diámetro."
+      ]
+    },
+    {
+      "id": "como-evitar-que-vuelva-a-pasar-rpm-y-tecnica",
+      "heading": "Cómo taladrar un azulejo nuevo sin desconcharlo",
+      "level": 2,
+      "paragraphs": [
+        "Para no repetir reparaciones, graba tres reglas de perforación en cerámica y gres porcelánico: cero percusión, bajas revoluciones y cero prisas. La percusión astilla la capa vítrea superficial en milésimas de segundo.",
+        "Usa una broca específica como la Bosch Expert HEX-9 entre 400 y 600 RPM. Empieza apoyando la punta ligeramente inclinada a muy baja velocidad para crear una pequeña muesca guía, endereza el taladro a 90° y mantén presión constante pero moderada. En porcelánico muy duro, humedece la punta cada 10 segundos en un vaso con agua para que no se destemple."
+      ],
+      "bullets": [
+        "Desactiva el percutor del taladro (ponlo en el icono de broca normal).",
+        "No apoyes el peso del cuerpo contra la pared si detrás hay ladrillo hueco; al atravesar el azulejo la broca entrará de golpe y podría romper la baldosa con el portabrocas.",
+        "Introduce el taco más allá del grosor de la cerámica para no reventarla al atornillar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit de reparación comprar según el acabado del azulejo",
+    "paragraphs": [
+      "Para azulejos blancos de baño estándar, un tubo de masilla epoxi blanca junto con un pequeño frasco de esmalte cerámico reparador ofrece un acabado prácticamente invisible a distancia normal por menos de 12 euros.",
+      "Si tus azulejos son oscuros, imitación madera o piedra veteada, merece la pena adquirir un kit de reparación de cerámica con cera dura termo-fusible y varios tonos mezclables, similar a los que se usan en suelos laminados y encimeras, ya que permite imitar el tono exacto y soporta limpieza húmeda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede tapar un agujero de azulejo con silicona blanca?",
+      "answer": "La silicona sella el agua de forma rápida, pero se hunde al secar, no admite lijado y acaba amarilleando o acumulando moho en los bordes. Solo es recomendable como solución temporal; para un acabado liso y duradero es mejor usar masilla epoxi y esmalte cerámico."
+    },
+    {
+      "question": "¿Cómo disimular un desconchado en el borde de un agujero recién hecho?",
+      "answer": "Si el accesorio que vas a instalar tiene base pequeña y deja visible el desconchado, limpia las esquirlas sueltas, rellena la muesca con esmalte reparador cerámico en capas finas y nivela con una cuchilla. Si la marca es grande, valora instalar un embellecedor inoxidable de mayor diámetro."
+    },
+    {
+      "question": "¿A cuántas RPM debo taladrar un azulejo para no romperlo?",
+      "answer": "Entre 400 y 600 RPM siempre sin percusión. En gres porcelánico muy duro conviene bajar incluso a 300-400 RPM y refrigerar la broca periódicamente con agua para evitar que el calor microfisure el esmalte."
+    },
+    {
+      "question": "¿Qué hago si el taco no sale del azulejo antes de tapar el agujero?",
+      "answer": "No intentes arrancarlo haciendo palanca contra el borde del azulejo porque lo astillarás. Corta la cabeza del taco a ras con un formón o cúter muy afilado y empújalo 1 cm hacia adentro con un botador o un tornillo para dejar hueco suficiente para la masilla epoxi."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-porcelanato",
+    "bosch-expert-hex-9-hardceramic",
+    "mejores-brocas-vidrio-espejos",
+    "mejores-brocas-alpen-catalogo"
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "id": 197,
+  "slug": "fischer-duoblade-autoperforante",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tacos-fijaciones-pared",
+  "title": "Fischer DuoBlade: Análisis del Taco Autoperforante Pladur",
+  "metaDescription": "Análisis técnico de Fischer DuoBlade para pladur y tablaroca: carga real, punta autoperforante, instalación sin broca y comparativa frente a DuoPower y GKM.",
+  "primaryKeyword": "fischer duoblade pladur",
+  "secondaryKeywords": [
+    "fischer duoblade",
+    "fischer duopower",
+    "tacos taquetes tarugos",
+    "tabla broca taco"
+  ],
+  "searchIntentSummary": "Intención comercial específica de modelo: evaluar fischer duoblade pladur con ficha técnica, pros/contras y alternativas en Amazon.",
+  "amazonBrandsModels": [
+    "Fischer DuoBlade",
+    "Fischer DuoPower",
+    "Fischer GKM"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Placa de yeso laminado (pladur / tablaroca) simple o doble y placa de fibra",
+    "recommendedBit": "No requiere broca en placa simple (punta autoperforante) / PZ2",
+    "rpmAndMode": "Atornillador a bajas RPM (300 - 600 RPM) con control de par — SIN percusión",
+    "chuckOrShank": "Punta Phillips/Pozidriv PZ2 en portapuntas magnético 1/4\"",
+    "plugMatch": "Tornillos para madera o aglomerado de 4,0 a 5,0 mm de diámetro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1675,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Fischer DuoBlade es un taco autoperforante bimaterial de nueva generación diseñado específicamente para placas de yeso laminado (pladur/tablaroca) de una o dos capas. Su punta metálica central perfora el cartón-yeso sin necesidad de pretaladro previo y su cuerpo gris-rojo se expande al apretar el tornillo de 4 a 5 mm, ofreciendo montaje muy rápido para cargas ligeras y medias.",
+  "comparisonTable": {
+    "caption": "Comparativa de fijaciones Fischer para pladur y tablaroca: DuoBlade vs DuoPower vs GKM",
+    "headers": [
+      "Modelo",
+      "Tipo de instalación",
+      "Carga orientativa en pladur 12,5 mm",
+      "Uso óptimo"
+    ],
+    "rows": [
+      [
+        "Fischer DuoBlade",
+        "Autoperforante directo con punta PZ2 (sin broca)",
+        "~10 – 15 kg (hasta ~20 kg en doble placa)",
+        "Detectores, apliques, cortinas ligeras, cuadros, regletas"
+      ],
+      [
+        "Fischer DuoPower (6x30 / 8x40)",
+        "Requiere taladro previo de 6 u 8 mm",
+        "~15 kg (anuda detrás de la placa)",
+        "Fijaciones versátiles en pared mixta (ladrillo + pladur)"
+      ],
+      [
+        "Fischer GKM (metálico)",
+        "Autoperforante metálico en zamak (sin broca)",
+        "~8 – 12 kg (se apoya en rosca externa)",
+        "Montaje rápido en placa simple donde no hay hueco detrás"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fischer DuoBlade Taco Autoperforante para Pladur (Caja / Blíster)",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Instalación ultrarrápida sin taladro previo en tablaroca y pladur",
+      "shankOrMount": "Accionamiento directo con punta PZ2",
+      "materialScope": "Pladur simple (12,5 mm), doble placa (25 mm) y placas de fibra-yeso",
+      "powerOrSpec": "Punta metálica autoperforante + cuerpo expansivo bimaterial / Tornillo 4–5 mm",
+      "priceRange": "11 € – 19 € (caja 25–50 uds) / $12 – $22",
+      "keySpecs": [
+        "No requiere broca en placa estándar de yeso laminado",
+        "Punta metálica centradora resistente al calor de fricción",
+        "Admisión universal para tornillos de 4,0 a 5,0 mm y cáncamos",
+        "Efecto antirrotación gracias a los dientes del collarín"
+      ],
+      "pros": [
+        "Ahorra cambiar entre broca y punta PZ2: instalas todo con el atornillador",
+        "La punta negra metálica perfora limpio sin deshacer el alma de yeso como los tacos de plástico",
+        "Expansión real del cuerpo rojo al apretar el tornillo, superando a los tacos espirales clásicos"
+      ],
+      "cons": [
+        "No sirve para ladrillo, hormigón ni azulejo duro",
+        "Si topas con un perfil metálico detrás del pladur, la punta no lo perfora (necesitas tornillo punta broca)"
+      ],
+      "analysis": "El Fischer DuoBlade resuelve dos defectos históricos de los tacos autoperforantes tipo 'cola de cochino': por un lado, los tacos espirales de nailon puro suelen embotarse o abrir un cráter en el papel del pladur si el yeso es blando; por otro, los autoperforantes metálicos tipo GKM solo sujetan por su rosca exterior y no expanden cuando entra el tornillo. Fischer ha combinado una punta perforadora de metal endurecido —que abre el paso limpio al primer giro— con un cuerpo bimaterial heredero de la familia DuoLine. Al introducir el tornillo de 4 a 5 mm, las aletas rojas se abren y bloquean el conjunto contra la cara interna de la placa. Además, el hueco interior admite tanto tornillos para madera como ganchos y hembrillas con rosca de 4–5 mm, lo que amplía mucho su utilidad en casa y obra. Un detalle muy bien pensado es la punta metálica autoperforante: en caso de necesitar un segundo intento, no se despunta como el plástico. Es la solución más limpia y veloz cuando tienes que colgar veinte luminarias o canaletas en tablaroca sin llenar la estancia de polvo.",
+      "queryES": "Fischer DuoBlade taco autoperforante pladur",
+      "queryUS": "Fischer DuoBlade drywall anchor"
+    },
+    {
+      "name": "Fischer DuoPower Tacos Bimaterial (6x30 / 8x40)",
+      "badge": "Alternativa Multiuso",
+      "bestFor": "Paredes donde no sabes si hay ladrillo o pladur detrás",
+      "shankOrMount": "Requiere broca de 6 mm u 8 mm",
+      "materialScope": "Pladur, ladrillo hueco, bloque de hormigón y piedra",
+      "powerOrSpec": "Nylon bimaterial (expande, pliega o anuda según soporte)",
+      "priceRange": "9 € – 18 € (caja 50–100 uds) / $11 – $20",
+      "keySpecs": [
+        "Se adapta automáticamente al material (expansión o anudado)",
+        "Borde estrecho que impide que se cuele dentro del hueco",
+        "Disponible desde 5x25 mm hasta 10x80 mm",
+        "Mayor agarre en placa simple si anuda correctamente"
+      ],
+      "pros": [
+        "Funciona igual de bien en ladrillo que en tablaroca",
+        "Soporta cargas ligeramente superiores en tirón axial en medidas 8x40",
+        "Precio por unidad más económico en cajas grandes"
+      ],
+      "cons": [
+        "Exige taladrar previamente con broca y genera polvo",
+        "En trasdosados con poco fondo de cámara puede chocar atrás"
+      ],
+      "analysis": "Si tu pared alterna zonas de tablaroca con pilares o tabiques de ladrillo, el Fischer DuoPower sigue siendo el rey indiscutible. A diferencia del DuoBlade, que es exclusivo para placas de yeso, el DuoPower exige taladro previo con broca de 6 u 8 mm, pero a cambio responde anudándose detrás del pladur o expandiéndose si encuentra hormigón macizo. Conviene tener ambos en el maletín: DuoBlade para velocidad pura en pladur puro, DuoPower para paredes mixtas.",
+      "queryES": "Fischer DuoPower tacos 6x30 8x40",
+      "queryUS": "Fischer DuoPower wall plugs"
+    },
+    {
+      "name": "Fischer GKM Taco Metálico Autoperforante",
+      "badge": "Alternativa Metálica Corta",
+      "bestFor": "Placas simples con muy poco espacio de cámara detrás",
+      "shankOrMount": "Punta PZ2 o adaptador incluido",
+      "materialScope": "Placa de yeso laminado simple (12,5 mm) y tableros ligeros",
+      "powerOrSpec": "Aleación metálica zamak / longitud corta 31 mm",
+      "priceRange": "12 € – 20 € (caja 50–100 uds) / $14 – $24",
+      "keySpecs": [
+        "Cuerpo corto de 31 mm ideal para trasdosados pegados",
+        "No se derrite ni deforma con atornilladores rápidos",
+        "Incluye tornillos en la mayoría de formatos",
+        "Fácil de extraer desenroscando si te equivocas"
+      ],
+      "pros": [
+        "Ocupa muy poco fondo detrás de la placa",
+        "Resistente al fuego al ser íntegramente metálico",
+        "Muy firme al entrar en yeso laminado estándar"
+      ],
+      "cons": [
+        "En placas muy húmedas o yeso deteriorado tiende a girar en vacío",
+        "No expande detrás de la placa al apretar el tornillo"
+      ],
+      "analysis": "El clásico Fischer GKM de metal fundido lleva años en los bolsillos de los montadores de pladur. Su gran ventaja frente al DuoBlade es su longitud reducida (unos 31 mm frente a los ~44 mm del DuoBlade), lo que le permite entrar en trasdosados directos donde la placa está separada apenas un par de centímetros del ladrillo. Sin embargo, al no tener expansión activa detrás, en placas de doble capa o tornillos ligeramente forzados ofrece algo menos de margen de seguridad que el DuoBlade.",
+      "queryES": "Fischer GKM taco metalico pladur",
+      "queryUS": "Fischer GKM metal drywall anchor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-duoblade",
+      "heading": "Diseño y funcionamiento del Fischer DuoBlade en obra",
+      "level": 2,
+      "paragraphs": [
+        "El Fischer DuoBlade está compuesto por tres elementos diferenciados: una punta autoperforante negra de metal, un cuerpo principal de nailon gris con rosca exterior gruesa y dos alas rojas laterales que forman el mecanismo de expansión. Todo el conjunto mide alrededor de 44 mm de largo y tiene un cuello plano con dientes antirrotación.",
+        "Al apoyar la punta contra la placa de pladur y girar con una punta PZ2 a velocidad moderada, la hoja metálica corta el cartón exterior y abre un orificio calibrado sin desgarrar el yeso. Una vez que la rosca exterior muerde la placa, el collarín hace tope a ras de pared. Al meter el tornillo, las alas rojas se desplazan hacia fuera, creando una doble sujeción: rosca en el espesor del yeso más expansión trasera."
+      ],
+      "bullets": [
+        "Punta PZ2 estándar: no necesitas llaves especiales ni adaptadores propietarios.",
+        "Dientes bajo la cabeza: muerden el cartón para que el taco no gire al apretar el tornillo.",
+        "Punta metálica autocentrante: evita que el taco resbale sobre pintura satinada."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Ajusta el embrague de tu atornillador a una posición media-baja (por ejemplo 5 o 6) al meter el DuoBlade en la pared. Si lo pasas de rosca a 2.000 RPM, destrozarás el yeso alrededor del cuello."
+      }
+    },
+    {
+      "id": "cargas-reales-y-limites-pladur",
+      "heading": "Cargas reales, tornillos compatibles y límites en tablaroca",
+      "level": 2,
+      "paragraphs": [
+        "Ningún taco autoperforante de plástico o zamak debe utilizarse para colgar muebles altos de cocina, termos eléctricos o soportes de TV articulados. El Fischer DuoBlade está optimizado para cargas ligeras y medias en cizalladura y tracción moderada: entre 10 y 15 kg por punto en placa simple de 12,5 mm, pudiendo acercarse a 20 kg en doble placa de 25 mm.",
+        "Admite tornillos para madera o aglomerado de entre 4,0 mm y 5,0 mm de diámetro (con longitud mínima equivalente al espesor del objeto a fijar más 30–35 mm). Si vas a colgar una estantería pesada o un televisor en pladur, pasa directamente a un anclaje metálico basculante tipo Fischer DuoTec o un taco de expansión metálico tipo Molly (HM) con tenaza."
+      ]
+    },
+    {
+      "id": "instalacion-paso-a-paso-sin-errores",
+      "heading": "Instalación correcta paso a paso (y qué hacer si hay doble placa)",
+      "level": 2,
+      "paragraphs": [
+        "1. Comprueba con un detector o golpeando suavemente que no vas a caer justo encima de un montante metálico de acero galvanizado. Si hay perfil detrás, la punta del DuoBlade chocará y no podrá perforar la chapa; en ese caso usa un tornillo autotaladrante de chapa.",
+        "2. Presiona ligeramente con la punta PZ2 sobre el punto marcado y gira en primera velocidad hasta que la cabeza quede al ras de la pared. 3. Coloca el soporte y atornilla el tirafondo de 4 o 5 mm. En placas dobles (25 mm) o tableros de fibra-yeso muy duros (Fermacell), conviene hacer un pequeño taladro guía de 5 o 6 mm antes de roscar el DuoBlade para no forzar la rosca."
+      ]
+    },
+    {
+      "id": "para-quien-vale-la-pena",
+      "heading": "¿Para quién merece la pena el Fischer DuoBlade?",
+      "level": 2,
+      "paragraphs": [
+        "Es una compra sobresaliente para electricistas, instaladores de climatización, montadores de cortinas y usuarios domésticos que quieren colgar cuadros, detectores de humo, regletas, apliques de pared, espejos ligeros o accesorios de baño sin sacar el taladro percutor ni ensuciar el suelo con polvo de yeso.",
+        "Por el contrario, si buscas un único taco todoterreno para una vivienda antigua donde mitad de las paredes son de ladrillo macizo y mitad de pladur, te resultará más práctico comprar una caja de Fischer DuoPower 6x30."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: formatos con tornillos vs solo tacos",
+    "paragraphs": [
+      "En Amazon encontrarás el Fischer DuoBlade en dos formatos principales: blísteres o cajas pequeñas con tornillos incluidos (normalmente 4,5x40 mm PZ2) y cajas de obra de 25 o 50 unidades sin tornillos. Si es para arreglos puntuales en casa, el paquete con tornillos evita tener que buscar la medida exacta aparte.",
+      "Si ya tienes tornillería de 4,5 mm en tu caja de herramientas, la caja de 50 unidades sin tornillos reduce el coste por fijación prácticamente a la mitad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Fischer DuoBlade necesita taladro previo con broca?",
+      "answer": "En placa de yeso laminado estándar de 12,5 mm no necesita taladro previo: su punta metálica perfora directamente al girar con un atornillador y punta PZ2. Solo en placa doble muy dura o fibra-yeso se recomienda un pretaladro de 5–6 mm."
+    },
+    {
+      "question": "¿Cuántos kilos aguanta un Fischer DuoBlade en pladur?",
+      "answer": "En placa simple de 12,5 mm trabaja con seguridad entre 10 y 15 kg por punto de fijación (según dirección de carga y estado de la placa). Para cargas superiores a 20–25 kg por punto conviene usar anclajes basculantes como Fischer DuoTec."
+    },
+    {
+      "question": "¿Qué medida de tornillo usa el Fischer DuoBlade?",
+      "answer": "Admite tornillos para madera o aglomerado de 4,0 mm a 5,0 mm de diámetro, así como ganchos y hembrillas con ese mismo paso de rosca. Los más equilibrados son los de 4,5 x 40 mm o 4,5 x 45 mm."
+    },
+    {
+      "question": "¿Qué pasa si el DuoBlade choca con un perfil metálico detrás del pladur?",
+      "answer": "La punta metálica del DuoBlade está diseñada para cortar yeso y cartón, no perfiles de acero galvanizado. Si notas resistencia dura tras pasar el yeso, retira el taco y fija directamente con un tornillo autotaladrante punta broca."
+    }
+  ],
+  "relatedSlugs": [
+    "fischer-duopower-tacos-bimaterial",
+    "mejores-tacos-pared-cargas-pesadas",
+    "mejores-tacos-pladur-tablaroca",
+    "mejores-tacos-fischer-guia-completa"
+  ]
+}

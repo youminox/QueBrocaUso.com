@@ -1,0 +1,215 @@
+{
+  "id": 236,
+  "slug": "como-instalar-estanteria-cremallera-guias-pared",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-detectores-accesorios",
+  "title": "Cómo Instalar Estanterías de Cremallera Niveladas y Resistentes",
+  "metaDescription": "Guía paso a paso: cómo instalar estanterías de cremallera niveladas y resistentes. Broca exacta, diámetro, RPM, modo de percusión, errores a evitar y fijaciones.",
+  "primaryKeyword": "instalar estanteria cremallera pared",
+  "secondaryKeywords": [
+    "fischer duopower 6x30",
+    "bosch truvo",
+    "accesorios taladro",
+    "perforacion precisa"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso instalar estanteria cremallera pared con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Fischer DuoPower 6x30",
+    "Bosch Truvo"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Ladrillo hueco, hormigón/concreto y tablaroca (pladur)",
+    "recommendedBit": "Broca multimaterial CYL-9 o SDS-Plus de 6 mm (8 mm para cargas altas)",
+    "rpmAndMode": "600–1,000 RPM · Rotación en pladur/ladrillo hueco; percusión solo en hormigón",
+    "chuckOrShank": "Cilíndrico de 3 planos / Hex 1/4\" / SDS-Plus",
+    "plugMatch": "Fischer DuoPower 6x30 o 8x40 (se adapta a pared maciza y hueca)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1562,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar una estantería de cremallera nivelada y segura, escanea primero la pared para evitar cables, fija una guía vertical a plomo con broca de 6 mm y tacos Fischer DuoPower 6x30 (sin percusión en ladrillo hueco o pladur), y traslada la altura exacta a la segunda guía usando un nivel de burbuja o láser sobre las ranuras, nunca midiendo desde el suelo.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos según el tipo de pared para guías de cremallera",
+    "headers": [
+      "Tipo de pared",
+      "Broca y diámetro",
+      "RPM y modo",
+      "Taco y carga orientativa por punto"
+    ],
+    "rows": [
+      [
+        "Hormigón / Concreto macizo",
+        "SDS-Plus o CYL-5 de 6 u 8 mm",
+        "800–1,100 RPM · Con percusión",
+        "Fischer DuoPower 6x30 (hasta 45 kg) o 8x40 (hasta 80 kg)"
+      ],
+      [
+        "Ladrillo hueco / Tabique",
+        "Multimaterial CYL-9 de 6 mm",
+        "600–800 RPM · SIN percusión",
+        "Fischer DuoPower 6x30 (hasta 25 kg en hueco)"
+      ],
+      [
+        "Pladur / Tablaroca (simple)",
+        "Broca madera/metal de 6 u 8 mm",
+        "500–700 RPM · Rotación pura",
+        "DuoPower 6x30 (15 kg) o taco metálico tipo Molly (25+ kg)"
+      ],
+      [
+        "Montante de madera / metal",
+        "HSS-G de 3 mm (piloto)",
+        "900–1,200 RPM · Rotación pura",
+        "Tirafondo directo Ø 5x50 mm sin taco (hasta 60 kg)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fischer DuoPower 6x30",
+      "badge": "Taco Imprescindible",
+      "bestFor": "Fijar guías de cremallera en paredes mixtas donde no sabes si hay ladrillo hueco, yeso o concreto",
+      "shankOrMount": "Para broca de 6 mm y tornillo de Ø 4 a 5 mm (largo mínimo 35–40 mm + grosor de guía)",
+      "materialScope": "Hormigón, ladrillo macizo, ladrillo hueco, bloque hueco, pladur y piedra natural",
+      "powerOrSpec": "Nylon bimaterial (expansión, plegado y anudado automático)",
+      "priceRange": "8 € – 15 € / $10 – $18 (caja de 100 uds.)",
+      "keySpecs": [
+        "Se expande en materiales macizos y se anuda detrás de placas de pladur o ladrillo hueco",
+        "Collarín estrecho que impide que el taco se cuele hacia el interior del tabique",
+        "Aletas antirrotación que evitan que gire al apretar el tirafondo",
+        "Profundidad de perforación mínima requerida: 40 mm"
+      ],
+      "pros": [
+        "Elimina la incertidumbre cuando una guía pisa zona de mortero y otra zona de cámara hueca",
+        "Ofrece un tacto de apriete muy claro al llegar al tope",
+        "Compatible con tirafondos estándar de cabeza avellanada o alomada"
+      ],
+      "cons": [
+        "Para estanterías muy cargadas (libros o herramientas pesadas) conviene subir a 8x40 mm",
+        "Requiere respetar el diámetro exacto de 6 mm para no perder agarre"
+      ],
+      "analysis": "Al montar cremalleras verticales de 1.5 o 2 metros, es habitual que el agujero superior caiga sobre un pilar de hormigón y el inferior sobre un ladrillo hueco. El Fischer DuoPower 6x30 resuelve ese problema sin cambiar de fijación: su cuerpo gris de poliamida activa distintos mecanismos (expansión, plegado o anudado) según la resistencia que encuentra dentro del tabique. Para cargas ligeras y medias en vestidores o despensas es el estándar más fiable.",
+      "queryES": "Fischer DuoPower 6x30 caja",
+      "queryUS": "Fischer DuoPower 6x30 wall plugs"
+    },
+    {
+      "name": "Bosch Truvo",
+      "badge": "Seguridad Antes de Taladrar",
+      "bestFor": "Detectar cables eléctricos con tensión y tuberías metálicas antes de perforar la línea vertical",
+      "shankOrMount": "Detector portátil digital (funciona con 3 pilas AAA)",
+      "materialScope": "Cables eléctricos (hasta 50 mm), metales no ferrosos (60 mm) y acero (70 mm)",
+      "powerOrSpec": "Calibración automática con un solo botón y semáforo LED verde/amarillo/rojo",
+      "priceRange": "35 € – 49 € / $40 – $55",
+      "keySpecs": [
+        "Indicador LED tipo semáforo y alerta acústica progresiva",
+        "Orificio central marcado para señalar el punto seguro de perforación",
+        "Sin menús complejos: encender, apoyar plano y deslizar horizontalmente"
+      ],
+      "pros": [
+        "Uso inmediato incluso sin experiencia previa en detectores",
+        "Evita cortes eléctricos o fugas de agua al instalar rieles largos de suelo a techo"
+      ],
+      "cons": [
+        "No detecta tuberías de PVC o PEX sin refuerzo metálico",
+        "No localiza montantes de madera en paredes de pladur (para eso hace falta un detector específico)"
+      ],
+      "analysis": "Las cremalleras requieren entre 5 y 8 perforaciones alineadas verticalmente desde casi el techo hasta la parte baja de la pared. Precisamente por esa altura, es muy frecuente cruzarse con las rozas horizontales de los interruptores o bajantes metálicas. Pasar el Bosch Truvo por toda la línea vertical antes de marcar con lápiz toma menos de dos minutos y ahorra averías muy caras.",
+      "queryES": "Bosch Truvo detector cables metales",
+      "queryUS": "Bosch Truvo digital detector"
+    }
+  ],
+  "sections": [
+    {
+      "id": "planificacion-distancia-guias",
+      "heading": "Paso 1: Distancia entre guías y escaneo de la pared",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sacar el taladro, decide la separación entre las cremalleras verticales. La distancia estándar para tableros de melamina de 16 a 19 mm o madera maciza de 18 mm es de 60 a 80 cm entre ejes. Si superas los 90 cm con baldas cargadas de libros o botes de conserva, la madera acabará combándose por el centro con el paso de los meses.",
+        "Una vez definida la posición, escanea toda la trayectoria vertical de cada guía con un detector de cables y metales como el Bosch Truvo. Si encuentras un paso eléctrico en la línea prevista, desplaza todo el conjunto unos centímetros hacia un lado antes de hacer la primera marca."
+      ],
+      "bullets": [
+        "Deja entre 10 y 15 cm de vuelo libre en los extremos de la balda respecto a las cremalleras exteriores.",
+        "Si la pared es de pladur (tablaroca), intenta hacer coincidir al menos una guía con un perfil metálico o montante."
+      ]
+    },
+    {
+      "id": "nivelado-sin-errores-de-suelo",
+      "heading": "Paso 2: Cómo nivelar las cremalleras sin fiarte del suelo",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al montar estanterías de cremallera es medir la altura desde el suelo o desde el techo. Casi ningún pavimento o falso techo está completamente a nivel, y una diferencia de 4 mm en un extremo hará que las escuadras queden inclinadas y las baldas cojeen.",
+        "El método profesional es muy sencillo: presenta la primera guía vertical en la pared, marca únicamente el agujero superior y fíjalo con su taco y tornillo sin apretar del todo. Coloca un nivel de burbuja largo (mínimo 60 cm) en el lateral de la guía, déjala perfectamente a plomo y marca el resto de los orificios a través de los agujeros de la propia cremallera."
+      ],
+      "bullets": [
+        "Para trasladar la altura a la segunda guía, engancha una escuadra en la ranura superior de la primera guía, apoya el nivel largo horizontalmente o usa un láser de línea cruzada, y marca dónde debe coincidir exactamente la misma ranura en la guía contigua.",
+        "Una vez marcada la referencia horizontal de la segunda guía, vuelve a ponerla a plomo vertical antes de taladrar el resto de sus tornillos."
+      ],
+      "callout": {
+        "label": "Truco de Montaje",
+        "text": "Engancha dos cartelas en sus ranuras y apoya una balda vacía sobre ambas guías antes de apretar los tornillos finales; así compruebas visualmente que las ranuras están hermanadas a la misma cota."
+      }
+    },
+    {
+      "id": "perforacion-segun-tabique",
+      "heading": "Paso 3: Perforación limpia según el material del muro",
+      "level": 2,
+      "paragraphs": [
+        "El modo de trabajo del taladro determina la resistencia final del anclaje. Si tu pared es de ladrillo hueco o tabique ligero, desactiva por completo la percusión. El golpeo del percutor rompe la pared interna del ladrillo por la cara oculta y deja un cráter ancho donde el taco pierde más de la mitad de su fuerza de agarre.",
+        "Utiliza una broca multimaterial afilada (como una Bosch CYL-9) a unas 600–800 RPM en rotación pura: entrará suave y dejará un cilindro limpio de 6 mm exactos. Reserva el modo percutor únicamente si al empezar a taladrar notas la dureza gris del hormigón armado o un pilar estructural."
+      ],
+      "bullets": [
+        "Profundidad: perfora al menos 10 mm más que la longitud del taco (40 mm para un taco 6x30).",
+        "Aspira el polvo del interior del orificio antes de meter el taco; el polvo suelto actúa como lubricante y reduce la fricción.",
+        "Para tornillos de Ø 4.5 mm en guía metálica de 2 mm de espesor, usa largos de 40 o 45 mm."
+      ]
+    },
+    {
+      "id": "apriete-y-carga-maxima",
+      "heading": "Paso 4: Fijación, apriete y reparto de cargas",
+      "level": 2,
+      "paragraphs": [
+        "Introduce los tacos a ras de la pared golpeando suavemente con un mazo si es necesario. Coloca la cremallera y atornilla todos los puntos usando un destornillador o taladro con el embrague de par ajustado a un nivel medio para no pasar de rosca el taco ni deformar el perfil metálico.",
+        "En estanterías sometidas a mucho peso, el esfuerzo principal que sufren los tornillos superiores es de tracción (intentan salirse hacia delante), mientras que los inferiores trabajan a cizalladura. Por eso es fundamental que el primer y el segundo tornillo desde arriba queden anclados con total firmeza."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué diámetro de taco y tornillo elegir según el uso",
+    "paragraphs": [
+      "Para ropa doblada, decoración ligera o despensa doméstica, las fijaciones de 6 mm con tacos Fischer DuoPower 6x30 y tornillos de 4.5x40 mm ofrecen margen de sobra en ladrillo y hormigón. Asegúrate de elegir guías de doble ranura (sistema twin-slot) si vas a colocar baldas de más de 30 cm de fondo, ya que reparten mucho mejor la torsión.",
+      "Si vas a almacenar bibliotecas completas, archivo en papel o cajas de herramientas pesadas, sube a broca de 8 mm, tacos de 8x40 mm y tirafondos de 5x50 mm con cabeza de arandela o hexagonal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cada cuántos centímetros hay que poner un tornillo en la cremallera?",
+      "answer": "Las guías comerciales suelen traer perforaciones cada 15 o 20 cm. No hace falta rellenar todas si la carga es ligera, pero como mínimo debes colocar un tornillo arriba, uno abajo y otro cada 30–35 cm intermedios, asegurándote de no dejar ningún tramo largo sin sujeción."
+    },
+    {
+      "question": "¿Puedo instalar estanterías de cremallera en pared de pladur sin tocar montantes?",
+      "answer": "Sí, para cargas moderadas (unos 15 a 20 kg por balda repartidos en dos guías) utilizando tacos de vuelco o expansión trasera para placa de yeso como el Fischer DuoPower o tacos metálicos tipo Molly. Para peso elevado es obligatorio buscar los montantes metálicos o reforzar."
+    },
+    {
+      "question": "¿Qué hago si un agujero se me ha quedado ancho y el taco gira loco?",
+      "answer": "No intentes apretar más el tornillo. Saca el taco, limpia el polvo, rellena el hueco con masilla epoxi o un taco químico de reparación, o bien pasa directamente a una broca de 8 mm y un taco de diámetro superior si la ranura de la cremallera admite la cabeza del tornillo."
+    },
+    {
+      "question": "¿Es mejor el sistema de cremallera simple o doble ranura?",
+      "answer": "El sistema de doble ranura es claramente superior para cargas medias y altas. Las cartelas encajan con dos pestañas paralelas en lugar de una, eliminando el balanceo lateral de las baldas y duplicando la resistencia frente a deformaciones del perfil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-detectores-cables-tuberias-pared",
+    "mejores-guias-soportes-verticales-taladro",
+    "bosch-gms-120-27-detector-pared",
+    "mejores-accesorios-wolfcraft-perforacion"
+  ]
+}

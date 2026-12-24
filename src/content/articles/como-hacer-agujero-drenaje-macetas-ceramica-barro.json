@@ -1,0 +1,207 @@
+{
+  "id": 118,
+  "slug": "como-hacer-agujero-drenaje-macetas-ceramica-barro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-porcelanato-vidrio",
+  "title": "Cómo Hacer Agujeros de Drenaje en Macetas de Cerámica y Barro",
+  "metaDescription": "Guía paso a paso para hacer agujeros de drenaje en macetas de cerámica, barro cocido y porcelana sin que se rajen: broca exacta, RPM y refrigeración.",
+  "primaryKeyword": "hacer agujero drenaje macetas ceramica",
+  "secondaryKeywords": [
+    "bosch cyl-9 ceramic",
+    "alpen keramik & glass",
+    "perforar porcelanico",
+    "sin percusion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso hacer agujero drenaje macetas ceramica con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch CYL-9 Ceramic",
+    "Alpen Keramik & Glass"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Cerámica esmaltada, terracota, barro cocido, gres y porcelana",
+    "recommendedBit": "Broca punta de flecha de carburo (8–12 mm) o corona de diamante",
+    "rpmAndMode": "400–800 RPM · Rotación pura SIN PERCUSIÓN",
+    "chuckOrShank": "Vástago cilíndrico o hexagonal 1/4\"",
+    "plugMatch": "Drenaje directo (sin taco) · Diámetro habitual de 10 a 14 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1364,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer agujeros de drenaje en macetas de cerámica o barro sin partirlas, desactiva siempre la percusión del taladro, pega cinta de carrocero en la base para evitar que la broca resbale, usa una broca punta de flecha de carburo o corona de diamante de 10–12 mm entre 400 y 800 RPM y refrigera con agua constantemente.",
+  "comparisonTable": {
+    "caption": "Parámetros exactos según el material de la maceta",
+    "headers": [
+      "Material de maceta",
+      "Broca recomendada",
+      "RPM y modo",
+      "Refrigeración",
+      "Dificultad"
+    ],
+    "rows": [
+      [
+        "Barro cocido / Terracota porosa",
+        "Punta de flecha carburo o multiuso (10 mm)",
+        "600–800 RPM · Sin percusión",
+        "Remojar maceta o gotear agua",
+        "Baja"
+      ],
+      [
+        "Cerámica esmaltada / Loza",
+        "Punta de flecha (Bosch CYL-9 Ceramic)",
+        "400–600 RPM · Sin percusión",
+        "Agua continua en el corte",
+        "Media"
+      ],
+      [
+        "Porcelánico / Gres duro vitrificado",
+        "Corona de diamante hueco (10–14 mm)",
+        "500–800 RPM · Sin percusión",
+        "Agua obligatoria en todo momento",
+        "Media-Alta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch CYL-9 Ceramic (Juego de brocas punta de flecha)",
+      "badge": "Mejor para Cerámica y Barro",
+      "bestFor": "Perforar macetas de cerámica esmaltada, loza, terracota y vidrio sin astillar el esmalte",
+      "shankOrMount": "Cilíndrico compatible con cualquier taladro",
+      "materialScope": "Cerámica blanda y media, barro cocido, teja y vidrio",
+      "powerOrSpec": "Punta de carburo de tungsteno afilada a diamante (sin refrigeración obligatoria en seco suave, mejor con agua)",
+      "priceRange": "12 € – 22 € / $14 – $24",
+      "keySpecs": [
+        "Diseño de punta de lanza asimétrica que muerde el esmalte sin patinar",
+        "Cuerpo reforzado para reducir vibraciones en piezas finas",
+        "Medidas habituales de 4, 5, 6, 8 y 10 mm",
+        "Válida para taladros con cable o a batería en rotación pura"
+      ],
+      "pros": [
+        "Muy fácil de centrar sin necesidad de guías complejas",
+        "No requiere presionar fuerte para avanzar en terracota o loza",
+        "Precio económico y larga duración si se refrigera con agua"
+      ],
+      "cons": [
+        "En porcelánico vitrificado muy grueso avanza lento frente a una corona de diamante",
+        "Si se activa la percusión por descuido se parte la punta al instante"
+      ],
+      "analysis": "La gama Bosch CYL-9 Ceramic es la herramienta más práctica para tener en casa cuando quieres convertir maceteros decorativos en macetas funcionales con drenaje. Su punta de flecha de carburo corta el esmalte brillante raspando de forma progresiva sin golpear la pared de la maceta. Aunque el fabricante indica que puede usarse en seco en azulejo blando, al perforar bases gruesas de macetas conviene añadir unas gotas de agua para multiplicar la vida útil de la broca.",
+      "queryES": "Bosch CYL-9 Ceramic juego brocas",
+      "queryUS": "Bosch glass and tile drill bit set"
+    },
+    {
+      "name": "Alpen Keramik & Glass (Brocas de carburo para cerámica)",
+      "badge": "Alternativa de Alta Precisión",
+      "bestFor": "Macetas delicadas de porcelana fina, cerámica decorativa y vidrio",
+      "shankOrMount": "Cilíndrico",
+      "materialScope": "Porcelana, cerámica esmaltada, vidrio y terracota",
+      "powerOrSpec": "Punta de metal duro rectificada con precisión austriaca",
+      "priceRange": "14 € – 24 € / $16 – $26",
+      "keySpecs": [
+        "Geometría de corte suave pensada para materiales frágiles",
+        "Excelente concentricidad que evita microfisuras en la base",
+        "Disponible en diámetros sueltos de 3 a 12 mm",
+        "Trabaja a bajas revoluciones con mínima presión axial"
+      ],
+      "pros": [
+        "Acabado muy limpio en los bordes del agujero",
+        "Gran control en el momento crítico de atravesar el fondo",
+        "Calidad de afilado superior a juegos genéricos sin marca"
+      ],
+      "cons": [
+        "Exige respetar estrictamente velocidades bajas y refrigeración",
+        "Menos agresiva en barro grueso que una broca helicoidal multiuso"
+      ],
+      "analysis": "Las brocas Alpen Keramik & Glass destacan por la precisión de su afilado, reduciendo al mínimo las vibraciones laterales que suelen provocar grietas en macetas esmaltadas de paredes finas. Son ideales si vas a perforar piezas decorativas caras donde el riesgo de rotura debe ser mínimo.",
+      "queryES": "Alpen Keramik Glass broca ceramica",
+      "queryUS": "Alpen ceramic glass drill bit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-rompen-las-macetas",
+      "heading": "Por qué se rajan las macetas al taladrarlas (y cómo evitarlo)",
+      "level": 2,
+      "paragraphs": [
+        "La cerámica, el barro cocido y la porcelana son materiales rígidos que toleran muy mal los impactos secos y los cambios bruscos de temperatura. Si intentas perforar la base con una broca de pared normal y el modo percutor activado, cada golpe del martillo transmite una onda de choque por todo el fondo curvo y parte la maceta en dos.",
+        "El segundo culpable es el calor por fricción: si giras el taladro a 2,500 RPM en seco, la punta de la broca se pone al rojo, dilata la cerámica en un punto diminuto y crea una grieta radial. La solución es trabajar siempre sin percusión, despacio y con agua."
+      ]
+    },
+    {
+      "id": "preparacion-y-apoyo-seguro",
+      "heading": "Paso 1: Preparar la base y evitar que la broca patine",
+      "level": 2,
+      "paragraphs": [
+        "Coloca la maceta boca abajo sobre una superficie firme pero ligeramente acolchada, como una toalla doblada, un cartón grueso o un trozo de césped. Nunca la apoyes directamente sobre baldosas duras o cemento desnudo porque la vibración rebotará contra la boca de la maceta.",
+        "Pega un trozo de cinta de carrocero o cinta americana en el centro del fondo donde quieras hacer el drenaje. Si la maceta es de barro sin esmaltar, puedes sumergirla en un cubo de agua durante 15 minutos antes de empezar: el barro saturado de agua no genera polvo, refrigera la broca desde dentro y se corta con mucha mayor suavidad."
+      ]
+    },
+    {
+      "id": "tecnica-perforacion-paso-a-paso",
+      "heading": "Paso 2: Iniciar el corte en ángulo y enderezar",
+      "level": 2,
+      "paragraphs": [
+        "Asegúrate de que el selector del taladro esté en el icono de broca simple (sin el símbolo del martillo) y en primera velocidad (400–800 RPM). Si utilizas una broca punta de flecha como la Bosch CYL-9 Ceramic, apóyala verticalmente sobre la cinta y comienza muy despacio hasta marcar una pequeña muesca en el esmalte.",
+        "Si en su lugar utilizas una corona hueca de diamante (recomendada para macetas de gres porcelánico muy duras), comienza inclinando la corona unos 45 grados para que solo toque un borde y cree una media luna guía; en cuanto muerda el material, ve enderezando el taladro lentamente hasta ponerlo a 90 grados."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Para drenar bien una maceta mediana de 20–30 cm de diámetro, un agujero de 10 o 12 mm en el centro es suficiente. Si la maceta supera los 40 cm, haz tres agujeros de 10 mm repartidos en triángulo en lugar de uno enorme."
+      }
+    },
+    {
+      "id": "refrigeracion-y-momento-critico",
+      "heading": "Paso 3: Refrigerar con agua y controlar la salida",
+      "level": 2,
+      "paragraphs": [
+        "Mientras perforas, mantén un pequeño charco de agua sobre la zona de corte usando un pulverizador, una botella con un agujero en el tapón o una esponja empapada apoyada al lado de la broca. El agua arrastra el polvillo cerámico y mantiene fría la punta de carburo.",
+        "El instante más delicado ocurre justo cuando la broca está a punto de atravesar la cara interna de la maceta. Reduce al mínimo la presión de tu mano en los últimos milímetros: deja que el propio peso del taladro termine de abrir el agujero para no arrancar un desconchón grande por dentro."
+      ]
+    },
+    {
+      "id": "errores-comunes-a-evitar",
+      "heading": "Errores frecuentes que arruinan la maceta",
+      "level": 2,
+      "paragraphs": [
+        "Evita a toda costa intentar agrandar un agujero pequeño con una broca cónica escalonada de metal o empujar con fuerza cuando notes que la broca deja de avanzar. Si deja de morder en cerámica esmaltada, casi siempre significa que el material es gres porcelánico vitrificado de alta dureza y necesitas cambiar la punta de flecha por una corona de diamante refrigerada con agua.",
+        "Tampoco taladres cerca de los bordes curvos de la base; mantente siempre en la zona plana central donde el espesor es uniforme y el riesgo de fractura es menor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué broca elegir según tu colección de macetas",
+    "paragraphs": [
+      "Si tus macetas son de terracota tradicional, barro pintado o cerámica esmaltada estándar, un juego de brocas punta de flecha de carburo como el Bosch CYL-9 Ceramic (8 y 10 mm) te resolverá el trabajo en menos de dos minutos por maceta y con un coste muy bajo.",
+      "Si compras maceteros de gres porcelánico grueso o cerámica japonesa de alta cocción, invierte directamente en una broca o corona de diamante hueco de 10 o 12 mm con cera refrigerante integrada o uso con agua."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una broca normal de pared (widia) para hacer agujeros en macetas de barro?",
+      "answer": "En barro cocido sin esmaltar puede funcionar si quitas la percusión, remojas antes la maceta y vas muy despacio, aunque la punta ancha de widia tiende a patinar al principio. En cerámica esmaltada o porcelana no sirve: resbalará y rayará todo el fondo antes de poder entrar."
+    },
+    {
+      "question": "¿De qué tamaño debo hacer el agujero de drenaje?",
+      "answer": "Para macetas pequeñas (hasta 15 cm de boca) basta con un agujero de 8 mm. En macetas medianas de 20 a 35 cm, la medida ideal es 10 o 12 mm para que el sustrato no tapone la salida del agua. En jardineras grandes conviene hacer varios agujeros de 10 mm repartidos."
+    },
+    {
+      "question": "¿Es obligatorio poner agua al perforar cerámica?",
+      "answer": "En barro cocido previamente remojado no hace falta echar más agua, pero en cerámica esmaltada y porcelánico es muy recomendable. Mantener la zona húmeda evita que la broca pierda el temple por calor y reduce prácticamente a cero el riesgo de que el fondo se raje por choque térmico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-porcelanato",
+    "bosch-expert-hex-9-hardceramic",
+    "mejores-brocas-vidrio-espejos",
+    "mejores-brocas-alpen-catalogo"
+  ]
+}

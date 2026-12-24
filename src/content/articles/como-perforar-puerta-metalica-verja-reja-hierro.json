@@ -1,0 +1,226 @@
+{
+  "id": 192,
+  "slug": "como-perforar-puerta-metalica-verja-reja-hierro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Cómo Taladrar una Puerta Metálica, Marco o Reja de Hierro",
+  "metaDescription": "Cómo taladrar una puerta metálica, marco o reja de hierro sin quemar la broca: elección HSS-G o cobalto, tabla de RPM, punzón, aceite de corte y errores a evitar.",
+  "primaryKeyword": "como taladrar puerta metalica hierro",
+  "secondaryKeywords": [
+    "dewalt extreme 2 hss-g",
+    "milwaukee shockwave tin",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como taladrar puerta metalica hierro con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "DeWalt Extreme 2 HSS-G",
+    "Milwaukee Shockwave TiN"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Puerta metálica, marco galvanizado, verja, reja de hierro dulce o perfil estructural",
+    "recommendedBit": "Broca HSS-G rectificada (punta 135° Split Point) o HSS-Co Cobalto en acero duro",
+    "rpmAndMode": "500–1,200 RPM según diámetro | SIEMPRE sin percusión",
+    "chuckOrShank": "Portabrocas cilíndrico 10/13 mm o hexagonal 1/4\" en atornillador",
+    "plugMatch": "Tornillos autotaladrantes, remaches ciegos o tornillería pasante con tuerca"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1507,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para taladrar una puerta metálica o reja de hierro sin quemar la broca, marca primero el punto con un punzón o granete para evitar que resbale. Usa una broca HSS-G rectificada con el taladro siempre sin percusión, trabaja a bajas revoluciones (600–1,000 RPM) ejerciendo presión firme y refrigera el filo con una gota de aceite de corte.",
+  "comparisonTable": {
+    "caption": "Velocidad recomendada (RPM) y diámetro piloto para taladrar hierro y acero",
+    "headers": [
+      "Diámetro final",
+      "RPM en hierro / acero dulce",
+      "RPM en acero inox / duro",
+      "Agujero piloto y lubricación"
+    ],
+    "rows": [
+      [
+        "3 – 4 mm",
+        "1,200 – 1,500 RPM",
+        "600 – 800 RPM",
+        "Directo sin piloto | Aceite de corte recomendado"
+      ],
+      [
+        "5 – 6 mm",
+        "800 – 1,100 RPM",
+        "450 – 650 RPM",
+        "Piloto de 3 mm opcional | Aceite obligatorio en espesor >3 mm"
+      ],
+      [
+        "8 – 10 mm",
+        "500 – 750 RPM",
+        "300 – 450 RPM",
+        "Piloto previo de 4 mm | Lubricar cada 5 segundos"
+      ],
+      [
+        "12 – 13 mm",
+        "350 – 500 RPM",
+        "200 – 300 RPM",
+        "Piloto 4 mm + intermedio 8 mm | Refrigeración continua"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt Extreme 2 HSS-G Juego de Brocas para Metal",
+      "badge": "Precisión en Perfiles Metálicos",
+      "bestFor": "Perforar puertas de hierro, marcos galvanizados y chapas sin que la broca patine",
+      "shankOrMount": "Cilíndrico con 3 caras planas antideslizamiento",
+      "materialScope": "Hierro, acero aleado, chapa metálica, aluminio y PVC",
+      "powerOrSpec": "Acero rápido rectificado HSS-G · Punta piloto antibloqueo",
+      "priceRange": "22 € – 38 € / $25 – $42",
+      "keySpecs": [
+        "Punta piloto escalonada desde 4 mm que centra al instante sin granete",
+        "Vástago con 3 caras fresadas para no patinar en el portabrocas",
+        "Núcleo cónico reforzado resistente a la rotura lateral",
+        "Estuche rígido ToughCase compatible con sistema TSTAK"
+      ],
+      "pros": [
+        "Arranca sobre hierro pintado o curvo casi sin desplazarse",
+        "Deja agujeros redondos sin rebabas grandes al atravesar chapa fina",
+        "Buena retención de filo en hierro dulce y acero estructural"
+      ],
+      "cons": [
+        "No está pensada para acero inoxidable grueso (mejor cobalto M35)",
+        "Si se sobrecalienta sin lubricar pierde la geometría de la punta piloto"
+      ],
+      "analysis": "La serie DeWalt Extreme 2 HSS-G destaca especialmente cuando trabajas en vertical sobre una puerta metálica o los barrotes de una reja, donde cuesta mantener el taladro perfectamente perpendicular. Su punta piloto reduce el empuje necesario para iniciar el corte y evita que la broca se enganche de golpe al traspasar la pared trasera del tubo rectangular. El vástago de tres caras planas impide que el portabrocas patine cuando aumentas la presión en diámetros de 8 o 10 mm.",
+      "queryES": "DeWalt Extreme 2 HSS-G metal",
+      "queryUS": "DeWalt Extreme 2 HSS-G drill bit set"
+    },
+    {
+      "name": "Milwaukee Shockwave Red Hex HSS-G TiN",
+      "badge": "Para Atornillador y Taladro",
+      "bestFor": "Trabajos rápidos en verjas y cerramientos con vástago hexagonal 1/4\"",
+      "shankOrMount": "Hexagonal 1/4\" (Impact Duty)",
+      "materialScope": "Hierro, chapas metálicas, acero dulce, aluminio y madera",
+      "powerOrSpec": "Acero HSS-G con recubrimiento de Nitruro de Titanio (TiN)",
+      "priceRange": "24 € – 40 € / $26 – $44",
+      "keySpecs": [
+        "Punta Quad-Edge de 135° autocentrante que evita desplazamientos",
+        "Recubrimiento de titanio TiN para disipar mejor el calor",
+        "Geometría helicoidal variable para evacuar viruta más rápido",
+        "Cambio rápido en portapuntas o atornilladores de impacto"
+      ],
+      "pros": [
+        "Compatible directo con atornilladores de 1/4\" sin cambiar de portabrocas",
+        "Soporta mejor los calentones puntuales gracias al baño TiN",
+        "Corte limpio en perfiles tubulares de puerta"
+      ],
+      "cons": [
+        "El recubrimiento TiN desaparece tras el primer afilado manual",
+        "Menor rigidez que una broca cilíndrica corta en diámetros grandes"
+      ],
+      "analysis": "Si vas a instalar cerraduras, pasadores o bisagras en una verja exterior usando un taladro compacto o atornillador con portapuntas hexagonal, las Milwaukee Shockwave TiN ofrecen una gran comodidad de cambio rápido. Su punta de 135° muerde el hierro pintado con rapidez y su tratamiento dorado de nitruro de titanio reduce la fricción en chapa de 2 a 4 mm.",
+      "queryES": "Milwaukee Shockwave TiN brocas metal",
+      "queryUS": "Milwaukee Shockwave Titanium drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-granete-marcado",
+      "heading": "1. Marca con punzón o granete para que la broca no patine",
+      "level": 2,
+      "paragraphs": [
+        "Las puertas metálicas y rejas suelen tener pintura lacada, esmalte antioxidante o acero galvanizado muy liso. Si apoyas una broca directamente sobre esa superficie y aprietas el gatillo, la punta resbalará y rayará toda la puerta antes de empezar a cortar.",
+        "Coloca cinta de pintor en el punto exacto para dibujar la marca con claridad, apoya un granete o un punzón de acero y dale un golpe seco con un martillo. Esa pequeña hendidura sirve de guía física para que la punta de la broca quede atrapada desde la primera vuelta."
+      ],
+      "bullets": [
+        "Si no tienes granete, puedes usar la punta de un tornillo grueso endurecido o un clavo de acero para hacer la muesca.",
+        "Comprueba que el tubo o perfil de la puerta esté firme y no vibre al presionar."
+      ]
+    },
+    {
+      "id": "eleccion-broca-hss-cobalto",
+      "heading": "2. Qué broca elegir: HSS-R, HSS-G rectificada o Cobalto M35",
+      "level": 2,
+      "paragraphs": [
+        "No todas las brocas negras o doradas de ferretería rinden igual en hierro. Las HSS-R (laminadas, normalmente negras) sirven para agujeros esporádicos en chapa muy fina, pero se desafilan rápido en perfiles gruesos de 3 a 6 mm. Para una puerta o marco de hierro, el estándar mínimo recomendable es una broca HSS-G rectificada con ángulo de punta de 135° (Split Point).",
+        "Si al empezar notas que la reja es de acero muy duro, forja maciza antigua o acero inoxidable (típico en puertas de portal modernas), pasa directamente a una broca de cobalto HSS-Co al 5% (M35). Su aleación mantiene la dureza incluso a temperaturas altas."
+      ],
+      "bullets": [
+        "Chapa de 1 a 3 mm y hierro dulce: HSS-G rectificada o recubierta de TiN.",
+        "Forja gruesa (>4 mm) o acero inoxidable: Cobalto HSS-Co 5% (M35).",
+        "Agujeros grandes (>13 mm) en chapa fina: Broca escalonada cónica para evitar enganchones."
+      ]
+    },
+    {
+      "id": "control-rpm-presion-sin-percusion",
+      "heading": "3. Velocidad baja, presión firme y cero percusión",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al taladrar metal es poner el taladro en velocidad rápida (marcha 2) esperando terminar antes. En hierro, el exceso de revoluciones genera fricción extrema, destempla el filo de la broca en segundos y endurece la zona de corte, volviendo imposible el avance.",
+        "Selecciona siempre la marcha 1 del taladro (velocidad lenta, entre 400 y 900 RPM según el diámetro) y asegúrate de que el modo percusión esté completamente desconectado. Aplica una presión constante y firme hacia delante: debes ver salir dos espirales continuas de viruta metálica, nunca polvo fino ni chispas."
+      ],
+      "callout": {
+        "label": "Señal de Alerta",
+        "text": "Si escuchas un chirrido agudo y no sale viruta, estás girando demasiado rápido o la broca ya está quemada. Baja las RPM, lubrica y cambia de broca o realiza un agujero piloto más fino."
+      }
+    },
+    {
+      "id": "refrigeracion-aceite-corte",
+      "heading": "4. Refrigera con aceite de corte y usa agujero piloto",
+      "level": 2,
+      "paragraphs": [
+        "Para diámetros superiores a 6 mm en pletinas o tubos de hierro de más de 3 mm de pared, taladra primero con una broca piloto de 3 o 4 mm. Al quitar el núcleo central, la broca definitiva solo tendrá que cortar con sus labios exteriores, reduciendo a la mitad la fuerza necesaria y el calor generado.",
+        "Aplica una gota de aceite de corte (o en su defecto aceite multiusos denso o 3 en 1) directamente sobre la punta cada pocos segundos. Verás cómo el humo desaparece y la broca muerde el hierro con suavidad."
+      ],
+      "bullets": [
+        "No uses agua sola sobre hierro si puedes usar aceite de corte: se evapora al instante y lubrica peor.",
+        "Al notar que la broca está a punto de traspasar la cara trasera, aligera ligeramente la presión para que no se trabe."
+      ]
+    },
+    {
+      "id": "desbarbado-fijacion-final",
+      "heading": "5. Desbarbado y fijación en puertas huecas o macizas",
+      "level": 2,
+      "paragraphs": [
+        "Al atravesar un perfil metálico siempre quedan rebabas afiladas en el borde. Pasa brevemente una broca de diámetro mayor girando a mano o un avellanador cónico para limpiar el canto y evitar cortes o que la cabeza del tornillo asiente mal.",
+        "Si el agujero es en exterior, aplica una pincelada de imprimación antioxidante o esmalte en el borde desnudo del metal antes de colocar un remache ciego, un tornillo rosca chapa o un tornillo pasante con tuerca autoblocante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar en tu taladro antes de perforar metal",
+    "paragraphs": [
+      "Cualquier taladro atornillador moderno de 12V o 18V tiene potencia de sobra para perforar una puerta metálica si respetas la marcha lenta y usas brocas HSS-G afiladas. Evita usar un rotomartillo SDS-Plus con adaptador salvo que lo pongas estrictamente en modo giro sin impacto y tengas muy buen pulso, ya que su peso dificulta controlar el momento de salida.",
+      "Invierte en un buen estuche de brocas rectificadas de marcas contrastadas como DeWalt, Bosch, Milwaukee o Alpen; una sola broca mala de bazar puede endurecer el acero del marco y complicarte todo el montaje."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar un atornillador de impacto para taladrar una puerta de hierro?",
+      "answer": "Es posible usando brocas con vástago hexagonal 1/4\" Impact Duty, pero no es lo ideal. En cuanto la broca encuentre resistencia, el mecanismo de impacto lateral del atornillador golpeará el filo y puede partir la punta. Es mucho mejor usar un taladro convencional en marcha 1."
+    },
+    {
+      "question": "¿Qué hago si la broca se atasca justo al atravesar la chapa?",
+      "answer": "Suelta el gatillo de inmediato para no doblarte la muñeca ni partir la broca. Pon el taladro en giro inverso a muy baja velocidad para liberarla y vuelve a entrar con menos presión axial en el tramo final."
+    },
+    {
+      "question": "¿Puedo usar tornillos autotaladrantes directamente sin broca previa?",
+      "answer": "Sí, en chapas y perfiles tubulares de hasta 2 o 3 mm de espesor los tornillos autotaladrantes punta broca funcionan muy bien. En pletinas macizas de 5 mm o más, hacer un taladro previo con broca HSS-G sigue siendo más rápido y seguro."
+    },
+    {
+      "question": "¿Cómo sé si una broca de metal se ha quemado?",
+      "answer": "La punta cambia de color hacia tonos azulados o violáceos por el exceso de temperatura, los labios de corte se ven redondeados y, aunque presiones con fuerza, solo produce polvo fino o ruido agudo sin sacar virutas largas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

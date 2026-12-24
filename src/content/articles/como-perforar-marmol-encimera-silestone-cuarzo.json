@@ -1,0 +1,210 @@
+{
+  "id": 150,
+  "slug": "como-perforar-marmol-encimera-silestone-cuarzo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-porcelanato-vidrio",
+  "title": "Cómo Perforar Mármol, Granito y Encimeras de Cuarzo o Silestone",
+  "metaDescription": "Guía paso a paso para perforar mármol, granito y encimeras de cuarzo o Silestone sin fisuras: brocas de diamante, RPM exactas, refrigeración y errores a evitar.",
+  "primaryKeyword": "como perforar marmol encimera silestone",
+  "secondaryKeywords": [
+    "rubi drygres 4drill",
+    "bosch dry speed m14",
+    "perforar porcelanico",
+    "sin percusion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como perforar marmol encimera silestone con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Rubi Drygres 4DRILL",
+    "Bosch Dry Speed M14"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Mármol, granito natural y cuarzo compacto (Silestone/Dekton)",
+    "recommendedBit": "Corona o broca de diamante soldado al vacío (M14 o HEX)",
+    "rpmAndMode": "800–1,200 RPM en taladro (sin percusión) / 11,000 RPM en amoladora",
+    "chuckOrShank": "Vástago hexagonal 1/4\" / Cilíndrico 10 mm / Rosca M14",
+    "plugMatch": "Taco químico o taco de nailon SX 6–8 mm en base inferior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1601,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para perforar mármol, granito o una encimera de cuarzo tipo Silestone sin provocar fisuras térmicas, utiliza una broca o corona de diamante soldado al vacío con el taladro siempre sin percusión. Trabaja entre 800 y 1,200 RPM con movimiento orbital suave, refrigera con agua o cera en el grano de diamante y evita presionar en exceso al traspasar la cara inferior.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos según tipo de piedra y diámetro de perforación",
+    "headers": [
+      "Material de la superficie",
+      "Broca recomendada",
+      "Velocidad (RPM) y Modo",
+      "Refrigeración y Riesgo"
+    ],
+    "rows": [
+      [
+        "Mármol natural (blando/poroso)",
+        "Diamante o punta lanza carburo",
+        "600–900 RPM | Solo giro",
+        "Agua ligera; riesgo de lascado en bordes"
+      ],
+      [
+        "Granito natural (muy abrasivo)",
+        "Corona diamante soldado al vacío",
+        "1,000–1,500 RPM (taladro) | Solo giro",
+        "Agua continua obligatoria; desgaste rápido"
+      ],
+      [
+        "Cuarzo compacto (Silestone / Compac)",
+        "Diamante con cera o agua (HEX/M14)",
+        "800–1,200 RPM | Solo giro",
+        "Agua para no quemar la resina aglomerante"
+      ],
+      [
+        "Porcelánico sinterizado (Dekton / Neolith)",
+        "Corona diamante M14 en amoladora",
+        "10,000–11,500 RPM | Solo giro",
+        "Movimiento pendular en seco o corte húmedo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rubi Drygres 4DRILL",
+      "badge": "Mejor para Taladro Eléctrico",
+      "bestFor": "Perforaciones limpias de 6 a 12 mm en encimeras y revestimientos con taladro sin percusión",
+      "shankOrMount": "Hexagonal 1/4\" (cambio rápido)",
+      "materialScope": "Gres porcelánico, mármol, granito y cuarzo compacto",
+      "powerOrSpec": "Diamante soldado al vacío con cera refrigerante interna",
+      "priceRange": "18 € – 32 € / $20 – $36",
+      "keySpecs": [
+        "Cera interior que se funde con el calor para lubricar el corte",
+        "Vástago hexagonal compatible con portabrocas estándar y de impacto (sin activar golpe)",
+        "Velocidad óptima de trabajo de 1,000 RPM en taladro con cable o batería 18V",
+        "Aberturas laterales en diámetros medianos para expulsar el polvo mineral"
+      ],
+      "pros": [
+        "Permite perforar en seco sin montar mangueras ni depósitos de agua",
+        "El vástago hexagonal evita que la broca patine dentro del portabrocas",
+        "Acabado de boca muy limpio si se inicia con inclinación de 45 grados"
+      ],
+      "cons": [
+        "En espesores de 20 mm o 30 mm de encimera requiere pausas para enfriar la cera",
+        "Menor vida útil que una corona M14 refrigerada por agua continua"
+      ],
+      "analysis": "La serie Rubi Drygres 4DRILL resuelve el principal problema del instalador ocasional y del fontanero que necesita montar un grifo auxiliar o un dispensador de jabón en una encimera ya instalada. Al incorporar cera sólida en el núcleo de los diámetros pequeños, la fricción inicial derrite el lubricante y evita el sobrecalentamiento prematuro del diamante. Frente a brocas de carburo con punta de lanza, el avance en granito y cuarzo es notablemente más rápido y no transmite vibraciones laterales que puedan propagar una grieta oculta en la piedra.",
+      "queryES": "Rubi Drygres 4DRILL broca diamante",
+      "queryUS": "Rubi Drygres 4DRILL diamond drill bit"
+    },
+    {
+      "name": "Bosch Dry Speed M14",
+      "badge": "Estándar en Amoladora para Grifería",
+      "bestFor": "Orificios de gran diámetro (20 a 68 mm) para grifos, válvulas y desagües en encimeras gruesas",
+      "shankOrMount": "Rosca directa M14 para amoladora angular",
+      "materialScope": "Granito, mármol, Silestone, gres porcelánico duro y piedra natural",
+      "powerOrSpec": "Diamante soldado al vacío para giro a 11,000 RPM",
+      "priceRange": "24 € – 48 € / $26 – $52",
+      "keySpecs": [
+        "Conexión directa M14 sin adaptadores intermedios en amoladora de 115 o 125 mm",
+        "Corona de corte en seco diseñada para soportar altas temperaturas periféricas",
+        "Profundidad útil de 35 mm, suficiente para encimeras estándar de 20 y 30 mm",
+        "Ranuras laterales para extracción del testigo mineral tras el corte"
+      ],
+      "pros": [
+        "Velocidad de corte muy superior al taladro cuando se hacen huecos de 35 mm para grifos",
+        "Mínimo esfuerzo axial: el propio giro de la radial devasta la piedra sin empujar",
+        "Excelente concentricidad que reduce el riesgo de astillar el esmalte o borde"
+      ],
+      "cons": [
+        "Genera abundante polvo fino de sílice; exige aspiración y mascarilla FFP3",
+        "No es compatible con taladros convencionales salvo usando un adaptador M14 específico"
+      ],
+      "analysis": "Cuando el trabajo consiste en abrir un paso de 35 mm para un monomando en granito o cuarzo de 2 cm de espesor, un taladro convencional tarda demasiado y fatiga el embrague. La corona Bosch Diamond Dry Speed M14 aprovecha las 11,000 RPM de una amoladora pequeña para abrir el hueco en menos de un minuto mediante un ligero movimiento circular. Su diseño al vacío fija el grano metálico con gran firmeza, evitando que las partículas de diamante se desprendan al chocar con las vetas de cuarzo cristalino.",
+      "queryES": "Bosch Diamond Dry Speed M14 corona",
+      "queryUS": "Bosch Diamond Dry Speed M14 hole saw"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-marmol-granito-silestone",
+      "heading": "Por qué no se perforan igual el mármol, el granito y el Silestone",
+      "level": 2,
+      "paragraphs": [
+        "Aunque visualmente comparten uso en baños y cocinas, su comportamiento mecánico bajo una broca es opuesto. El mármol es una roca carbonatada relativamente blanda (escala Mohs 3 a 4) con vetas calcáreas que pueden partirse si aplicas percusión o demasiada presión. El granito, en cambio, ronda el nivel 6 a 7 en dureza y contiene cristales de cuarzo y feldespato muy abrasivos que destemplan el acero rápido en cuestión de segundos.",
+        "El cuarzo compacto comercializado bajo marcas como Silestone o Compac combina alrededor de un 90 % de carga mineral con un 10 % de resinas de poliéster. Esa resina es su punto débil térmico: si la broca supera los 120 °C por fricción en seco sin pausas, la resina se quema, decolora el borde del agujero y libera tensiones internas capaces de rajar la encimera de lado a lado."
+      ],
+      "bullets": [
+        "Desactiva siempre el modo martillo o percusión antes de apoyar la punta sobre la piedra.",
+        "En encimeras voladas o cerca del hueco del fregadero, coloca una tabla de madera prensada por debajo para evitar el desconchado de salida.",
+        "Usa mascarilla con filtro para polvo fino: el corte de cuarzo compacto genera sílice cristalina respirable."
+      ],
+      "callout": {
+        "label": "Dato de Taller",
+        "text": "En encimeras de 30 mm de espesor, detén el taladro cada 8 o 10 segundos y sumerge la punta de la broca en un vaso con agua fría. Este gesto duplica la vida útil del diamante y protege la resina del cuarzo."
+      }
+    },
+    {
+      "id": "paso-a-paso-taladrar-encimera",
+      "heading": "Paso a paso para hacer un agujero limpio sin guía de ventosa",
+      "level": 2,
+      "paragraphs": [
+        "Las brocas de diamante no tienen punta centradora, por lo que tienden a patinar sobre la superficie pulida al arrancar. Si no dispones de una guía con ventosa o plantilla de plástico, puedes controlar el inicio con precisión utilizando cinta de carrocero doble y una técnica de ataque en ángulo.",
+        "Marca el centro exacto sobre dos capas cruzadas de cinta de pintor. Apoya el borde de la corona o broca formando un ángulo de 45 grados respecto a la encimera y arranca a bajas revoluciones (unas 400 RPM) hasta morder una pequeña media luna en la piedra. En ese instante, sin detener el giro, ve enderezando el taladro suavemente hasta quedar completamente perpendicular a 90 grados."
+      ],
+      "bullets": [
+        "Crea un pequeño dique circular con masilla de fontanero alrededor de la marca y llénalo de agua si vas a perforar granito macizo con taladro.",
+        "Realiza un ligero movimiento orbital o de bamboleo (oscilación mínima de 2 grados) para que el polvo mineral escape por el lateral.",
+        "Cuando falten 2 mm para atravesar la parte inferior, reduce casi a cero la fuerza de empuje para que el peso de la máquina complete el corte."
+      ],
+      "callout": null
+    },
+    {
+      "id": "elegir-taco-y-fijacion-en-piedra",
+      "heading": "Qué taco o fijación usar tras perforar mármol o granito",
+      "level": 2,
+      "paragraphs": [
+        "Si estás instalando una jabonera, un toallero o un soporte sobre un revestimiento vertical de mármol o granito, recuerda que el anclaje nunca debe expandir con fuerza dentro del espesor de la piedra fina. Si un taco de expansión tradicional abre sus aletas justo dentro de una placa de 15 mm de mármol, la tensión radial la fracturará.",
+        "Asegúrate de profundizar hasta el ladrillo, hormigón o tablero de soporte que hay detrás de la piedra, y utiliza tacos de nailon largos tipo Fischer SX o DuoPower donde la zona de expansión quede alojada en el muro base, o bien emplea taco químico con tamiz si el soporte posterior es hueco."
+      ],
+      "bullets": [
+        "Deja al menos 35 mm de distancia desde cualquier esquina o junta de la losa antes de taladrar.",
+        "Para accesorios en encimeras (grifos, dosificadores), usa juntas de goma EPDM arriba y abajo para absorber vibraciones sin apretar metal contra piedra."
+      ],
+      "callout": {
+        "label": "Error Crítico",
+        "text": "Nunca utilices brocas de widia estándar para pared (las de punta en flecha soldada) en granito o Silestone: el impacto térmico y la falta de filo destruirán el borde en los primeros 3 milímetros."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave para elegir tu broca de piedra",
+    "paragraphs": [
+      "Antes de comprar, mide el diámetro exacto y el número de agujeros que necesitas hacer. Para uno o dos taladros pequeños de 6 a 10 mm (por ejemplo, fijar un soporte o pasar un cable), una broca de diamante con vástago hexagonal como la Rubi Drygres 4DRILL es la opción más económica y práctica porque encaja en cualquier taladro doméstico de batería.",
+      "En cambio, si vas a abrir huecos de 28 a 35 mm para grifería o tomas de agua en granito grueso o porcelánico sinterizado, merece la pena optar por una corona M14 para amoladora angular. La velocidad periférica de la radial hace que el diamante trabaje por abrasión limpia y no por fricción prolongada, reduciendo el tiempo por agujero de diez minutos a menos de sesenta segundos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede perforar Silestone con una broca de porcelánico normal?",
+      "answer": "Sí, siempre que sea una broca de diamante (como las de gres porcelánico de alta dureza) y trabajes sin percusión. Evita las brocas económicas de carburo de tungsteno con punta de flecha pensadas solo para vidrio o azulejo blando, ya que perderán el filo antes de atravesar los 20 mm de grosor de la encimera."
+    },
+    {
+      "question": "¿Es obligatorio usar agua al taladrar mármol o granito?",
+      "answer": "Con brocas de diamante que llevan cera interna puedes perforar en seco realizando pausas cada 10 segundos en espesores finos. Sin embargo, en encimeras de granito o cuarzo de 20 a 30 mm, añadir un poco de agua con un pulverizador o un dique de masilla evita quemar la resina y alarga hasta tres veces la duración de la corona."
+    },
+    {
+      "question": "¿Qué hago si la broca se queda atascada o deja de avanzar?",
+      "answer": "Saca la broca del orificio sin apagar el giro, limpia el polvillo acumulado y revisa si la corona de diamante se ha cristalizado (se ve lisa y brillante). Puedes reavivar el grano haciendo un par de cortes superficiales en un bloque abrasivo de corindón o en un trozo de ladrillo refractario blando."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-porcelanato",
+    "bosch-expert-hex-9-hardceramic",
+    "mejores-brocas-vidrio-espejos",
+    "mejores-brocas-alpen-catalogo"
+  ]
+}

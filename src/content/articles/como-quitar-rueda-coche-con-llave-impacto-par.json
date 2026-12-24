@@ -1,0 +1,198 @@
+{
+  "id": 234,
+  "slug": "como-quitar-rueda-coche-con-llave-impacto-par",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rotomartillos-impacto",
+  "title": "Cuántos Nm Necesita una Llave de Impacto para Tuercas de Coche",
+  "metaDescription": "Descubre cuántos Nm necesita una llave de impacto para quitar ruedas de coche sin esfuerzo. Diferencia entre par de apriete y desapriete, vasos y modelos clave.",
+  "primaryKeyword": "cuantos nm llave de impacto ruedas coche",
+  "secondaryKeywords": [
+    "dewalt dcf891",
+    "einhell impaxxo 18/400",
+    "martillo perforador sds",
+    "julios impacto"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso cuantos nm llave de impacto ruedas coche con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "DeWalt DCF891",
+    "Einhell Impaxxo 18/400"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Tornillos y tuercas de llanta (acero / aleación ligera)",
+    "recommendedBit": "Vaso de impacto 1/2\" Cr-Mo (17, 19 o 21 mm con funda)",
+    "rpmAndMode": "Desapriete máx. · Apriete final con dinamométrica (90–140 Nm)",
+    "chuckOrShank": "Cuadradillo macho 1/2\" con anillo de fricción o pasador",
+    "plugMatch": "Par fabricante típico: 100–130 Nm (turismos) / 140–180 Nm (SUV/4x4)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1396,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar las ruedas de un turismo convencional necesitas una llave de impacto con al menos 350–400 Nm de par de desapriete real. Aunque el fabricante recomienda apretar las tuercas a 100–130 Nm, el óxido, la suciedad y los aprietes excesivos de taller exigen entre 250 y 450 Nm para soltarlas. Para SUV pesados o furgonetas conviene subir a 600–1.000 Nm.",
+  "comparisonTable": {
+    "caption": "Par de apriete habitual vs par de desapriete necesario en llave de impacto 1/2\"",
+    "headers": [
+      "Tipo de Vehículo",
+      "Apriete Fabricante",
+      "Llave Impacto Mínima",
+      "Vaso de Impacto Común"
+    ],
+    "rows": [
+      [
+        "Utilitario / Compacto",
+        "90 – 115 Nm",
+        "350 – 400 Nm desapriete",
+        "17 mm o 19 mm (1/2\")"
+      ],
+      [
+        "Berlina / Familiar",
+        "110 – 130 Nm",
+        "400 – 500 Nm desapriete",
+        "17 mm o 19 mm (1/2\")"
+      ],
+      [
+        "SUV / Todoterreno 4x4",
+        "130 – 160 Nm",
+        "600 – 800 Nm desapriete",
+        "19 mm o 21 mm (1/2\")"
+      ],
+      [
+        "Furgoneta / Carga",
+        "160 – 200 Nm",
+        "800 – 1.100 Nm desapriete",
+        "21 mm o 22 mm (1/2\")"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt DCF891 (Llave de Impacto Compacta 1/2\" 18V XR)",
+      "badge": "Referencia Sin Límites",
+      "bestFor": "Mecánica doméstica avanzada, SUV, furgonetas y tuercas muy gripadas",
+      "shankOrMount": "Cuadradillo 1/2\" con anillo retenedor (Hog Ring)",
+      "materialScope": "Ruedas de turismos, 4x4, bujes y tornillería de suspensión",
+      "powerOrSpec": "812 Nm apriete / 1.084 Nm par de desapriete",
+      "priceRange": "195 € – 245 € (solo cuerpo) / $219 – $259",
+      "keySpecs": [
+        "1.084 Nm de par de arranque en un cuerpo compacto de 175 mm",
+        "4 modos electrónicos incluido Precision Wrench (evita sobreapriete)",
+        "Motor brushless compatible con baterías DeWalt 18V XR / 20V MAX",
+        "Anillo de fricción en el cuadradillo para cambiar vasos rápido"
+      ],
+      "pros": [
+        "Suelta en un segundo tuercas clavadas por pistolas neumáticas de taller",
+        "El modo Precision Wrench detiene el giro antes de pasarte apretando",
+        "Tamaño contenido para entrar en pasos de rueda y brazos de suspensión"
+      ],
+      "cons": [
+        "Si ya tienes otra marca de baterías, el kit con cargador sube el coste",
+        "Excesiva si solo cambias ruedas de un coche pequeño dos veces al año"
+      ],
+      "analysis": "La DeWalt DCF891 ha dejado obsoletas a muchas llaves de impacto grandes y pesadas de hace unos años. Entrega más de 1.000 Nm de desapriete en un tamaño que cabe con holgura en cualquier maletero o cajón de herramientas. En la práctica, eso significa que no habrá tuerca de rueda (ni tornillo de soporte de pinza de freno) que se le resista, aunque lleve años sin soltarse o la hayan apretado de más en un taller de neumáticos. Su modo Precision Wrench es un plus enorme para usuarios no profesionales: al apretar, hace una pausa automática al notar contacto para que des el toque final con llave dinamométrica.",
+      "queryES": "DeWalt DCF891 llave impacto 1/2",
+      "queryUS": "DeWalt DCF891 1/2 impact wrench"
+    },
+    {
+      "name": "Einhell Impaxxo 18/400 (Power X-Change 18V)",
+      "badge": "Mejor Calidad-Precio Ocasional",
+      "bestFor": "Cambio estacional de ruedas en turismos y bricolaje en el garaje",
+      "shankOrMount": "Cuadradillo macho 1/2\" con adaptador para puntas incluido",
+      "materialScope": "Ruedas de turismos y utilitarios, tirafondos largos en madera",
+      "powerOrSpec": "400 Nm par máximo · Motor Brushless · 3 velocidades",
+      "priceRange": "95 € – 130 € (cuerpo) / $110 – $145",
+      "keySpecs": [
+        "400 Nm de par máximo suficiente para tuercas en buen estado",
+        "Incluye juego básico de vasos largos con funda protectora (17, 19, 21 mm)",
+        "Motor sin escobillas dentro del ecosistema Einhell Power X-Change",
+        "3 niveles de par/velocidad para dosificar la fuerza"
+      ],
+      "pros": [
+        "Precio muy accesible para tenerla siempre en el garaje",
+        "Viene lista para ruedas al incluir vasos protegidos anti-arañazos",
+        "Ligera y manejable para cualquier usuario"
+      ],
+      "cons": [
+        "Puede quedarse justa ante tuercas oxidadas o apretadas a más de 200 Nm",
+        "Menor par de arranque continuo que modelos profesionales de 800+ Nm"
+      ],
+      "analysis": "La Einhell Impaxxo 18/400 responde exactamente a la pregunta de cuál es el mínimo viable para quitar ruedas de coche sin gastar 250 euros. Con sus 400 Nm de par y motor brushless, suelta sin problema las ruedas de un coche compacto o berlina si las tuercas fueron apretadas correctamente con dinamométrica en el cambio anterior. Además, suele venderse con los vasos de impacto con camisa plástica (17, 19 y 21 mm) para no marcar el aluminio de las llantas. Su único límite aparece en furgonetas o tornillos maltratados por pistolas neumáticas sin control, donde le cuesta varios segundos de martilleo o directamente no los mueve.",
+      "queryES": "Einhell Impaxxo 18 400 llave impacto",
+      "queryUS": "Einhell Impaxxo 18/400 impact wrench"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-mas-nm-para-quitar-que-para-apretar",
+      "heading": "Por qué necesitas 400 Nm para quitar una tuerca apretada a 110 Nm",
+      "level": 2,
+      "paragraphs": [
+        "Muchos conductores miran el manual del coche, ven que el par de apriete de las ruedas es de 110 Nm y piensan que un atornillador de impacto de 150 Nm con adaptador de 1/4\" servirá para sacarlas. En la práctica, ese atornillador no moverá ni una tuerca y acabará partiendo el adaptador.",
+        "Al pasar meses circulando bajo lluvia, polvo de pastillas de freno, cambios térmicos y corrosión galvánica entre el acero del tornillo y el aluminio de la llanta, la fricción estática multiplica por dos o tres el esfuerzo necesario para iniciar el giro. A eso se suma que muchos talleres rápidos aprietan las ruedas 'a oído' con pistolas neumáticas por encima de 200 Nm. Por eso 350–400 Nm es el suelo real para turismos, y 600+ Nm el margen cómodo para ir sin preocupaciones."
+      ],
+      "bullets": [
+        "Un atornillador de impacto Hex 1/4\" (150–200 Nm) NO está diseñado para ruedas de coche.",
+        "Necesitas cuadradillo directo de 1/2\" para no perder energía en adaptadores frágiles.",
+        "Las baterías de 4.0 Ah o 5.0 Ah permiten a la llave entregar su pico real de Nm sin ahogarse."
+      ],
+      "callout": {
+        "label": "Seguridad Mecánica",
+        "text": "Nunca uses vasos cromados normales de carraca con una llave de impacto: el acero cromo-vanadio brillante es rígido y puede estallar en esquirlas. Usa siempre vasos negros de impacto en cromo-molibdeno (Cr-Mo)."
+      }
+    },
+    {
+      "id": "paso-a-paso-quitar-y-montar-rueda",
+      "heading": "Cómo quitar y volver a montar una rueda con llave de impacto sin dañar la llanta",
+      "level": 2,
+      "paragraphs": [
+        "Con el coche todavía apoyado en el suelo y el freno de mano echado, puedes dar un primer toque con la llave de impacto (o aflojar media vuelta si quieres comprobar que no están gripadas), aunque con una llave de impacto potente puedes levantar primero el coche con el gato y apoyar una borriqueta de seguridad antes de soltar las tuercas por completo.",
+        "Utiliza vasos de impacto largos con funda plástica exterior para que el metal del vaso no roce el hueco pintado de la llanta de aleación. Para volver a montar la rueda, presenta siempre los tornillos a mano las primeras tres o cuatro vueltas para asegurar que no entran cruzados de rosca. Luego acércalos con la llave de impacto en la velocidad más baja (modo 1) sin dejar que martillee a tope, baja el coche al suelo y da el apriete definitivo con una llave dinamométrica ajustada al par exacto del fabricante."
+      ]
+    },
+    {
+      "id": "par-apriete-vs-par-desapriete",
+      "heading": "Ojo con las especificaciones: par de apriete vs par de desapriete (Breakaway)",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar fichas técnicas verás dos cifras en Newton-metro: el par máximo de apriete (fastening torque) y el par de desapriete o arranque (nut-busting / breakaway torque). El segundo siempre es un 20 % a un 35 % mayor porque la electrónica libera toda la inercia del martillo en sentido contrario a las agujas del reloj.",
+        "Cuando compres una llave para el coche, fíjate en que el par de apriete continuo sea de al menos 300–400 Nm (lo que suele equivaler a 450–600 Nm de desapriete). Y si ves un anuncio de una marca genérica barata que promete '800 Nm' por 45 euros, desconfía: suelen ser cifras infladas sin respaldo real bajo carga."
+      ]
+    },
+    {
+      "id": "llave-dinamometrica-imprescindible",
+      "heading": "Por qué no debes dar el apriete final a máxima potencia con la llave de impacto",
+      "level": 2,
+      "paragraphs": [
+        "Apretar una rueda de aluminio a 400 o 800 Nm con la llave de impacto estira los espárragos metálicos, deforma el asiento cónico de la llanta y puede alabear los discos de freno con el calor. Además, si pinchas en carretera y solo llevas la llave de cruz del coche, te resultará imposible soltar ese tornillo.",
+        "La combinación correcta de taller y garaje es: llave de impacto para soltar rápido y aproximar suave, y llave dinamométrica mecánica de 1/2\" (rango 40–210 Nm) para cerrar todas las tuercas en patrón de estrella al par exacto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve un atornillador de impacto de 1/4\" con adaptador a 1/2\" para quitar ruedas?",
+      "answer": "No es recomendable. La mayoría de atornilladores de 1/4\" rondan los 150–200 Nm, se quedan cortos ante tuercas algo gripadas y la energía del impacto suele partir el vástago fino del adaptador de 1/4\" a 1/2\"."
+    },
+    {
+      "question": "¿Necesito una batería grande para que la llave de impacto dé todos sus Nm?",
+      "answer": "Sí. Aunque funciona con baterías de 2.0 Ah, una llave de impacto de 1/2\" demanda picos altos de amperaje. Con una batería de 4.0 Ah o 5.0 Ah notarás claramente que suelta tuercas duras en menos golpes."
+    },
+    {
+      "question": "¿Puedo usar la llave de impacto en el tornillo antirrobo de la rueda?",
+      "answer": "Es mejor evitarlo. El adaptador del tornillo antirrobo tiene muescas finas que se deforman o parten fácilmente con los golpes secos del impacto; suéltalo y apriétalo siempre a mano con una llave fija o carraca larga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rotomartillos-sds-plus",
+    "mejores-atornilladores-impacto",
+    "bosch-professional-gbh-2-26-f",
+    "makita-hr2470-martillo-ligero"
+  ]
+}

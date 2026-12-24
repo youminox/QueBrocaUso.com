@@ -1,0 +1,208 @@
+{
+  "id": 148,
+  "slug": "como-taladrar-vigas-madera-gruesa-con-salomonica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-madera-coronas",
+  "title": "Cómo Perforar Vigas Gruesas y Traviesas con Broca Salomónica",
+  "metaDescription": "Guía paso a paso: cómo perforar vigas gruesas y traviesas con broca salomónica. Broca exacta, diámetro, RPM, modo de percusión, errores a evitar y modelos.",
+  "primaryKeyword": "como perforar vigas madera salomonica",
+  "secondaryKeywords": [
+    "bosch professional auger",
+    "irwin weldtec",
+    "carpinteria bricolaje",
+    "corte limpio madera"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como perforar vigas madera salomonica con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch Professional Auger",
+    "Irwin WeldTec"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Vigas estructurales de pino, abeto, roble, traviesas de tren y madera laminada",
+    "recommendedBit": "Broca salomónica (Auger / Lewis) con punta roscada autoalimentada",
+    "rpmAndMode": "400–800 RPM en 1ª marcha | Solo rotación (sin percusión ni impacto)",
+    "chuckOrShank": "Vástago hexagonal antideslizante (Hex 1/4\" o Hex 11–13 mm en diámetros grandes)",
+    "plugMatch": "Paso de varillas roscadas M12–M20, pernos pasantes y canalizaciones en vigas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1335,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para perforar vigas gruesas y traviesas con broca salomónica, utiliza siempre un taladro de alto par en primera velocidad (400–800 RPM), sin percusión, sujetando la empuñadura auxiliar lateral con ambas manos. La punta roscada tira de la broca hacia dentro por sí sola; basta con guiar el eje recto y retroceder cada 6–8 cm para evacuar la viruta larga y evitar que la broca se clave.",
+  "comparisonTable": {
+    "caption": "Velocidad recomendada (RPM) y par necesario según diámetro de broca salomónica",
+    "headers": [
+      "Diámetro de broca",
+      "RPM recomendadas (madera blanda)",
+      "RPM recomendadas (madera dura / roble)",
+      "Par mínimo del taladro",
+      "Uso habitual"
+    ],
+    "rows": [
+      [
+        "10 – 14 mm",
+        "700 – 900 RPM",
+        "500 – 700 RPM",
+        "50 Nm",
+        "Tirafondos largos, varillas M10–M12"
+      ],
+      [
+        "16 – 20 mm",
+        "550 – 750 RPM",
+        "400 – 550 RPM",
+        "65 Nm (con asa lateral)",
+        "Pernos estructurales M16–M18, pérgolas"
+      ],
+      [
+        "22 – 26 mm",
+        "450 – 600 RPM",
+        "300 – 450 RPM",
+        "80+ Nm (1ª marcha)",
+        "Pasamuros, varilla M20–M24, cableado"
+      ],
+      [
+        "28 – 32 mm",
+        "350 – 450 RPM",
+        "250 – 350 RPM",
+        "90+ Nm o taladro de cable",
+        "Tuberías, vigas maestras de gran sección"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional Broca Salomónica (Serie Auger Hex)",
+      "badge": "Precisión y Evacuación Limpia",
+      "bestFor": "Carpintería estructural, montaje de pérgolas, porches y perforaciones profundas en pino, abeto o roble limpio",
+      "shankOrMount": "Vástago hexagonal antideslizante",
+      "materialScope": "Madera blanda, madera dura, vigas laminadas y tableros gruesos",
+      "powerOrSpec": "Espiral tipo Lewis rectificada | Punta roscada de centrado automático",
+      "priceRange": "14 € – 32 € unidad según diámetro y largo (16–38 USD)",
+      "keySpecs": [
+        "Espuela precortadora lateral que marca la fibra antes de arrancar la viruta",
+        "Canal único ancho y pulido para expulsar viruta húmeda sin atascos",
+        "Longitudes disponibles de 235 mm, 450 mm y hasta 600 mm",
+        "Vástago hexagonal que impide que la broca patine en el portabrocas"
+      ],
+      "pros": [
+        "Entrada y salida muy limpias gracias al precortador perimetral",
+        "La geometría de la espiral Lewis evacua la viruta continua sin recalentar la punta"
+      ],
+      "cons": [
+        "No está diseñada para cortar clavos ocultos; si toca hierro, pierde el filo de la espuela",
+        "En diámetros superiores a 20 mm exige un taladro potente con empuñadura lateral"
+      ],
+      "analysis": "La broca salomónica de Bosch Professional es una herramienta fiable para trabajos de carpintería donde la rectitud y el acabado del orificio importan. Su punta cónica roscada se clava en la viga sin necesidad de empujar con el cuerpo, mientras que la cuchilla lateral corta las fibras perimetrales antes de que el labio principal levante la viruta. Esto reduce drásticamente el astillado en vigas vistas de porches o altillos. Disponible en largos de hasta 450 y 600 mm, atraviesa secciones de 20x20 cm de una sola pasada si se limpia el canal periódicamente.",
+      "queryES": "bosch professional broca salomonica",
+      "queryUS": "bosch auger drill bit wood"
+    },
+    {
+      "name": "Irwin WeldTec (Broca Salomónica para Madera con Clavos)",
+      "badge": "La Mejor para Traviesas y Vigas Recicladas",
+      "bestFor": "Traviesas de madera recuperadas, vigas antiguas de derribo y madera con riesgo de clavos ocultos",
+      "shankOrMount": "Hexagonal de cambio rápido",
+      "materialScope": "Madera dura, traviesas tratadas, madera con clavos y tornillos",
+      "powerOrSpec": "Filo bimetálico soldado (WeldTec) | Vida útil 2x frente a acero estándar",
+      "priceRange": "18 € – 36 € unidad (20–40 USD)",
+      "keySpecs": [
+        "Cuchilla de corte de acero rápido HSS soldada sobre cuerpo flexible",
+        "Resiste el impacto ocasional contra clavos sin mellarse de inmediato",
+        "Punta roscada gruesa de avance rápido",
+        "Canal amplio recubierto para reducir la fricción en madera resinosa"
+      ],
+      "pros": [
+        "Soporta clavos embebidos en vigas viejas donde una salomónica tradicional se rompe",
+        "Gran resistencia a la torsión en maderas muy densas como traviesas de roble"
+      ],
+      "cons": [
+        "El corte en madera vista es ligeramente más basto que el de una broca de espuela fina",
+        "Precio unitario algo más elevado que las brocas al carbono estándar"
+      ],
+      "analysis": "Cuando trabajas con traviesas ecológicas, vigas recuperadas o madera de encofrado reutilizada, el mayor peligro para una broca larga es encontrarse un clavo viejo oculto a 10 cm de profundidad. La gama Irwin WeldTec suelda un filo de acero de alta velocidad en el borde de ataque, permitiéndole masticar pequeños clavos sin astillarse y seguir perforando. Es la elección lógica para paisajismo, muros de contención con traviesas y rehabilitaciones de tejados antiguos.",
+      "queryES": "irwin weldtec broca salomonica",
+      "queryUS": "irwin weldtec auger bit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-taladro-y-seguridad",
+      "heading": "Paso 1: Elige la marcha correcta y protege tu muñeca",
+      "level": 2,
+      "paragraphs": [
+        "Una broca salomónica no funciona como una broca helicoidal normal de metal: su punta lleva una pequeña rosca cónica que tira de la herramienta hacia el interior de la madera. Por eso nunca debes usarla en la segunda velocidad (alta) del taladro ni con un atornillador de impacto si la broca no está certificada para ello.",
+        "Configura tu taladro en primera marcha (bajas RPM y par máximo), en modo taladro puro (sin percusión ni embrague de par bajo) y monta obligatoriamente la empuñadura lateral auxiliar. Si la broca se engancha en un nudo duro a 1,500 RPM, el latigazo del taladro puede lesionarte la muñeca en milisegundos."
+      ],
+      "bullets": [
+        "Modo: Solo rotación (símbolo de broca), nunca martillo percutor.",
+        "Velocidad: 1ª marcha (entre 350 y 800 RPM según diámetro).",
+        "Postura: cuerpo alineado detrás del taladro, brazos firmes y codos pegados."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si usas un taladro moderno con sistema anti-retroceso (KickBack Control), mantenlo activado. Cortará la corriente al instante si la salomónica se bloquea en un nudo resinado o un clavo."
+      }
+    },
+    {
+      "id": "tecnica-perforacion-y-salida-limpia",
+      "heading": "Paso 2: Técnica de avance, limpieza de viruta y salida sin astillas",
+      "level": 2,
+      "paragraphs": [
+        "Apoya la punta roscada en la marca exacta, comprueba la perpendicularidad con una escuadra de carpintero desde dos ángulos (vertical y horizontal) y acciona el gatillo suavemente. Una vez que la rosca muerda la viga, deja de empujar con fuerza: la broca avanzará sola.",
+        "En vigas de más de 12 cm de grosor, no intentes atravesar todo de un tirón. Cada 6 u 8 cm de avance, mantén el giro hacia delante mientras tiras ligeramente hacia atrás para extraer la viruta acumulada. Si la espiral se satura de serrín húmedo, la broca se gripa dentro del agujero."
+      ],
+      "bullets": [
+        "Para evitar astillar la cara trasera de vigas vistas, detente en cuanto asome la punta roscada por el otro lado.",
+        "Termina el agujero taladrando los últimos 2 cm desde la cara opuesta usando el orificio de la punta como guía.",
+        "Alternativamente, presiona un retal de madera mártir contra la cara de salida con un sargento."
+      ]
+    },
+    {
+      "id": "que-hacer-si-se-atasca",
+      "heading": "Paso 3: Qué hacer si la broca se queda clavada dentro de la viga",
+      "level": 2,
+      "paragraphs": [
+        "Si la broca salomónica se detiene en seco por falta de batería o exceso de viruta, no fuerces el gatillo hacia delante de forma intermitente porque quemarás el motor o partirás el vástago. Pon el selector del taladro en giro inverso (desatornillar) a baja velocidad mientras tiras suavemente hacia fuera.",
+        "Si el bloqueo es extremo y el portabrocas patina sobre el vástago, afloja el portabrocas, retira el taladro y usa una llave inglesa o llave Stilson sobre el vástago hexagonal para desenroscar media vuelta hacia atrás hasta liberar las cuchillas."
+      ],
+      "bullets": [
+        "Lubrica ligeramente la espiral con cera de abeja o spray seco de PTFE en maderas muy resinosas.",
+        "Comprueba siempre la carga de la batería antes de iniciar un taladro profundo de 30 cm."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el diámetro y longitud adecuados de broca salomónica",
+    "paragraphs": [
+      "Mide siempre la sección total de la viga y suma al menos 5 cm extra a la longitud útil de la broca para que el portabrocas no choque contra la madera antes de traspasarla. Una broca de 235 mm tiene aproximadamente 160 mm de espiral útil; para vigas de 20x20 cm necesitarás el formato largo de 400 o 450 mm.",
+      "Para madera limpia de pino o abeto en pérgolas vistas, prioriza brocas con espuela precortadora fina como la Bosch Professional Auger. Si perforas traviesas antiguas o madera con riesgo de herrajes ocultos, elige una bimetálica reforzada como la Irwin WeldTec."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar una broca salomónica con atornillador de impacto?",
+      "answer": "No es recomendable para brocas salomónicas estándar. El golpeteo rotativo del impacto puede romper la punta roscada o las espuelas laterales al entrar en madera dura, además de no ofrecer un control progresivo de salida. Úsala siempre en un taladro convencional en primera velocidad."
+    },
+    {
+      "question": "¿Por qué la broca salomónica se desvía en vigas muy largas?",
+      "answer": "Suele ocurrir por dos motivos: empezar el agujero inclinado o empujar demasiado fuerte contra el taladro, lo que flexa la broca y la hace seguir la veta blanda de la madera. Deja que la punta roscada marque el ritmo sin forzarla lateralmente."
+    },
+    {
+      "question": "¿Qué broca es mejor para vigas gruesas: de pala o salomónica?",
+      "answer": "Para espesores superiores a 5–6 cm, la broca salomónica es muy superior. Las brocas de pala pierden alineación en taladros profundos, no evacuan bien la viruta y requieren mucha presión manual, mientras que la salomónica se autoalimenta y mantiene el eje recto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletines-brocas-puntas-completos",
+    "mejores-brocas-madera-carpinteria",
+    "mejores-coronas-perforadoras-bimetalicas-diamante",
+    "mejores-brocas-dewalt-extreme-toughcase"
+  ]
+}

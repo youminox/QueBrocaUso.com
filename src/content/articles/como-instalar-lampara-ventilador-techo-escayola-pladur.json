@@ -1,0 +1,230 @@
+{
+  "id": 210,
+  "slug": "como-instalar-lampara-ventilador-techo-escayola-pladur",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tacos-fijaciones-pared",
+  "title": "Cómo Colgar un Ventilador de Techo en Pladur, Escayola o Bovedilla",
+  "metaDescription": "Guía paso a paso para colgar un ventilador de techo o lámpara pesada en pladur, escayola o bovedilla: broca exacta, tacos basculantes, RPM y cargas seguras.",
+  "primaryKeyword": "colgar ventilador techo pladur escayola",
+  "secondaryKeywords": [
+    "fischer duotec 10",
+    "toggler snaptoggle",
+    "tacos taquetes tarugos",
+    "tabla broca taco"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso colgar ventilador techo pladur escayola con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Fischer DuoTec 10",
+    "Toggler SnapToggle"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Pladur (tablaroca), escayola y bovedilla cerámica",
+    "recommendedBit": "10 mm (DuoTec) / 13 mm (SnapToggle) / 8 mm (bovedilla)",
+    "rpmAndMode": "600–900 RPM sin percusión (rotación pura)",
+    "chuckOrShank": "Portabrocas estándar 10/13 mm",
+    "plugMatch": "Fischer DuoTec 10 o Toggler SnapToggle en hueco; DuoPower en vigueta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "9 min de lectura",
+  "wordCount": 1695,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colgar un ventilador de techo en pladur o escayola nunca uses tacos de expansión estándar ni actives la percusión. Taladra a 600–900 RPM con broca de 10 mm para Fischer DuoTec 10 o 13 mm para Toggler SnapToggle en cargas dinámicas de hasta 12–15 kg, o atraviesa el falso techo hasta la vigueta o bovedilla con varilla roscada.",
+  "comparisonTable": {
+    "caption": "Guía técnica de fijación en techos según material y carga dinámica",
+    "headers": [
+      "Tipo de techo",
+      "Taco / Anclaje ideal",
+      "Broca y diámetro",
+      "Modo y carga máxima segura"
+    ],
+    "rows": [
+      [
+        "Pladur simple (12,5–15 mm)",
+        "Fischer DuoTec 10",
+        "10 mm madera o metal",
+        "Sin percusión · Hasta 12 kg dinámicos (2 puntos)"
+      ],
+      [
+        "Pladur doble o escayola fibrosa",
+        "Toggler SnapToggle BB (M5/M6)",
+        "13 mm (1/2\") plana o helicoidal",
+        "Sin percusión · Hasta 15–18 kg dinámicos"
+      ],
+      [
+        "Escayola fina (< 10 mm) o vieja",
+        "Varilla roscada M6 al forjado",
+        "8–10 mm larga hasta hormigón",
+        "Percusión solo al tocar forjado · > 25 kg"
+      ],
+      [
+        "Bovedilla cerámica hueca",
+        "Balancín metálico de resorte M6",
+        "14–16 mm multiconstrucción",
+        "Sin percusión · 15–20 kg en hueco de bovedilla"
+      ],
+      [
+        "Vigueta de hormigón o perfil metálico",
+        "Tornillo autotaladrante / Taco M8",
+        "6 mm hormigón o 3,5 mm metal",
+        "Percusión en vigueta · Hasta 30 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fischer DuoTec 10",
+      "badge": "Mejor para Pladur Estándar",
+      "bestFor": "Ventiladores ligeros (hasta 10–12 kg) y lámparas de techo en placa de yeso laminado",
+      "shankOrMount": "Broca de 10 mm / Tornillo 5 mm incluido",
+      "materialScope": "Pladur simple/doble, tablaroca, paneles OSB y techos huecos",
+      "powerOrSpec": "Báscula bimaterial nylon + fibra de vidrio · Espesor 9,5–55 mm",
+      "priceRange": "12 € – 18 € / $14 – $20",
+      "keySpecs": [
+        "Requiere perforación de solo 10 mm de diámetro",
+        "Cuerpo basculante corto ideal para cámaras con poca altura libre",
+        "Casquillo de collarín rojo que impide que el taco se cuele en el hueco",
+        "Permite atornillar y desatornillar sin perder el basculante detrás de la placa"
+      ],
+      "pros": [
+        "Agujero pequeño de 10 mm que queda totalmente oculto bajo el florón del ventilador",
+        "Instalación muy rápida sin herramientas especiales",
+        "Sirve también como taco de expansión si por casualidad encuentras madera o perfil detrás"
+      ],
+      "cons": [
+        "No recomendable si el techo es de escayola quebradiza de menos de 10 mm",
+        "Límite dinámico en techo inferior al de un perno metálico tipo SnapToggle"
+      ],
+      "analysis": "El Fischer DuoTec 10 resuelve el problema clásico de los tacos paraguas metálicos que exigen agujeros enormes y se atascan cuando el hueco sobre el falso techo es reducido. Su brazo basculante de nailon reforzado con fibra de vidrio reparte la tracción sobre una superficie amplia en el trasdós de la placa de pladur o tablaroca. Al usar dos unidades en el soporte del ventilador, ofrece margen de seguridad de sobra para modelos DC modernos de 5 a 9 kg, siempre que la placa esté firme y no presente humedades.",
+      "queryES": "fischer duotec 10 amazon",
+      "queryUS": "fischer duotec 10 toggle anchor"
+    },
+    {
+      "name": "Toggler SnapToggle BB 3/16 o M5",
+      "badge": "Máxima Resistencia en Hueco",
+      "bestFor": "Ventiladores pesados con vibración continua en pladur o techos de escayola armada",
+      "shankOrMount": "Broca de 13 mm (1/2\") / Perno roscado M5 o 3/16\"",
+      "materialScope": "Pladur, tablaroca, escayola con esparto, chapa metálica y bovedilla",
+      "powerOrSpec": "Canal de acero cincado · Hasta 108 kg tracción estática en pladur 1/2\"",
+      "priceRange": "18 € – 26 € / $16 – $24",
+      "keySpecs": [
+        "Pletina trasera de acero macizo que no se deforma con las vibraciones del motor",
+        "Brida plástica dentada que centra el perno y bloquea la pieza antes de apretar",
+        "Admite espesores de techo desde 10 mm hasta 64 mm",
+        "Permite retirar el ventilador por completo dejando el anclaje fijo en el techo"
+      ],
+      "pros": [
+        "Rigidez metálica muy superior frente a cualquier taco plástico en cargas dinámicas",
+        "Soporta pares de apriete altos sin aplastar el cartón del pladur",
+        "Excelente comportamiento frente al balanceo ligero de aspas mal equilibradas"
+      ],
+      "cons": [
+        "Exige una broca de 13 mm (1/2 pulgada), incompatible con portabrocas de 10 mm",
+        "Necesita al menos 48 mm de cámara libre por encima del techo para girar la pletina"
+      ],
+      "analysis": "Cuando un ventilador de techo supera los 10 kg o incluye luminaria de cristal y aspas largas, la vibración constante acaba fatigando los tacos de plástico sencillos. El Toggler SnapToggle sustituye el nailon por una barra de acero cincado que apoya plana sobre la cara oculta del techo. Una vez introducida y tensada su brida de plástico, puedes enroscar pernos métricos M5 o M6 con arandelas de presión. Es el estándar profesional cuando no hay forma de localizar una vigueta o perfil metálico encima del soporte.",
+      "queryES": "toggler snaptoggle m5 m6",
+      "queryUS": "toggler snaptoggle 3/16 1/4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-carga-estatica-dinamica",
+      "heading": "Por qué un ventilador de techo exige más que una lámpara",
+      "level": 2,
+      "paragraphs": [
+        "Una lámpara colgante ejerce únicamente tracción estática vertical hacia abajo. En cambio, un ventilador de techo genera carga dinámica: el giro del motor, los arranques en velocidad máxima y el más mínimo desequilibrio en las aspas transmiten vibraciones laterales continuas al soporte.",
+        "En techos de pladur (tablaroca) o escayola, un taco de expansión corriente de nailon abre dos aletas pequeñas que terminan desmenuzando el núcleo de yeso en cuestión de semanas. Por eso es imprescindible trabajar con anclajes basculantes de gran superficie de apoyo o ir directamente al forjado superior."
+      ],
+      "bullets": [
+        "Revisa el peso real del ventilador en la ficha técnica: los modelos DC modernos pesan entre 5 y 8 kg; los AC clásicos con tulipa de cristal pueden superar los 12 kg.",
+        "Aplica siempre un factor de seguridad mínimo de 4:1 sobre la carga dinámica indicada por el fabricante del anclaje."
+      ],
+      "callout": {
+        "label": "Dato clave",
+        "text": "Si el falso techo es de escayola antigua sin malla de esparto o tiene menos de 10 mm de espesor, no cuelgues el ventilador de la placa: perfora hasta la bovedilla o vigueta superior."
+      }
+    },
+    {
+      "id": "localizar-perfiles-viguetas",
+      "heading": "Paso 1: Localizar perfiles metálicos, rastreles o cámara libre",
+      "level": 2,
+      "paragraphs": [
+        "Antes de marcar los agujeros del soporte metálico, comprueba qué hay exactamente encima del punto de luz. En techos de pladur, pasa un imán potente de neodimio por la zona cercana al cable eléctrico: si se queda pegado, acabas de encontrar un perfil primario o secundario de acero galvanizado.",
+        "Si logras fijar al menos uno de los dos lados del soporte directamente sobre el perfil metálico con tornillos autotaladrantes punta broca de 3,5 x 35 mm, multiplicarás la rigidez del conjunto. Si solo hay hueco, introduce un alambre doblado en L por el orificio del cable para medir la altura libre de la cámara y comprobar que no pasa ningún tubo corrugado justo encima."
+      ],
+      "bullets": [
+        "Corta la corriente eléctrica desde el cuadro general antes de manipular cables o taladrar cerca de la caja de techo.",
+        "Asegúrate de tener al menos 5 cm de cámara vacía sobre el pladur para que el taco basculante pueda desplegarse."
+      ]
+    },
+    {
+      "id": "broca-rpm-perforar-sin-romper",
+      "heading": "Paso 2: Broca exacta, RPM y perforación limpia sin percusión",
+      "level": 2,
+      "paragraphs": [
+        "Coloca en el taladro una broca helicoidal para madera con punta centradora o una broca HSS para metal del diámetro exacto que pida el taco: 10 mm para Fischer DuoTec 10 o 13 mm para Toggler SnapToggle. Jamás actives el modo percutor en pladur o escayola; el golpeteo fractura el yeso por la cara oculta y reduce drásticamente el agarre del taco.",
+        "Ajusta el taladro en velocidad 1 o 2 moderada, entre 600 y 900 RPM, y deja que la broca corte por su propio filo sin empujar con fuerza bruta. En escayola muy dura, conviene iniciar con una broca piloto de 4 mm para evitar que el borde superficial se desconche."
+      ],
+      "bullets": [
+        "En bovedilla cerámica vista o enlucida, usa broca multiconstrucción de carburo afilado (sin percusión) para no partir el tabiquillo del bloque cerámico.",
+        "Aspira el polvo de yeso mientras taladras para mantener visible la marca de lápiz del soporte."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si al taladrar el pladur notas un tope metálico a 15 mm, detente: estás sobre un perfil omega o TC47. Cambia a broca HSS de 3 mm y atornilla ahí con tornillo fosfatado o autotaladrante."
+      }
+    },
+    {
+      "id": "cuando-usar-varilla-roscada-forjado",
+      "heading": "Paso 3: La solución definitiva en techos débiles (varilla al forjado)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el falso techo está muy bajado (cámara de 10 a 25 cm), la escayola está húmeda o el ventilador pesa más de 14 kg, la técnica profesional consiste en puentear el falso techo. Se perfora la escayola con broca de 10 mm y luego, con broca SDS-Plus larga de 8 o 10 mm, se taladra el forjado de hormigón o la bovedilla superior.",
+        "En el forjado se coloca un taco metálico de expansión o taco químico con tamiz (si es bovedilla hueca) y se baja una varilla roscada M6 o M8 hasta el nivel del soporte del ventilador, apretando con doble tuerca y arandela. Así el peso real recae al 100 % en la estructura del edificio y no en el falso techo."
+      ],
+      "bullets": [
+        "Usa un tubo separador metálico o casquillo sobre la varilla para no aplastar la escayola al apretar la tuerca inferior.",
+        "Equilibra siempre las aspas tras el montaje usando el kit de contrapesos que incluye el fabricante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave para elegir el anclaje correcto",
+    "paragraphs": [
+      "Elige siempre el taco en función del estado real del techo, no solo del peso del ventilador. En viviendas modernas con placa de pladur de 12,5 mm o doble placa en perfecto estado, dos Fischer DuoTec 10 bastan para ventiladores DC ligeros, mientras que el Toggler SnapToggle BB aporta un extra de seguridad metálica si el equipo pesa entre 9 y 15 kg.",
+      "Para escayola antigua, falsos techos con signos de humedad o ventiladores industriales pesados, descarta cualquier fijación a la placa y busca el forjado estructural superior con varilla roscada o puentea dos viguetas con un listón de madera oculto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar tacos Fischer DuoPower para colgar un ventilador en pladur?",
+      "answer": "Solo para lámparas muy ligeras de menos de 3 kg. Aunque el DuoPower anuda detrás del pladur, su superficie de apoyo es reducida frente a un basculante largo. Para un ventilador con vibración continua es mucho más seguro instalar un Fischer DuoTec 10 o un Toggler SnapToggle."
+    },
+    {
+      "question": "¿Qué diámetro de broca necesito para los tacos de pladur en techo?",
+      "answer": "Depende del anclaje elegido: el Fischer DuoTec 10 requiere exactamente 10 mm, los tacos metálicos de paraguas M5 suelen pedir entre 10 y 11 mm, y el Toggler SnapToggle M5/M6 necesita broca de 13 mm (1/2 pulgada). Taladra siempre sin percusión a bajas revoluciones."
+    },
+    {
+      "question": "¿Cómo sé si mi techo es de escayola o de pladur?",
+      "answer": "Si al hacer un pequeño agujero piloto sale polvo blanco puro con fibras vegetales (esparto) y no ves capa de cartón en ninguna de las dos caras, es escayola tradicional. El pladur o tablaroca siempre presenta lámina de cartón gris o blanco en ambas caras del núcleo de yeso."
+    },
+    {
+      "question": "¿Se puede colgar un ventilador directamente en una bovedilla cerámica?",
+      "answer": "Sí, pero nunca con tacos de expansión convencionales que rompen la cerámica. Usa tacos basculantes de balancín metálico de resorte M6 o anclaje químico con tamiz de malla para rellenar el hueco interior de la bovedilla y repartir la carga sin fisurar el tabique."
+    }
+  ],
+  "relatedSlugs": [
+    "fischer-duopower-tacos-bimaterial",
+    "mejores-tacos-pared-cargas-pesadas",
+    "mejores-tacos-pladur-tablaroca",
+    "mejores-tacos-fischer-guia-completa"
+  ]
+}

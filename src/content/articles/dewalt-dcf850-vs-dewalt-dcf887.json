@@ -1,0 +1,232 @@
+{
+  "id": 287,
+  "slug": "dewalt-dcf850-vs-dewalt-dcf887",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "rotomartillos-impacto",
+  "title": "DeWalt DCF850 Atomic vs DCF887: Tamaño vs Ergonomía",
+  "metaDescription": "Comparativa directa DeWalt DCF850 Atomic vs DeWalt DCF887 XR: tabla técnica, par de apriete, ergonomía, control de velocidad y veredicto claro para elegir bien.",
+  "primaryKeyword": "dewalt dcf850 vs dcf887",
+  "secondaryKeywords": [
+    "dewalt dcf850",
+    "dewalt dcf887",
+    "martillo perforador sds",
+    "julios impacto"
+  ],
+  "searchIntentSummary": "Intención comercial de decisión cara a cara: elegir entre los dos modelos de dewalt dcf850 vs dewalt dcf887.",
+  "amazonBrandsModels": [
+    "DeWalt DCF850",
+    "DeWalt DCF887"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Tornillería en madera, estructura ligera, chapa y perfilería",
+    "recommendedBit": "Puntas Impact Ready Hex 1/4\" y brocas hexagonales ligeras",
+    "rpmAndMode": "0-3.250 RPM / 3.800 IPM en 3 velocidades electrónicas",
+    "chuckOrShank": "Portapuntas hexagonal rápido de 1/4\" (6,35 mm)",
+    "plugMatch": "Compatible con tirafondos en tacos de 6 a 12 mm (no es SDS-Plus)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1588,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige el DeWalt DCF850 Atomic si trabajas dentro de armarios, entre vigas estrechas o buscas la máxima compacidad (apenas 101 mm de largo) sin perder los 205 Nm de par. Quédate con el DeWalt DCF887 XR si priorizas un cuerpo más estilizado y cómodo para la mano, mejor disipación térmica en tiradas largas de tornillería pesada y un precio habitualmente más bajo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: DeWalt DCF850 Atomic vs DeWalt DCF887 XR (18V / 20V Max)",
+    "headers": [
+      "Especificación",
+      "DeWalt DCF850 (Atomic)",
+      "DeWalt DCF887 (XR)"
+    ],
+    "rows": [
+      [
+        "Longitud del cabezal",
+        "101 mm (ultracompacto)",
+        "134 mm (estándar compacto)"
+      ],
+      [
+        "Par máximo declarado",
+        "205 Nm (1.825 in-lbs)",
+        "205 Nm (1.825 in-lbs)"
+      ],
+      [
+        "Velocidades y RPM",
+        "3 modos: 0-1.000 / 2.800 / 3.250 RPM",
+        "3 modos: 0-1.000 / 2.800 / 3.250 RPM"
+      ],
+      [
+        "Impactos por minuto",
+        "Hasta 3.800 IPM",
+        "Hasta 3.800 IPM"
+      ],
+      [
+        "Peso (sin batería)",
+        "0,95 kg",
+        "0,94 kg"
+      ],
+      [
+        "Portapuntas e iluminación",
+        "Hex 1/4\" carga rápida + anillo 3 LED",
+        "Hex 1/4\" carga rápida + anillo 3 LED"
+      ],
+      [
+        "Modo Precision Drive (Velocidad 1)",
+        "Sí, muy progresivo en tornillo fino",
+        "Sí, arranque suave antes de impactar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt DCF850N / DCF850B Atornillador de Impacto Atomic 18V",
+      "badge": "Rey de Espacios Reducidos",
+      "bestFor": "Carpinteros de interior, electricistas y montadores en huecos estrechos",
+      "shankOrMount": "Portapuntas hexagonal de 1/4\" (6,35 mm)",
+      "materialScope": "Atornillado en madera, chapa, PVC y perforación ligera con broca Hex",
+      "powerOrSpec": "205 Nm, 3.250 RPM, 3.800 IPM, longitud de 101 mm",
+      "priceRange": "125 € – 165 € (solo cuerpo) / $135 – $179",
+      "keySpecs": [
+        "Cabezal ultracorto de 101 mm frente a 134 mm del DCF887",
+        "Selector de 3 velocidades con Precision Drive en modo 1",
+        "Motor brushless de alta densidad de potencia",
+        "Anillo frontal de 3 LED sin sombras"
+      ],
+      "pros": [
+        "Cabe literalmente en la palma de la mano y entra entre montantes cerrados",
+        "Mantiene los mismos 205 Nm teóricos que el hermano mayor XR",
+        "Excelente equilibrio frontal cuando se monta con batería compacta de 1,7 Ah PowerStack o 2 Ah"
+      ],
+      "cons": [
+        "La carcasa trasera es más ancha y rechoncha, menos estilizada en la mano",
+        "Se calienta ligeramente antes que el DCF887 al meter tirafondos largos en serie"
+      ],
+      "analysis": "El DeWalt DCF850 Atomic es una proeza de empaquetado: recorta más de 3 centímetros de largo respecto al DCF887 manteniendo sobre el papel exactamente los mismos 205 Nm, 3.250 RPM y 3.800 IPM. En la práctica, esa longitud de 101 mm marca la diferencia real cuando instalas bisagras dentro de un mueble estrecho, trabajas entre viguetas o atornillas pegado a un rincón sin tener que recurrir a un cabezal angular. A cambio de esa compacidad, el cuerpo es algo más ancho lateralmente para alojar el motor y el mecanismo de martillo, y en tiradas continuas de tirafondos estructurales de 8x140 mm alcanza temperatura antes que el DCF887.",
+      "queryES": "DeWalt DCF850N atornillador impacto Atomic",
+      "queryUS": "DeWalt DCF850B Atomic impact driver"
+    },
+    {
+      "name": "DeWalt DCF887N / DCF887B Atornillador de Impacto XR 18V",
+      "badge": "Mejor Ergonomía y Durabilidad",
+      "bestFor": "Uso continuo en obra, estructuras de madera y tirafondos pesados",
+      "shankOrMount": "Portapuntas hexagonal de 1/4\" (6,35 mm)",
+      "materialScope": "Atornillado intensivo en madera estructural, metal y montaje de cubiertas",
+      "powerOrSpec": "205 Nm, 3.250 RPM, 3.800 IPM, longitud de 134 mm",
+      "priceRange": "105 € – 145 € (solo cuerpo) / $115 – $149",
+      "keySpecs": [
+        "Chasis clásico XR de 134 mm muy estilizado",
+        "3 velocidades electrónicas con modo Precision Drive",
+        "Anillo de 3 LED alrededor del portapuntas",
+        "Carcasa metálica delantera con mejor disipación térmica"
+      ],
+      "pros": [
+        "Agarre y equilibrio considerados referencia en su categoría",
+        "Aguanta mejor el calor en series largas de tornillería gruesa",
+        "Suele encontrarse en oferta más barato que el DCF850"
+      ],
+      "cons": [
+        "33 mm más largo, lo que limita el acceso en cajones o huecos cerrados",
+        "Modelo más veterano frente a la generación reciente (aunque sigue plenamente vigente)"
+      ],
+      "analysis": "El DeWalt DCF887 XR lleva años siendo uno de los atornilladores de impacto más vendidos en obra por una razón sencilla: sienta como un guante en la mano y aguanta palizas diarias sin desfallecer. Aunque comparte cifras máximas con el DCF850 (205 Nm y 3.800 IPM), su cuerpo más largo de 134 mm permite una transición más fina hacia el cabezal y deja mayor masa metálica para disipar el calor cuando clavas decenas de tornillos de gran calibre seguidos. Además, al llevar más tiempo en catálogo, suele aparecer con mejores descuentos en versión cuerpo solo o en kits con baterías de 5 Ah.",
+      "queryES": "DeWalt DCF887N atornillador impacto XR",
+      "queryUS": "DeWalt DCF887B XR impact driver"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tamano-frente-a-ergonomia",
+      "heading": "101 mm vs 134 mm: cuándo se nota el tamaño y cuándo la ergonomía",
+      "level": 2,
+      "paragraphs": [
+        "Sobre la mesa, 33 milímetros de diferencia parecen poca cosa. Sin embargo, cuando sumas una punta de 25 o 50 mm y te metes dentro de un módulo de cocina o entre dos rastreles de madera, el DeWalt DCF850 entra recto donde el DCF887 choca por detrás y te obliga a trabajar torcido.",
+        "La contrapartida está en el perfil del cuerpo. Para encoger el largo, DeWalt tuvo que ensanchar la parte trasera del DCF850, dándole una silueta más cuadrada. El DCF887 es más esbelto y estrecho en la parte superior, lo que facilita apuntar visualmente sobre la cabeza del tornillo y resulta más cómodo si trabajas con guantes gruesos durante horas."
+      ],
+      "bullets": [
+        "Fontanería, muebles de cocina, electricidad y automoción: la compacidad del DCF850 gana.",
+        "Carpintería de armar, tarimas y uso prolongado a pulso: la silueta del DCF887 cansa menos."
+      ]
+    },
+    {
+      "id": "potencia-real-y-disipacion",
+      "heading": "Potencia real: ¿empujan igual sus 205 Nm?",
+      "level": 2,
+      "paragraphs": [
+        "En papel ambos declaran 205 Nm de par máximo y 3.800 impactos por minuto. En pruebas prácticas con tornillos medianos (4,5x50 mm o 5x70 mm en pino), clavan prácticamente al mismo tiempo. La diferencia sutil aparece cuando pasas a tirafondos estructurales de 8x120 mm o 10x160 mm en madera dura.",
+        "En esas cargas pesadas, el motor y el martillo del DCF887 mantienen un ritmo más constante y tardan más en calentarse gracias a una ventilación interna más amplia. El DCF850 responde con mucha rabia en los primeros segundos, pero su tamaño compacto concentra más el calor si encadenas veinte tornillos gruesos sin pausa."
+      ],
+      "callout": {
+        "label": "Aclaración Técnica Importante",
+        "text": "Ni el DCF850 ni el DCF887 son rotomartillos SDS-Plus ni se miden en julios de impacto para picar concreto. Son atornilladores de impacto de 1/4\": pueden taladrar madera o chapa con brocas hexagonales, pero para hormigón armado necesitas un martillo perforador SDS-Plus (como el DeWalt DCH133 o DCH273)."
+      }
+    },
+    {
+      "id": "control-precision-drive",
+      "heading": "Control de velocidades y modo Precision Drive",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos incorporan el selector deslizante de tres posiciones en la base, justo encima de la batería. La velocidad 1 (Precision Drive) es una maravilla en montajes delicados: el atornillador gira despacio para asentar el tornillo y hace una micro-pausa antes de empezar a percutir, evitando que pases de rosca una bisagra o rompas la cabeza de un tornillo pequeño.",
+        "La velocidad 2 cubre el 80% de las tareas de bricolaje y obra estándar (hasta 2.800 RPM), mientras que la velocidad 3 libera todo el potencial hasta 3.250 RPM para tornillería rápida o tirafondos largos. El tacto del gatillo es excelente en los dos, aunque el DCF850 se siente un punto más nervioso al arrancar en velocidad 3."
+      ],
+      "bullets": [
+        "Modo 1 (Precision Drive): ideal para cuadros eléctricos, muebles y tornillos de latón o acero fino.",
+        "Modo 2: equilibrio perfecto entre velocidad y control en pladur, madera y roscachapa.",
+        "Modo 3: máxima velocidad para tirafondos largos y aflojado rápido."
+      ]
+    },
+    {
+      "id": "baterias-y-equilibrio",
+      "heading": "Equilibrio con baterías 18V XR y PowerStack",
+      "level": 2,
+      "paragraphs": [
+        "Como ambos pesan prácticamente lo mismo sin batería (alrededor de 0,95 kg), el comportamiento en mano cambia mucho según la batería que enganches abajo. Si buscas aprovechar al máximo la idea ultracompacta del DCF850, emparéjalo con una batería de 2 Ah o una PowerStack compacta de 1,7 Ah: el conjunto parece de 12V pero rinde como un 18V.",
+        "Si ya tienes baterías grandes de 4 Ah o 5 Ah de otros equipos DeWalt, cualquiera de los dos queda bien plantado de pie sobre la mesa, aunque el DCF887 reparte algo mejor la palanca cuando llevas una batería pesada colgando."
+      ]
+    },
+    {
+      "id": "veredicto-dcf850-vs-dcf887",
+      "heading": "Veredicto claro: DeWalt DCF850 o DCF887",
+      "level": 2,
+      "paragraphs": [
+        "La decisión es limpia porque no hay un modelo malo en esta pareja. Si valoras por encima de todo meter la herramienta en rincones imposibles, llevar poco bulto en la cartuchera del cinturón y trabajar en instalaciones de interior, el DeWalt DCF850 Atomic merece cada euro extra.",
+        "Por el contrario, si buscas un atornillador todoterreno para uso intensivo diario, quieres el mejor precio en versión cuerpo solo y priorizas un agarre tradicional muy probado que disipe mejor el calor en tornillería gruesa, el DeWalt DCF887 XR sigue siendo una apuesta segurísima."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de comprar tu cuerpo DeWalt 18V",
+    "paragraphs": [
+      "Comprueba en la ficha del vendedor si compras el modelo terminado en N/B (solo cuerpo en caja de cartón, sin baterías ni cargador) o un kit completo con maletín TSTAK y dos baterías. Si ya tienes herramientas DeWalt 18V XR o 20V Max, la versión cuerpo solo es la más rentable.",
+      "Utiliza siempre puntas y brocas calificadas para impacto (Impact Ready / Torsion). Las puntas estándar de cromo-vanadio se parten o redondean en pocos usos ante los 3.800 impactos por minuto de cualquiera de estas dos máquinas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las baterías del DeWalt DCF887 sirven para el DCF850?",
+      "answer": "Sí, al 100%. Ambos pertenecen a la misma plataforma DeWalt 18V XR (20V Max en América) y aceptan exactamente las mismas baterías deslizantes, incluidas las gamas estándar de 2 Ah, 4 Ah, 5 Ah y las nuevas PowerStack."
+    },
+    {
+      "question": "¿Puedo taladrar pared de ladrillo o concreto con el DCF850 o el DCF887?",
+      "answer": "No es recomendable ni eficiente. Al ser atornilladores de impacto rotativo (golpe en el sentido de giro, no hacia adelante como un percutor axial o un SDS-Plus), no fracturan el hormigón. Solo sirven para taladrar madera, plástico o chapa fina usando brocas hexagonales de 1/4\"."
+    },
+    {
+      "question": "¿Cuál hace menos ruido de los dos?",
+      "answer": "El nivel sonoro es prácticamente idéntico en ambos (alrededor de 88-99 dB bajo carga de impacto). Al ser mecanismos de martillo rotativo de 205 Nm, es aconsejable usar protección auditiva si trabajas en espacios cerrados."
+    },
+    {
+      "question": "¿Merece la pena cambiar un DCF887 que ya funciona por el DCF850?",
+      "answer": "Solo si te ves limitado con frecuencia por los 33 mm extra de longitud en huecos muy estrechos. En potencia, velocidad y control de par no vas a notar un salto que justifique el cambio si tu DCF887 actual sigue funcionando bien."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rotomartillos-sds-plus",
+    "mejores-atornilladores-impacto",
+    "bosch-professional-gbh-2-26-f",
+    "makita-hr2470-martillo-ligero"
+  ]
+}

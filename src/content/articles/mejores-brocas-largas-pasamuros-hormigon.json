@@ -1,0 +1,265 @@
+{
+  "id": 203,
+  "slug": "mejores-brocas-largas-pasamuros-hormigon",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "brocas-hormigon-pared",
+  "title": "Mejores Brocas Largas Pasamuros (400–1000 mm) para Hormigón",
+  "metaDescription": "Comparativa técnica de las mejores brocas largas pasamuros (400–1000 mm) para hormigón y muros gruesos: Bosch SDS-Plus-5X, DeWalt Extreme, Makita Nemesis y Alpen F8.",
+  "primaryKeyword": "mejores brocas largas pasamuros",
+  "secondaryKeywords": [
+    "bosch sds-plus-5x 600 mm",
+    "dewalt extreme 450 mm",
+    "broca concreto",
+    "taladrar pared"
+  ],
+  "searchIntentSummary": "Intención comercial de subcategoría: seleccionar los mejores modelos dentro de mejores brocas largas pasamuros para muros gruesos de hormigón y mampostería.",
+  "amazonBrandsModels": [
+    "Bosch SDS-Plus-5X 600 mm",
+    "DeWalt Extreme 450 mm",
+    "Makita Nemesis Larga",
+    "Alpen SDS-Plus F8"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón armado, hormigón celular, piedra natural y muros gruesos de ladrillo",
+    "recommendedBit": "Broca SDS-Plus larga de 4 aristas de carburo (450–1000 mm)",
+    "rpmAndMode": "600–900 RPM · Modo ROTOMARTILLO (rotación + percusión neumática)",
+    "chuckOrShank": "SDS-Plus (para diámetros hasta 24–26 mm; 28+ mm en SDS-Max)",
+    "plugMatch": "Pasamuros de tubos, cableado, split de aire acondicionado o varilla roscada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "10 min de lectura",
+  "wordCount": 1929,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para atravesar muros de hormigón de 400 a 1000 mm sin que la broca se doble o quede bloqueada al topar con una varilla de acero, necesitas una broca pasamuros SDS-Plus con cabeza de 4 aristas de carburo y espiral de evacuación rápida. La Bosch SDS-Plus-5X (600 mm) lidera por equilibrio entre rigidez y precio, mientras que la Makita Nemesis II destaca en hormigón armado duro.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores brocas largas pasamuros SDS-Plus para hormigón",
+    "headers": [
+      "Modelo",
+      "Geometría de cabeza",
+      "Longitudes habituales",
+      "Resistencia a ferralla",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Bosch SDS-Plus-5X (600 mm)",
+        "4 aristas de carburo + punta centradora",
+        "450 / 600 / 800 / 1000 mm",
+        "Alta (no se engancha en varilla)",
+        "18 € – 38 € / $20 – $42"
+      ],
+      [
+        "DeWalt Extreme 2 (450 mm)",
+        "2 aristas XL + núcleo cónico reforzado",
+        "450 / 600 mm",
+        "Media (mejor en hormigón limpio y ladrillo)",
+        "15 € – 30 € / $17 – $34"
+      ],
+      [
+        "Makita Nemesis II Larga",
+        "4 aristas simétricas en X (carburo macizo)",
+        "450 / 600 / 1000 mm",
+        "Muy alta (diseñada para hormigón armado)",
+        "22 € – 45 € / $24 – $48"
+      ],
+      [
+        "Alpen SDS-Plus F8",
+        "4 aristas (doble hélice de baja vibración)",
+        "450 / 600 / 800 mm",
+        "Alta (certificación PGM)",
+        "19 € – 39 € / $21 – $43"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional SDS-Plus-5X (ej. 16 × 550 / 600 mm)",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Pasamuros frecuentes en hormigón armado, muros de fachada y piedra donde puede aparecer ferralla oculta",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Hormigón armado, hormigón vibrado, mampostería y piedra natural",
+      "powerOrSpec": "Cabeza de 4 aristas de carburo · Espiral de 4 canales · Certificado PGM",
+      "priceRange": "18 € – 38 € / $20 – $42",
+      "keySpecs": [
+        "Cabeza maciza con 4 filos de carburo en ángulo de 90°",
+        "Punta centradora activa que evita desviaciones en la entrada del muro",
+        "Diseño de 4 espirales para evacuar el polvo desde 500–600 mm de profundidad",
+        "Disponible en diámetros de 10 a 25 mm y largos hasta 1000 mm"
+      ],
+      "pros": [
+        "Muy resistente a bloqueos bruscos cuando roza una varilla de acero",
+        "Excelente extracción de polvo incluso en agujeros profundos de 600 mm",
+        "Relación precio-durabilidad muy difícil de batir en formatos largos"
+      ],
+      "cons": [
+        "A partir de 800 mm y diámetros finos (10–12 mm) requiere pre-taladrado con broca corta",
+        "En diámetros superiores a 24 mm exige un rotomartillo de al menos 3,2 J"
+      ],
+      "analysis": "La Bosch SDS-Plus-5X en medidas de 450 y 600 mm es la opción más equilibrada cuando necesitas atravesar muros de carga o cerramientos gruesos. En brocas tan largas, el mayor peligro no es solo el desgaste de la punta, sino el enganche repentino: si una broca de dos filos toca una varilla de refuerzo, tiende a morder el acero y dar un latigazo en la muñeca del operario. La cabeza de 4 aristas de la 5X distribuye el contacto de forma simétrica, permitiendo que la punta deslice o desgaste el obstáculo de forma mucho más segura. Además, su espiral de cuatro canales saca el polvo fino antes de que se apelmace al fondo del pasamuros.",
+      "queryES": "bosch sds-plus-5x 600 mm",
+      "queryUS": "bosch sds plus 5x 600mm"
+    },
+    {
+      "name": "DeWalt Extreme 2 SDS-Plus Larga (ej. 16 × 450 mm)",
+      "badge": "Muy Rápida en Mampostería",
+      "bestFor": "Pasamuros en muros de ladrillo, bloque de hormigón y hormigón estándar sin ferralla densa",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Hormigón estándar, ladrillo macizo, bloque de cemento y piedra",
+      "powerOrSpec": "Punta de 2 aristas con ángulo agresivo · Núcleo cónico reforzado",
+      "priceRange": "15 € – 30 € / $17 – $34",
+      "keySpecs": [
+        "Cuerpo con núcleo cónico engrosado para minimizar vibraciones y roturas",
+        "Punta de carburo superior de 2 filos con diseño de arranque rápido",
+        "Acero endurecido tratado térmicamente para soportar flexión moderada",
+        "Amplia disponibilidad en medidas de 450 mm y 600 mm"
+      ],
+      "pros": [
+        "Avanza muy rápido en hormigón limpio, bloque hueco y ladrillo",
+        "El núcleo reforzado reduce el 'baile' de la broca cuando empieza a coger profundidad",
+        "Precio muy competitivo para trabajos puntuales de fontanería o cableado"
+      ],
+      "cons": [
+        "Al tener 2 filos, es más propensa a trabarse si choca de lleno con ferralla gruesa",
+        "Evacuación de polvo algo menos fluida que las de 4 espirales en agujeros muy húmedos"
+      ],
+      "analysis": "La gama DeWalt Extreme 2 en 450 mm destaca por su velocidad de penetración en muros de ladrillo, bloque y hormigón limpio. Su núcleo cónico va ganando espesor hacia el vástago, lo que aporta rigidez estructural para evitar que una broca de medio metro pandee al presionar con el rotomartillo. Eso sí, al emplear una cabeza de dos aristas, exige mayor precaución si sabes que el muro tiene armado denso de acero; en ese caso, conviene ir sin forzar el avance o pasar directamente a una de 4 cortes.",
+      "queryES": "dewalt extreme sds plus 450 mm",
+      "queryUS": "dewalt extreme 2 sds plus 450mm"
+    },
+    {
+      "name": "Makita Nemesis II SDS-Plus Larga (ej. 18 × 600 mm)",
+      "badge": "Máxima Durabilidad en Hormigón Armado",
+      "bestFor": "Instaladores de climatización, electricidad y fontanería que perforan hormigón armado a diario",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Hormigón armado pesado, piedra dura, granito y ladrillo",
+      "powerOrSpec": "Cabeza maciza de carburo de 4 aristas en X · Geometría simétrica",
+      "priceRange": "22 € – 45 € / $24 – $48",
+      "keySpecs": [
+        "Punta de carburo integral soldada de una pieza en cruz (4 filos)",
+        "Ángulo de punta de 130° diseñado para perforaciones circulares precisas",
+        "Canales de evacuación profundos con tratamiento antifricción",
+        "Tolerancia estricta PGM ideal si el pasamuros también aloja anclajes químicos"
+      ],
+      "pros": [
+        "Aguanta encuentros repetidos con varilla corrugada sin partir las aristas",
+        "Mantiene el diámetro exacto tras decenas de pasamuros profundos",
+        "Vibración muy reducida, lo que se agradece al sujetar el martillo con brocas de 600–1000 mm"
+      ],
+      "cons": [
+        "Precio más elevado que las opciones de 2 filos",
+        "Más difícil de encontrar en stock inmediato en todas las medidas intermedias"
+      ],
+      "analysis": "La Makita Nemesis II es la referencia profesional cuando el hormigón es duro y antiguo. Su cabeza de carburo macizo en forma de X ofrece una robustez excepcional frente a las tensiones laterales que sufren las brocas pasamuros de 600 a 1000 mm. Mientras las brocas económicas suelen ovalar el agujero al vibrar, la Nemesis II mantiene una concentricidad muy alta y transmite menos golpe seco al usuario cuando toca grava dura o acero.",
+      "queryES": "makita nemesis sds plus larga",
+      "queryUS": "makita nemesis ii sds plus long"
+    },
+    {
+      "name": "Alpen SDS-Plus F8 Larga (450 – 800 mm)",
+      "badge": "Precisión Austriaca Antivibración",
+      "bestFor": "Pasamuros limpios donde se busca baja vibración y salida controlada en fachada",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Hormigón armado, hormigón celular, piedra y mampostería",
+      "powerOrSpec": "4 filos de carburo de tungsteno · Doble hélice optimizada",
+      "priceRange": "19 € – 39 € / $21 – $43",
+      "keySpecs": [
+        "Cabeza de 4 cortes con inserto de carburo de alta tenacidad",
+        "Fabricada en Austria con certificación de precisión PGM",
+        "Espiral optimizada para reducir el calentamiento del cuerpo en muros gruesos",
+        "Buena rigidez torsional en longitudes de 450 y 600 mm"
+      ],
+      "pros": [
+        "Marcha muy suave y estable desde los primeros centímetros",
+        "Excelente resistencia térmica cuando se taladra en seco durante varios minutos",
+        "No se atasca con facilidad en ladrillo hueco combinado con mortero"
+      ],
+      "cons": [
+        "Catálogo de longitudes de 1000 mm menos extendido que el de Bosch",
+        "Precio ligeramente superior al de marcas generalistas de bricolaje"
+      ],
+      "analysis": "La Alpen F8 es una broca de 4 aristas menos conocida entre el gran público que Bosch o DeWalt, pero muy valorada en ferretería industrial. Su diseño busca equilibrar la velocidad de evacuación de polvo con una marcha muy estable, evitando que la punta cabecee dentro de muros heterogéneos donde alternan ladrillo, cámara de aire y hormigón.",
+      "queryES": "alpen sds-plus f8 larga",
+      "queryUS": "alpen sds plus f8 drill bit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnica-pre-taladrado-pasamuros",
+      "heading": "La regla de oro: nunca empieces un pasamuros con la broca de 600–1000 mm",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más peligrosos al usar brocas largas pasamuros es intentar iniciar el agujero directamente con una varilla de 600 u 800 mm de longitud. Al girar tan lejos del portabrocas, cualquier mínima inclinación genera un efecto látigo que puede doblar la broca de forma permanente o provocar una lesión en la muñeca.",
+        "La técnica correcta consiste en hacer primero un agujero piloto de 150 a 200 mm de profundidad con una broca corta del mismo diámetro (o ligeramente inferior). Ese tramo inicial actúa como un carril guía perfecto para introducir después la broca pasamuros larga con total seguridad."
+      ],
+      "bullets": [
+        "1. Taladra los primeros 15–20 cm con una broca corta (210–260 mm) del mismo diámetro.",
+        "2. Detén el rotomartillo, cambia a la broca pasamuros de 450–1000 mm e introdúcela hasta el fondo del agujero piloto antes de apretar el gatillo.",
+        "3. Si usas broca de 1000 mm, empieza a bajas revoluciones hasta que esté bien asentada en el muro."
+      ]
+    },
+    {
+      "id": "potencia-rotomartillo-segun-diametro",
+      "heading": "Qué rotomartillo necesitas según el diámetro de la broca larga",
+      "level": 2,
+      "paragraphs": [
+        "Una broca larga pesa bastante más y genera mucha más fricción lateral en sus canales que una broca estándar de 160 mm. Un rotomartillo ligero de 2,0 J puede mover una broca pasamuros de 12 mm × 450 mm en ladrillo o bloque, pero sufrirá de sobrecalentamiento si le pides perforar un muro de hormigón de 50 cm con una broca de 22 mm.",
+        "Como referencia práctica, para diámetros de 10 a 16 mm en longitudes de hasta 600 mm basta un martillo SDS-Plus de 2,4 a 2,8 J. Si subes a diámetros de 18 a 25 mm en hormigón armado, trabaja con un SDS-Plus robusto de 3,0 a 3,5 J (o pasa a SDS-Max si superas los 26–28 mm)."
+      ],
+      "callout": {
+        "label": "Evita el recalentamiento",
+        "text": "Cada 10–15 cm de avance en hormigón, retira la broca sin dejar de girar suavemente para vaciar el polvo acumulado. Si el polvo se compacta en el fondo, la broca se bloqueará y quemará la soldadura del carburo."
+      }
+    },
+    {
+      "id": "como-evitar-destrozar-la-salida-en-fachada",
+      "heading": "Cómo evitar que estalle el revoco al salir por el otro lado del muro",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una broca pasamuros de 20 mm sale por la cara exterior de la fachada empujada por la percusión neumática, es habitual que arranque un trozo de hormigón o mortero del tamaño de un plato. Esto es especialmente problemático si la salida da a un acabado visto o a un azulejo.",
+        "Para lograr una salida limpia, mide el espesor aproximado del muro y coloca una marca con cinta aislante en la broca. Cuando te falten unos 3 cm para atravesar, reduce al mínimo la presión de empuje o desactiva la percusión en el último centímetro si el material es ladrillo o mortero blando."
+      ],
+      "bullets": [
+        "Si tienes acceso a ambos lados, atraviesa primero con una broca fina de 6 u 8 mm y termina el diámetro grande desde los dos lados hacia el centro.",
+        "Al instalar tubos de aire acondicionado o cableado exterior, sella siempre el perímetro del pasamuros con espuma de poliuretano o masilla acrílica/poliuretano para evitar humedades y puentes térmicos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar una broca pasamuros larga",
+    "paragraphs": [
+      "El criterio principal es el número de filos de la cabeza: en longitudes de 450 a 1000 mm, las brocas de 4 aristas de carburo (como Bosch SDS-Plus-5X, Makita Nemesis II o Alpen F8) justifican cada euro extra frente a las de 2 aristas porque no se traban al rozar varillas de acero y vibran mucho menos.",
+      "Verifica también la longitud útil real frente a la longitud total. Una broca anunciada como '600 mm' suele tener una longitud de trabajo (espiral) de unos 540–550 mm, ya que los últimos 50–60 mm corresponden al vástago SDS-Plus que entra dentro del portaherramientas. Si tu muro mide 55 cm, necesitarás al menos una broca de 600–650 mm totales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre longitud total y longitud útil en una broca pasamuros?",
+      "answer": "La longitud total incluye el vástago SDS-Plus que se inserta en el martillo (unos 50–60 mm). La longitud útil es la parte con espiral que realmente puede penetrar en la pared. Por ejemplo, una broca de 600 mm perfora un máximo aproximado de 540 mm."
+    },
+    {
+      "question": "¿Puedo usar una broca SDS-Plus de 600 mm en un taladro percutor normal?",
+      "answer": "No. Primero, el vástago SDS-Plus no encaja correctamente ni transmite el golpe en un portabrocas de mordazas estándar. Segundo, un taladro percutor mecánico carece de la energía neumática necesaria para evacuar polvo a medio metro de profundidad."
+    },
+    {
+      "question": "¿Qué diámetro de broca pasamuros necesito para pasar un tubo o cable?",
+      "answer": "Para un cable eléctrico manguera de 3×2,5 mm² basta con 12–14 mm; para un tubo corrugado de 20 mm necesitas broca de 22–24 mm; y para el mazo de tuberías de un split de aire acondicionado suele requerirse corona o pasamuros de 55–65 mm (en SDS-Max)."
+    },
+    {
+      "question": "¿Qué hago si la broca larga choca con una varilla de hierro dentro del hormigón?",
+      "answer": "Si llevas una broca de 4 aristas (como Bosch 5X o Makita Nemesis), no fuerces ni hagas palanca: mantén el giro sin apretar en exceso o cambia ligeramente el ángulo unos milímetros si acabas de empezar. Si chocas a 30 cm de profundidad y no avanza, es más seguro abrir un taladro paralelo a 4 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-hormigon-armado-sds-plus",
+    "bosch-expert-cyl-9-multiconstruction",
+    "mejores-brocas-multimaterial-pared-madera-metal",
+    "bosch-expert-sds-plus-7x"
+  ]
+}

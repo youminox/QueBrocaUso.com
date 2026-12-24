@@ -1,0 +1,231 @@
+{
+  "id": 49,
+  "slug": "diferencia-taladro-atornillador-vs-taladro-percutor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "taladros-percutores",
+  "title": "Taladro Atornillador vs Taladro Percutor: Diferencias Clave",
+  "metaDescription": "Descubre las diferencias técnicas entre taladro atornillador y taladro percutor: mecanismo de impacto, RPM, par Nm, materiales compatibles y cuál comprar.",
+  "primaryKeyword": "taladro atornillador vs taladro percutor",
+  "secondaryKeywords": [
+    "bosch gsb 18v-55",
+    "dewalt dcd796",
+    "taladro bateria 18v",
+    "par apriete nm"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso taladro atornillador vs taladro percutor con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch GSB 18V-55",
+    "DeWalt DCD796"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Madera, metal, plástico vs ladrillo, bloque y mortero",
+    "recommendedBit": "HSS-G/Madera vs Widia (carburo de tungsteno) cilíndrica",
+    "rpmAndMode": "0–450 / 0–1.800 RPM (rotación pura vs percusión mecánica)",
+    "chuckOrShank": "Portabrocas automático 13 mm (1/2\")",
+    "plugMatch": "Tacos de nylon Ø 5–8 mm (ladrillo) / Tirafondos (madera)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1647,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal está en el movimiento axial del eje. El taladro atornillador solo gira y regula el par de apriete mediante embrague (1–20), siendo ideal para madera, metal y pladur o tablaroca. El taladro percutor añade un golpeo mecánico de alta frecuencia (25.000–34.000 IPM) para perforar ladrillo, bloque y hormigón ligero sin perder la función de atornillado.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Taladro atornillador frente a taladro percutor (18V)",
+    "headers": [
+      "Parámetro técnico",
+      "Taladro Atornillador",
+      "Taladro Percutor",
+      "Impacto en el trabajo real"
+    ],
+    "rows": [
+      [
+        "Modos de trabajo",
+        "2 (Atornillado con embrague + Taladro)",
+        "3 (Atornillado + Taladro + Percusión)",
+        "El percutor añade el icono de martillo para mampostería"
+      ],
+      [
+        "Frecuencia de impacto",
+        "0 IPM (solo rotación)",
+        "25.000 – 34.000 IPM",
+        "Permite pulverizar ladrillo hueco, macizo y mortero"
+      ],
+      [
+        "Velocidad (2 marchas)",
+        "0–450 / 0–1.750 RPM",
+        "0–500 / 0–2.000 RPM",
+        "Marcha 1 para tornillos grandes; marcha 2 para brocas"
+      ],
+      [
+        "Par máximo (duro)",
+        "45 – 60 Nm",
+        "55 – 70 Nm",
+        "Mayor par permite brocas de pala y coronas en madera"
+      ],
+      [
+        "Portabrocas estándar",
+        "10 mm o 13 mm (plástico/metal)",
+        "13 mm metálico con bloqueo",
+        "El percutor exige mandril metálico que aguante vibración"
+      ],
+      [
+        "Longitud y peso",
+        "160–175 mm / 1,3 kg",
+        "175–190 mm / 1,6 kg",
+        "El atornillador entra mejor dentro de armarios y cajones"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GSB 18V-55 (Taladro Percutor Brushless)",
+      "badge": "Referencia Equilibrada 18V",
+      "bestFor": "Usuarios que necesitan atornillar en madera/metal y colgar cargas en ladrillo o bloque",
+      "shankOrMount": "Portabrocas metálico Roehm 13 mm",
+      "materialScope": "Madera hasta 35 mm, acero 13 mm, mampostería/ladrillo 13 mm",
+      "powerOrSpec": "55 Nm / 0–460 y 0–1.800 RPM / 27.000 IPM",
+      "priceRange": "130 € – 175 € / $145 – $190",
+      "keySpecs": [
+        "Motor sin escobillas (Brushless) compacto de 179 mm",
+        "Portabrocas totalmente metálico de 13 mm con retención",
+        "20+2 niveles de ajuste (embrague, taladro y percusión)",
+        "27.000 impactos por minuto para ladrillo y mortero"
+      ],
+      "pros": [
+        "Cabezal muy corto para ser percutor, cómodo en espacios estrechos",
+        "Mandril metálico que no afloja la broca bajo vibración",
+        "Excelente control de gatillo en marcha lenta para tornillos delicados"
+      ],
+      "cons": [
+        "En hormigón armado con árido grueso avanza lento frente a un SDS-Plus",
+        "No incluye empuñadura auxiliar para coronas de gran diámetro"
+      ],
+      "analysis": "El Bosch GSB 18V-55 ejemplifica por qué el taladro percutor de 18V ha desplazado al atornillador puro en la mayoría de hogares y talleres de montaje. Con 55 Nm de par máximo y motor brushless, mantiene un cuerpo de apenas 179 mm de largo —casi igual que un atornillador convencional—, pero incorpora un mecanismo de percusión de 27.000 IPM y un portabrocas metálico Roehm de 13 mm. En modo atornillado (marcha 1, 0–460 RPM) ofrece una dosificación muy fina para no pasar de rosca tirafondos en melamina o tablaroca. Al girar el anillo al símbolo del martillo y seleccionar la marcha 2 (1.800 RPM), perfora ladrillo hueco, bloque de hormigón y ladrillo macizo con brocas de widia de 6, 8 y 10 mm sin esfuerzo. Frente al DeWalt DCD796, entrega algo menos de par bruto (55 Nm vs 70 Nm), pero resulta ligeramente más ligero y manejable para trabajar por encima de la cabeza.",
+      "queryES": "Bosch Professional GSB 18V-55 taladro percutor",
+      "queryUS": "Bosch GSB18V-490 hammer drill"
+    },
+    {
+      "name": "DeWalt DCD796N-XJ XR 18V (Taladro Percutor Compacto)",
+      "badge": "Máxima Potencia Compacta",
+      "bestFor": "Quienes perforan mampostería dura con frecuencia y buscan alto par de apriete",
+      "shankOrMount": "Portabrocas metálico 13 mm con carraca",
+      "materialScope": "Madera 40 mm, metal 13 mm, ladrillo y hormigón ligero 13 mm",
+      "powerOrSpec": "70 Nm / 0–550 y 0–2.000 RPM / 34.000 IPM",
+      "priceRange": "135 € – 185 € / $149 – $199",
+      "keySpecs": [
+        "Par máximo de 70 Nm (27 Nm sostenido) con motor Brushless",
+        "Hasta 34.000 IPM en segunda velocidad para mampostería",
+        "15 posiciones de par + taladro + percusión",
+        "Luz LED de 3 intensidades en la base con modo linterna"
+      ],
+      "pros": [
+        "70 Nm permiten mover brocas de pala de 32 mm y tirafondos largos de 8 mm",
+        "34.000 IPM aceleran notablemente el taladrado en ladrillo duro",
+        "Ergonomía sobresaliente y pinza metálica para cinturón"
+      ],
+      "cons": [
+        "Algo más pesado que un atornillador puro de 12V o 18V básico",
+        "El selector de percusión puede resultar duro al principio"
+      ],
+      "analysis": "El DeWalt DCD796 juega en la liga de los taladros percutores compactos de alto par. Sus 70 Nm y 34.000 impactos por minuto marcan una diferencia tangible cuando pasas de montar muebles a fijar soportes de TV o pérgolas en paredes de ladrillo macizo o bloque. Aunque su longitud sigue siendo contenida (190 mm), su peso y entrega de potencia están pensados para quien no quiere quedarse corto en obra ligera ni depender de dos máquinas distintas.",
+      "queryES": "DeWalt DCD796 taladro percutor 18V",
+      "queryUS": "DeWalt DCD796 hammer drill 20V MAX"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-interno-rotacion-vs-percusion",
+      "heading": "Cómo funciona cada mecanismo por dentro",
+      "level": 2,
+      "paragraphs": [
+        "Un taladro atornillador convencional transmite el giro del motor a través de una caja de engranajes planetarios (normalmente de dos velocidades) y un embrague de fricción regulable. Su eje no tiene juego longitudinal: toda la fuerza es rotativa. Esto garantiza una concentricidad alta y evita vibraciones cuando perforas metal con brocas HSS-G o cuando avellanas madera.",
+        "El taladro percutor incorpora exactamente la misma base de engranajes y embrague, pero añade dos discos dentados enfrentados (trinquete mecánico) detrás del portabrocas. Al girar el anillo selector hacia el icono del martillo, ambos discos engranan entre sí cuando apoyas la broca contra la pared. Cada vuelta del portabrocas genera entre 15 y 20 pequeños saltos axiales hacia delante, sumando entre 25.000 y 34.000 impactos por minuto (IPM)."
+      ],
+      "bullets": [
+        "El atornillador solo corta o arranca viruta mediante filo helicoidal (madera, aluminio, acero, PVC).",
+        "El percutor golpea y fractura materiales minerales frágiles usando brocas de carburo de tungsteno (widia).",
+        "Desactivando el modo martillo, el taladro percutor trabaja exactamente igual que un atornillador."
+      ],
+      "callout": {
+        "label": "Regla de Taller",
+        "text": "Nunca actives el modo percusión al perforar metal, madera o azulejo porcelánico. En acero destemplarás la broca en segundos; en porcelánico rajarás la baldosa al instante."
+      }
+    },
+    {
+      "id": "materiales-brocas-y-tacos-compatibles",
+      "heading": "Qué materiales puedes perforar con cada uno",
+      "level": 2,
+      "paragraphs": [
+        "Si tu trabajo se limita a ensamblar tableros de melamina, instalar bisagras, montar estructuras de madera o fijar perfiles en pladur (tablaroca), el taladro atornillador es suficiente y más manejable. Con una broca de tres puntas para madera o una broca HSS-G con cobalto para chapa metálica, ofrece precisión limpia sin holguras axiales.",
+        "En cuanto aparece una pared de ladrillo hueco, ladrillo caravista, bloque de mortero o revoco de cemento para colocar tacos de nylon de 6 mm u 8 mm (por ejemplo, un taco DuoPower para colgar un espejo, una estantería o un televisor), el atornillador puro se queda clavado: la broca de widia patina, se calienta y quema la punta sin avanzar."
+      ],
+      "bullets": [
+        "Madera blanda y dura: ambos valen (marcha 2 a 1.500–1.800 RPM, sin percusión).",
+        "Acero y aluminio: ambos valen (marcha 1 a 350–500 RPM con aceite de corte, sin percusión).",
+        "Ladrillo y mortero: obligatorio taladro percutor (marcha 2, percusión activa, broca widia Ø 5–10 mm).",
+        "Hormigón armado estructural: ninguno es ideal para muchos agujeros; ahí manda un rotomartillo SDS-Plus."
+      ]
+    },
+    {
+      "id": "ergonomia-peso-y-precision",
+      "heading": "Diferencias en tamaño, peso y precisión del portabrocas",
+      "level": 2,
+      "paragraphs": [
+        "El mecanismo de trinquete añade entre 12 y 20 milímetros de longitud al cabezal y unos 150 a 250 gramos extra de peso respecto al mismo modelo en versión atornillador puro (por ejemplo, Bosch GSR frente a GSB, o DeWalt DCD791 frente a DCD796). En trabajos repetitivos de carpintería o montaje de cocinas, esa diferencia se nota en la muñeca al final de la jornada.",
+        "Además, los atornilladores puros suelen tener menor juego axial en el husillo porque carecen del desplazamiento necesario para el trinquete. En ebanistería fina o taladrado de precisión sobre metal en banco, un husillo sin juego axial reduce el cabeceo de brocas finas de 2 o 3 mm."
+      ],
+      "bullets": [
+        "Atornillador puro: más corto (150–170 mm), menos peso y cero juego axial en el eje.",
+        "Taladro percutor: mandril metálico más robusto preparado para absorber impactos."
+      ]
+    },
+    {
+      "id": "cual-comprar-segun-tu-situacion",
+      "heading": "Cuál elegir si solo vas a comprar una herramienta",
+      "level": 2,
+      "paragraphs": [
+        "Para el 90% de usuarios domésticos, instaladores polivalentes y aficionados al bricolaje que solo quieren un taladro en su caja de herramientas, la compra más inteligente es el taladro percutor de 18V (o 20V MAX). Te permite atornillar muebles con el embrague en posición baja y, al mismo tiempo, hacer agujeros de 6 u 8 mm en paredes de ladrillo sin tener que pedir prestada otra máquina.",
+        "El taladro atornillador puro tiene todo el sentido en dos escenarios concretos: primero, si trabajas exclusivamente madera, pladur o metal; segundo, si ya tienes un rotomartillo SDS-Plus para las paredes duras y quieres un segundo cuerpo lo más ligero y compacto posible solo para atornillar."
+      ],
+      "callout": {
+        "label": "Dato Clave de Compra",
+        "text": "La diferencia de precio entre un atornillador y su versión percutora equivalente (como GSR 18V-55 vs GSB 18V-55) suele ser de apenas 10 € a 20 €. Salvo que busques ligereza extrema, el percutor aporta mucha más polivalencia."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios rápidos antes de decidir entre ambos",
+    "paragraphs": [
+      "Revisa primero el tipo de paredes de tu vivienda. En España y gran parte de Latinoamérica predominan los tabiques de ladrillo hueco, bloque de cemento o ladrillo macizo, donde el modo percutor es imprescindible para colocar tacos de 6 a 10 mm. Si vives en una construcción con tabiquería seca (pladur/tablaroca) sobre perfilería metálica o madera, un atornillador compacto de 12V o 18V trabajará más rápido y cansará menos.",
+      "Fíjate también en el material del portabrocas: exige siempre mandril metálico de 13 mm si eliges un taladro percutor, ya que los portabrocas de plástico tienden a aflojar la broca por la vibración del golpeo. Por último, verifica que tenga motor brushless (sin escobillas) para aprovechar mejor cada carga de batería y evitar mantenimiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un taladro percutor sirve para atornillar muebles sin romper la madera?",
+      "answer": "Sí. Solo debes girar el anillo selector fuera del símbolo del martillo y colocarlo en un número bajo del embrague (entre 3 y 6 para melamina o pino) usando la velocidad 1. De este modo, la percusión queda totalmente desconectada y el taladro se comporta exactamente igual que un atornillador convencional."
+    },
+    {
+      "question": "¿Puedo perforar hormigón armado con un taladro percutor normal?",
+      "answer": "Puedes hacer algún agujero ocasional de 6 u 8 mm si no tropiezas con piedra dura o varilla, pero avanzarás lento y forzarás el trinquete mecánico. Para hormigón armado estructural, pilares o techos de losa, necesitas un rotomartillo electroneumático SDS-Plus con energía de impacto medida en julios."
+    },
+    {
+      "question": "¿Qué significa que un taladro sea 18V o 20V MAX?",
+      "answer": "Es exactamente el mismo voltaje real. Las baterías de 5 celdas de litio tienen 18V nominales (3,6V × 5) y alcanzan 20V recién cargadas sin carga (4,0V × 5). Marcas europeas como Bosch o Makita las etiquetan como 18V, mientras que DeWalt en América usa 20V MAX."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-taladros-percutores-bateria-18v",
+    "bosch-professional-gsb-18v-55",
+    "dewalt-dcd796-taladro-percutor-xr",
+    "dewalt-dcd796-vs-makita-dhp484"
+  ]
+}

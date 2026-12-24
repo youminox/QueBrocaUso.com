@@ -1,0 +1,212 @@
+{
+  "id": 96,
+  "slug": "que-aceite-lubricante-usar-para-taladrar-metal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Qué Aceite de Corte o Lubricante Usar al Taladrar Metal y Aluminio",
+  "metaDescription": "Guía paso a paso: qué aceite de corte o lubricante usar al taladrar metal y aluminio. Broca exacta, diámetro, RPM, modo de percusión, errores a evitar y.",
+  "primaryKeyword": "que aceite usar para taladrar metal",
+  "secondaryKeywords": [
+    "wd-40 specialist aceite de corte",
+    "bosch pro hss-co",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso que aceite usar para taladrar metal con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "WD-40 Specialist Aceite de Corte",
+    "Bosch Pro HSS-Co"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Acero dulce, acero inoxidable (AISI 304/316), hierro fundido y aluminio",
+    "recommendedBit": "HSS-G rectificada (hierro/aluminio) o HSS-Co 5% cobalto (acero inoxidable)",
+    "rpmAndMode": "300–900 RPM en acero / 1.200–2.000 RPM en aluminio (SIEMPRE sin percusión)",
+    "chuckOrShank": "Portabrocas automático metálico de 13 mm con vástago cilíndrico o 3 caras",
+    "plugMatch": "No aplica taco (fijación con tornillo rosca-chapa, remache o perno M4–M10)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1405,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para taladrar acero dulce o acero inoxidable debes usar aceite de corte específico con aditivos extrema presión (EP), como WD-40 Specialist Aceite de Corte, aplicado directamente sobre el punto de perforación. En aluminio funciona mejor el alcohol isopropílico o aceite de corte ligero sin aditivos azufrados para evitar que la viruta se suelde al filo. Nunca uses el modo percutor ni gires la broca a altas RPM.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de lubricación, broca y velocidad (RPM) según el tipo de metal",
+    "headers": [
+      "Metal a perforar",
+      "Lubricante recomendado",
+      "Broca ideal",
+      "RPM aprox. (broca 6 mm)",
+      "Modo del taladro"
+    ],
+    "rows": [
+      [
+        "Acero dulce / Hierro",
+        "Aceite de corte sintético o mineral EP",
+        "HSS-G o HSS-TiN",
+        "700 – 1.000 RPM",
+        "Rotación pura (sin percusión)"
+      ],
+      [
+        "Acero inoxidable (Inox)",
+        "Aceite de corte alto rendimiento / pasta de corte",
+        "HSS-Co (Cobalto 5% o 8%)",
+        "350 – 550 RPM",
+        "Rotación pura + presión firme"
+      ],
+      [
+        "Aluminio y aleaciones",
+        "Alcohol de quemar / queroseno / aceite ligero",
+        "HSS-G afilado 118° o específico aluminio",
+        "1.400 – 2.000 RPM",
+        "Rotación pura (evacuación rápida)"
+      ],
+      [
+        "Hierro fundido (fundición)",
+        "En seco (sin aceite) o aire comprimido",
+        "HSS-Co o carburo",
+        "500 – 800 RPM",
+        "Rotación pura"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD-40 Specialist Aceite de Corte",
+      "badge": "Lubricante Recomendado",
+      "bestFor": "Perforación, roscado y escariado en acero, hierro e inoxidable con taladro manual o de columna",
+      "shankOrMount": "Aerosol con cánula de precisión (400 ml)",
+      "materialScope": "Acero al carbono, acero inoxidable, latón y aluminio ligero",
+      "powerOrSpec": "Aditivos Extrema Presión (EP) antidesgaste",
+      "priceRange": "9 € – 14 € / $10 – $15",
+      "keySpecs": [
+        "Reduce la acumulación térmica por fricción en la punta de la broca",
+        "Previene las microsoldaduras de viruta y el gripado del filo",
+        "Compatible con metales ferrosos y no ferrosos",
+        "Cánula abatible para dosificar justo en el corte sin manchar en exceso"
+      ],
+      "pros": [
+        "Multiplica la vida útil de brocas HSS y de cobalto en acero grueso",
+        "Formato aerosol muy cómodo para taladrar en vertical o por encima de la cabeza"
+      ],
+      "cons": [
+        "Genera humo si se aplica tarde sobre una broca ya recalentada",
+        "Requiere limpiar la pieza con desengrasante antes de pintar o soldar"
+      ],
+      "analysis": "A diferencia del WD-40 multiusos clásico (que es un desplazador de humedad muy volátil con poca capacidad lubricante bajo carga), el WD-40 Specialist Aceite de Corte está formulado con aditivos de extrema presión. Cuando la punta de una broca muerde acero inoxidable, la temperatura en el borde de corte supera fácilmente los 300 °C. Este aceite mantiene una película estable entre la viruta y la cara de desprendimiento, facilitando una viruta continua y evitando que la broca chille o pierda el temple azulado.",
+      "queryES": "WD-40 Specialist Aceite de Corte 400ml",
+      "queryUS": "WD-40 Specialist Cutting Oil"
+    },
+    {
+      "name": "Bosch Pro HSS-Co",
+      "badge": "Broca Complementaria",
+      "bestFor": "Perforar acero inoxidable, pletinas templadas y perfiles metálicos de más de 3 mm",
+      "shankOrMount": "Cilíndrico DIN 338 (punta 135° split-point)",
+      "materialScope": "Acero inoxidable, acero aleado, hierro fundido y chapa gruesa",
+      "powerOrSpec": "Aleación M35 con 5% de cobalto",
+      "priceRange": "15 € – 28 € / $18 – $32",
+      "keySpecs": [
+        "Aleación HSS-Co al 5% resistente a altas temperaturas",
+        "Punta autocentrante en cruz de 135° que no patina sobre superficies curvas",
+        "Rectificado de precisión para evacuación limpia de viruta"
+      ],
+      "pros": [
+        "Mantiene la dureza en caliente donde una broca HSS negra se quema al segundo",
+        "No requiere agujero guía previo en diámetros pequeños"
+      ],
+      "cons": [
+        "Más frágil ante flexiones laterales que una broca HSS estándar",
+        "Exige respetar bajas RPM y lubricación constante en inox"
+      ],
+      "analysis": "De poco sirve el mejor aceite de corte si intentas atacar una barandilla de acero inoxidable con una broca HSS básica de ferretería. La gama Bosch Pro HSS-Co (aleación M35 con 5 % de cobalto) aporta la tenacidad térmica necesaria para trabajar en conjunto con el aceite de corte. Su ángulo de punta de 135° reduce el empuje axial necesario y evita que el acero inoxidable se endurezca por acritud antes de ser cortado.",
+      "queryES": "Bosch Pro HSS-Co juego brocas cobalto",
+      "queryUS": "Bosch Cobalt M42 M35 drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-aceite-al-taladrar-metal",
+      "heading": "Por qué el aceite de corte marca la diferencia entre taladrar o quemar la broca",
+      "level": 2,
+      "paragraphs": [
+        "Al perforar metal no estás desgastando el material por abrasión, sino arrancando viruta mediante cizallamiento plástico. Ese proceso genera dos problemas simultáneos: fricción directa entre la faja de la broca y la pared del agujero, y calor concentrado en los dos labios de corte.",
+        "Cuando no hay lubricación, la temperatura sube por encima del límite de revenido del acero rápido (alrededor de 550–600 °C en HSS estándar). En ese instante la punta se torna azulada o negruzca, pierde dureza y deja de cortar. Un buen aceite de corte cumple una doble función: refrigera parcialmente la zona y reduce el coeficiente de rozamiento para que la viruta deslice por la hélice sin atascarse."
+      ],
+      "bullets": [
+        "Evita el chirrido agudo característico del roce seco metal contra metal.",
+        "Mejora el acabado superficial del agujero, dejándolo cilíndrico y sin rebabas excesivas.",
+        "Reduce el esfuerzo del motor del taladro a batería y alarga la autonomía."
+      ]
+    },
+    {
+      "id": "que-aceite-usar-y-sustitutos-caseros",
+      "heading": "Tipos de aceite de corte y qué alternativas caseras funcionan (y cuáles no)",
+      "level": 2,
+      "paragraphs": [
+        "La opción óptima para el 90 % de los trabajos en acero, hierro y latón es un aceite de corte industrial en aerosol o aceitera, o bien taladrina emulsionable (mezcla de aceite soluble y agua al 5–10 %) si trabajas en taladro de columna con bandeja recogedora. Para trabajos en vertical o en techos metálicos, las pastas o ceras de corte son muy prácticas porque no gotean.",
+        "Si te surge una urgencia doméstica y no tienes aceite de corte a mano, puedes recurrir temporalmente a aceite de motor limpio (10W-40) o aceite 3-en-1 mineral para hierro dulce. Sin embargo, evita usar grasa consistente espesa porque atrapa la viruta y tapa los canales de evacuación, y descarta el WD-40 multiusos azul para acero inoxidable: se evapora demasiado rápido bajo presión."
+      ],
+      "callout": {
+        "label": "Dato Clave en Aluminio",
+        "text": "En aluminio y sus aleaciones blandas, el aceite mineral espeso puede hacer que la viruta pastosa se pegue al filo (filo recrecido). Usa alcohol isopropílico, alcohol de quemar o un spray lubricante seco específico para aluminio."
+      }
+    },
+    {
+      "id": "paso-a-paso-como-taladrar-metal-con-lubricante",
+      "heading": "Paso a paso para taladrar metal correctamente con lubricación",
+      "level": 2,
+      "paragraphs": [
+        "Antes de acercar el taladro, fija firmemente la pieza con mordazas o sargentos. Una chapa suelta puede engancharse al salir la broca y girar como una cuchilla. Marca el centro exacto con un granete y un martillo para que la broca no camine sobre el metal liso.",
+        "Si el diámetro final supera los 6 mm, realiza primero un agujero piloto con una broca de 3 o 4 mm. Aplica una gota o pulverización breve de aceite de corte sobre la marca antes de empezar, selecciona la velocidad 1 (baja) en tu taladro y asegúrate de que la percusión esté completamente desactivada."
+      ],
+      "bullets": [
+        "Paso 1: Aplica presión constante y firme; no acaricies el metal o lo endurecerás por fricción.",
+        "Paso 2: Cada 3 o 4 segundos de corte, levanta ligeramente la broca para romper la viruta y añade otra gota de aceite.",
+        "Paso 3: Al notar que la punta está a punto de atravesar la cara inferior, alivia la presión para evitar enganchones."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-lubricar-y-taladrar",
+      "heading": "Errores frecuentes que arruinan brocas nuevas",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno es girar el taladro a máximas revoluciones (2.000 RPM) en acero. A mayor diámetro de broca, menor debe ser la velocidad de giro. Una broca de 10 mm en acero inoxidable debe girar entre 250 y 350 RPM como máximo, acompañada de aceite de corte abundante.",
+        "El segundo fallo habitual es aplicar aceite cuando la broca ya está humeando al rojo vivo y sumergirla de golpe en agua fría. Ese choque térmico crea microfisuras en el acero rápido o en el cobalto, haciendo que la punta se astille al siguiente contacto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el lubricante adecuado para tu taller",
+    "paragraphs": [
+      "Si taladras metal de forma esporádica en casa (soportes de TV, escuadras, cerraduras), un bote de WD-40 Specialist Aceite de Corte de 400 ml te durará años y ocupará poco espacio junto a tus brocas.",
+      "Si trabajas con cerrajería, perfiles estructurales o inoxidable grueso, combina una aceitera metálica con aceite de corte puro de viscosidad media y un estuche de brocas Bosch Pro HSS-Co o equivalentes M35."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar WD-40 normal (bote azul) para taladrar metal?",
+      "answer": "Sirve solo para una emergencia muy puntual en chapa fina de hierro o aluminio, pero no es un aceite de corte. Su base solvente se evapora rápido con el calor y no protege el filo en acero grueso o inoxidable. Para eso existe la versión específica WD-40 Specialist Aceite de Corte."
+    },
+    {
+      "question": "¿Se usa aceite para taladrar hierro fundido?",
+      "answer": "No. El hierro fundido (fundición gris) contiene grafito libre en su estructura, que actúa como autolubricante natural. Si añades aceite al taladrar fundición, el polvo fino de hierro forma una pasta abrasiva que desgasta prematuramente la faja de la broca."
+    },
+    {
+      "question": "¿Qué pasa si taladro acero inoxidable sin aceite?",
+      "answer": "El acero inoxidable disipa muy mal el calor y sufre endurecimiento por acritud. Sin aceite de corte y a altas RPM, la zona de contacto se templa al instante, quema la punta de la broca en segundos y deja el agujero imposible de perforar incluso con brocas nuevas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

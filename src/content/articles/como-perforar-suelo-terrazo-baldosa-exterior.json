@@ -1,0 +1,197 @@
+{
+  "id": 158,
+  "slug": "como-perforar-suelo-terrazo-baldosa-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-hormigon-pared",
+  "title": "Cómo Taladrar Suelo de Terrazo y Baldosa Hidráulica sin Grietas",
+  "metaDescription": "Guía paso a paso: cómo taladrar suelo de terrazo y baldosa hidráulica sin grietas. Broca exacta, diámetro, RPM, modo de percusión, errores a evitar y.",
+  "primaryKeyword": "como taladrar suelo terrazo",
+  "secondaryKeywords": [
+    "bosch expert hex-9 hardceramic",
+    "bosch cyl-5",
+    "broca concreto",
+    "taladrar pared"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como taladrar suelo terrazo con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch Expert HEX-9 HardCeramic",
+    "Bosch CYL-5"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Suelo de terrazo (áridos de mármol/granito), baldosa hidráulica y gres exterior",
+    "recommendedBit": "Fase 1: Bosch Expert HEX-9 HardCeramic | Fase 2 (base): Bosch CYL-5",
+    "rpmAndMode": "Fase 1: 400–600 RPM SIN percusión | Fase 2: 1,200 RPM CON percusión",
+    "chuckOrShank": "HEX 1/4\" (HardCeramic) + Cilíndrico Power-Grip (CYL-5) en mandril 13 mm",
+    "plugMatch": "Tacos Fischer SX / DuoPower 6 mm u 8 mm (anclaje en mortero inferior)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1389,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para taladrar suelo de terrazo o baldosa hidráulica sin agrietar la pieza, divide el proceso en dos fases: atraviesa primero la baldosa (15–25 mm) SIN percusión a 400–600 RPM usando una broca de carburo multiafilada como la Bosch Expert HEX-9 HardCeramic; una vez llegues al mortero de agarre inferior, cambia a una broca de hormigón Bosch CYL-5 con percusión suave.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos paso a paso para suelo de terrazo y baldosa exterior",
+    "headers": [
+      "Fase del taladro",
+      "Broca recomendada",
+      "RPM y modo",
+      "Profundidad y taco"
+    ],
+    "rows": [
+      [
+        "1. Entrada en baldosa hidráulica o terrazo",
+        "Bosch Expert HEX-9 HardCeramic",
+        "400 – 600 RPM | SIN percusión",
+        "Primeros 15 – 25 mm (espesor de losa)"
+      ],
+      [
+        "2. Base de mortero o solera de hormigón",
+        "Bosch CYL-5 Blue Granite",
+        "1,200 – 1,500 RPM | Percusión media",
+        "Hasta 50 – 60 mm para taco de 40 mm"
+      ],
+      [
+        "Alternativa en gres porcelánico exterior 20 mm",
+        "Corona diamantada + guía",
+        "800 – 1,200 RPM | SIN percusión + agua",
+        "Taco largo para superar cámara o mortero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Expert HEX-9 HardCeramic (Set 5 piezas)",
+      "badge": "Fase 1: Corte sin Fisuras",
+      "bestFor": "Atravesar la capa superficial dura de terrazo, baldosa hidráulica y gres sin percusión",
+      "shankOrMount": "HEX 1/4\" (válido para portabrocas 10/13 mm y portapuntas)",
+      "materialScope": "Terrazo, baldosa hidráulica, gres porcelánico, azulejo duro, teja",
+      "powerOrSpec": "Punta de carburo multiafilada asimétrica de larga duración",
+      "priceRange": "22 € – 32 € / $25 – $35",
+      "keySpecs": [
+        "Punta centradora de precisión que no resbala sobre terrazo pulido",
+        "Diseñada para trabajar en seco sin percusión hasta 5 veces más rápido que CYL-9",
+        "Múltiples facetas de carburo que muelen áridos de mármol y cuarzo sin golpear",
+        "Vástago hexagonal antideslizante compatible con cualquier taladro"
+      ],
+      "pros": [
+        "Elimina el riesgo de partir la baldosa al iniciar el agujero",
+        "No requiere bomba ni circuito de agua constante en terrazo o baldosa hidráulica",
+        "Permite hacer perforaciones limpias a menos de 4 cm del borde de la pieza"
+      ],
+      "cons": [
+        "No está pensada para profundizar 60 mm en hormigón duro con percusión",
+        "Si la pasas de vueltas (más de 800 RPM) en gres muy vitrificado, se recalienta"
+      ],
+      "analysis": "El suelo de terrazo combina cemento prensado con áridos de mármol o granito muy duros, mientras que la baldosa hidráulica tiene una capa superior de cemento pigmentado compactado que se astilla con facilidad si recibe golpes secos. La Bosch Expert HEX-9 HardCeramic resuelve la fase más crítica del trabajo: perforar la losa superficial únicamente por rotación y abrasión controlada, sin impacto. Su punta asimétrica muerde directamente sobre superficies pulidas y enceradas sin necesidad de poner cinta de carrocero, dejando un círculo limpio listo para continuar en el mortero inferior.",
+      "queryES": "Bosch Expert HEX-9 HardCeramic juego brocas",
+      "queryUS": "Bosch Expert HEX-9 HardCeramic drill bit set"
+    },
+    {
+      "name": "Bosch CYL-5 Blue Granite (Broca de hormigón 6 / 8 mm)",
+      "badge": "Fase 2: Anclaje en Solera",
+      "bestFor": "Profundizar en la cama de mortero y hormigón bajo la baldosa",
+      "shankOrMount": "Cilíndrico Power-Grip",
+      "materialScope": "Mortero de cemento, hormigón / concreto, solera exterior",
+      "powerOrSpec": "Carburo de tungsteno 2 filos + punta Activeteq",
+      "priceRange": "18 € – 26 € / $20 – $29",
+      "keySpecs": [
+        "Vástago Power-Grip que no patina en el portabrocas",
+        "Evacuación rápida de polvo de cemento y arena",
+        "Calibración PGM para que el taco entre ajustado",
+        "Alta resistencia al encontrar grava en la solera"
+      ],
+      "pros": [
+        "Avanza rápido en la solera inferior una vez superada la baldosa",
+        "Evita quemar la broca cerámica cara en el mortero de relleno",
+        "Ideal para tacos de 6 mm y 8 mm de fijación de pérgolas, topes de puerta o armarios"
+      ],
+      "cons": [
+        "No debe usarse con percusión hasta haber atravesado por completo el espesor del terrazo"
+      ],
+      "analysis": "Una vez que la broca cerámica ha superado los 15 o 25 mm de la losa de terrazo o baldosa exterior, seguir empujando con ella en el mortero inferior es desperdiciar su filo. En ese punto cambias a una Bosch CYL-5 del mismo diámetro, activas la percusión y terminas el hueco hasta los 50 o 60 mm necesarios para que el taco/taquete expanda dentro de la solera firme y no dentro de la propia baldosa.",
+      "queryES": "Bosch CYL-5 Blue Granite broca hormigon 6 8 mm",
+      "queryUS": "Bosch Blue Granite masonry drill bit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-agrietan-el-terrazo-y-la-baldosa",
+      "heading": "Por qué se agrietan el terrazo y la baldosa hidráulica al taladrar",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el terrazo tradicional como la baldosa hidráulica o las losas de exterior están asentados sobre una cama de mortero que no siempre es 100% uniforme: a menudo quedan pequeñas bolsas huecas bajo las esquinas o el centro de la pieza. Si apoyas un rotomartillo o un taladro con la percusión activada desde el primer milímetro, los golpes transmiten ondas de choque a la losa y la parten en dos o tres trozos.",
+        "El segundo motivo habitual de rotura ocurre al apretar el tornillo del taco: si el taco/taquete es demasiado corto y expande justo dentro del espesor de la baldosa en lugar de hacerlo en el mortero inferior, la presión radial del plástico revienta la pieza."
+      ],
+      "bullets": [
+        "Nunca uses percusión sobre la capa vista de terrazo, hidráulico o gres.",
+        "Nunca fijes un taco solo en los primeros 20 mm de baldosa; el anclaje debe quedar en la solera inferior."
+      ]
+    },
+    {
+      "id": "paso-1-preparacion-y-marcado",
+      "heading": "Paso 1: Marcado y preparación del punto de perforación",
+      "level": 2,
+      "paragraphs": [
+        "Limpia el suelo de arenilla y marca el punto exacto con un rotulador fino. Si el terrazo está muy pulido o cristalizado, coloca un trozo de cinta de carrocero en cruz sobre la marca para tener una referencia visual clara y evitar que la punta resbale en el primer giro.",
+        "Evita en lo posible taladrar a menos de 3 cm de una esquina o junta de la baldosa, ya que es la zona con menor masa resistente. Si necesitas fijar un tope de puerta o una guía de armario cerca de una junta, desplaza el soporte un par de centímetros hacia el centro de la losa."
+      ]
+    },
+    {
+      "id": "paso-2-atravesar-la-baldosa-sin-percusion",
+      "heading": "Paso 2: Perforar la losa a bajas RPM y sin percusión",
+      "level": 2,
+      "paragraphs": [
+        "Monta la broca Bosch Expert HEX-9 HardCeramic del diámetro exacto que pide tu taco (normalmente 6 mm u 8 mm). Asegúrate de que el selector del taladro esté en modo rotación pura (dibujo de broca, NUNCA el dibujo de martillo).",
+        "Coloca el taladro completamente vertical a 90° respecto al suelo y arranca despacio entre 400 y 600 RPM aplicando presión moderada. En terrazo verás salir un polvo gris claro o blanco (mármol); cuando notes que el polvo cambia a un tono arena más grueso y la broca avanza más suelta, habrás atravesado la baldosa y llegado al mortero."
+      ],
+      "callout": {
+        "label": "Truco de Profesional",
+        "text": "Si durante esta primera fase encuentras un árido de granito muy duro dentro del terrazo y notas que la broca chirría sin avanzar, levanta el taladro 2 segundos para que enfríe la punta, aspira el polvo del hoyo y retoma a bajas RPM."
+      }
+    },
+    {
+      "id": "paso-3-profundizar-en-la-solera-y-poner-el-taco",
+      "heading": "Paso 3: Profundizar en el mortero y colocar el taco sin reventar la pieza",
+      "level": 2,
+      "paragraphs": [
+        "Cambia a la broca de hormigón Bosch CYL-5 del mismo diámetro. Ahora sí puedes activar la percusión del taladro (en modo suave/medio si tienes rotomartillo regulable) y profundizar hasta alcanzar 10 mm más que la longitud total del taco que vayas a usar (por ejemplo, 50 mm de profundidad para un taco de 40 mm).",
+        "Aspira bien todo el polvo del fondo del agujero. Introduce el taco presionando con el dedo o con un golpe muy suave de maza de goma hasta que quede 3 o 4 mm por debajo de la superficie pulida del terrazo; así, al enroscar el tornillo, la expansión se producirá en la base de mortero y nunca forzará la baldosa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué brocas y tacos tener listos antes de empezar",
+    "paragraphs": [
+      "Para cualquier instalación en suelo de terrazo o baldosa exterior (pérgolas, topes, mamparas, perfiles de transición), el dúo más rentable es un estuche de Bosch Expert HEX-9 HardCeramic (5, 6, 8 mm) combinado con brocas Bosch CYL-5 Blue Granite para la solera.",
+      "Elige tacos de nylon de calidad (como Fischer SX o DuoPower) en lugar de los tacos grises genéricos que suelen venir en las bolsas de accesorios: expanden de forma uniforme y no giran dentro del mortero arenoso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar directamente una broca de diamante con agua en suelo de terrazo?",
+      "answer": "Sí, una corona diamantada refrigerada con agua también corta el terrazo y la baldosa hidráulica con total seguridad y sin riesgo de grietas. Sin embargo, para agujeros pequeños de 6 mm u 8 mm, una broca de carburo en seco como la HEX-9 HardCeramic es mucho más rápida y limpia en interiores."
+    },
+    {
+      "question": "¿Qué hago si debajo de la baldosa exterior solo hay cámara hueca o aislante?",
+      "answer": "En terrazas elevadas o suelos técnicos con cámara hueca, un taco corto convencional no agarrará. Necesitarás atravesar la losa con broca cerámica y usar un taco largo de fijación química (tamiz + resina) o un anclaje largo que alcance el forjado firme debajo del aislante."
+    },
+    {
+      "question": "¿Sirve este método para baldosa hidráulica antigua muy frágil?",
+      "answer": "Sí, es precisamente el método obligatorio en suelos hidráulicos antiguos. Al no golpear con percusión la capa superior de cemento prensado ni expandir el taco dentro de ella, conservas la baldosa intacta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-hormigon-armado-sds-plus",
+    "bosch-expert-cyl-9-multiconstruction",
+    "mejores-brocas-multimaterial-pared-madera-metal",
+    "bosch-expert-sds-plus-7x"
+  ]
+}

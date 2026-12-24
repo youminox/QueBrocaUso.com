@@ -1,0 +1,222 @@
+{
+  "id": 50,
+  "slug": "como-regular-embrague-par-apriete-numeros-taladro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "taladros-percutores",
+  "title": "Qué Significan los Números 1–20 del Taladro y Cómo Ajustarlos",
+  "metaDescription": "Aprende qué significan los números del 1 al 20 en el collarín de tu taladro, cómo regular el embrague de par de apriete en Nm y qué posición usar en cada material.",
+  "primaryKeyword": "que significan numeros del taladro par apriete",
+  "secondaryKeywords": [
+    "dewalt dcd796",
+    "bosch gsb 18v-55",
+    "taladro bateria 18v",
+    "par apriete nm"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso que significan numeros del taladro par apriete con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "DeWalt DCD796",
+    "Bosch GSB 18V-55"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Melamina, pladur/tablaroca, madera blanda, madera dura y chapa",
+    "recommendedBit": "Punta PZ2 / PH2 / Torx T20-T25 con portapuntas magnético",
+    "rpmAndMode": "Velocidad 1 (0–450 RPM) + Embrague posiciones 1 a 20",
+    "chuckOrShank": "Portabrocas 13 mm o inserción hexagonal 1/4\"",
+    "plugMatch": "Tirafondos Ø 3,5–6 mm y tornillería para tacos de nylon"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1547,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los números del 1 al 20 en el anillo del taladro regulan el embrague limitador de par de apriete. A menor número, antes patina el embrague y se detiene el giro para no dañar tornillos ni materiales blandos; a mayor número, más fuerza (Nm) aplica antes de saltar. Los iconos de broca y martillo anulan el embrague.",
+  "comparisonTable": {
+    "caption": "Tabla de ajuste rápido del embrague (escala 1–20) según material y tornillo",
+    "headers": [
+      "Posición del anillo",
+      "Par aproximado",
+      "Material y fijación",
+      "Velocidad recomendada"
+    ],
+    "rows": [
+      [
+        "1 – 4",
+        "1 – 4 Nm",
+        "Pladur / tablaroca, plásticos, bisagras pequeñas (Ø 3–3,5 mm)",
+        "Marcha 1 (0–450 RPM)"
+      ],
+      [
+        "5 – 8",
+        "5 – 10 Nm",
+        "Melamina, aglomerado, pino blando (tirafondos Ø 4 × 40 mm)",
+        "Marcha 1 (0–450 RPM)"
+      ],
+      [
+        "9 – 13",
+        "11 – 18 Nm",
+        "Madera maciza semidura, tacos de nylon Ø 6 mm (tornillo 4,5 mm)",
+        "Marcha 1 (0–450 RPM)"
+      ],
+      [
+        "14 – 20",
+        "19 – 30+ Nm",
+        "Maderas duras (roble, ipe), tirafondos Ø 6 × 80 mm, tacos Ø 8–10 mm",
+        "Marcha 1 (0–450 RPM)"
+      ],
+      [
+        "Icono Broca",
+        "Par máximo (45–70 Nm)",
+        "Taladrado en madera, metal, PVC y apertura de coronas",
+        "Marcha 2 (salvo metal duro)"
+      ],
+      [
+        "Icono Martillo",
+        "Par máximo + Golpeo",
+        "Perforación en ladrillo, bloque y mortero con broca widia",
+        "Marcha 2 (1.500–2.000 RPM)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GSB 18V-55 (Embrague de 20+2 Posiciones)",
+      "badge": "Ajuste Fino de Precisión",
+      "bestFor": "Montadores de muebles, carpintería y bricolaje que alternan tornillos finos y fijaciones fuertes",
+      "shankOrMount": "Portabrocas metálico Roehm 13 mm",
+      "materialScope": "Madera, melamina, metal y mampostería ligera",
+      "powerOrSpec": "55 Nm máximo / 20 posiciones de par + taladro + percusión",
+      "priceRange": "130 € – 175 € / $145 – $190",
+      "keySpecs": [
+        "Escala progresiva de 20 niveles muy bien escalonada",
+        "Embrague mecánico silencioso y predecible al saltar",
+        "Anillo selector independiente o bien diferenciado por clic",
+        "Control electrónico de velocidad en el gatillo desde 0 RPM"
+      ],
+      "pros": [
+        "Los niveles 1 a 5 son lo bastante suaves para no romper melamina",
+        "Transición clara entre el número 20 y el modo broca",
+        "Portabrocas metálico de 13 mm que sujeta puntas sin holgura"
+      ],
+      "cons": [
+        "En escala 1–20 no indica el valor exacto en Nm impreso",
+        "Con puntas muy cortas hay que usar portapuntas magnético"
+      ],
+      "analysis": "No todos los embragues de 20 posiciones se comportan igual en la práctica. En taladros económicos, los primeros 8 números apenas cambian la fuerza y del 12 al 20 saltan de golpe. El Bosch GSB 18V-55 destaca precisamente por tener un escalonado lineal muy aprovechable: en las posiciones 3 o 4 puedes clavar tornillos de 3,5 mm en tableros de aglomerado sin hundir la cabeza, mientras que en el nivel 16 aprietas tirafondos de 5 × 70 mm en pino dejando que el embrague haga 'clac' justo al enrasar. Combinado con su marcha 1 de 460 RPM, evita que la punta PZ2 salga escupida de la ranura (efecto cam-out).",
+      "queryES": "Bosch Professional GSB 18V-55",
+      "queryUS": "Bosch GSB18V-490"
+    },
+    {
+      "name": "DeWalt DCD796N-XJ XR 18V (Embrague de 15 Posiciones)",
+      "badge": "Alto Par para Fijación Pesada",
+      "bestFor": "Trabajos estructurales en madera, pérgolas, tacos largos y montaje intensivo",
+      "shankOrMount": "Portabrocas metálico 13 mm",
+      "materialScope": "Madera estructural, metal, ladrillo y bloque",
+      "powerOrSpec": "70 Nm máximo / 15 niveles de par + taladro + percusión",
+      "priceRange": "135 € – 185 € / $149 – $199",
+      "keySpecs": [
+        "15 posiciones de embrague con saltos más amplios hacia arriba",
+        "Selector separado para modos (atornillar, taladrar, percutor)",
+        "70 Nm de par duro en posición de broca",
+        "Luz LED inferior orientada a la punta del tornillo"
+      ],
+      "pros": [
+        "Permite cambiar de taladro a atornillador sin mover tu ajuste de número",
+        "Mucha reserva de par en posiciones 12–15 para tirafondos gruesos",
+        "Selector firme que no se mueve por accidente al rozar"
+      ],
+      "cons": [
+        "El nivel 1 sigue teniendo algo más de fuerza inicial que un 12V",
+        "Menos escalones intermedios que un collarín de 20 posiciones"
+      ],
+      "analysis": "El DeWalt DCD796 utiliza un diseño muy inteligente: separa el anillo de los números (1 a 15) del anillo de modos (atornillado, taladro, percusión). Si estás colocando estanterías —haciendo agujeros en ladrillo con el modo martillo y luego metiendo los tornillos en el taco—, no pierdes el número de par que habías calibrado. Aunque tiene 15 números en lugar de 20, cubre desde montajes medios hasta tirafondos pesados con total solvencia.",
+      "queryES": "DeWalt DCD796 taladro percutor",
+      "queryUS": "DeWalt DCD796 hammer drill"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-embrague-mecanico",
+      "heading": "Qué ocurre dentro del taladro cuando suena el famoso 'clac-clac'",
+      "level": 2,
+      "paragraphs": [
+        "Debajo del anillo numerado hay un muelle helicoidal o una arandela elástica que presiona unas bolas de acero contra unas muescas situadas en la corona del engranaje planetario. Cuando giras el collarín hacia un número más alto, comprimes más ese muelle y aumentas la presión necesaria para que las bolas salten de su alojamiento.",
+        "Mientras atornillas, la resistencia del tornillo va subiendo. En el instante en que la fuerza necesaria supera la presión calibrada en el muelle, las bolas saltan sobre las muescas y desconectan el giro del portabrocas aunque sigas apretando el gatillo. Ese sonido de carraca ('clac-clac-clac') es el aviso de que el tornillo ha llegado al par elegido."
+      ],
+      "bullets": [
+        "No aporta potencia extra: los números solo ponen un techo máximo de fuerza antes de desconectar.",
+        "Si un tornillo no entra en posición 8, sube al 11; no insistas manteniendo el embrague saltando varios segundos.",
+        "Los números no equivalen a Newton-metro (Nm) directos: el número 10 en un taladro de 12V aprieta menos que el 10 en un taladro de 70 Nm."
+      ]
+    },
+    {
+      "id": "que-significan-los-iconos-broca-y-martillo",
+      "heading": "Qué significan los símbolos de tornillo, broca y martillo",
+      "level": 2,
+      "paragraphs": [
+        "Además de los números del 1 al 15 o del 1 al 20, el collarín incluye dos o tres iconos clave. En taladros de dos anillos (como muchos DeWalt o Milwaukee), un anillo fija el número y otro elige el modo. En taladros de un solo anillo (como Bosch GSB o Makita DHP), los iconos aparecen al final de la numeración.",
+        "El icono de broca bloquea por completo el embrague para entregar el 100% del par del motor. Debes usarlo siempre para taladrar madera, metal o plástico, porque si taladras en el número 10, el embrague saltará en cuanto la broca muerda el material. El icono de martillo mantiene bloqueado el embrague y además engrana el trinquete de percusión axial para ladrillo u hormigón ligero."
+      ],
+      "callout": {
+        "label": "Error Frecuente",
+        "text": "Si intentas atornillar usando el icono de broca en melamina o pladur, el motor seguirá girando al máximo par aunque el tornillo haya hecho tope: hundirás la cabeza dentro del tablero o partirás el cuello del tornillo."
+      }
+    },
+    {
+      "id": "paso-a-paso-calibrar-el-par-en-5-segundos",
+      "heading": "Método paso a paso para ajustar el número exacto sin estropear la pieza",
+      "level": 2,
+      "paragraphs": [
+        "Como cada madera, taco y marca de tornillo ofrece una densidad distinta, la forma más segura de no pasarte de rosca consiste en hacer una calibración ascendente en un retal o en el primer tornillo de la pieza.",
+        "Primero, coloca el selector de velocidad superior en el número 1 (marcha lenta, 0–450 RPM). La marcha 1 entrega mayor control y evita que la punta patina y destruya la cabeza del tornillo. Segundo, sitúa el embrague en un número conservador (por ejemplo, el 4 en melamina o el 8 en madera maciza) y aprieta el gatillo con decisión."
+      ],
+      "bullets": [
+        "Si el embrague hace 'clac' antes de que la cabeza del tornillo quede a ras, sube 2 o 3 números y vuelve a apretar.",
+        "Cuando la cabeza quede perfectamente enrasada justo al saltar el embrague, ya tienes el número calibrado para todos los demás tornillos iguales.",
+        "En tablaroca o pladur, usa siempre una punta con tope de profundidad o empieza en la posición 1–2 para no rasgar el cartón exterior."
+      ]
+    },
+    {
+      "id": "relacion-entre-marcha-1-2-y-par-de-apriete",
+      "heading": "Por qué debes combinar el embrague con la velocidad 1",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios novatos dejan el selector superior en la velocidad 2 (1.500–2.000 RPM) para atornillar porque quieren acabar rápido. Eso provoca dos problemas: primero, la inercia del portabrocas girando rápido hace que el tornillo se hunda de más antes de que el embrague reaccione; segundo, si la punta no está perfectamente alineada, redondearás la cruz Phillips o Pozidriv en milésimas de segundo.",
+        "La velocidad 1 reduce las revoluciones por minuto a un rango de 0 a 450 RPM y multiplica la reducción mecánica del engranaje. De ese modo el motor trabaja frío, el embrague corta con precisión milimétrica y la batería rinde mucho más."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué mirar en el embrague al comprar un taladro",
+    "paragraphs": [
+      "Si montas muebles, cocinas o carpintería con frecuencia, prioriza un taladro con al menos 18 o 20 posiciones de par y un primer escalón realmente suave. Algunas marcas ofrecen embrague electrónico (como ciertos modelos de Milwaukee o Einhell), aunque para madera fina el embrague mecánico tradicional sigue dando una sensación más inmediata y progresiva.",
+      "Valora también los modelos con doble anillo independiente —uno para el modo y otro para el par— si sueles alternar constantemente entre hacer el agujero en pared (modo martillo) y atornillar sobre el taco (modo atornillado)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los números del taladro indican Newton-metro (Nm) exactos?",
+      "answer": "No. Son una escala relativa del fabricante (por ejemplo, del 1 al 20). El número 1 suele equivaler a 1–2 Nm para tornillos muy pequeños, y el número 20 se acerca a la mitad del par duro máximo del taladro. El par máximo completo (50–70 Nm) solo se libera en el icono de broca."
+    },
+    {
+      "question": "¿En qué número pongo el taladro para atornillar en tacos de pared?",
+      "answer": "Para un taco de nylon estándar de 6 mm con tornillo de 4,5 mm en ladrillo, empieza en la posición 10 a 12 en velocidad 1. Si es un taco de 8 mm con tirafondo de 6 mm para colgar un mueble o soporte de TV, sube a la posición 15–18 para garantizar que el taco expanda firmemente."
+    },
+    {
+      "question": "¿Puedo usar el modo taladro (icono de broca) para sacar un tornillo atascado?",
+      "answer": "Sí. Para desatornillar un tornillo oxidado o muy apretado, selecciona el giro a la izquierda (reversa), pon la velocidad 1 y coloca el anillo en el icono de broca. Así evitarás que el embrague salte antes de lograr vencer el agarrotamiento inicial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-taladros-percutores-bateria-18v",
+    "bosch-professional-gsb-18v-55",
+    "dewalt-dcd796-taladro-percutor-xr",
+    "dewalt-dcd796-vs-makita-dhp484"
+  ]
+}

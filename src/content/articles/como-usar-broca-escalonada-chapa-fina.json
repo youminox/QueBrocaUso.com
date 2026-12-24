@@ -1,0 +1,203 @@
+{
+  "id": 144,
+  "slug": "como-usar-broca-escalonada-chapa-fina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Cómo Usar una Broca Escalonada Cónica en Chapa, Cuadros y Metal",
+  "metaDescription": "Guía paso a paso para usar una broca escalonada cónica en chapa fina, cuadros eléctricos y metal: RPM exactas, lubricación, vástago y errores a evitar.",
+  "primaryKeyword": "como usar broca escalonada",
+  "secondaryKeywords": [
+    "bosch hss step drill",
+    "milwaukee shockwave step bit",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como usar broca escalonada con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch HSS Step Drill",
+    "Milwaukee Shockwave Step Bit"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Chapa de acero, inoxidable fino, aluminio y cuadros PVC",
+    "recommendedBit": "Broca escalonada HSS-G / TiAlN (4–20 o 4–32 mm)",
+    "rpmAndMode": "300–600 RPM / Solo rotación (0 percusión)",
+    "chuckOrShank": "3 caras antideslizante o Hex 1/4\"",
+    "plugMatch": "Pasacables, prensaestopas PG/M y remaches"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1552,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar una broca escalonada sin quemar el filo, marca el centro con granete, selecciona velocidad baja en el taladro (300–600 RPM en modo solo rotación), aplica aceite de corte sobre la chapa y avanza con presión firme pero progresiva. Detente justo en el escalón del diámetro deseado y aprovecha el borde del escalón siguiente para desbarbar la entrada.",
+  "comparisonTable": {
+    "caption": "Velocidad recomendada (RPM) y lubricación según diámetro del escalón y material",
+    "headers": [
+      "Diámetro del escalón",
+      "Chapa de hierro / acero (1–3 mm)",
+      "Acero inoxidable fino (0.8–1.5 mm)",
+      "Aluminio / Cuadro eléctrico PVC"
+    ],
+    "rows": [
+      [
+        "4 – 10 mm",
+        "600 – 800 RPM + aceite de corte",
+        "350 – 450 RPM + pasta/aceite corte",
+        "800 – 1,100 RPM (en seco para PVC)"
+      ],
+      [
+        "12 – 20 mm",
+        "400 – 550 RPM + aceite de corte",
+        "250 – 350 RPM + refrigeración continua",
+        "600 – 800 RPM (alcohol en aluminio)"
+      ],
+      [
+        "22 – 32 mm",
+        "250 – 350 RPM (1.ª marcha taladro)",
+        "150 – 250 RPM (máximo control térmico)",
+        "400 – 550 RPM sin forzar avance"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional Broca Escalonada HSS (4–20 mm / 4–32 mm)",
+      "badge": "Precisión en Cuadros y Chapa",
+      "bestFor": "Electricistas, instaladores y taller que buscan agujeros redondos sin rebabas en chapa y armarios",
+      "shankOrMount": "Vástago de 3 caras planas (evita deslizamiento en portabrocas)",
+      "materialScope": "Chapa de acero hasta 4 mm, metales no férricos, acero inoxidable fino y plásticos técnicos",
+      "powerOrSpec": "HSS rectificado CBN con ranura en espiral + marcas grabadas con láser",
+      "priceRange": "28 € – 48 € / $30 – $52",
+      "keySpecs": [
+        "Marcado láser visible de cada diámetro sobre el escalón",
+        "Ranura helicoidal que reduce vibraciones y evacua la viruta hacia atrás",
+        "Vástago de 3 caras planas para apriete firme en portabrocas estándar",
+        "El escalón superior realiza un ligero chaflán de desbarbado automático"
+      ],
+      "pros": [
+        "Corte muy suave y silencioso gracias al diseño de ranura en espiral",
+        "Las marcas de diámetro se leen con claridad incluso con aceite de corte",
+        "Excelente concentricidad sin ovalar chapas de 1 mm"
+      ],
+      "cons": [
+        "El espesor máximo por escalón (4 mm) limita su uso en pletinas gruesas",
+        "En acero inoxidable requiere bajar mucho las RPM y lubricar bien para no destemplar la punta"
+      ],
+      "analysis": "La broca escalonada Bosch HSS con ranura en espiral es una referencia fiable para abrir pasos de prensaestopas M16, M20 y M25 en cuadros eléctricos metálicos o de policarbonato. A diferencia de las brocas escalonadas baratas de flauta recta que tienden a engancharse y dar sacudidas cuando pasas de 14 mm a 16 mm, su estría helicoidal mantiene siempre una parte del filo en contacto progresivo con la chapa. Además, el vástago de tres caras impide que la broca patine dentro del portabrocas cuando llegas a los escalones anchos de 20 o 32 mm, donde el par de resistencia se dispara.",
+      "queryES": "bosch broca escalonada hss 4-20",
+      "queryUS": "bosch hss step drill bit"
+    },
+    {
+      "name": "Milwaukee Shockwave Impact Duty Step Bit",
+      "badge": "Ideal para Atornillador / Taladro",
+      "bestFor": "Montadores en obra que usan inserción rápida Hex 1/4\" y buscan recubrimiento térmico",
+      "shankOrMount": "Vástago Hex 1/4\" Impact Duty",
+      "materialScope": "Chapa metálica, aluminio, latón, cobre, PVC y cajas de registro",
+      "powerOrSpec": "Punta Rapid Strike de doble flauta + recubrimiento de nitruro de titanio y aluminio (TiAlN)",
+      "priceRange": "32 € – 54 € / $34 – $58",
+      "keySpecs": [
+        "Punta autocentrante Rapid Strike que arranca sin caminar sobre la chapa",
+        "Recubrimiento TiAlN que soporta mayor temperatura sin perder dureza",
+        "Vástago hexagonal de 1/4\" compatible con cambio rápido",
+        "Bandas láser de alta visibilidad para detenerse en la medida exacta"
+      ],
+      "pros": [
+        "Arranque muy rápido sin necesidad de hacer agujero piloto previo en chapas finas",
+        "El recubrimiento TiAlN alarga la vida útil frente al acero HSS desnudo",
+        "Cambio instantáneo entre broca y punta de atornillar"
+      ],
+      "cons": [
+        "Más cara que una broca escalonada HSS convencional",
+        "Aunque lleva vástago Hex 1/4\" Shockwave, en escalones grandes rinde mejor y dura más en un taladro convencional que golpeando con impacto"
+      ],
+      "analysis": "Milwaukee diseñó la gama Shockwave Step Bit pensando en el ritmo de obra de electricistas y fontaneros. Su punta Rapid Strike muerde directamente la chapa sin patinar y el recubrimiento de TiAlN reduce la fricción térmica cuando perforas decenas de cajas metálicas seguidas. Aunque su vástago hexagonal permite acoplarla a un atornillador de impacto en apuros, lo más recomendable para preservar los filos de los escalones más anchos es utilizarla en un taladro convencional en primera marcha mecánica.",
+      "queryES": "milwaukee shockwave broca escalonada",
+      "queryUS": "milwaukee shockwave step drill bit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-usar-broca-escalonada-en-chapa",
+      "heading": "Por qué la broca escalonada supera a la broca helicoidal en chapa fina",
+      "level": 2,
+      "paragraphs": [
+        "Quien haya intentado hacer un agujero de 16 mm o 20 mm en una chapa de 1 mm con una broca helicoidal estándar conoce el resultado: al salir la punta por detrás, los labios de corte se enganchan en el metal delgado, pegan un tirón violento de muñeca y dejan un orificio triangular lleno de rebabas peligrosas.",
+        "La broca escalonada cónica resuelve este problema porque cada peldaño tiene un ancho de ataque mínimo y una altura fija de entre 4 y 5 mm. Mientras estás cortando el escalón de 16 mm, la broca no puede 'engancharse' y tragarse la chapa de golpe. Además, con una sola herramienta sustituyes diez brocas distintas de 4 a 20 mm o de 4 a 32 mm y puedes agrandar agujeros ya existentes sin que la broca tiemble."
+      ]
+    },
+    {
+      "id": "preparacion-velocidad-y-lubricacion",
+      "heading": "Paso a paso: preparación, RPM bajas y lubricación",
+      "level": 2,
+      "paragraphs": [
+        "Antes de apretar el gatillo, marca el punto exacto con un granete automático o punzón (incluso si la broca lleva punta autocentrante, el granete asegura precisión milimétrica en cuadros eléctricos). Coloca el taladro en primera velocidad mecánica (modo de par alto y bajas RPM) y verifica que la percusión está completamente desactivada.",
+        "Aplica dos o tres gotas de aceite de corte, taladrina o lubricante específico sobre la marca. A medida que bajas de un escalón pequeño a uno grande, el diámetro aumenta y también la velocidad periférica del filo: por eso debes ir reduciendo las RPM del gatillo conforme te acercas a 20 mm o 32 mm. Si ves viruta azulada o humo blanco, estás girando demasiado rápido y quemando el filo."
+      ],
+      "bullets": [
+        "Chapa de hierro 1–2 mm: mantén el taladro totalmente perpendicular (90°) para no ovalar el agujero.",
+        "Cuadros eléctricos de PVC o policarbonato: taladra en seco a 600–800 RPM sin apretar fuerte para no rajar el plástico.",
+        "Espesor máximo: no intentes perforar chapas más gruesas que la altura de un escalón (habitualmente 4–5 mm), o empezarás a ensanchar el borde superior."
+      ],
+      "callout": {
+        "label": "Truco de Electricista",
+        "text": "Pon un trozo de cinta aislante de color justo encima del escalón que necesitas (por ejemplo, en el de 20 mm). Así evitarás pasarte al escalón de 22 mm cuando estás mirando la viruta girar."
+      }
+    },
+    {
+      "id": "desbarbado-y-acabado-sin-aristas",
+      "heading": "Cómo usar el escalón siguiente para desbarbar el borde",
+      "level": 2,
+      "paragraphs": [
+        "Una de las grandes ventajas prácticas de las brocas cónicas es que el ángulo de transición entre un diámetro y el siguiente actúa como avellanador. Cuando hayas atravesado la chapa con el escalón deseado —por ejemplo, 20 mm para un prensaestopas M20—, empuja la broca medio milímetro más con suavidad hasta que la rampa del escalón de 22 mm roce ligeramente la arista de entrada.",
+        "Ese toque de medio segundo elimina la rebaba cortante exterior, dejando un borde limpio que no rasgará gomas pasacables ni fundas de cableado eléctrico. Por la cara trasera, si es accesible, basta una pasada rápida con un desbarbador manual."
+      ]
+    },
+    {
+      "id": "errores-que-destruyen-una-broca-escalonada",
+      "heading": "Cuatro errores que arruinan una broca escalonada en el primer día",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno es taladrar chapa de acero inoxidable a 1,500 RPM en seco. El acero inoxidable endurece por trabajo al calentarse y funde literalmente el filo del escalón en segundos. Baja a 250–350 RPM y usa pasta o aceite de corte sin escatimar.",
+        "El segundo error frecuente es usarla en materiales más gruesos de 5 mm: si la chapa supera la altura del peldaño, el escalón siguiente empieza a cortar arriba antes de que el inferior haya salido por abajo, formando un agujero cónico inutilizable. El tercer fallo es apretar poco el portabrocas en brocas cilíndricas, y el cuarto es trabajar con el taladro inclinado, lo que mella los filos laterales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué medida de broca escalonada comprar según tu trabajo",
+    "paragraphs": [
+      "Para bricolaje general, carrocería ligera y electrónica, el rango más práctico es de 4 a 20 mm en saltos de 2 mm (4, 6, 8, 10, 12, 14, 16, 18 y 20 mm). Tiene los escalones más largos y ofrece gran control en diámetros medianos.",
+      "Si trabajas en electricidad industrial o fontanería instalando prensaestopas PG y métricas grandes, necesitarás además una broca de 4 a 32 mm (o una dedicada de 6 a 38 mm) con recubrimiento TiN o TiAlN para soportar el mayor esfuerzo térmico de los escalones grandes. Y si vas a taladrar chapa de acero inoxidable con frecuencia, busca modelos específicos HSS-Co al 5% de cobalto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar una broca escalonada en chapa de 6 mm u 8 mm?",
+      "answer": "No es recomendable. Cada peldaño suele medir unos 4 o 5 mm de altura; si la chapa es más gruesa, el peldaño siguiente entrará en el agujero antes de terminar el primero y dejarás un orificio escalonado o cónico. Para pletinas gruesas usa brocas helicoidales HSS-G o coronas bimetálicas."
+    },
+    {
+      "question": "¿Puedo usar una broca escalonada en un atornillador de impacto?",
+      "answer": "Aunque algunas llevan vástago hexagonal de 1/4\", es mucho mejor usarlas en un taladro convencional en primera marcha sin percusión. El golpeo del atornillador de impacto puede astillar los filos de los escalones grandes en chapa de acero."
+    },
+    {
+      "question": "¿Sirven las brocas escalonadas para madera o plástico?",
+      "answer": "En plásticos como PVC, ABS o policarbonato de cuadros eléctricos funcionan de maravilla sin agrietar el material. En madera fina (tablero de 3–4 mm) también cortan, pero en maderas gruesas no sirven porque la profundidad de cada escalón es de solo unos milímetros."
+    },
+    {
+      "question": "¿Es mejor una broca escalonada de ranura recta o en espiral?",
+      "answer": "La de ranura en espiral (helicoidal) corta con menos vibración, evacua mejor la viruta y requiere menos presión axial, especialmente en diámetros por encima de 16 mm. La de ranura recta suele ser algo más barata y más sencilla de repasar si se desafila."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

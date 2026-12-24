@@ -1,0 +1,230 @@
+{
+  "id": 120,
+  "slug": "puedo-taladrar-madera-metal-con-rotomartillo-sds",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rotomartillos-impacto",
+  "title": "¿Se Puede Taladrar Madera y Metal con un Rotomartillo SDS-Plus?",
+  "metaDescription": "Aprende si puedes taladrar madera y metal con un rotomartillo SDS-Plus: qué adaptador usar, cómo desactivar la percusión, RPM ideales y errores que rompen brocas.",
+  "primaryKeyword": "taladrar madera metal con rotomartillo sds",
+  "secondaryKeywords": [
+    "bosch gbh 2-26 f",
+    "bosch adaptador sds-plus",
+    "martillo perforador sds",
+    "julios impacto"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso taladrar madera metal con rotomartillo sds con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch GBH 2-26 F",
+    "Bosch Adaptador SDS-Plus"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Madera blanda/dura y acero dulce",
+    "recommendedBit": "HSS-G (metal) o helicoidal/pala (madera) en portabrocas clásico",
+    "rpmAndMode": "Solo rotación (sin percusión), 500–1,300 RPM según diámetro",
+    "chuckOrShank": "Adaptador SDS-Plus a portabrocas 13 mm o cabezal intercambiable",
+    "plugMatch": "No aplica (perforación en carpintería y cerrajería)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1627,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, puedes taladrar madera y metal con un rotomartillo SDS-Plus, siempre que desactives por completo la percusión (modo solo rotación) y montes un adaptador SDS-Plus a portabrocas convencional de 13 mm o un cabezal rápido intercambiable. Ten en cuenta que los rotomartillos giran más lento (máximo 900–1,300 RPM) y tienen mayor holgura axial que un taladro atornillador.",
+  "comparisonTable": {
+    "caption": "Parámetros de perforación en madera y metal usando un rotomartillo SDS-Plus en modo solo rotación",
+    "headers": [
+      "Material y diámetro",
+      "Tipo de broca",
+      "Modo del selector",
+      "Velocidad recomendada"
+    ],
+    "rows": [
+      [
+        "Acero dulce 3–6 mm",
+        "HSS-G o HSS-Co (Cobalto 5%)",
+        "Solo rotación (sin impacto)",
+        "800–1,200 RPM + aceite de corte"
+      ],
+      [
+        "Acero dulce 8–12 mm",
+        "HSS-Co M35 con pretaladro 4 mm",
+        "Solo rotación (sin impacto)",
+        "400–650 RPM + presión firme"
+      ],
+      [
+        "Aluminio 4–10 mm",
+        "HSS-G ángulo 118° o 135°",
+        "Solo rotación (sin impacto)",
+        "900–1,300 RPM + lubricación"
+      ],
+      [
+        "Madera blanda 6–12 mm",
+        "Helicoidal punta centradora",
+        "Solo rotación (sin impacto)",
+        "1,000–1,300 RPM"
+      ],
+      [
+        "Madera 14–25 mm",
+        "Broca de pala o Forstner",
+        "Solo rotación (sin impacto)",
+        "600–900 RPM (sujetar con empuñadura)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GBH 2-26 F",
+      "badge": "Referencia con Cabezal Intercambiable",
+      "bestFor": "Quien perfora hormigón a diario y necesita pasar a madera o metal en segundos",
+      "shankOrMount": "SDS-Plus + Portabrocas rápido 13 mm incluido",
+      "materialScope": "Hormigón, ladrillo, madera hasta 30 mm y acero hasta 13 mm",
+      "powerOrSpec": "830 W / 2.7 J / 0–900 RPM",
+      "priceRange": "175 € – 215 € / $195 – $240",
+      "keySpecs": [
+        "Sistema Quick-Change sin herramientas",
+        "Selector de 3 modos: rotación, percusión y cincelado",
+        "Embrague de seguridad mecánico ante bloqueos",
+        "Peso de 2.9 kg con cable de 4 metros"
+      ],
+      "pros": [
+        "El portabrocas de cierre rápido encaja directo al eje sin añadir holgura extra",
+        "Par motor sobrado para brocas de pala o coronas en madera",
+        "Embrague eficaz si la broca se engancha en chapa fina"
+      ],
+      "cons": [
+        "Tope de 900 RPM: algo lento para brocas de metal muy finas (2–3 mm)",
+        "Más pesado e incómodo en altura que un taladro 18V compacto"
+      ],
+      "analysis": "La letra 'F' en el Bosch GBH 2-26 F marca la diferencia frente a un rotomartillo estándar: incluye de fábrica un segundo cabezal automático de 13 mm que sustituye al porta-útiles SDS-Plus en cinco segundos. Al eliminar el adaptador intermedio, se reduce drásticamente el cabeceo lateral (runout) de la broca, logrando agujeros mucho más limpios en pletinas de acero o vigas de madera. Sus 830 W y 2.7 julios quedan completamente anulados al girar el dial al icono de broca simple, entregando un par alto y constante ideal para brocas Forstner o helicoidales largas.",
+      "queryES": "Bosch Professional GBH 2-26 F",
+      "queryUS": "Bosch GBH 2-26 F rotary hammer"
+    },
+    {
+      "name": "Bosch Adaptador SDS-Plus a Portabrocas 1.5–13 mm",
+      "badge": "Solución Económica para Cualquier SDS",
+      "bestFor": "Convertir un martillo perforador SDS-Plus estándar en taladro para metal y madera",
+      "shankOrMount": "Vástago SDS-Plus macho a rosca 1/2\"-20 UNF",
+      "materialScope": "Madera, plásticos, aluminio y aceros no aleados",
+      "powerOrSpec": "Capacidad 1.5–13 mm / Llave o cierre rápido",
+      "priceRange": "16 € – 28 € / $18 – $32",
+      "keySpecs": [
+        "Compatible con cualquier martillo SDS-Plus del mercado",
+        "Tornillo de seguridad rosca izquierda en el interior",
+        "Cuerpo metálico endurecido",
+        "Incluye llave de apriete o versión autoapriete"
+      ],
+      "pros": [
+        "Permite aprovechar un rotomartillo que ya tienes sin comprar otra máquina",
+        "Precio muy accesible y fácil de guardar en el maletín",
+        "Admite brocas cilíndricas desde 1.5 mm hasta 13 mm"
+      ],
+      "cons": [
+        "Alarga el conjunto unos 9–10 cm, dificultando trabajar en huecos estrechos",
+        "Mantiene la ligera holgura propia del encastre SDS-Plus"
+      ],
+      "analysis": "Si tu martillo perforador no tiene cabezal intercambiable, este adaptador es la vía directa para sujetar brocas cilíndricas de madera o metal. Lleva un vástago SDS-Plus unido mediante rosca y tornillo de bloqueo a un mandril convencional de tres mordazas. Aunque cumple bien en trabajos puntuales de taller o montaje de carpintería, conviene recordar que nunca debe usarse con el martillo percutor activado: los golpes axiales destruyen las mordazas internas del portabrocas en cuestión de segundos.",
+      "queryES": "Bosch adaptador SDS Plus portabrocas 13 mm",
+      "queryUS": "Bosch SDS Plus chuck adapter 1/2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-un-rotomartillo-no-es-un-taladro-convencional",
+      "heading": "Por qué un rotomartillo SDS-Plus se comporta distinto en madera y metal",
+      "level": 2,
+      "paragraphs": [
+        "Un rotomartillo SDS-Plus está diseñado para golpear hormigón y mampostería mediante un pistón neumático que genera entre 1.8 y 3.2 julios de energía de impacto. Su sistema de sujeción permite que la broca se desplace unos milímetros hacia adelante y atrás dentro del porta-útiles para transmitir el golpe sin dañar los engranajes. Esa misma holgura longitudinal, sumada a una velocidad máxima que rara vez supera las 1,100 o 1,300 RPM, es la razón por la que perforar madera o acero con él requiere precauciones concretas.",
+        "Mientras un taladro atornillador de 18V alcanza entre 1,800 y 2,100 RPM con una excentricidad mínima en la punta, el martillo perforador entrega mucho par a bajas revoluciones. Esto resulta una ventaja al mover brocas de pala de 22 mm en vigas de pino, pero puede ser un inconveniente con brocas HSS de 3 mm en chapa metálica, donde la falta de revoluciones y el ligero cabeceo del adaptador pueden hacer que la broca patine o se parta si aplicas demasiada presión lateral."
+      ],
+      "bullets": [
+        "Velocidad máxima limitada: la mayoría de rotomartillos rondan las 900–1,300 RPM.",
+        "Juego axial inevitable en modelos con adaptador SDS-Plus acoplado.",
+        "Mayor peso (2.5 a 3.5 kg) que exige sujetar la máquina con ambas manos en ángulos incómodos."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Antes de pulsar el gatillo con un adaptador montado, verifica dos veces que el selector lateral esté en el símbolo de broca sola. Un solo segundo con percusión activada puede doblar el vástago o reventar las mordazas del portabrocas."
+      }
+    },
+    {
+      "id": "como-preparar-el-rotomartillo-paso-a-paso",
+      "heading": "Cómo preparar tu rotomartillo SDS-Plus para taladrar madera o metal",
+      "level": 2,
+      "paragraphs": [
+        "El primer paso es elegir el sistema de sujeción adecuado. Si tu máquina es una versión 'F' o Q-System (como Bosch GBH 2-26 F, Makita HR2631FT o DeWalt D25134K), retira el cabezal SDS-Plus tirando del anillo trasero y encaja el portabrocas rápido de 13 mm. Si tu martillo tiene cabezal fijo, inserta un adaptador SDS-Plus con portabrocas convencional hasta oír el clic de bloqueo.",
+        "Nunca intentes usar brocas para madera o metal con vástago SDS-Plus directo a menos que sean brocas especiales de encofrador para madera larga, y aun así solo sin impacto. Para aceros y tableros estándar, las brocas cilíndricas o hexagonales de 1/4\" sujetas en el mandril de tres garras ofrecen mejor centrado."
+      ],
+      "bullets": [
+        "1. Desenchufa o retira la batería antes de cambiar el cabezal o insertar el adaptador.",
+        "2. Gira el dial de modos hasta la posición de 'solo giro' (icono de broca sin martillo).",
+        "3. Limpia el vástago de la broca HSS o de madera y aprieta las tres mordazas con firmeza.",
+        "4. Coloca la empuñadura auxiliar lateral para controlar el contragolpe si la broca muerde el material."
+      ]
+    },
+    {
+      "id": "tecnica-para-metal-sin-romper-brocas",
+      "heading": "Técnica correcta para perforar acero y aluminio con rotomartillo",
+      "level": 2,
+      "paragraphs": [
+        "El metal no perdona el cabeceo. Como el conjunto rotomartillo más adaptador tiene cierta longitud y tolerancia mecánica, marca siempre el punto exacto con un granete automático o un punzón y martillo antes de acercar la broca. Así evitarás que la punta camine sobre la superficie pulida del perfil metálico.",
+        "Para diámetros superiores a 6 mm en acero, realiza primero un agujero piloto de 3 o 4 mm. Trabaja entre 500 y 900 RPM aplicando aceite de corte o lubricante multiusos sobre la zona de contacto, manteniendo el rotomartillo completamente perpendicular a la pieza. Si notas que la viruta sale azulada o chirría, levanta la presión y deja enfriar la broca."
+      ],
+      "bullets": [
+        "Usa brocas HSS-G rectificadas o HSS-Co (5% cobalto) en acero inoxidable.",
+        "Controla el gatillo progresivo para no arrancar a máximas revoluciones.",
+        "Sujeta pletinas y tubos pequeños con sargentos o mordaza de banco: el par del rotomartillo puede hacer girar la pieza."
+      ]
+    },
+    {
+      "id": "tecnica-para-madera-y-tableros",
+      "heading": "Perforar madera, vigas y tableros sin astillar la salida",
+      "level": 2,
+      "paragraphs": [
+        "En carpintería gruesa, vigas estructurales o pérgolas, un rotomartillo en modo rotación rinde sorprendentemente bien gracias a su motor potente y ventilación continua. Las brocas helicoidales con punta de centraje (brad point) permiten posicionar el corte con exactitud sin necesidad de granete.",
+        "Si vas a abrir pasos de cables o tubos con brocas de pala o coronas bimetal, coloca un mártir (un retal de madera bien sujeto) detrás de la pieza para evitar que las fibras se desgarren al salir la broca. Evita forzar el avance en los últimos milímetros: en madera, el exceso de par del rotomartillo puede trabar la broca de pala si muerde un nudo."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si usas un adaptador SDS-Plus en madera con broca de pala, no intentes tirar hacia atrás con el gatillo en marcha invertida si se atasca: el tornillo interno del adaptador o el propio mandril podrían desenroscarse."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo compensa usar el rotomartillo y cuándo comprar un taladro",
+    "paragraphs": [
+      "Usar un rotomartillo SDS-Plus para madera y metal es totalmente válido para trabajos ocasionales, instalaciones puntuales en obra donde ya llevas el martillo encima o perforaciones exigentes en vigas gruesas donde un atornillador básico se quedaría sin fuerza.",
+      "Sin embargo, si haces muebles, cerrajería fina o perforas chapa de menos de 2 mm con frecuencia, la longitud total de la máquina con adaptador, su peso superior a 2.5 kg y la falta de embrague de par fino te harán trabajar más lento. En esos casos, un taladro percutor o atornillador de 18V compacto resulta mucho más preciso y manejable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se rompe el adaptador SDS-Plus si olvido quitar la percusión?",
+      "answer": "Sí. Si activas el modo percutor con un adaptador de portabrocas clásico montado, los golpes de 2 a 3 julios destruyen las mordazas internas, doblan el tornillo de fijación central y pueden partir el vástago de la broca HSS en pocos segundos."
+    },
+    {
+      "question": "¿Sirven las brocas SDS-Plus normales para taladrar madera?",
+      "answer": "No para acabados limpios. Las brocas SDS-Plus estándar tienen punta de carburo roma diseñada para pulverizar hormigón por impacto, no para cortar fibras de madera. Quemarán la madera y dejarán un agujero irregular; necesitas brocas de madera con adaptador."
+    },
+    {
+      "question": "¿Por qué baila un poco la punta de la broca al usar un adaptador SDS?",
+      "answer": "Porque el sistema SDS-Plus incorpora una tolerancia mecánica necesaria para que las brocas de hormigón se deslicen axialmente al golpear. Esa holgura se amplifica al sumar un adaptador de 10 cm, algo que no ocurre con cabezales intercambiables tipo Bosch F."
+    },
+    {
+      "question": "¿Puedo usar brocas de metal con vástago hexagonal 1/4\" en el adaptador?",
+      "answer": "Sí, las brocas con vástago hexagonal de 1/4\" (6.35 mm) se sujetan perfectamente en un portabrocas convencional de tres mordazas montado en el adaptador SDS-Plus, e incluso evitan que la broca patine dentro del mandril si aplicas mucho par."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rotomartillos-sds-plus",
+    "mejores-atornilladores-impacto",
+    "bosch-professional-gbh-2-26-f",
+    "makita-hr2470-martillo-ligero"
+  ]
+}

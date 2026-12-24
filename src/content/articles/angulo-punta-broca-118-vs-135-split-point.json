@@ -1,0 +1,236 @@
+{
+  "id": 160,
+  "slug": "angulo-punta-broca-118-vs-135-split-point",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-metal-inoxidable",
+  "title": "Ángulo de Punta 118° vs 135° Split Point: Qué Significa al Cortar",
+  "metaDescription": "Diferencias reales entre brocas de 118° y 135° Split Point: autocentrante, fuerza de empuje, RPM por diámetro, refrigeración y qué modelo elegir.",
+  "primaryKeyword": "angulo broca 118 vs 135 split point",
+  "secondaryKeywords": [
+    "bosch pro hss-co",
+    "ruko hss-co5",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso angulo broca 118 vs 135 split point con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch Pro HSS-Co",
+    "Ruko HSS-Co5"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Acero al carbono, inoxidable, aluminio, latón y hierro fundido",
+    "recommendedBit": "HSS-G 118° (blandos) / HSS-Co5 135° Split Point (duros)",
+    "rpmAndMode": "300 - 1.500 RPM según diámetro; rotación pura SIN percusión",
+    "chuckOrShank": "Vástago cilíndrico o Hex 1/4\" en portabrocas de 3 garras",
+    "plugMatch": "No aplica (perforación directa en metal o paso para tornillo/remache)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "10 min de lectura",
+  "wordCount": 1923,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ángulo de 118° tiene una punta más afilada ideal para metales blandos, aluminio y madera sin que la broca se enganche al salir. El ángulo de 135° Split Point (punta en cruz) es más chato, reparte el desgaste térmico y se autocentraba sin resbalar, siendo obligatorio para acero inoxidable, aceros aleados y taladrado con taladro de mano.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: geometría de punta 118° estándar frente a 135° Split Point (DIN 1412 C)",
+    "headers": [
+      "Parámetro técnico",
+      "Punta 118° Estándar",
+      "Punta 135° Split Point (Punta en cruz)",
+      "Impacto en el taladrado"
+    ],
+    "rows": [
+      [
+        "Comportamiento al iniciar",
+        "Tiende a patinar en superficies lisas o curvas",
+        "Autocentrante inmediato sin desplazamiento",
+        "Con 135° Split Point evitas usar granete previo"
+      ],
+      [
+        "Necesidad de granete/punzón",
+        "Imprescindible en chapa y tubo redondo",
+        "Opcional en taladro manual; útil en tubo",
+        "Ahorra tiempo de marcado en montaje en obra"
+      ],
+      [
+        "Fuerza de avance requerida",
+        "Baja a media (penetra rápido en blandos)",
+        "Media-alta (requiere presión firme y constante)",
+        "El 135° no muerde en exceso y evita bloqueos"
+      ],
+      [
+        "Disipación de calor en filo",
+        "Menor contacto de labio, punta más vulnerable",
+        "Labio más corto y robusto, menos temperatura",
+        "Mayor vida útil del filo en acero inoxidable"
+      ],
+      [
+        "Materiales recomendados",
+        "Aluminio, cobre, latón, plásticos, acero dulce",
+        "Acero inoxidable (AISI 304/316), hierro, fundición",
+        "Elegir 118° en chapa fina evita desgarros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional Juego de 19 Brocas HSS-Co Cobalto (1-10 mm)",
+      "badge": "Referencia en Acero Inoxidable",
+      "bestFor": "Perforación exigente en acero inoxidable, aceros aleados y perfiles metálicos con taladro manual o de columna",
+      "shankOrMount": "Vástago cilíndrico (DIN 338)",
+      "materialScope": "Acero inoxidable, acero aleado hasta 1.000 N/mm², hierro fundido, bronce",
+      "powerOrSpec": "Aleación HSS con 5% Cobalto (M35), punta 135° Split Point DIN 1412 C",
+      "priceRange": "32 € – 48 € / $35 – $52",
+      "keySpecs": [
+        "19 brocas de 1 a 10 mm en saltos de 0,5 mm",
+        "Punta en cruz de 135° con afilado de precisión",
+        "Fabricación rectificada (HSS-Co) para concentricidad exacta",
+        "Estuche metálico ProBox resistente a golpes"
+      ],
+      "pros": [
+        "No resbala al apoyar sobre chapa lisa o pletina de inoxidable",
+        "Mantiene el filo tras decenas de taladros si se respeta la velocidad baja",
+        "Incluye medidas intermedias de 0,5 mm clave para roscado métrico"
+      ],
+      "cons": [
+        "Más frágil ante flexiones laterales que una broca HSS-R laminada",
+        "Exige aceite de corte en diámetros superiores a 6 mm para no destemplarse"
+      ],
+      "analysis": "El estuche Bosch Pro HSS-Co de 19 piezas es un estándar fiable para quien trabaja con acero inoxidable o perfiles estructurales. Su geometría de 135° con afilado Split Point (DIN 1412 C) elimina el filo transversal muerto del centro de la broca, logrando que empiece a arrancar viruta al primer giro sin caminar por la pieza. Al estar rectificada en acero rápido con un 5% de cobalto (M35), soporta temperaturas de corte muy superiores al HSS convencional antes de perder dureza. Conviene recordar que el cobalto aporta dureza en caliente, pero hace la broca algo más quebradiza si la fuerzas lateralmente con un taladro de mano sin estabilidad.",
+      "queryES": "Bosch Professional juego brocas HSS Co cobalto 19 piezas",
+      "queryUS": "Bosch cobalt drill bit set 135 split point metric"
+    },
+    {
+      "name": "Ruko 215214RO Estuche 19 Brocas Helicoidales HSS-Co5 DIN 338",
+      "badge": "Precisión Industrial Alemana",
+      "bestFor": "Talleres de cerrajería, calderería y usuarios que buscan tolerancia dimensional estricta en metal duro",
+      "shankOrMount": "Vástago cilíndrico rectificado",
+      "materialScope": "Acero inoxidable V2A/V4A, aceros resistentes al ácido, titanio y fundición gris",
+      "powerOrSpec": "HSS-Co 5% rectificado por CBN, ángulo de punta 135° Split Point",
+      "priceRange": "38 € – 55 € / $42 – $60",
+      "keySpecs": [
+        "Afilado por muela CBN para canales de evacuación ultrasuaves",
+        "Tolerancia de diámetro h8 para ajustes precisos",
+        "Ángulo de hélice tipo N (25°-30°) estable bajo carga",
+        "Caja ABS con soporte basculante por medidas"
+      ],
+      "pros": [
+        "Evacuación de viruta continua que reduce el atasco en agujeros profundos",
+        "Filo simétrico de fábrica que evita agujeros sobredimensionados",
+        "Excelente resistencia al desgaste abrasivo en acero de alta resistencia"
+      ],
+      "cons": [
+        "Precio ligeramente superior a sets comerciales de ferretería",
+        "La caja plástica es práctica pero menos resistente a caídas que una metálica"
+      ],
+      "analysis": "Ruko fabrica esta serie HSS-Co5 pensando en taller mecánico y cerrajería intensiva. La diferencia frente a brocas económicas de 135° se nota en el rectificado CBN de las flautas: la viruta sale en espiral continua y no se suelda al filo por fricción, algo habitual al taladrar acero inoxidable austenítico. Su punta en cruz de 135° exige menos presión inicial que una broca de 135° sin Split Point, permitiendo trabajar con taladro portátil a batería en obra sin marcar con granete cada punto en chapa plana.",
+      "queryES": "Ruko brocas HSS Co5 19 piezas DIN 338",
+      "queryUS": "Ruko HSS Co5 cobalt drill bit set 135 degree"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-angulo-punta-118-vs-135",
+      "heading": "Qué significa realmente el ángulo de 118° frente al de 135°",
+      "level": 2,
+      "paragraphs": [
+        "El ángulo de punta es la abertura que forman los dos labios principales de corte en el extremo de la broca. Un ángulo de 118° presenta una punta más aguda y puntiaguda, mientras que un ángulo de 135° ofrece una geometría más plana y obtusa. Esta diferencia de apenas 17 grados transforma por completo cómo penetra la broca, cuánto calor concentra en el vértice y qué esfuerzo exige al taladro.",
+        "En materiales blandos o fibrosos como aluminio, cobre, latón, plásticos técnicos o acero dulce de bajo carbono, la punta de 118° entra con suavidad y requiere menos fuerza de empuje axial. Sin embargo, cuando intentas perforar acero inoxidable o aceros aleados con una punta de 118°, el vértice agudo concentra demasiada fricción en un área mínima, se recalienta en segundos y pierde el temple."
+      ],
+      "bullets": [
+        "118°: menor superficie de contacto inicial, menor presión de empuje, ideal para materiales blandos y chapa fina.",
+        "135°: labio de corte más corto y robusto, distribuye el calor a lo largo de todo el filo y resiste metales duros.",
+        "En chapa fina de menos de 2 mm, una broca de 135° corta un disco más limpio sin engancharse al traspasar la cara trasera."
+      ],
+      "callout": {
+        "label": "Dato de Taller",
+        "text": "Si ves una broca dorada o ámbar de ferretería con punta de 118° y recubrimiento de titanio (TiN), sigue siendo más propensa a patinar en inoxidable que una broca de cobalto sin recubrimiento pero con punta 135° Split Point."
+      }
+    },
+    {
+      "id": "por-que-split-point-cambia-todo",
+      "heading": "El secreto del Split Point (punta en cruz DIN 1412 C)",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas confunden el ángulo de 135° con el afilado Split Point, pero son dos características distintas que suelen combinarse. Una broca estándar tiene un pequeño filo transversal plano en el centro (el alma de la broca) que no corta, sino que aplasta y empuja el metal. Cuanto más obtuso es el ángulo (135°), más ancho resulta ese filo central si no se rebaja, lo que haría que la broca patinara todavía más.",
+        "El afilado Split Point (normalizado como DIN 1412 C) realiza un rebaje secundario en cruz detrás de los labios principales, convirtiendo ese punto muerto central en dos filos activos hasta el mismo eje. El resultado es una broca autocentrante: apoyas la punta sobre un tubo o una pletina pulida, aprietas el gatillo a bajas vueltas y muerde en el sitio exacto sin caminar."
+      ],
+      "bullets": [
+        "Elimina la necesidad de hacer un agujero piloto previo en diámetros de hasta 6 u 8 mm.",
+        "Reduce hasta un 50 % la fuerza axial necesaria para iniciar el corte en taladro manual.",
+        "Minimiza el desgaste prematuro del centro de la broca en materiales que endurecen por deformación, como el acero inoxidable."
+      ],
+      "callout": null
+    },
+    {
+      "id": "rpm-avance-refrigeracion-metal",
+      "heading": "RPM recomendadas, presión de avance y lubricación según el ángulo",
+      "level": 2,
+      "paragraphs": [
+        "Da igual que montes la mejor broca de 135° Split Point con cobalto si pones el taladro en la segunda velocidad a 1.800 RPM sobre una pletina de hierro. El exceso de revoluciones quema el filo por fricción antes de que salga la primera viruta. Con brocas de 135° en aceros duros, la regla es bajar las revoluciones y mantener una presión firme para que salga viruta continua, nunca polvo metálico.",
+        "Para diámetros de 3 a 4 mm en acero al carbono o inoxidable, muévete entre 800 y 1.200 RPM; en diámetros de 6 mm baja a 500-700 RPM; y para 8 a 10 mm no superes las 350-500 RPM. Usa siempre rotación pura (símbolo de broca, nunca percusión) y aplica unas gotas de aceite de corte o taladrina cada pocos segundos."
+      ],
+      "bullets": [
+        "Aluminio (118°): admite más velocidad (1.200-2.000 RPM) y agradece lubricación con alcohol o aceite ligero para que no se emboce la flauta.",
+        "Acero inoxidable (135° Split Point): exige velocidad baja constante y presión ininterrumpida; si dejas de apretar mientras gira, el inoxidable se endurece por trabajo.",
+        "Hierro fundido (118° o 135°): se suele taladrar en seco a bajas RPM porque el grafito interno actúa como lubricante."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si escuchas un chillido agudo y la viruta sale azulada o en polvo fino, estás yendo demasiado rápido o aplicando poca presión. Baja la marcha del taladro a posición 1 inmediatamente."
+      }
+    },
+    {
+      "id": "errores-frecuentes-y-como-afilar",
+      "heading": "Errores habituales al cambiar de 118° a 135° y qué pasa al afilar",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al usar una broca de 135° Split Point es intentar agrandar un agujero ya existente de diámetro casi igual (por ejemplo, pasar de 8 mm a 8,5 mm). Al ser más chata y tener el filo secundario agresivo, los extremos exteriores del labio tienden a engancharse bruscamente en el borde del agujero previo y pueden partir la broca de cobalto.",
+        "Otro detalle práctico aparece cuando llega el momento de reafilado. Afilar a mano una broca de 118° en una esmeriladora de banco es relativamente sencillo con algo de práctica, pero reproducir un afilado Split Point de 135° a pulso sin un afilador específico suele dejar los labios asimétricos. Cuando una broca Split Point pierde el filo, lo habitual es reafilada a 118° convencional para usos secundarios o usar una plantilla guía."
+      ],
+      "bullets": [
+        "Si necesitas agrandar un agujero en metal, haz saltos de al menos 2 mm o utiliza una broca escalonada.",
+        "No uses aceite multiusos tipo WD-40 como sustituto permanente del aceite de corte en acero grueso: se evapora rápido bajo alta temperatura.",
+        "Sujeta siempre las piezas pequeñas con mordaza o tornillo de banco; una broca de 135° que se engancha al salir hace girar la chapa como una hélice."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre brocas de 118° y 135° Split Point según tu trabajo",
+    "paragraphs": [
+      "Si tus trabajos habituales se centran en carpintería metálica ligera, perfiles de aluminio, cajas de registro, chapa galvanizada fina o plásticos, un buen juego HSS-G (rectificado) con punta de 118° te dará cortes rápidos, económicos y fáciles de controlar incluso con un taladro ligero de 12V.",
+      "En cambio, si perforas acero inoxidable, pletinas gruesas de hierro, soportes de acero estructural o necesitas taladrar a mano alzada sobre superficies lisas sin estar marcando cada agujero con granete, invierte directamente en brocas HSS-Co5 (5% cobalto) con punta de 135° Split Point. La diferencia en precisión de arranque y duración del filo compensa de sobra los pocos euros adicionales del estuche."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo taladrar madera o plástico con una broca de 135° Split Point?",
+      "answer": "Sí puedes, pero no es lo óptimo. En madera, una broca de 135° corta fibras por raspado más que por cizalla limpia y deja rebabas en la salida. En plásticos rígidos como metacrilato, el filo agresivo del Split Point puede engancharse y rajar la lámina; para plástico conviene una broca de 118° o incluso rebajada a ángulo neutro."
+    },
+    {
+      "question": "¿Todas las brocas de cobalto tienen ángulo de 135° Split Point?",
+      "answer": "La gran mayoría de fabricantes profesionales (Bosch, Ruko, DeWalt, Makita) fabrican sus brocas HSS-Co5 en 135° con afilado en cruz DIN 1412 C, porque es la geometría que mejor aprovecha la resistencia térmica del cobalto. No obstante, existen brocas económicas doradas con 118° simple, así que conviene revisar siempre el grabado o ficha técnica."
+    },
+    {
+      "question": "¿Necesito taladro de columna para aprovechar una broca de 135°?",
+      "answer": "No es obligatorio, de hecho el Split Point brilla precisamente en taladros de mano porque evita que la broca patine al empezar sin guía rígida. Lo único imprescindible en taladro portátil es usar velocidad baja, sujetar bien la pieza y mantener la muñeca alineada para no flexar la broca."
+    },
+    {
+      "question": "¿Qué diferencia hay entre HSS-R, HSS-G y HSS-Co con punta 135°?",
+      "answer": "HSS-R es acero rápido laminado (más flexible, menos preciso, suele venir en 118°). HSS-G es acero rápido rectificado con acabado brillante, mucho más concéntrico y disponible tanto en 118° como en 135° Split Point. HSS-Co añade un 5% u 8% de cobalto a la aleación para soportar el calor extremo del acero inoxidable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}

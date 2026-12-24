@@ -1,0 +1,210 @@
+{
+  "id": 252,
+  "slug": "como-instalar-camara-seguridad-exterior-fachada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-detectores-accesorios",
+  "title": "Qué Broca y Tacos Usar para Instalar Cámaras y Focos en Fachada",
+  "metaDescription": "Guía práctica para instalar cámaras de seguridad y focos exteriores en fachada: qué broca, diámetro de taco, RPM y sellado usar según el muro.",
+  "primaryKeyword": "instalar camara seguridad fachada broca tacos",
+  "secondaryKeywords": [
+    "bosch cyl-5",
+    "fischer duopower 6x30",
+    "accesorios taladro",
+    "perforacion precisa"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso instalar camara seguridad fachada broca tacos con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch CYL-5",
+    "Fischer DuoPower 6x30"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Fachada de ladrillo cara vista, monocapa, hormigón o piedra",
+    "recommendedBit": "Broca widia Ø 6 mm (Bosch CYL-5) o Ø 16–20 mm si pasas conector RJ45",
+    "rpmAndMode": "800–1,200 RPM (sin percusión en monocapa/hueco; percusión en hormigón)",
+    "chuckOrShank": "Portabrocas 10/13 mm o SDS-Plus en hormigón duro",
+    "plugMatch": "Tacos Fischer DuoPower 6x30 o 6x50 con tornillo inoxidable A2"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1553,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar una cámara de seguridad o foco exterior en fachada usa una broca de widia de Ø 6 mm (como la Bosch CYL-5) y tacos bimaterial Fischer DuoPower 6x30 o 6x50 con tornillos de acero inoxidable A2 de 4.5x40 mm. Si la pared tiene revestimiento monocapa o ladrillo hueco, perfora sin percusión al principio para no reventar el acabado.",
+  "comparisonTable": {
+    "caption": "Configuración exacta de broca, taco y RPM según el tipo de fachada",
+    "headers": [
+      "Material de fachada",
+      "Broca y diámetro",
+      "Taco recomendado",
+      "Modo y RPM"
+    ],
+    "rows": [
+      [
+        "Ladrillo cara vista / macizo",
+        "Widia Ø 6 mm (Bosch CYL-5)",
+        "Fischer DuoPower 6x30",
+        "Percusión media / 1,000 RPM"
+      ],
+      [
+        "Enfoscado monocapa + ladrillo hueco",
+        "Multimaterial o Widia Ø 6 mm",
+        "Fischer DuoPower 6x50 (largo)",
+        "Sin percusión / 700–900 RPM"
+      ],
+      [
+        "Hormigón visto / pilar exterior",
+        "Widia CYL-5 o SDS-Plus Ø 6 mm",
+        "Fischer DuoPower 6x30 o 8x40",
+        "Percusión activa / 1,200 RPM"
+      ],
+      [
+        "Fachada con SATE (aislamiento EPS)",
+        "Broca larga Ø 8–10 mm hasta muro",
+        "Espiral SATE (FID) o taco largo",
+        "Solo rotación / 500 RPM"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch CYL-5 Blue Granite (Ø 6 mm x 100 mm)",
+      "badge": "Broca Precisa de Fachada",
+      "bestFor": "Perforar en altura con taladro de batería sin que la broca resbale sobre el revestimiento",
+      "shankOrMount": "Cilíndrico con 3 caras antideslizamiento Power-Grip",
+      "materialScope": "Ladrillo cara vista, hormigón, piedra natural y mortero",
+      "powerOrSpec": "Punta de centrado Activeteq Ø 6 mm",
+      "priceRange": "5 € – 8 € (unidad) / $6 – $9",
+      "keySpecs": [
+        "Arranque limpio sin desplazarse sobre superficies irregulares",
+        "Longitud de 100 mm (60 mm útiles) para superar capas de enfoscado",
+        "Compatible con cualquier taladro percutor de 18V sin cable",
+        "Tolerancia exacta de 6 mm para que el taco entre firme"
+      ],
+      "pros": [
+        "Muy cómoda trabajando subido a una escalera porque no patina en el mandril",
+        "Aguanta si detrás del revoco te encuentras un dintel de hormigón",
+        "Mínimo desconchado en el punto de entrada si entras suave"
+      ],
+      "cons": [
+        "Para pasar el cable Ethernet con capuchón RJ45 necesitarás además una broca larga de 18 o 20 mm",
+        "En piedra de granito muy dura requiere algo más de presión que una SDS-Plus"
+      ],
+      "analysis": "Cuando estás subido a una escalera instalando una cámara PoE o un foco LED a tres metros de altura, lo último que quieres es que la broca baile al apoyar el taladro contra la fachada. La Bosch CYL-5 en diámetro de 6 mm destaca precisamente por su punta de centrado Activeteq y su vástago de tres caras. Con una sola broca resuelves tanto el ladrillo cara vista como un dintel de hormigón oculto encima de la ventana, manteniendo un agujero de 6 mm exactos donde el taco no bailará.",
+      "queryES": "bosch cyl-5 6x100 broca",
+      "queryUS": "bosch blue granite 1/4 drill bit"
+    },
+    {
+      "name": "Fischer DuoPower 6x30 / 6x50 (Caja con o sin tornillos)",
+      "badge": "Taco Universal Exterior",
+      "bestFor": "Fijaciones en fachadas donde no sabes si hay ladrillo hueco, macizo o mortero",
+      "shankOrMount": "Taco de nylon bimaterial Ø 6 mm",
+      "materialScope": "Hormigón, ladrillo macizo, ladrillo hueco, bloque y piedra",
+      "powerOrSpec": "Expansión, plegado y anudado automático según soporte",
+      "priceRange": "7 € – 14 € / $8 – $16",
+      "keySpecs": [
+        "Versión 6x30 para soportes compactos y 6x50 para revocos gruesos",
+        "Aletas antirrotación que impiden que gire en la pared",
+        "Cuello estrecho que evita que se hunda dentro del hueco del ladrillo",
+        "Admite tornillos de 4 a 5 mm (mejor acero inoxidable A2 en exterior)"
+      ],
+      "pros": [
+        "Funciona igual de bien si un tornillo cae en cemento y otro en cámara de ladrillo hueco",
+        "Retención mecánica muy superior a los tacos grises básicos de plástico",
+        "La versión 6x50 alcanza el núcleo firme tras 15–20 mm de mortero monocapa"
+      ],
+      "cons": [
+        "El tornillo incluido en algunos packs es cincado; en costa o lluvia directa cámbialo por inox A2",
+        "Exige perforar con broca de 6 mm en buen estado (no gastada)"
+      ],
+      "analysis": "En fachadas antiguas o revestidas es muy común que de los tres tornillos de la base de una cámara, dos caigan en ladrillo y uno en la junta de mortero o en una cámara hueca. El Fischer DuoPower 6x30 (o 6x50 si hay revoco grueso) elimina esa incertidumbre: si encuentra macizo se expande, y si cae en hueco se repliega y anuda por detrás. Combinado con tornillería de acero inoxidable A2 de 4.5x40 mm o 4.5x60 mm, garantiza que la base no se afloje por dilataciones térmicas ni manche la fachada con chorretones de óxido tras las primeras lluvias.",
+      "queryES": "fischer duopower 6x30 caja",
+      "queryUS": "fischer duopower 6x30 anchors"
+    }
+  ],
+  "sections": [
+    {
+      "id": "deteccion-previa-cables-y-tipo-muro",
+      "heading": "Paso 1: Comprobar qué hay detrás del revestimiento antes de taladrar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de marcar los agujeros con la plantilla de la cámara o del foco, pasa un detector de metales y tensión por la zona si vas a taladrar cerca de una caja de registro, un aplique antiguo o una bajante. En fachadas con cableado empotrado para persianas o portero automático, un taladro en el punto equivocado puede cortar una fase.",
+        "También conviene identificar si la fachada tiene aislamiento térmico exterior (SATE) con planchas de poliestireno o lana mineral debajo del revoco. Si al clavar un punzón o empezar a taladrar notas 5 o 10 cm de material blando antes de tocar ladrillo, un taco normal de 6x30 se arrancará con la mano."
+      ],
+      "bullets": [
+        "Fachada maciza o ladrillo visto: tacos de 6x30 o 6x50 mm son suficientes para cámaras de hasta 2 kg.",
+        "Fachada con revoco monocapa de 15–20 mm: usa siempre versión larga 6x50 mm para anclar en el ladrillo.",
+        "Fachada SATE: usa tacos helicoidales específicos (como Fischer FID) para focos ligeros, o varilla larga hasta el muro portante para cámaras pesadas."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si vas a instalar una cámara con cable Ethernet (PoE) y quieres pasarlo hacia el interior, marca primero el agujero pasante con una broca fina de 6 mm desde fuera hacia dentro para comprobar que sales en el punto deseado sin chocar con un marco o radiador."
+      }
+    },
+    {
+      "id": "tecnica-perforacion-sin-desconchar",
+      "heading": "Paso 2: Cómo perforar la fachada sin desconchar el ladrillo o monocapa",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual en exterior es apoyar el taladro con la percusión conectada desde el primer segundo. En ladrillo cara vista o revestimiento monocapa, el primer golpe de percusión suele saltar un trozo de esmalte o mortero alrededor del agujero, dejando un cráter feo que luego no tapa la junta de goma de la cámara.",
+        "Empieza siempre en modo solo rotación (sin martillo) a unas 600–800 RPM hasta penetrar los primeros 10 mm. Si el material cede bien porque es ladrillo hueco o mortero blando, termina todo el agujero sin percusión. Activa la percusión únicamente si notas que entras en ladrillo macizo muy duro o en hormigón de pilar."
+      ],
+      "bullets": [
+        "Profundidad del agujero: perfora al menos 10 mm más que la longitud del taco (40 mm para taco de 30 mm).",
+        "Sopla o aspira el polvo del taladro antes de meter el taco para que no haga tope en el fondo.",
+        "Si el agujero es pasante para cables, inclínalo ligeramente hacia arriba (5 grados) desde fuera hacia dentro para evitar que el agua de lluvia entre por gravedad."
+      ]
+    },
+    {
+      "id": "fijacion-sellado-exterior",
+      "heading": "Paso 3: Tornillería inoxidable, estanqueidad y sellado",
+      "level": 2,
+      "paragraphs": [
+        "Muchas cámaras y focos incluyen en la caja tacos de plástico genéricos de baja calidad y tornillos de hierro cincado. En interiores cumplen, pero a la intemperie esos tornillos se oxidan en pocos meses y manchan la pared. Sustitúyelos por tornillos de acero inoxidable A2 (4.5x40 mm para taco 6x30, o 4.5x60 mm para taco 6x50).",
+        "Para evitar que la humedad entre dentro de la caja de conexiones o detrás de la base de la cámara, aplica un cordón fino de silicona neutra o polímero MS en la parte superior y lateral de la base contra la pared, dejando libre la parte inferior (las seis en punto) como vía de drenaje por si llegara a condensar agua dentro."
+      ],
+      "bullets": [
+        "Usa arandelas de goma o EPDM si la base metálica de la cámara apoya directamente sobre cabeza de tornillo.",
+        "Nunca aprietes con atornillador de impacto al máximo contra soportes plásticos de cámaras: podrías rajar la base.",
+        "Deja siempre un pequeño bucle de goteo (drip loop) en el cable antes de entrar en la pared o en el prensaestopas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido de material para llevar a la escalera",
+    "paragraphs": [
+      "Prepara antes de subir: taladro percutor de batería con una broca Bosch CYL-5 de Ø 6 mm (y una broca larga de 18–20 mm si vas a pasar conector RJ45 por el muro), tacos Fischer DuoPower 6x30 o 6x50, tornillos inox A2 de cabeza avellanada o alomada según el soporte, una pera de aire para limpiar el polvo y polímero MS transparente para sellar.",
+      "Si el soporte es un foco LED pesado de 50W–100W o una cámara PTZ motorizada con brazo largo que genera palanca con el viento, sube de calibre a broca de Ø 8 mm y tacos Fischer DuoPower 8x40 o 8x65 con tornillo de 6 mm."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué diámetro de broca necesito para pasar un cable Ethernet con conector RJ45?",
+      "answer": "Un conector RJ45 estándar con capuchón necesita un agujero de 18 mm a 20 mm de diámetro. Si quieres hacer un agujero discreto de 8 mm, pasa primero el cable sin conector y crimpa la ficha RJ45 una vez dentro."
+    },
+    {
+      "question": "¿Sirven los tacos incluidos en la caja de la cámara de seguridad?",
+      "answer": "Suelen ser tacos rígidos básicos de polipropileno que giran o patinan en ladrillo hueco y revocos blandos. Cambiarlos por unos Fischer DuoPower 6x30 o 6x50 y tornillos inox cuesta apenas unos céntimos por cámara y evita que se descuelgue."
+    },
+    {
+      "question": "¿Puedo atornillar una cámara directamente sobre fachada de madera o chapa?",
+      "answer": "Sí, sin tacos. En madera exterior pretaladra con broca de 2.5 mm y usa tirafondos inox; en chapa metálica o perfil de aluminio usa tornillos autotaladrantes inox con arandela de neopreno EPDM para sellar la entrada de agua."
+    },
+    {
+      "question": "¿Qué profundidad debe tener el agujero para un taco de 6x30?",
+      "answer": "Perfora 40 mm (10 mm más que el taco) para que el polvo residual y la punta del tornillo al sobresalir por detrás tengan espacio y no empujen el taco hacia fuera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-detectores-cables-tuberias-pared",
+    "mejores-guias-soportes-verticales-taladro",
+    "bosch-gms-120-27-detector-pared",
+    "mejores-accesorios-wolfcraft-perforacion"
+  ]
+}

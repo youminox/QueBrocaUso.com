@@ -1,0 +1,233 @@
+{
+  "id": 296,
+  "slug": "makita-nemesis-2-vs-dewalt-extreme-sds-plus",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "brocas-hormigon-pared",
+  "title": "Makita Nemesis II vs DeWalt Extreme SDS-Plus: Comparativa",
+  "metaDescription": "Comparativa directa Makita Nemesis II vs DeWalt Extreme SDS-Plus: tabla técnica, rendimiento en hormigón armado, durabilidad y veredicto claro para elegir bien.",
+  "primaryKeyword": "makita nemesis vs dewalt extreme sds plus",
+  "secondaryKeywords": [
+    "makita nemesis ii",
+    "dewalt extreme sds-plus",
+    "broca concreto",
+    "taladrar pared"
+  ],
+  "searchIntentSummary": "Intención comercial de decisión cara a cara: elegir entre los dos modelos de makita nemesis vs dewalt extreme sds plus.",
+  "amazonBrandsModels": [
+    "Makita Nemesis II",
+    "DeWalt Extreme SDS-Plus"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón armado / Concreto, piedra dura y ladrillo macizo",
+    "recommendedBit": "Makita Nemesis II (4 aristas carburo sólido) vs DeWalt Extreme 2 (2 aristas carburo)",
+    "rpmAndMode": "850–1,300 RPM con percusión electroneumática activa (1.8–3.0 J)",
+    "chuckOrShank": "SDS-Plus (encastre rápido 10 mm)",
+    "plugMatch": "Tacos / taquetes de expansión metálicos o nylon 6–12 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1756,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Makita Nemesis II gana en hormigón armado gracias a su cabeza maciza de 4 aristas de carburo de tungsteno, que evita bloqueos al tocar ferralla y mantiene agujeros perfectamente redondos. La DeWalt Extreme SDS-Plus (serie Extreme 2) ofrece mayor velocidad bruta en ladrillo y hormigón simple sin varilla, a un precio más contenido por unidad.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Makita Nemesis II vs DeWalt Extreme SDS-Plus",
+    "headers": [
+      "Parámetro técnico",
+      "Makita Nemesis II",
+      "DeWalt Extreme SDS-Plus (Extreme 2)"
+    ],
+    "rows": [
+      [
+        "Geometría de cabeza",
+        "4 aristas de corte (monobloque carburo sólido)",
+        "2 aristas de corte con punta central pilotada"
+      ],
+      [
+        "Comportamiento con ferralla",
+        "Excelente: no se traba ni rompe al rozar varilla",
+        "Moderado: puede engancharse en acero de refuerzo"
+      ],
+      [
+        "Diseño de hélice",
+        "4 espirales simétricas de evacuación rápida",
+        "4 canales (Quad-Flute) de núcleo reforzado"
+      ],
+      [
+        "Redondez del taladro",
+        "Muy alta (ideal para anclajes químicos y mecánicos)",
+        "Alta en hormigón estándar y mampostería"
+      ],
+      [
+        "Precio orientativo (pack / unidad 6–10 mm)",
+        "12 € – 28 € / $14 – $32",
+        "9 € – 22 € / $10 – $25"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Makita Nemesis II SDS-Plus",
+      "badge": "Mejor en Hormigón Armado",
+      "bestFor": "Perforaciones repetitivas en hormigón armado / concreto con ferralla y anclajes de precisión",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Hormigón armado, hormigón pretensado, piedra natural, ladrillo macizo",
+      "powerOrSpec": "Cabeza maciza 4 aristas carburo (90° simétricas)",
+      "priceRange": "12 € – 28 € / $14 – $32",
+      "keySpecs": [
+        "Cabezal soldado de carburo sólido con 4 filos cortantes",
+        "Geometría de hélice de 4 canales para reducir vibración",
+        "Punta centradora de 130° para arranque sin patinaje",
+        "Certificación PGM para tolerancias de anclaje estructural"
+      ],
+      "pros": [
+        "Resiste impactos directos contra varillas de acero sin astillarse",
+        "Mantiene la concentricidad del orificio tras decenas de taladros",
+        "Menor vibración transmitida a la muñeca en rotomartillos de 2.4–3.2 J"
+      ],
+      "cons": [
+        "Ligeramente más cara por unidad que las brocas de 2 filos",
+        "En diámetros finos (5 mm) avanza un poco más lento en ladrillo blando"
+      ],
+      "analysis": "La Makita Nemesis II está diseñada para quienes perforan hormigón estructural a diario y no pueden permitirse que una broca se bloquee a mitad de un taladro de 100 mm. Su cabezal macizo de cuatro aristas simétricas distribuye la energía de impacto del martillo perforador de forma uniforme, evitando el clásico efecto triángulo en el agujero que hace bailar los tacos metálicos. Cuando la punta encuentra una varilla de refuerzo (ferralla), las cuatro aristas impiden que la cabeza quede atrapada de golpe, reduciendo el riesgo de torsión en la muñeca o de rotura del cuello de la broca. Su hélice de cuatro canales evacua el polvo fino con rapidez si acompañas con ligeros retrocesos cada 30 mm. Frente a la DeWalt Extreme, sacrifica una mínima fracción de velocidad en bloque hueco o ladrillo, pero duplica la vida útil en concreto viejo de alta resistencia.",
+      "queryES": "Makita Nemesis II SDS-Plus broca hormigon",
+      "queryUS": "Makita Nemesis 2 SDS-Plus drill bit"
+    },
+    {
+      "name": "DeWalt Extreme 2 SDS-Plus",
+      "badge": "Más Rápida en Mampostería",
+      "bestFor": "Instalaciones rápidas en hormigón estándar, bloque de concreto, ladrillo y taladrar pared",
+      "shankOrMount": "SDS-Plus",
+      "materialScope": "Hormigón sin armar, ladrillo caravista, bloque de mortero, piedra blanda",
+      "powerOrSpec": "2 aristas de carburo con núcleo cónico reforzado",
+      "priceRange": "9 € – 22 € / $10 – $25",
+      "keySpecs": [
+        "Punta de carburo de 2 filos optimizada para máxima penetración",
+        "Núcleo central cónico que aumenta la resistencia a la flexión",
+        "Espiral de 4 estrías para expulsión rápida de escombro",
+        "Marcador de desgaste visible para validar diámetro de taco"
+      ],
+      "pros": [
+        "Penetración muy ágil en ladrillo, bloque y concreto joven",
+        "Excelente relación calidad-precio en estuches surtidos (5–12 mm)",
+        "Núcleo grueso que aguanta bien rotomartillos ligeros a batería de 18V"
+      ],
+      "cons": [
+        "Al chocar con ferralla tiende a engancharse más que una de 4 cortes",
+        "El diámetro útil se desgasta antes en árido de sílice o cuarzo"
+      ],
+      "analysis": "La DeWalt Extreme SDS-Plus (conocida comercialmente como Extreme 2) apuesta por una filosofía distinta: máxima velocidad de avance en cada golpe. Al concentrar toda la energía del pistón del rotomartillo sobre dos aristas de carburo muy agresivas y una punta centradora afilada, muerde el hormigón estándar y el ladrillo macizo con menos resistencia inicial que un cabezal de cuatro filos. Es una broca sumamente agradecida con martillos perforadores compactos a batería de 18V/20V (1.5 a 2.2 julios), donde cada vatio de batería cuenta. Su núcleo cónico engrosado evita que la caña se parta si aplicas algo de presión lateral involuntaria al trabajar en escalera. Sin embargo, en techos o pilares con densa malla de acero corrugado, su geometría de dos filos es más propensa a morder la varilla y frenar el embrague de seguridad.",
+      "queryES": "DeWalt Extreme 2 SDS-Plus broca hormigon",
+      "queryUS": "DeWalt Extreme SDS-Plus drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-cabeza-4-aristas-vs-2-aristas",
+      "heading": "Cabeza de 4 aristas frente a 2 aristas: qué cambia en la obra",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia fundamental entre la Makita Nemesis II y la DeWalt Extreme SDS-Plus no está en el acero del vástago, sino en la arquitectura de su punta de carburo de tungsteno. La Nemesis II monta un cabezal monobloque de cuatro filos dispuestos a 90 grados, mientras que la DeWalt utiliza una pastilla tradicional de dos filos con un ángulo de ataque más agresivo.",
+        "En hormigón limpio sin acero, dos filos concentran el golpe sobre menor superficie y pulverizan el árido más rápido. Pero en cuanto entras en una viga o pilar de hormigón armado, una broca de dos filos puede encajarse en diagonal contra la varilla de ferralla, activando el embrague del rotomartillo o descascarillando el carburo. Los cuatro filos de Makita guían la punta sobre el metal sin bloquearse."
+      ],
+      "bullets": [
+        "4 aristas (Nemesis II): orificio circular perfecto, ideal para tacos metálicos de expansión y anclajes químicos.",
+        "2 aristas (DeWalt Extreme): menor fricción inicial, avance veloz en ladrillo macizo y soleras sin refuerzo."
+      ],
+      "callout": {
+        "label": "Dato de Taller",
+        "text": "Si vas a fijar barandillas, soportes de aire acondicionado o estanterías pesadas en pilares de carga, elige siempre cabezal de 4 aristas: evitarás agujeros ovalados donde el taquete gira loco."
+      }
+    },
+    {
+      "id": "evacuacion-polvo-y-vibracion",
+      "heading": "Evacuación de polvo, vibración y desgaste en diámetro",
+      "level": 2,
+      "paragraphs": [
+        "Ambas brocas incorporan una hélice de cuatro canales, un estándar que ha desplazado a las antiguas espirales simples porque saca el polvo de cemento de la zona de corte con la mitad de fricción. Si el polvo se acumula en el fondo, la broca lo remuele, se recalienta la soldadura del carburo y el avance cae en picado.",
+        "En perforaciones profundas (120 a 200 mm para varilla roscada), la Makita Nemesis II transmite menos vibración de rebote porque sus cuatro puntos de apoyo estabilizan el giro desde el primer centímetro. DeWalt compensa con un núcleo cónico progresivo que absorbe mejor la flexión cuando taladras por encima de la cabeza."
+      ],
+      "bullets": [
+        "Saca la broca parcialmente cada 30–40 mm de profundidad para limpiar el canal.",
+        "No apoyes todo el peso del cuerpo: deja que el pistón neumático del rotomartillo haga el trabajo."
+      ]
+    },
+    {
+      "id": "rendimiento-segun-rotomartillo",
+      "heading": "Rendimiento según la potencia de tu rotomartillo",
+      "level": 2,
+      "paragraphs": [
+        "No todas las brocas rinden igual en cualquier máquina. Si usas un martillo perforador compacto a batería de 18V con 1.7 a 2.0 julios de impacto, la DeWalt Extreme de 6 mm o 8 mm te dará una sensación de perforación más viva y consumirá menos batería por agujero.",
+        "Por el contrario, cuando montas la broca en un rotomartillo con cable o brushless pesado de 2.6 a 3.2 julios, la Makita Nemesis II aprovecha toda esa energía de golpeo sin fatigarse. En diámetros de 10 mm, 12 mm y 14 mm sobre hormigón viejo de alta densidad, la diferencia de durabilidad a favor de Makita se vuelve evidente a partir del vigésimo taladro."
+      ],
+      "bullets": [
+        "Martillos 1.5–2.0 J (uso eléctrico ligero y pladur/ladrillo): DeWalt Extreme rinde muy ágil.",
+        "Martillos 2.4–3.2 J (obra exigente y concreto estructural): Makita Nemesis II aguanta el ritmo."
+      ]
+    },
+    {
+      "id": "durabilidad-y-precio-por-agujero",
+      "heading": "Durabilidad real y coste por perforación",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar precios en tienda o en Amazon, la DeWalt Extreme suele costar entre un 15 % y un 25 % menos que la Makita Nemesis II en diámetros habituales como 6x160 mm u 8x160 mm. Para un usuario doméstico que cuelga muebles, rieles de cortina o lámparas en pared de ladrillo y hormigón puntual, DeWalt ofrece un ahorro directo sin perder calidad.",
+        "Para un instalador profesional, fontanero o electricista que realiza cincuenta fijaciones semanales en techo de forjado, el coste por agujero de la Nemesis II termina siendo menor porque mantiene su diámetro nominal (certificación PGM) durante mucho más tiempo."
+      ],
+      "bullets": [
+        "Comprueba la marca de desgaste lateral: si desaparece, el taco de 8 mm ya no expandirá con fuerza.",
+        "Aplica una fina capa de grasa para SDS-Plus en el encastre cada jornada para no desgastar los rodillos del portabrocas."
+      ]
+    },
+    {
+      "id": "veredicto-cual-comprar",
+      "heading": "Veredicto: ¿Makita Nemesis II o DeWalt Extreme?",
+      "level": 2,
+      "paragraphs": [
+        "Elige la Makita Nemesis II si perforas hormigón armado con frecuencia, trabajas en techos y pilares estructurales o colocas anclajes pesados donde la precisión del diámetro es crítica. Es una broca pensada para sobrevivir al contacto accidental con varillas de acero.",
+        "Elige la DeWalt Extreme SDS-Plus si buscas velocidad pura en ladrillo, bloque de hormigón y paredes domésticas con un presupuesto más ajustado, especialmente si trabajas con un rotomartillo ligero a batería."
+      ],
+      "bullets": [
+        "Ganadora en hormigón armado y vida útil: Makita Nemesis II.",
+        "Ganadora en precio y velocidad en mampostería: DeWalt Extreme SDS-Plus."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para acertar con tu broca SDS-Plus",
+    "paragraphs": [
+      "Antes de comprar un estuche o una broca suelta, verifica la longitud útil y no solo la longitud total. Una broca de 110 mm totales solo ofrece unos 50 mm de hélice útil, suficiente para tacos estándar de 6x30 mm o 8x40 mm, pero corta si atraviesas primero un trasdosado de yeso o aislante térmico. Para pared con revoque grueso, ve directamente a largos de 160 mm.",
+      "Recuerda también que ninguna broca SDS-Plus debe usarse en modo percusión sobre azulejo cerámico o porcelánico: atraviesa primero el esmalte con una broca de carburo/diamante en modo rotación pura y cambia a la SDS-Plus únicamente al llegar al cemento o ladrillo interior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Makita Nemesis II corta las varillas de hierro del hormigón armado?",
+      "answer": "No está diseñada para cortar acero macizo de forma continua, sino para soportar el impacto contra la ferralla sin romperse ni bloquearse. Si encuentras una varilla gruesa en mitad del taladro, cambia el ángulo unos milímetros o usa una broca específica de corte de ferralla antes de continuar."
+    },
+    {
+      "question": "¿Sirven ambas brocas para un taladro percutor convencional de portabrocas?",
+      "answer": "No. Tanto la Makita Nemesis II como la DeWalt Extreme de esta comparativa tienen encastre SDS-Plus con ranuras longitudinales, exclusivo para martillos perforadores/rotomartillos. Si tu taladro tiene portabrocas de mordazas tradicional, necesitas brocas de vástago cilíndrico o hexagonal."
+    },
+    {
+      "question": "¿Qué diámetro debo comprar para colgar un televisor o mueble pesado en pared de hormigón?",
+      "answer": "Las medidas más versátiles para fijaciones pesadas en concreto son 8 mm y 10 mm con longitud total de 160 mm (100 mm de longitud útil). Combinadas con tacos de nylon de alta expansión (tipo Fischer DuoPower) garantizan sujeción firme sin debilitar en exceso el tabique."
+    },
+    {
+      "question": "¿Por qué se quema la punta de mi broca SDS-Plus al taladrar concreto?",
+      "answer": "El sobrecalentamiento ocurre por tres motivos: usar demasiadas revoluciones sin dejar actuar al impacto, presionar en exceso impidiendo el retroceso del pistón, o dejar el polvo acumulado en el fondo del agujero. Retira la broca cada pocos segundos para evacuar el polvo y refrigerar el carburo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-hormigon-armado-sds-plus",
+    "bosch-expert-cyl-9-multiconstruction",
+    "mejores-brocas-multimaterial-pared-madera-metal",
+    "bosch-expert-sds-plus-7x"
+  ]
+}

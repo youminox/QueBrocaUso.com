@@ -1,0 +1,229 @@
+{
+  "id": 206,
+  "slug": "velocidad-rpm-ideal-perforar-hormigon-ladrillo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-hormigon-pared",
+  "title": "Velocidad RPM Ideal para Taladrar Hormigón, Ladrillo y Piedra",
+  "metaDescription": "Tabla de velocidad RPM ideal para taladrar hormigón, ladrillo hueco y piedra sin quemar la broca ni romper el tabique. Modo de percusión, diámetros y tacos.",
+  "primaryKeyword": "rpm ideal taladrar hormigon ladrillo",
+  "secondaryKeywords": [
+    "bosch gsb 18v-55",
+    "bosch cyl-5",
+    "broca concreto",
+    "taladrar pared"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso rpm ideal taladrar hormigon ladrillo con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch GSB 18V-55",
+    "Bosch CYL-5"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Hormigón, ladrillo macizo, ladrillo hueco, bloque y piedra natural",
+    "recommendedBit": "Carburo de tungsteno (widia) CYL-5 o SDS-Plus según dureza",
+    "rpmAndMode": "500–1,300 RPM | Con percusión en hormigón/piedra; SIN percusión en ladrillo hueco",
+    "chuckOrShank": "Portabrocas cilíndrico 13 mm o SDS-Plus para hormigón armado",
+    "plugMatch": "Taco de nylon expansivo o universal (ej. Fischer DuoPower 6x30 / 8x40)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "9 min de lectura",
+  "wordCount": 1727,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La velocidad ideal para taladrar hormigón o piedra oscila entre 600 y 1,200 RPM (marcha 1 o gatillo a medio recorrido con percusión activada) usando brocas de 6 a 10 mm. En ladrillo hueco o tabique fino conviene bajar a 500–800 RPM y desactivar la percusión para no reventar las cámaras interiores ni agrandar el agujero del taco.",
+  "comparisonTable": {
+    "caption": "Tabla de RPM, modo de percusión y broca según material y diámetro",
+    "headers": [
+      "Material",
+      "Diámetro 5–6 mm",
+      "Diámetro 8–10 mm",
+      "Percusión y tipo de broca"
+    ],
+    "rows": [
+      [
+        "Hormigón / Concreto",
+        "900 – 1,200 RPM",
+        "550 – 850 RPM",
+        "Con percusión (Rotomartillo SDS-Plus o percutor potente)"
+      ],
+      [
+        "Ladrillo macizo / Piedra",
+        "800 – 1,100 RPM",
+        "500 – 750 RPM",
+        "Percusión media-baja con broca de widia CYL-5"
+      ],
+      [
+        "Ladrillo hueco / Tabique",
+        "600 – 900 RPM",
+        "450 – 700 RPM",
+        "SIN percusión (solo giro) con broca multimaterial o CYL-5"
+      ],
+      [
+        "Azulejo + pared trasera",
+        "400 – 600 RPM",
+        "350 – 500 RPM",
+        "Sin percusión hasta pasar el esmalte; luego percusión suave si es macizo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GSB 18V-55 (Taladro Percutor Brushless)",
+      "badge": "Taladro Versátil Recomendado",
+      "bestFor": "Perforaciones frecuentes en ladrillo, piedra blanda, bloque y hormigón ligero hasta 10–13 mm",
+      "shankOrMount": "Portabrocas metálico automático de 13 mm (Roehm)",
+      "materialScope": "Mampostería, ladrillo hueco, madera, metal y hormigón puntual",
+      "powerOrSpec": "18V Brushless | 55 Nm | 0–460 / 0–1,800 RPM | 27,000 IPM",
+      "priceRange": "135 € – 195 € / $145 – $210",
+      "keySpecs": [
+        "Caja de 2 velocidades mecánicas (0–460 RPM en 1ª y 0–1,800 RPM en 2ª)",
+        "Motor sin escobillas que mantiene el par estable sin calentarse",
+        "Portabrocas íntegramente metálico resistente a la vibración del percutor",
+        "Selector independiente de atornillado, taladro sin percusión y percutor"
+      ],
+      "pros": [
+        "Control fino del gatillo para arrancar a 400 RPM sin que baile la broca",
+        "Portabrocas metálico que no afloja las brocas cilíndricas bajo percusión",
+        "Equilibrio muy cómodo para trabajar por encima de la cabeza"
+      ],
+      "cons": [
+        "En hormigón armado vibrado de viga o pilar, un rotomartillo SDS-Plus es mucho más rápido",
+        "Las versiones económicas suelen venir sin baterías ni cargador (solo cuerpo)"
+      ],
+      "analysis": "El Bosch GSB 18V-55 ejemplifica por qué la caja de dos velocidades marca la diferencia al taladrar paredes. Mientras muchos usuarios cometen el error de dejar el taladro siempre en velocidad 2 (hasta 1,800 RPM), su primera marcha limitada a 460 RPM entrega el par máximo y permite perforar hormigón ligero, piedra o ladrillo con control total. En mampostería doméstica (colgar muebles, estanterías, soportes de TV o cortinas), ofrece 27,000 impactos por minuto suficientes para brocas de 6, 8 y 10 mm sin necesidad de cargar con un martillo pesado.",
+      "queryES": "Bosch Professional GSB 18V 55",
+      "queryUS": "Bosch GSB18V-55 hammer drill"
+    },
+    {
+      "name": "Bosch Professional CYL-5 (Juego de brocas piedra/hormigón)",
+      "badge": "Broca de Precisión para Pared",
+      "bestFor": "Taladros limpios y exactos para tacos de 5, 6, 8 y 10 mm en taladro percutor convencional",
+      "shankOrMount": "Vástago cilíndrico Power Grip",
+      "materialScope": "Hormigón, ladrillo macizo, bloque de cemento, piedra caliza y arenisca",
+      "powerOrSpec": "Punta de carburo de tungsteno de 2 filos con diseño Vario-Flute",
+      "priceRange": "14 € – 24 € / $16 – $26",
+      "keySpecs": [
+        "Certificación PGM que garantiza el diámetro exacto para anclajes seguros",
+        "Espiral de paso variable que evacua el polvo sin atascarse",
+        "Punta centradora activa que evita desviaciones al iniciar el agujero",
+        "Compatible con cualquier portabrocas de 10 o 13 mm"
+      ],
+      "pros": [
+        "No agranda el orificio como las brocas baratas, logrando que el taco apriete al máximo",
+        "Resiste bien la temperatura generada en ladrillo macizo y hormigón",
+        "Gran durabilidad frente a juegos genéricos de ferretería"
+      ],
+      "cons": [
+        "No es apta para acero ni hierro; si tocas una varilla de ferralla, se despunta",
+        "Requiere taladro percutor en hormigón denso (no usar en taladro sin percusión)"
+      ],
+      "analysis": "De nada sirve ajustar las RPM perfectas si la broca tiene la pastilla de widia descentrada. Las Bosch CYL-5 cuentan con el sello PGM, un estándar alemán que certifica que el agujero resultante tiene la tolerancia exacta para que el taco plástico expanda con la fuerza de diseño. Su espiral corta y profunda saca el polvo mineral rápido, evitando que la fricción queme la soldadura de la punta incluso cuando trabajas a velocidad moderada.",
+      "queryES": "Bosch CYL 5 juego brocas hormigon",
+      "queryUS": "Bosch CYL-5 masonry drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importan-las-rpm-en-pared",
+      "heading": "Por qué demasiadas RPM queman la broca en hormigón y piedra",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la madera o el plástico, el hormigón y la piedra no se cortan por cizallamiento continuo: se pulverizan por impacto y abrasión. Cuando haces girar una broca de widia a 2,000 o 2,800 RPM contra un muro de hormigón, la fricción dispara la temperatura en la punta por encima de los 500 °C en apenas cinco segundos.",
+        "Ese calor excesivo debilita la soldadura de latón o plata que une la pastilla de carburo de tungsteno al cuerpo de acero. El resultado es clásico: la punta se pone azulada, pierde el filo o sale volando, y el agujero deja de avanzar por mucha fuerza que hagas contra la pared."
+      ],
+      "bullets": [
+        "A menor diámetro (5–6 mm), puedes usar algo más de velocidad (hasta 1,100 RPM).",
+        "A mayor diámetro (10–14 mm), reduce siempre por debajo de 800 RPM.",
+        "Si notas olor a quemado o polvo excesivamente caliente, para 10 segundos y deja enfriar la broca al aire (nunca la metas en agua fría de golpe o agrietarás el carburo)."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "En un taladro de dos velocidades, selecciona casi siempre la marcha 1 (baja velocidad, alto par) cuando uses brocas de 8 mm o más en pared dura. Reservar la marcha 2 solo tiene sentido en brocas finas de 4 o 5 mm."
+      }
+    },
+    {
+      "id": "ladrillo-hueco-vs-hormigon",
+      "heading": "La trampa del ladrillo hueco: cuándo quitar la percusión",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más frecuentes al colgar un mueble o una lámpara es activar la percusión al máximo sobre un tabique de ladrillo hueco doble o rasillón. La percusión golpea con violencia el tabique fino interior y suele reventar la cara trasera del ladrillo, dejando un boquete cónico donde el taco baila y no sujeta nada.",
+        "En ladrillo hueco y bloques de termoarcilla, lo correcto es taladrar sin percusión (modo broca normal) a unas 600–800 RPM con una broca afilada tipo Bosch CYL-5 o una multimaterial (CYL-9). Avanzarás dos segundos más lento, pero el orificio quedará cilíndrico y el taco universal hará el nudo perfecto por detrás."
+      ],
+      "bullets": [
+        "Hormigón vibrado, viga o piedra natural: percusión activada + 600–1,000 RPM.",
+        "Ladrillo macizo antiguo: percusión activada + 700–900 RPM sin apretar en exceso.",
+        "Ladrillo hueco, yeso o pladur: percusión DESACTIVADA + 500–800 RPM."
+      ],
+      "callout": null
+    },
+    {
+      "id": "paso-a-paso-taladrar-pared",
+      "heading": "Paso a paso para un agujero limpio y con el taco bien fijado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de apretar el gatillo, comprueba con un detector de cables y tuberías que no pasen instalaciones por la vertical u horizontal de enchufes y grifos. Marca el punto con lápiz y coloca cinta de carrocero si hay pintura delicada o azulejo para que la broca no resbale al arrancar.",
+        "Inicia el taladro a unas 300–400 RPM apretando suavemente el gatillo durante los primeros 3 milímetros para crear una guía. Una vez centrada la broca, sube hasta la velocidad objetivo de la tabla (600–1,000 RPM según diámetro) y entra y sal ligeramente cada 15–20 mm de profundidad para expulsar el polvo mineral."
+      ],
+      "bullets": [
+        "Usa el tope de profundidad del taladro o una vuelta de cinta aislante en la broca para clavar la medida del taco (añade 5 mm extra respecto al largo del taco).",
+        "Aspira o sopla el polvo del interior del agujero antes de introducir el taco; un agujero lleno de polvo reduce hasta un 40 % la resistencia a la extracción.",
+        "Para carga pesada en hormigón (más de 30 kg por punto), combina broca de 8 mm con taco DuoPower 8x40 o anclaje metálico."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si estás taladrando hormigón armado con un taladro percutor doméstico y la broca deja de avanzar de golpe tras 2 cm haciendo un sonido metálico agudo, probablemente has chocado con una varilla de ferralla o un canto rodado muy duro. No insistas con la broca de widia o la fundirás: desplaza el agujero 2 cm o cambia a un rotomartillo SDS-Plus."
+      }
+    },
+    {
+      "id": "errores-frecuentes-rpm-pared",
+      "heading": "Cuatro errores que arruinan la broca y el taladro en pared",
+      "level": 2,
+      "paragraphs": [
+        "El primero es ejercer todo el peso del cuerpo sobre el taladro esperando que entre más rápido: en un martillo percutor o taladro con percusión, la presión excesiva amortigua el rebote del mecanismo de impacto y ralentiza la perforación. Basta con una presión firme y constante que acompañe el avance.",
+        "El segundo error es taladrar en giro inverso (sentido antihorario) por descuido tras sacar un tornillo: la espiral no evacua polvo y la pastilla de widia se parte en segundos. El tercero es usar brocas de metal HSS en pared, y el cuarto es no sujetar el taladro totalmente perpendicular al muro, lo que ovala la boca del agujero."
+      ],
+      "bullets": [
+        "Verifica siempre el selector de giro a derechas (sentido horario) antes de apoyar la broca.",
+        "Mantén los dos codos alineados con el eje del taladro para no cabecear."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué taladro necesitas según el tipo de pared de tu vivienda",
+    "paragraphs": [
+      "Si vives en un piso con tabiques de ladrillo hueco o pladur y muros exteriores de bloque, un taladro percutor de 18V con caja de dos velocidades (como el Bosch GSB 18V-55) y un juego de brocas CYL-5 cubre el 95 % de tus necesidades sin ocupar espacio.",
+      "En cambio, si tu vivienda o local tiene techos y pilares de hormigón armado vibrado o muros de piedra de granito, las RPM por sí solas no bastan: un taladro percutor mecánico sufrirá muchísimo para pasar de 8 mm. En ese escenario, da el salto a un martillo perforador SDS-Plus (con impacto neumático medido en julios), que trabaja a bajas revoluciones (700–900 RPM) pero con una energía de golpeo muy superior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor usar la velocidad 1 o la 2 del taladro para perforar hormigón?",
+      "answer": "En la mayoría de los casos es mejor usar la velocidad 1 (baja velocidad, entre 450 y 600 RPM) para brocas de 8 mm en adelante, ya que entrega más par y evita sobrecalentar la punta. La velocidad 2 solo conviene con brocas finas de 4 a 6 mm en materiales blandos o moderados."
+    },
+    {
+      "question": "¿Cuántos RPM tiene un rotomartillo SDS-Plus frente a un taladro percutor?",
+      "answer": "Un rotomartillo SDS-Plus gira más lento, normalmente entre 800 y 1,100 RPM como máximo, pero compensa esa velocidad moderada con impactos neumáticos de 2 a 3 julios. Un taladro percutor convencional gira hasta 1,800–2,800 RPM con golpes mecánicos mucho más débiles."
+    },
+    {
+      "question": "¿Cómo saber si estoy tocando ladrillo hueco o cemento armado?",
+      "answer": "Al empezar a taladrar, el ladrillo hueco saca polvo rojizo fino y ofrece resistencia por capas con vacíos repentinos entre medias. El hormigón saca polvo grisáceo claro, avanza de forma lenta y continua y exige percusión constante para deshacer la grava."
+    },
+    {
+      "question": "¿Por qué el taco gira junto con el tornillo después de taladrar?",
+      "answer": "Ocurre cuando la broca ha cabeceado por exceso de velocidad o vibración y ha dejado un agujero más ancho que el diámetro nominal del taco, o bien cuando la percusión rompió el tabique de ladrillo hueco. Usa una broca certificada PGM y retira la percusión en tabiques huecos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-hormigon-armado-sds-plus",
+    "bosch-expert-cyl-9-multiconstruction",
+    "mejores-brocas-multimaterial-pared-madera-metal",
+    "bosch-expert-sds-plus-7x"
+  ]
+}

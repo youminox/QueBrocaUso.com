@@ -1,0 +1,213 @@
+{
+  "id": 104,
+  "slug": "como-destrabar-portabrocas-mandril-atascado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "taladros-percutores",
+  "title": "Cómo Destrabar un Portabrocas (Mandril) Atascado sin Romperlo",
+  "metaDescription": "Cómo destrabar un portabrocas o mandril automático atascado sin romper los engranajes del taladro: métodos seguros, herramientas y cuándo sustituirlo por un Röhm o Bosch.",
+  "primaryKeyword": "como destrabar portabrocas mandril atascado",
+  "secondaryKeywords": [
+    "röhm supra sk 13 mm",
+    "bosch portabrocas 13 mm",
+    "taladro bateria 18v",
+    "par apriete nm"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso como destrabar portabrocas mandril atascado con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Röhm Supra SK 13 mm",
+    "Bosch Portabrocas 13 mm"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Portabrocas automáticos (sin llave) o de corona dentada en taladros 18V/cable",
+    "recommendedBit": "Llave Allen gruesa (8–10 mm) o mordaza con protección de goma",
+    "rpmAndMode": "Velocidad 1 (baja) · Modo atornillado (par limitado) para desbloqueo suave",
+    "chuckOrShank": "Rosca estándar 1/2\"-20 UNF (en mandriles de 13 mm)",
+    "plugMatch": "N/A (mantenimiento y reparación de mandril)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1509,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para destrabar un portabrocas automático atascado sin romper el bloqueo del eje, aplica primero aceite penetrante (WD-40) entre las mordazas y la base, espera 15 minutos, sujeta el collarín con dos llaves de banda de goma o una mordaza protegida con cuero y gira en sentido antihorario (visto de frente). Si falla por completo, sustitúyelo por un mandril metálico Röhm Supra SK.",
+  "comparisonTable": {
+    "caption": "Causas de bloqueo del portabrocas, método de desatasco seguro y nivel de riesgo",
+    "headers": [
+      "Tipo de Atasco",
+      "Síntoma Principal",
+      "Método Seguro Recomendado",
+      "Qué NO Hacer",
+      "Repuesto Compatible"
+    ],
+    "rows": [
+      [
+        "Apriete excesivo en vacío o con broca",
+        "El collarín no gira a mano; bloqueo de eje cede",
+        "Dos llaves de filtro de goma + WD-40 en ranuras",
+        "No usar llave inglesa directa sobre plástico",
+        "Bosch Portabrocas 13 mm"
+      ],
+      [
+        "Polvo de yeso / óxido en roscas internas",
+        "Mordazas atascadas a mitad de recorrido",
+        "Limpiador de contactos / WD-40 + golpes suaves de maza de goma",
+        "No golpear el eje axialmente con martillo metálico",
+        "Röhm Supra SK 13 mm (metal)"
+      ],
+      [
+        "Vástago de broca patinó y rayó las mordazas",
+        "La broca gira loca y no sale al abrir",
+        "Sujetar broca en tornillo de banco + girar collarín",
+        "No forzar con la marcha 2 del taladro",
+        "Röhm Supra SK (mordazas carburo)"
+      ],
+      [
+        "Mandril dañado por caída o percusión",
+        "Collarín gira pero las garras no se mueven",
+        "Retirar tornillo central (rosca izquierda) y cambiar mandril",
+        "No intentar soldar ni pegar el collarín",
+        "Mandril 1/2\"-20 UNF con bloqueo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Röhm Supra SK 13 mm (1/2\"-20 UNF) Portabrocas Metálico",
+      "badge": "Mejor Repuesto Profesional",
+      "bestFor": "Sustituir mandriles plásticos dañados en taladros percutores 18V de alto par (DeWalt, Makita, Bosch)",
+      "shankOrMount": "Rosca hembra 1/2\"-20 UNF con orificio pasante para tornillo de bloqueo",
+      "materialScope": "Apto para taladros con y sin percusión hasta 1,300 W / 90 Nm",
+      "powerOrSpec": "Cuerpo 100 % metálico · Sujeción radial automática con trinquete de seguridad",
+      "priceRange": "34 € – 48 € / $38 – $55",
+      "keySpecs": [
+        "Fabricación alemana en acero templado de alta precisión",
+        "Mordazas rectificadas de gran agarre (1.5 a 13 mm)",
+        "Anillo metálico moleteado antideslizante resistente a golpes",
+        "Sistema de bloqueo automático para uso con percusión"
+      ],
+      "pros": [
+        "Prácticamente inmune a atascos por deformación térmica o apriete excesivo",
+        "Concentricidad muy superior a los mandriles de plástico de serie",
+        "Mordazas resistentes al desgaste cuando usas brocas de acero duro"
+      ],
+      "cons": [
+        "Añade unos 120 gramos en la punta respecto a un mandril de plástico",
+        "Asegúrate de comprobar si tu taladro usa rosca 1/2\"-20 UNF o 3/8\"-24"
+      ],
+      "analysis": "Si tu portabrocas original de plástico se ha quedado bloqueado tras perforar hormigón o se le han desgastado las mordazas, actualizar al Röhm Supra SK de 13 mm transforma por completo el tacto del taladro. Röhm es el fabricante alemán que suministra los mandriles de gama alta a marcas como Bosch, Metabo o Festool. Su cuerpo íntegramente metálico y sus mordazas templadas resisten pares de apriete elevados (70–110 Nm) sin ovalarse ni trabarse cuando aprietas a mano. Es la mejora definitiva para un taladro de 18V que todavía tiene motor para años.",
+      "queryES": "rohm supra sk 13 mm 1/2-20",
+      "queryUS": "rohm supra sk 13mm keyless chuck"
+    },
+    {
+      "name": "Bosch Portabrocas de Sujeción Rápida 13 mm (1/2\"-20)",
+      "badge": "Repuesto Económico Fiable",
+      "bestFor": "Reemplazo rápido y económico en taladros de bricolaje o uso medio",
+      "shankOrMount": "Rosca estándar 1/2\"-20 UNF compatible con la mayoría de taladros de 13 mm",
+      "materialScope": "Taladros percutores y sin percutor con bloqueo de eje (Spindle Lock)",
+      "powerOrSpec": "Sujeción de 1.5 a 13 mm · Casquillo único con trinquete",
+      "priceRange": "18 € – 26 € / $20 – $30",
+      "keySpecs": [
+        "Diseño de un solo casquillo (Single Sleeve) para apretar con una mano",
+        "Compatible con bloqueo automático de husillo",
+        "Peso ligero para no cabecear en taladros compactos",
+        "Incluye rosca estándar de 1/2\"-20 UNF"
+      ],
+      "pros": [
+        "Precio muy accesible frente a modelos íntegramente de acero",
+        "Instalación en cinco minutos con una llave Allen gruesa",
+        "Mantiene el equilibrio original de taladros ligeros"
+      ],
+      "cons": [
+        "Menor resistencia a impactos laterales que el Röhm metálico",
+        "No incluye el tornillo de fijación de rosca izquierda (reutiliza el tuyo)"
+      ],
+      "analysis": "Cuando necesitas recuperar un taladro de uso doméstico o de mantenimiento ligero sin gastar casi 45 € en un mandril industrial, el portabrocas de sujeción rápida Bosch de 13 mm es el recambio directo más práctico. Su casquillo único con trinquete clic-clic bloquea las garras con suavidad y evita que la broca se afloje en modo percutor, manteniendo un peso contenido que no fatiga la muñeca.",
+      "queryES": "bosch portabrocas 13 mm 1/2 20",
+      "queryUS": "bosch 13mm keyless chuck 1/2-20"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-traba-mandril",
+      "heading": "1. Por qué se queda atascado un portabrocas automático",
+      "level": 2,
+      "paragraphs": [
+        "Los mandriles modernos sin llave (Single Sleeve) funcionan mediante un bloqueo automático del eje interno (Spindle Lock). Cuando aprietas con fuerza o cuando una broca se engancha en chapa metálica o madera con nudos, el propio par del motor sigue apretando la rosca interna de las mordazas hasta acuñarla.",
+        "La segunda causa más habitual es la entrada de polvo fino de yeso, cemento o viruta metálica por el espacio entre el cuerpo y el collarín. Al mezclarse con la humedad ambiente, el polvo forma una pasta seca que gripa las guías de las tres garras."
+      ]
+    },
+    {
+      "id": "metodo-seguro-bandas-goma",
+      "heading": "2. Método 1: Lubricación y llaves de banda de goma (sin marcas)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de recurrir a la fuerza bruta, retira la batería o desenchufa el taladro. Aplica un spray penetrante (tipo WD-40 o 3-en-Uno) apuntando al interior de las tres mordazas y en la ranura que separa la parte móvil del cuerpo del mandril. Deja actuar 15 minutos con el taladro mirando hacia arriba.",
+        "A continuación, rodea el collarín giratorio con una llave de cinta de goma (de las usadas para filtros de aceite) o envuelve el mandril con un trozo de cámara de bicicleta o cuero grueso antes de sujetarlo con una mordaza pico de loro. Si tu taladro tiene doble anillo (Double Sleeve), sujeta el anillo trasero en sentido horario mientras giras el delantero en sentido antihorario."
+      ],
+      "bullets": [
+        "Gira siempre en sentido antihorario (visto desde la punta de la broca) para abrir las garras.",
+        "Nunca sujetes el taladro por la carcasa de plástico en un tornillo de banco; podrías rajar el chasis."
+      ],
+      "callout": {
+        "label": "Precaución Mecánica",
+        "text": "Si tu taladro tiene bloqueo automático del eje (Spindle Lock), no des tirones secos ni golpes con llave inglesa mientras confías en ese bloqueo: puedes partir el pasador interno de la caja reductora, una avería mucho más cara que cambiar el mandril."
+      }
+    },
+    {
+      "id": "metodo-broca-atrapada",
+      "heading": "3. Método 2: Cómo sacar una broca que quedó atrapada dentro",
+      "level": 2,
+      "paragraphs": [
+        "Si el problema es que el portabrocas no abre y tienes una broca atrapada dentro, aprovecha la propia palanca de la broca o sustitúyela si está partida. Sujeta firmemente el cuerpo de la broca (nunca por las estrías de corte si quieres salvarla) en un tornillo de banco con mordazas de aluminio o madera.",
+        "Pon el selector de giro del taladro en marcha atrás (sentido antihorario), selecciona la velocidad 1 (baja) y el modo atornillado en el par medio (posición 8–10 del embrague) para que el motor no fuerce los engranajes, y da toques muy breves al gatillo mientras sujetas el collarín con la mano protegida por un guante de cuero."
+      ]
+    },
+    {
+      "id": "como-desmontar-y-cambiar-mandril",
+      "heading": "4. Cómo desmontar el portabrocas si el mecanismo interno murió",
+      "level": 2,
+      "paragraphs": [
+        "Si las garras giran locas o están totalmente gripadas, toca reemplazar el mandril. Abre las mordazas todo lo que puedas y mira al fondo del hueco central: verás un tornillo de cabeza Phillips o Torx. Atención: ese tornillo tiene ROSCA INVERSA (izquierda), por lo que se afloja girando en sentido HORARIO.",
+        "Una vez extraído el tornillo de seguridad, introduce el lado corto de una llave Allen gruesa (8 o 10 mm) dentro de las mordazas y ciérralas sobre ella. Coloca el taladro en velocidad 1, ponlo en modo rotación sin percusión y dale un golpe seco con una maza de goma al extremo largo de la llave Allen en sentido antihorario para desenroscar el cuerpo del mandril del husillo de 1/2\"-20 UNF."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo evitar que el portabrocas vuelva a atascarse",
+    "paragraphs": [
+      "Cuando aprietes una broca a mano en un mandril con trinquete de seguridad, gira hasta escuchar 3 o 4 clics firmes y detente; no hace falta apretar hasta bloquear el mecanismo con todas tus fuerzas. Si el mandril tiene sistema de retroceso tras el clic (como muchos Bosch y DeWalt), gira un cuarto de vuelta atrás hasta oír el clic de bloqueo.",
+      "Después de perforar techos de yeso o ladrillo, sopla el portabrocas con aire comprimido o un cepillo seco y aplica una gota mínima de lubricante seco de PTFE (teflón) en las guías de las garras, nunca grasa espesa que atrape el polvo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hacia qué lado se afloja el tornillo interior del portabrocas?",
+      "answer": "El tornillo de retención que va en el centro del portabrocas tiene rosca izquierda (inversa) para que no se suelte cuando el taladro gira hacia la derecha. Por lo tanto, para aflojarlo y sacarlo debes girar el destornillador en sentido horario (hacia la derecha)."
+    },
+    {
+      "question": "¿Puedo usar WD-40 dentro de un portabrocas atascado?",
+      "answer": "Sí, es muy útil para disolver óxido y liberar mordazas bloqueadas por polvo húmedo. Eso sí, una vez destrabado, limpia bien el exceso de aceite con un trapo o limpiador de frenos para que el vástago de las brocas no patine al apretar."
+    },
+    {
+      "question": "¿Todos los portabrocas de 13 mm tienen la misma rosca?",
+      "answer": "La gran mayoría de los taladros modernos de 13 mm utilizan la rosca estándar 1/2\"-20 UNF. Sin embargo, algunos modelos compactos de 10 mm o taladros antiguos emplean rosca 3/8\"-24 UNF o cono Jacobs. Comprueba siempre el manual de tu taladro antes de pedir el repuesto."
+    },
+    {
+      "question": "¿Por qué la broca se afloja sola cuando uso el taladro en modo percutor?",
+      "answer": "La vibración axial del percutor tiende a desenroscar mandriles sin trinquete de bloqueo o con las mordazas desgastadas. Si tu taladro no tiene mandril con bloqueo (ratchet lock) o ya está liso, cambiarlo por un modelo metálico como el Röhm Supra SK soluciona el problema."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-taladros-percutores-bateria-18v",
+    "bosch-professional-gsb-18v-55",
+    "dewalt-dcd796-taladro-percutor-xr",
+    "dewalt-dcd796-vs-makita-dhp484"
+  ]
+}

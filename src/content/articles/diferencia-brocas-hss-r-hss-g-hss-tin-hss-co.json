@@ -1,0 +1,223 @@
+{
+  "id": 44,
+  "slug": "diferencia-brocas-hss-r-hss-g-hss-tin-hss-co",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brocas-metal-inoxidable",
+  "title": "HSS-R vs HSS-G vs HSS-TiN vs HSS-Co Cobalto: Guía Definitiva",
+  "metaDescription": "Diferencias técnicas entre brocas HSS-R, HSS-G, HSS-TiN y HSS-Co cobalto: proceso de fabricación, dureza, RPM recomendadas y qué metal perfora cada una.",
+  "primaryKeyword": "diferencia hss r hss g hss tin hss co",
+  "secondaryKeywords": [
+    "bosch pro hss-co",
+    "bosch pointteq hss-g",
+    "broca cobalto hss",
+    "rpm metal"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa: resolver paso a paso diferencia hss r hss g hss tin hss co con datos de RPM, broca y taco.",
+  "amazonBrandsModels": [
+    "Bosch Pro HSS-Co",
+    "Bosch PointTeQ HSS-G"
+  ],
+  "drillSpecBadge": {
+    "materialTarget": "Aluminio, acero dulce, fundición, latón y acero inoxidable AISI 304/316",
+    "recommendedBit": "HSS-G (acero estándar), HSS-TiN (producción en serie), HSS-Co M35 (inoxidable)",
+    "rpmAndMode": "400–1.500 RPM según diámetro y aleación · SIN percusión",
+    "chuckOrShank": "Vástago cilíndrico (portabrocas 3 garras) o Hex 1/4\" en juegos de atornillador",
+    "plugMatch": "No aplica (perforación directa en metal para roscado, remache o perno pasante)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1568,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las brocas HSS-R se fabrican por laminado en caliente y sirven para aluminio y acero blando ocasional; las HSS-G están rectificadas con precisión y duplican la velocidad de corte; las HSS-TiN añaden recubrimiento de nitruro de titanio para reducir fricción en serie; y las HSS-Co (5% u 8% cobalto) resisten temperaturas extremas para perforar acero inoxidable sin destemplarse.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de aceros rápidos (HSS) para metal según norma DIN 338",
+    "headers": [
+      "Tipo de broca",
+      "Fabricación / Aleación",
+      "Ángulo de punta",
+      "Material ideal y límite térmico"
+    ],
+    "rows": [
+      [
+        "HSS-R (Rolled)",
+        "Laminada en caliente (negra)",
+        "118° estándar",
+        "Aluminio, latón, plástico, acero dulce < 600 N/mm² (hasta 500 °C)"
+      ],
+      [
+        "HSS-G (Ground)",
+        "Rectificada CNC (plateada)",
+        "135° Split Point",
+        "Acero aleado/no aleado hasta 900 N/mm², fundición (hasta 550 °C)"
+      ],
+      [
+        "HSS-TiN",
+        "HSS-G + baño de nitruro de titanio (dorada)",
+        "135° Split Point",
+        "Acero de construcción hasta 900 N/mm² en perforación repetitiva (hasta 600 °C)"
+      ],
+      [
+        "HSS-Co (M35 / M42)",
+        "Acero rápido con 5% u 8% de cobalto (bronce)",
+        "135° Split Point",
+        "Acero inoxidable AISI 304/316 y aceros > 1.000 N/mm² (hasta 650 °C)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional HSS-Co (Estuche DIN 338 1-10 mm)",
+      "badge": "Referencia en Inoxidable",
+      "bestFor": "Perforar acero inoxidable, chapas gruesas y aceros aleados de alta resistencia",
+      "shankOrMount": "Cilíndrico compatible con cualquier portabrocas de 10 mm o 13 mm",
+      "materialScope": "Acero inoxidable, acero aleado, hierro fundido, bronce y metales no ferrosos",
+      "powerOrSpec": "Aleación HSS con 5% de cobalto (M35), punta en cruz 135°",
+      "priceRange": "24 € – 38 € / $26 – $42",
+      "keySpecs": [
+        "Aleación M35 con 5% de cobalto en toda la masa",
+        "Punta autocentrante de 135° que evita el patinaje",
+        "Norma DIN 338 con tolerancia h8 para agujeros calibrados",
+        "Soporta reafilado sin perder resistencia térmica"
+      ],
+      "pros": [
+        "Mantiene el filo en acero inoxidable sin quemarse a bajas RPM",
+        "Al tener el cobalto en la aleación y no solo en un baño, puedes afilarla varias veces",
+        "Estuche robusto con medidas de 0,5 mm en 0,5 mm"
+      ],
+      "cons": [
+        "Más frágil ante flexiones laterales que una HSS-R si se usa a pulso en diámetros finos",
+        "Precio superior para trabajos simples en aluminio o chapa fina"
+      ],
+      "analysis": "La gama Bosch Professional HSS-Co resuelve el punto débil de las brocas recubiertas: cuando afilas una broca TiN pierdes el baño dorado en el filo, pero en la HSS-Co el 5% de cobalto forma parte estructural del acero rápido. Con un taladro a 400–600 RPM y aceite de corte, perfora pletinas de acero inoxidable AISI 304 de 5 mm sin endurecer el material por fricción.",
+      "queryES": "Bosch Professional set brocas HSS-Co cobalto DIN 338",
+      "queryUS": "Bosch Cobalt M42 M35 drill bit set metal"
+    },
+    {
+      "name": "Bosch PointTeQ HSS-G (Juego 1-10 mm)",
+      "badge": "Mejor Calidad-Precio Diario",
+      "bestFor": "Uso general en taller, cerrajería ligera, perfiles de hierro y aluminio",
+      "shankOrMount": "Cilíndrico (portabrocas automático o de llave)",
+      "materialScope": "Acero laminado, perfiles estructurales, aluminio, cobre y plásticos técnicos",
+      "powerOrSpec": "HSS rectificado CNC con punta PointTeQ de centrado inmediato",
+      "priceRange": "12 € – 19 € / $15 – $22",
+      "keySpecs": [
+        "Cuerpo rectificado con hélice pulida de óxido negro",
+        "Geometría de punta PointTeQ que inicia el corte sin granetazo previo",
+        "Menor generación de calor frente a brocas HSS-R laminadas",
+        "Alta elasticidad en diámetros menores de 6 mm"
+      ],
+      "pros": [
+        "Arranque muy preciso sobre tubos redondos sin que la broca resbale",
+        "Evacuación rápida de viruta continua gracias a las flautas rectificadas",
+        "Excelente relación rendimiento-precio para hierro y perfiles"
+      ],
+      "cons": [
+        "No está diseñada para acero inoxidable grueso ni aceros templados",
+        "En diámetros superiores a 8 mm conviene hacer taladro guía previo"
+      ],
+      "analysis": "Para el 80% de trabajos en metal dulce, perfiles cuadrados o chapa galvanizada, pagar por cobalto es innecesario. La Bosch PointTeQ HSS-G ofrece un filo rectificado que exige mucha menos presión sobre el gatillo del taladro que una HSS-R negra convencional, reduciendo el riesgo de partir brocas finas de 3 o 4 mm al atravesar la cara opuesta del perfil.",
+      "queryES": "Bosch PointTeQ HSS-G juego brocas metal",
+      "queryUS": "Bosch PointTeQ HSS-G metal drill bit set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significan-las-siglas-hss",
+      "heading": "Qué significan exactamente las siglas HSS-R, HSS-G, HSS-TiN y HSS-Co",
+      "level": 2,
+      "paragraphs": [
+        "Todas comparten la base HSS (High Speed Steel o acero rápido), un acero aleado con tungsteno, molibdeno y cromo capaz de cortar metal sin perder dureza cuando la fricción eleva la temperatura. La letra que sigue al guion define cómo se ha mecanizado la broca o qué elemento mejora su resistencia al desgaste.",
+        "Entender esta nomenclatura evita comprar a ciegas por el color del acero. Una broca dorada no es automáticamente superior a una de color bronce mate, ni una broca negra sirve para todo tipo de hierro."
+      ],
+      "bullets": [
+        "HSS-R (Rolled): las flautas se forman prensando el acero caliente entre rodillos. Es más elástica, pero su filo es menos exacto y genera más rozamiento.",
+        "HSS-G (Ground): se talla con muela de diamante CNC sobre barra endurecida. El filo es afilado y simétrico, con menor vibración.",
+        "HSS-TiN (Nitruro de Titanio): es una HSS-G con un recubrimiento cerámico dorado de ~2 micras que baja el coeficiente de fricción.",
+        "HSS-Co (Cobalto): incorpora un 5% (M35) o un 8% (M42) de cobalto en la propia mezcla del acero, aumentando la dureza en caliente."
+      ],
+      "callout": {
+        "label": "Dato de Taller",
+        "text": "Desconfía de las brocas doradas sin marca o muy baratas: muchas son simples HSS-R pintadas con laca amarilla que desaparece en el primer agujero y no llevan nitruro de titanio real."
+      }
+    },
+    {
+      "id": "hss-r-vs-hss-g-cual-elegir",
+      "heading": "HSS-R frente a HSS-G: diferencia real en precisión y vida útil",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia práctica entre una broca laminada (HSS-R) y una rectificada (HSS-G) se nota en los primeros tres segundos de perforación. La HSS-R suele llevar una punta de 118° sin afilado en cruz: si no marcas antes el metal con un granete y martillo, la broca caminará por la superficie rayando la pieza.",
+        "Por el contrario, la HSS-G incorpora casi siempre punta dividida a 135° (Split Point), lo que elimina el punto muerto central. Requiere alrededor de un 35% menos de fuerza de empuje, deja agujeros más redondos para pasar tornillos métricos con holgura mínima y soporta mejor el uso con taladro manual."
+      ],
+      "bullets": [
+        "Elige HSS-R solo para montajes esporádicos en aluminio, chapa fina, cobre o plástico.",
+        "Elige HSS-G como dotación principal de caja de herramientas para hierro, perfiles y carpintería metálica."
+      ]
+    },
+    {
+      "id": "cuando-merece-la-pena-hss-tin-o-cobalto",
+      "heading": "Cuándo dar el salto a HSS-TiN o HSS-Co Cobalto",
+      "level": 2,
+      "paragraphs": [
+        "El recubrimiento TiN eleva la dureza superficial hasta unos 2.300 HV, ideal si trabajas con taladro de columna haciendo decenas de taladros seguidos en acero de construcción y usando taladrina. Sin embargo, si se recalienta en seco por encima de 600 °C o la afilas con esmeril, el beneficio del nitruro de titanio se pierde.",
+        "En cambio, si necesitas perforar acero inoxidable (fregaderos, barandillas AISI 304, bisagras marinas, tornillos partidos) o aceros al carbono duros, la única opción fiable es la HSS-Co. El acero inoxidable tiene baja conductividad térmica: concentra el calor justo en la punta de la broca y se endurece por deformación si la broca patina sin cortar."
+      ],
+      "bullets": [
+        "HSS-Co 5% (M35): equilibrio perfecto entre tenacidad y resistencia térmica para taladro portátil.",
+        "HSS-Co 8% (M42): mayor dureza en caliente, pensada para taladro magnético o de columna rígido porque es más quebradiza ante torsiones."
+      ]
+    },
+    {
+      "id": "rpm-lubricacion-y-tecnica-de-corte",
+      "heading": "Velocidad (RPM), lubricación y errores que queman cualquier broca",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al taladrar metal es usar la segunda marcha del taladro (1.500–2.000 RPM) con diámetros de 6 a 10 mm. A esa velocidad periférica, el filo quema el lubricante en dos segundos, el acero se vuelve azul y la broca pierde el temple de inmediato.",
+        "Ajusta siempre el taladro en primera velocidad mecánica (sin percusión), aplica una gota de aceite de corte o 3-en-1 en el punto de ataque y mantén una presión firme y continua para que salga viruta en espiral. Si solo sale polvo metálico fino, estás yendo demasiado rápido o apretando poco."
+      ],
+      "bullets": [
+        "Diámetros de 2 a 4 mm en hierro: 1.000 – 1.400 RPM (600 – 800 RPM en inoxidable).",
+        "Diámetros de 5 a 8 mm en hierro: 600 – 900 RPM (350 – 500 RPM en inoxidable).",
+        "Diámetros de 9 a 12 mm en hierro: 350 – 550 RPM (200 – 350 RPM en inoxidable) con agujero guía previo de 4 mm."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un estuche de brocas para metal",
+    "paragraphs": [
+      "No compres maletines de 100 piezas donde las brocas metálicas vienen sin norma DIN grabada en el vástago: suelen ser acero al carbono blando o HSS-R básico que se dobla al primer esfuerzo. Verifica que en el propio cuello de la broca aparezca grabado el tipo de aleación (HSS-G o HSS-Co) y la medida exacta.",
+      "Para un usuario doméstico o de mantenimiento, un estuche de 1 a 10 mm con saltos de 0,5 mm en calidad HSS-G cubre la mayoría de reparaciones, complementado con 3 o 4 brocas sueltas HSS-Co (4, 5, 6 y 8 mm) reservadas exclusivamente para acero inoxidable y piezas rebeldes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una broca HSS-Co de cobalto para madera o plástico?",
+      "answer": "Sí puede perforar madera o plástico sin problema, pero no es lo recomendable. Las brocas de metal no tienen espolones de centrado ni labios cortantes para fibras vegetales, por lo que pueden astillar la salida de la madera o derretir plásticos como el metacrilato si no bajas las RPM."
+    },
+    {
+      "question": "¿Qué diferencia hay entre HSS-Co 5% (M35) y 8% (M42)?",
+      "answer": "La M35 contiene un 5% de cobalto y mantiene buena resistencia a los golpes y flexiones ligeras cuando trabajas a pulso con taladro de batería. La M42 sube al 8% de cobalto para soportar aceros aún más duros, pero resulta más frágil y se astilla con facilidad si el taladro cabecea."
+    },
+    {
+      "question": "¿Se pueden afilar las brocas HSS-TiN y HSS-Co en casa?",
+      "answer": "Las HSS-Co se afilan igual que una HSS-G normal usando una piedra de esmeril de grano fino o afilador eléctrico sin perder su resistencia al calor. En las HSS-TiN, al afilar la punta eliminas la capa dorada de nitruro de titanio en la zona de corte, comportándose a partir de ese momento como una HSS-G estándar."
+    },
+    {
+      "question": "¿Por qué chilla la broca al taladrar acero inoxidable?",
+      "answer": "El chirrido agudo indica que el filo está rozando sin arrancar viruta, lo que endurece el acero inoxidable en cuestión de segundos. Reduce las revoluciones por debajo de 400 RPM, aplica aceite de corte y presiona de forma constante hasta que vuelva a salir viruta continua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brocas-cobalto-acero-inoxidable",
+    "mejores-brocas-escalonadas-metal",
+    "mejores-brocas-metal-hierro-hss",
+    "bosch-pro-hss-co-cobalto"
+  ]
+}
