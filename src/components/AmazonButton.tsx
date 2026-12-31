@@ -15,14 +15,20 @@ interface AmazonButtonProps {
   variant?: "primary" | "secondary" | "compact";
   className?: string;
   showRegionToggle?: boolean;
+  liveUrl?: string | null;
+  livePriceDisplay?: string | null;
+  isLiveES?: boolean;
 }
 
 export default function AmazonButton({
   spec,
-  label = "Ver precio en Amazon",
+  label = "Ver en Amazon",
   variant = "primary",
   className = "",
   showRegionToggle = false,
+  liveUrl,
+  livePriceDisplay,
+  isLiveES = false,
 }: AmazonButtonProps) {
   const [region, setRegion] = useState<AmazonStoreRegion>("ES");
 
@@ -36,8 +42,9 @@ export default function AmazonButton({
     return () => window.removeEventListener("qbu-region-change", onRegion);
   }, []);
 
-  const href = buildAmazonUrl(spec, region);
+  const href = region === "ES" && liveUrl ? liveUrl : buildAmazonUrl(spec, region);
   const storeBadge = region === "ES" ? "Amazon.es" : "Amazon.com";
+  const showPricePill = Boolean(region === "ES" && isLiveES && livePriceDisplay);
 
   const baseClass =
     variant === "primary"
@@ -51,10 +58,15 @@ export default function AmazonButton({
       <a
         href={href}
         target="_blank"
-        rel="nofollow sponsored"
+        rel="nofollow sponsored noopener noreferrer"
         className={baseClass}
       >
         <span>{label}</span>
+        {showPricePill && (
+          <span className="rounded-full bg-[#231c17] px-2 py-0.5 font-mono text-[11px] font-extrabold text-[#f59e0b]">
+            {livePriceDisplay}
+          </span>
+        )}
         <span className="rounded-full bg-black/12 px-2 py-0.5 font-mono text-[10px] font-bold">
           {storeBadge}
         </span>

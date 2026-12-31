@@ -7,7 +7,7 @@ import {
 } from "@/lib/types";
 import { getClusterById, LEGAL_OWNER, SITE_NAME, SITE_URL } from "@/lib/site";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 
 function slugifyHeading(text: string, idx: number): string {
   const base = text
@@ -372,9 +372,7 @@ export default function ArticleLayout({
                       ? "Los modelos enfrentados cara a cara en Amazon"
                       : "Modelos recomendados y análisis individual"}
                   </h2>
-                  {article.products.map((prod, idx) => (
-                    <AmazonProductCard key={prod.name} product={prod} index={idx} />
-                  ))}
+                  <AmazonLiveComparisonBlock products={article.products} showIndex />
                 </section>
               )}
 
@@ -430,9 +428,7 @@ export default function ArticleLayout({
                   <h2 className="font-display text-2xl font-black text-[#231c17]">
                     Herramienta o broca recomendada para este trabajo
                   </h2>
-                  {article.products.map((prod) => (
-                    <AmazonProductCard key={prod.name} product={prod} />
-                  ))}
+                  <AmazonLiveComparisonBlock products={article.products} showIndex={false} />
                 </section>
               )}
 

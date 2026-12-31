@@ -9,6 +9,12 @@ import {
   evaluateToolCompatibility,
 } from "@/lib/drill-finder-data";
 import { openChat, PREFILL_FINDER_EVENT } from "@/lib/chat-constants";
+import { detectUserAmazonRegion, type AmazonStoreRegion } from "@/lib/amazon";
+import {
+  fetchAmazonBundle,
+  formatAmazonFetchedAt,
+  type AmazonLiveItem,
+} from "@/lib/amazon-creators-client";
 import AmazonButton from "@/components/AmazonButton";
 
 export default function DrillBitFinder({
@@ -21,6 +27,18 @@ export default function DrillBitFinder({
   const [materialId, setMaterialId] = useState(DRILL_MATERIALS[0].id);
   const [toolId, setToolId] = useState(DRILL_TOOLS[0].id);
   const [taskId, setTaskId] = useState(DRILL_TASKS[1].id);
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [liveTopItem, setLiveTopItem] = useState<AmazonLiveItem | null>(null);
+
+  useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+    const onRegion = (ev: Event) => {
+      const detail = (ev as CustomEvent<AmazonStoreRegion>).detail;
+      if (detail === "ES" || detail === "US") setRegion(detail);
+    };
+    window.addEventListener("qbu-region-change", onRegion);
+    return () => window.removeEventListener("qbu-region-change", onRegion);
+  }, []);
 
   useEffect(() => {
     const onPrefill = (ev: Event) => {
@@ -41,6 +59,45 @@ export default function DrillBitFinder({
   const task = DRILL_TASKS.find((t) => t.id === taskId) || DRILL_TASKS[0];
   const compat = evaluateToolCompatibility(material, tool);
   const hasPublishedGuide = publishedSlugs.includes(material.guideSlug);
+
+  useEffect(() => {
+    if (region !== "ES" || !material.topBitQueryES) {
+      setLiveTopItem(null);
+      return;
+    }
+    let cancelled = false;
+    fetchAmazonBundle({
+      searchQueries: [material.topBitQueryES],
+      country: "ES",
+    }).then((res) => {
+      if (cancelled) return;
+      const list = res.searches[material.topBitQueryES] || [];
+      const best = list.find((i) => i.in_stock && !i.is_out_of_stock) || list[0] || null;
+      setLiveTopItem(best);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [region, material.topBitQueryES]);
+
+  const isLiveES = Boolean(region === "ES" && liveTopItem);
+  const showStrictPrice = Boolean(isLiveES && liveTopItem?.price_display);
+  const showListPrice = Boolean(
+    showStrictPrice &&
+      liveTopItem?.list_price_display &&
+      liveTopItem.list_price_display !== liveTopItem.price_display
+  );
+  const showDiscount = Boolean(
+    showStrictPrice &&
+      typeof liveTopItem?.savings_percentage === "number" &&
+      liveTopItem.savings_percentage > 0
+  );
+  const liveThumb = isLiveES
+    ? liveTopItem?.image_medium_url || liveTopItem?.image_large_url || null
+    : null;
+  const fetchedLabel = showStrictPrice
+    ? formatAmazonFetchedAt(liveTopItem?.fetched_at)
+    : "";
 
   return (
     <div
@@ -244,11 +301,52 @@ export default function DrillBitFinder({
 
         {/* Bottom Action Row: Real Amazon Product + Published Guide */}
         <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-4">
-          <div>
-            <p className="font-mono text-[10px] uppercase tracking-wider text-[#e8d8c3]/75">
-              Modelo de referencia en Amazon
-            </p>
-            <p className="font-display text-sm font-extrabold text-white">{material.topBitName}</p>
+          <div className="flex items-center gap-3">
+            {liveThumb && (
+              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-white/20 bg-white p-1.5">
+                <img
+                  src={liveThumb}
+                  alt={material.topBitName}
+                  loading="lazy"
+                  className="max-h-full max-w-full object-contain"
+                />
+              </div>
+            )}
+            <div>
+              <p className="font-mono text-[10px] uppercase tracking-wider text-[#e8d8c3]/75">
+                Modelo de referencia en Amazon
+              </p>
+              <p className="font-display text-sm font-extrabold text-white">
+                {material.topBitName}
+              </p>
+              {showStrictPrice && (
+                <div className="mt-1 flex flex-wrap items-center gap-2">
+                  <span className="font-display text-base font-black text-[#f59e0b]">
+                    {liveTopItem?.price_display}
+                  </span>
+                  {showListPrice && (
+                    <span className="font-mono text-[11px] text-[#e8d8c3]/60 line-through">
+                      {liveTopItem?.list_price_display}
+                    </span>
+                  )}
+                  {showDiscount && (
+                    <span className="rounded-full bg-emerald-600 px-1.5 py-0.5 font-mono text-[10px] font-extrabold text-white">
+                      -{liveTopItem?.savings_percentage}%
+                    </span>
+                  )}
+                  {liveTopItem?.in_stock && !liveTopItem?.is_out_of_stock && (
+                    <span className="font-mono text-[10px] font-bold text-emerald-300">
+                      ✓ En stock
+                    </span>
+                  )}
+                </div>
+              )}
+              {fetchedLabel && (
+                <p className="mt-0.5 font-mono text-[9px] text-[#e8d8c3]/60">
+                  Amazon.es act. {fetchedLabel}
+                </p>
+              )}
+            </div>
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
@@ -257,6 +355,7 @@ export default function DrillBitFinder({
                 queryES: material.topBitQueryES,
                 queryUS: material.topBitQueryUS,
               }}
+              liveUrl={isLiveES ? liveTopItem?.detail_page_url : null}
               label="Ver broca en Amazon"
               showRegionToggle
             />

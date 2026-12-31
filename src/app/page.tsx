@@ -9,6 +9,7 @@ import { CLUSTERS, getClusterById, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL
 import { SUBTYPE_LABELS } from "@/lib/types";
 import JunoDrillHero from "@/components/JunoDrillHero";
 import DrillBitFinder from "@/components/DrillBitFinder";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 import MaterialDrillMatrix from "@/components/MaterialDrillMatrix";
 
 export const revalidate = 86400;
@@ -155,6 +156,9 @@ export default function HomePage() {
       <section className="wrap py-12 sm:py-16" data-reveal="">
         <DrillBitFinder publishedSlugs={publishedSlugs} compact />
       </section>
+
+      {/* 3b. Live Amazon ES Showcase — Flagship Drill Bit Sets (Bosch, DeWalt, Makita) */}
+      <AmazonHomeShowcase />
 
       {/* 4. MANDATORY HOME VISUAL GALLERY — 100% REAL .WEBP < 100 KB PHOTOS ONLY */}
       {featuredWithPhotos.length > 0 && (
