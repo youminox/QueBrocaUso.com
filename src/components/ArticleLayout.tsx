@@ -194,7 +194,7 @@ export default function ArticleLayout({
           </nav>
 
           <div className={`mt-5 grid items-center gap-8 ${hasPhoto ? "lg:grid-cols-12" : ""}`}>
-            <div className={hasPhoto ? "lg:col-span-7" : "max-w-4xl"}>
+            <div className={hasPhoto ? "min-w-0 lg:col-span-7" : "max-w-4xl"}>
               <div className="flex flex-wrap items-center gap-2">
                 <span className="rounded-full bg-[#231c17] px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-white">
                   {article.type === "transactional" && article.transactionalSubtype
@@ -285,7 +285,7 @@ export default function ArticleLayout({
             </div>
 
             {hasPhoto && article.image && (
-              <div className="lg:col-span-5">
+              <div className="min-w-0 lg:col-span-5">
                 <div className="overflow-hidden rounded-3xl border-[6px] border-white bg-[#231c17] shadow-2xl">
                   <img
                     src={article.image}
@@ -316,7 +316,7 @@ export default function ArticleLayout({
 
         <div className="grid gap-10 lg:grid-cols-12">
           {/* Primary Column */}
-          <div className="lg:col-span-8">
+          <div className="min-w-0 lg:col-span-8">
             {/* Direct Answer / Featured Snippet Box */}
             <div className="rounded-2xl border-l-4 border-[#d95d1e] bg-white p-5 shadow-xs sm:p-6">
               <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#b44813]">
@@ -497,7 +497,7 @@ export default function ArticleLayout({
           </div>
 
           {/* Sticky Sidebar (Desktop TOC + Finder Promo + Dynamic Published Related Links) */}
-          <aside className="space-y-6 lg:col-span-4">
+          <aside className="min-w-0 space-y-6 lg:col-span-4">
             {tocItems.length > 0 && (
               <div className="sticky top-22 space-y-6">
                 <nav
